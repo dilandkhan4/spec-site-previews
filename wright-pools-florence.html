@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wright Pools · Pool Builds, Liners, Service and Repair in Florence, AL</title>
+<meta name="description" content="Wright Pools builds, installs and services pools around Florence and the Shoals. Above ground and semi inground pools, liner replacement, weekly service, openings, closings and equipment repair. Call (256) 284-3094.">
+<meta name="theme-color" content="#03121b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#03121b; --bg-2:#051a26; --ink:#effbff; --muted:#a3c2cc; --muted-2:#6f8f9b;
+  --line:rgba(150,220,235,.13); --line-strong:rgba(150,220,235,.24);
+  --accent:#5ff0e6; --accent-2:#1fc2d6; --accent-ink:#022027; --sun:#ffd98a;
+  --glass:rgba(5,28,40,.55); --glass-2:rgba(7,34,48,.68);
+  --radius:18px; --radius-lg:26px; --maxw:1180px;
+  --shadow:0 30px 80px -30px rgba(0,0,0,.75);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* staggered scroll reveal (only hides once the module script is running) */
+html.js [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.7,.2,1),transform .7s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms);will-change:opacity,transform}
+html.js [data-reveal].in{opacity:1;transform:none}
+
+/* fixed WebGL water behind everything */
+.water-canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none;background:#03121b}
+.water-shade{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 50%,transparent 40%,rgba(2,12,18,.55) 100%)}
+.gl-fallback{display:none;position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(3,18,27,.55),rgba(3,18,27,.86)),url("https://images.unsplash.com/photo-1614667288602-9ac6e37318a7?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat,radial-gradient(120% 80% at 50% 0%,#0f5566,#03121b 70%)}
+html.no-gl .gl-fallback{display:block}
+html.no-gl .water-canvas{display:none}
+.page{position:relative;z-index:1}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(80px,12vw,160px) 24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.section-head{max-width:700px;margin:0 auto clamp(48px,6vw,80px);text-align:center}
+.section-head h2,.showcase-copy h2,.cta-card h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
+.section-head p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:inherit;font-size:15px;font-weight:600;padding:13px 22px;min-height:46px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap}
+.btn svg{width:17px;height:17px}
+.btn-primary{color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px -8px rgba(95,240,230,.55),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(95,240,230,.72)}
+.btn-outline{color:var(--ink);background:rgba(255,255,255,.05);border-color:var(--line-strong);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-outline:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:rgba(255,255,255,.06);border-color:var(--line-strong);padding:9px 18px;min-height:42px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+svg.i{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+svg.i.arrow{stroke-width:2}
+
+/* loader veil: hides itself by CSS after 6s even with no JS */
+.veil{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:#03121b;transition:opacity .9s ease,visibility .9s ease;animation:veilOut .9s ease 6s forwards}
+html.ready .veil{opacity:0;visibility:hidden;pointer-events:none}
+@keyframes veilOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+.veil-in{display:flex;flex-direction:column;align-items:center;gap:18px}
+.veil .brand{font-size:21px}
+.veil-bar{width:150px;height:2px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden}
+.veil-bar i{display:block;height:100%;width:40%;background:linear-gradient(90deg,transparent,var(--accent),transparent);animation:veilSweep 1.3s ease-in-out infinite}
+@keyframes veilSweep{from{transform:translateX(-110%)}to{transform:translateX(260%)}}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(125% 62% at 50% -10%,rgba(3,18,27,.86) 0%,rgba(3,18,27,.34) 44%,transparent 68%)}
+.nav{width:100%;max-width:var(--maxw);margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:.14em;text-transform:uppercase}
+.brand-mark{color:var(--accent);width:18px;height:18px;transform:translateY(-1px)}
+.nav-links{display:flex;gap:30px;font-size:14.5px;color:var(--muted)}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px;transform:translateY(-6vh)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:rgba(3,18,27,.5);border:1px solid var(--line-strong);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13.5px;color:var(--muted);margin-bottom:28px}
+.chip b{color:var(--ink);font-weight:700}
+.stars{display:inline-flex;gap:2px;color:var(--sun)}
+.stars svg{width:14px;height:14px;fill:currentColor}
+.hero-title{font-size:clamp(40px,6.6vw,84px);font-weight:800;line-height:1.0;letter-spacing:-.035em;max-width:15ch;text-shadow:0 2px 50px rgba(0,0,0,.55)}
+.hero-title em,.grad{font-style:normal;background:linear-gradient(180deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{margin-top:24px;max-width:580px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--muted);text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.hero-actions{margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hint{margin-top:22px;font-size:12.5px;color:var(--muted-2);letter-spacing:.04em}
+.logos{text-align:center;padding:0 24px clamp(36px,6vw,64px)}
+.logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.logos-row{margin-top:18px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(24px,5vw,56px)}
+.logo{font-size:17px;font-weight:700;color:var(--muted-2);opacity:.85;transition:color .2s,opacity .2s;letter-spacing:-.01em}
+.logo:hover{color:var(--ink);opacity:1}
+
+/* FEATURES (service cards) */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;padding:14px 14px 28px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;transition:transform .3s ease,border-color .3s ease,background .3s ease}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 0% 0%,rgba(95,240,230,.10),transparent 45%);opacity:0;transition:opacity .35s ease;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
+.card:hover::before{opacity:1}
+.card-media{position:relative;height:170px;border-radius:12px;overflow:hidden;margin-bottom:22px}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,.7,.2,1)}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(3,18,27,.55))}
+.card-body{padding:0 16px}
+.card-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:var(--accent);background:rgba(95,240,230,.1);border:1px solid rgba(95,240,230,.2);margin:-46px 0 16px;position:relative;z-index:2;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.card-icon svg{width:23px;height:23px}
+.card h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.card p{margin-top:10px;font-size:15px;line-height:1.6;color:var(--muted)}
+.price{margin-top:18px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-top:16px;border-top:1px solid var(--line)}
+.price b{font-size:17px;font-weight:800;color:var(--ink)}
+.price span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.note{margin-top:26px;text-align:center;font-size:13.5px;color:var(--muted-2)}
+
+/* SHOWCASE + STATS */
+.showcase-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:center}
+.showcase-copy p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+.steps{margin:26px 0 32px;display:grid;gap:12px;list-style:none}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;font-size:15px;line-height:1.55;color:var(--muted)}
+.steps li b{color:var(--ink);font-weight:700}
+.steps .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:13px;font-weight:800;color:var(--accent);background:rgba(95,240,230,.08);border:1px solid rgba(95,240,230,.18)}
+.stack{position:relative;padding:0 0 70px 0}
+.stack-photo{position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line-strong);box-shadow:var(--shadow)}
+.stack-photo img{width:100%;height:100%;object-fit:cover}
+.stack-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 40%,rgba(3,18,27,.6))}
+.stack-photo figcaption{position:absolute;left:18px;top:16px;z-index:2;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:rgba(3,18,27,.55);border:1px solid var(--line-strong);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.dashboard{position:absolute;right:-18px;bottom:0;width:min(400px,86%);padding:22px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.dashboard::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(95,240,230,.4),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.dash-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;font-weight:700}
+.dash-top small{display:block;font-size:11.5px;font-weight:500;color:var(--muted-2);margin-top:3px}
+.dash-live{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--accent);padding:5px 10px;border-radius:999px;background:rgba(95,240,230,.08);border:1px solid rgba(95,240,230,.2)}
+.dash-live i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(95,240,230,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(95,240,230,0)}100%{box-shadow:0 0 0 0 rgba(95,240,230,0)}}
+.dash-bars{margin-top:16px;display:flex;align-items:flex-end;gap:9px;height:118px;padding:12px 12px 0;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px}
+.dash-bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px}
+.dash-bar i{display:block;width:100%;height:var(--h);border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--accent),rgba(31,194,214,.22));transform-origin:bottom;transform:scaleY(0)}
+.dash-bar span{font-size:9.5px;color:var(--muted-2);padding-bottom:6px;letter-spacing:.02em}
+.in .dash-bar i{animation:grow .9s cubic-bezier(.22,.7,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes grow{to{transform:scaleY(1)}}
+.dash-rows{margin-top:16px;display:grid;gap:11px}
+.dash-row{display:grid;grid-template-columns:122px 1fr 34px;gap:12px;align-items:center;font-size:13px;color:var(--muted)}
+.dash-row em{font-style:normal;font-size:12px;color:var(--ink);text-align:right}
+.dash-track{height:8px;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.dash-fill{height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--accent-2),var(--accent))}
+.in .dash-fill{animation:fill 1.2s cubic-bezier(.22,.7,.2,1) .3s forwards}
+@keyframes fill{to{width:var(--w)}}
+.dash-foot{margin-top:14px;font-size:11px;color:var(--muted-2)}
+.stats{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{text-align:center;padding:30px 18px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.stat-value{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-label{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.45}
+
+/* PLANS */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;padding:30px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.plan.hot{background:radial-gradient(120% 120% at 50% 0%,rgba(95,240,230,.14),transparent 55%),var(--glass-2);border-color:rgba(95,240,230,.35)}
+.plan .tag{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:5px 10px;border-radius:999px}
+.plan h3{font-size:18px;font-weight:700}
+.plan .amt{margin-top:16px;font-size:42px;font-weight:800;letter-spacing:-.03em}
+.plan .amt small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0}
+.plan .sub{margin-top:6px;font-size:14px;color:var(--muted)}
+.plan ul{list-style:none;margin:22px 0 28px;display:grid;gap:11px;flex:1}
+.plan li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.plan li svg{width:18px;height:18px;color:var(--accent);margin-top:2px}
+.plan .btn{width:100%}
+
+/* REVIEWS */
+.reviews{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+.review-feature{position:relative;min-height:480px;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line-strong);display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+.review-feature>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.review-feature::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,18,27,.1) 0%,rgba(3,18,27,.55) 45%,rgba(3,18,27,.92) 100%)}
+.review-feature .q{position:relative;padding:clamp(26px,4vw,44px)}
+.review-col{display:grid;gap:18px}
+.quote{padding:28px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+blockquote{font-size:16px;line-height:1.65;color:var(--ink)}
+.review-feature blockquote{font-size:clamp(19px,2.2vw,24px);line-height:1.5;font-weight:600;letter-spacing:-.01em}
+.who{margin-top:18px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.who b{color:var(--ink);display:block;font-weight:700}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:800;color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));flex:none}
+.review-meta{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;font-size:14px;color:var(--muted)}
+.review-meta a{color:var(--accent);font-weight:600}
+
+/* CTA + CONTACT + FOOTER */
+.cta-card{max-width:760px;margin:0 auto;text-align:center;padding:clamp(48px,7vw,80px) clamp(28px,5vw,64px);border-radius:var(--radius-lg);background:radial-gradient(120% 140% at 50% 0%,rgba(95,240,230,.14),transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.cta-card p{margin:18px auto 34px;max-width:540px;color:var(--muted);font-size:18px;line-height:1.65}
+.cta-card .hero-actions{margin-top:0}
+.contact{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.panel{padding:clamp(24px,3.5vw,36px);border-radius:var(--radius-lg);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.panel h3{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.panel .lead{margin-top:8px;font-size:14.5px;color:var(--muted);line-height:1.6}
+form{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:7px;font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--muted)}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:15px;color:var(--ink);background:rgba(0,0,0,.28);border:1px solid var(--line-strong);border-radius:12px;padding:12px 14px;min-height:46px;outline:none;transition:border-color .2s,background .2s;width:100%}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+select option{background:#062330;color:var(--ink)}
+textarea{min-height:104px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);background:rgba(0,0,0,.38)}
+form .btn{grid-column:1/-1;margin-top:4px}
+.form-note{grid-column:1/-1;font-size:12.5px;color:var(--muted-2);text-align:center}
+.info-list{margin-top:20px;display:grid;gap:12px}
+.info{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:center;padding:12px;border-radius:14px;background:rgba(0,0,0,.18);border:1px solid var(--line);transition:border-color .2s}
+a.info:hover{border-color:var(--line-strong)}
+.info .ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;color:var(--accent);background:rgba(95,240,230,.08);border:1px solid rgba(95,240,230,.18)}
+.info .ico svg{width:20px;height:20px}
+.info small{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
+.info b{font-size:15.5px;font-weight:600;word-break:break-word}
+.hours{margin-top:16px;display:grid;gap:8px;font-size:14px}
+.hours div{display:flex;justify-content:space-between;color:var(--muted);padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.hours div b{color:var(--ink);font-weight:600}
+.hours div.closed b{color:var(--muted-2)}
+.map{margin-top:18px;border-radius:16px;overflow:hidden;border:1px solid var(--line-strong);height:220px;background:#062330}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.85) contrast(1.05)}
+.maplink{margin-top:12px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent)}
+.maplink svg{width:16px;height:16px}
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(64px,9vw,110px);padding-top:48px;border-top:1px solid var(--line)}
+.footer-brand p{margin-top:14px;max-width:320px;font-size:14.5px;line-height:1.6;color:var(--muted)}
+.footer-cols{display:flex;gap:clamp(36px,6vw,80px);flex-wrap:wrap}
+.footer-cols h4{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
+.footer-cols a{display:block;font-size:14.5px;color:var(--muted);padding:5px 0;transition:color .2s}
+.footer-cols a:hover{color:var(--ink)}
+.copyright{margin-top:56px;text-align:center;font-size:13px;color:var(--muted-2)}
+
+/* preview pill */
+.preview-pill{position:fixed;left:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);padding:9px 8px 9px 16px;border-radius:999px;font-size:12.5px;line-height:1.35;color:var(--ink);background:rgba(3,18,27,.78);border:1px solid var(--line-strong);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 40px -12px rgba(0,0,0,.7)}
+.preview-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.preview-pill button{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:15px;line-height:1}
+.preview-pill button:hover{background:rgba(255,255,255,.14)}
+.preview-pill.hide{display:none}
+
+/* responsive */
+@media (max-width:980px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr}
+  .showcase-copy{text-align:center;max-width:640px;margin:0 auto}
+  .steps{text-align:left}
+  .stack{max-width:620px;margin:0 auto;width:100%}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .plans{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+  .reviews{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .nav-links{display:none}
+  .nav{padding:18px 20px}
+  .section{padding:clamp(64px,16vw,110px) 20px}
+  .dashboard{right:0}
+}
+@media (max-width:560px){
+  .feature-grid{grid-template-columns:1fr}
+  .dash-row{grid-template-columns:96px 1fr 32px}
+  .hero-actions .btn{flex:1}
+  .hero-actions{width:100%;max-width:420px}
+  .cta-card{padding:40px 22px}
+  .footer{flex-direction:column}
+  form{grid-template-columns:1fr}
+  .stack{padding-bottom:0}
+  .dashboard{position:relative;width:auto;right:auto;margin:-60px 12px 0}
+  .review-feature{min-height:420px}
+  .brand{font-size:15px;letter-spacing:.1em}
+  .preview-pill{font-size:11.5px;bottom:12px;left:12px;max-width:calc(100vw - 24px)}
+}
+@media (max-width:380px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js [data-reveal]{opacity:1;transform:none;transition:none}
+  .dash-bar i{transform:none;animation:none !important}
+  .dash-fill{width:var(--w);animation:none !important}
+  .veil-bar i,.dash-live i{animation:none}
+}
+</style>
+</head>
+<body>
+<canvas class="water-canvas" id="water" aria-hidden="true"></canvas>
+<div class="gl-fallback" aria-hidden="true"></div>
+<div class="water-shade" aria-hidden="true"></div>
+
+<div class="veil" aria-hidden="true">
+  <div class="veil-in">
+    <span class="brand"><svg class="i brand-mark" viewBox="0 0 24 24"><path d="M12 2.7s6 6.3 6 10.3a6 6 0 0 1-12 0C6 9 12 2.7 12 2.7Z"/></svg>Wright Pools</span>
+    <span class="veil-bar"><i></i></span>
+  </div>
+</div>
+
+<div class="page" id="top">
+
+<!-- SECTION 1 · HERO -->
+<header class="hero">
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Wright Pools home"><svg class="i brand-mark" viewBox="0 0 24 24"><path d="M12 2.7s6 6.3 6 10.3a6 6 0 0 1-12 0C6 9 12 2.7 12 2.7Z"/></svg>Wright Pools</a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#builds">Builds</a><a href="#plans">Plans</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-ghost" href="tel:+12562843094">Call Us</a>
+  </nav>
+  <div class="hero-inner">
+    <a class="chip" data-reveal style="--rd:0ms" href="https://www.google.com/maps/place/Wright+Pools/data=!4m7!3m6!1s0x887d176da5664677:0x92eae08a35405d65!8m2!3d35.3713229!4d-87.2304786!16s%2Fg%2F11hfxx2cm6" target="_blank" rel="noopener">
+      <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg></span>
+      <span><b>4.6</b> on Google · 16 reviews</span>
+    </a>
+    <h1 class="hero-title" data-reveal style="--rd:60ms">Pools Done<br><em>Wright</em></h1>
+    <p class="hero-sub" data-reveal style="--rd:180ms">New pool installs, liner replacement, weekly service and equipment repair for families around Florence and the Shoals. Clear water, honest work, and a crew that shows up when it says it will.</p>
+    <div class="hero-actions" data-reveal style="--rd:300ms">
+      <a class="btn btn-primary" href="#contact">Get a Free Quote <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="btn btn-outline" href="tel:+12562843094">Call (256) 284-3094</a>
+    </div>
+    <p class="hint" data-reveal style="--rd:360ms">Move your cursor or tap to make a ripple</p>
+  </div>
+  <div class="logos" data-reveal style="--rd:420ms">
+    <div class="logos-label">Serving Florence and the Shoals</div>
+    <div class="logos-row">
+      <span class="logo">Florence</span><span class="logo">Muscle Shoals</span><span class="logo">Sheffield</span><span class="logo">Tuscumbia</span><span class="logo">Killen</span><span class="logo">Rogersville</span>
+    </div>
+  </div>
+</header>
+
+<!-- SECTION 2 · SERVICES (features) -->
+<section class="section features" id="services">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Everything under the surface</span>
+    <h2 data-reveal style="--rd:80ms">One crew for the whole life of your pool</h2>
+    <p data-reveal style="--rd:160ms">From the first shovel of dirt to the last fall closing, Wright Pools handles it. No juggling a builder, a liner guy and a service company. One call, one team, one standard.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="card" data-reveal style="--rd:0ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1509577330292-0532d33c053e?auto=format&fit=crop&w=800&q=80" alt="Technician cleaning a backyard pool with a long pole net"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div>
+        <h3>Weekly pool service</h3>
+        <p>Skim, brush, vacuum, empty baskets, test and balance the water. Same day every week, with a quick note after each visit.</p>
+        <div class="price"><b>From $35 / visit</b><span>Sample price</span></div>
+      </div>
+    </article>
+    <article class="card" data-reveal style="--rd:90ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1613152184920-bc1c4ab7fd1d?auto=format&fit=crop&w=800&q=80" alt="Swimming pool beside green trees"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></div>
+        <h3>Opening and closing</h3>
+        <p>Cover off, equipment started, water balanced and swim ready in spring. Lines blown, winter chemicals in and covered tight in the fall.</p>
+        <div class="price"><b>Open $225 · Close $195</b><span>Sample price</span></div>
+      </div>
+    </article>
+    <article class="card" data-reveal style="--rd:180ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1557459325-b6733cbeae9c?auto=format&fit=crop&w=800&q=80" alt="Clear blue swimming pool water"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M12 2.7s6 6.3 6 10.3a6 6 0 0 1-12 0C6 9 12 2.7 12 2.7Z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+        <h3>Green pool cleanup</h3>
+        <p>Swamp to sparkling. Shock treatment, algae brushing, filter cleaning and follow up visits until the water is clear and balanced.</p>
+        <div class="price"><b>From $275</b><span>Sample price</span></div>
+      </div>
+    </article>
+    <article class="card" data-reveal style="--rd:270ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1742353980377-b8e42932c590?auto=format&fit=crop&w=800&q=80" alt="Robotic pool cleaner working underwater"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg></div>
+        <h3>Equipment repair</h3>
+        <p>Pumps that hum, filters that will not hold pressure, heaters that will not light. Diagnosed on site, repaired or replaced with a clear price first.</p>
+        <div class="price"><b>$95 service call + parts</b><span>Sample price</span></div>
+      </div>
+    </article>
+    <article class="card" data-reveal style="--rd:360ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1614667288602-9ac6e37318a7?auto=format&fit=crop&w=800&q=80" alt="Underwater view of a blue tiled pool"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg></div>
+        <h3>Liner replacement</h3>
+        <p>Faded, torn or wrinkled liner? We drain, prep the floor and walls, set a new liner smooth and refill. Above ground and semi inground.</p>
+        <div class="price"><b>From $1,850 installed</b><span>Sample price</span></div>
+      </div>
+    </article>
+    <article class="card" data-reveal style="--rd:450ms">
+      <div class="card-media"><img loading="lazy" src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" alt="White house with a pool in the garden"></div>
+      <div class="card-body">
+        <div class="card-icon"><svg class="i" viewBox="0 0 24 24"><path d="M8 15V5a2 2 0 0 0-4 0"/><path d="M16 15V5a2 2 0 0 0-4 0"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M2 19c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg></div>
+        <h3>New pool builds</h3>
+        <p>Above ground and semi inground pools, custom walk in steps, renovations and remodels. Sized to your yard and your budget.</p>
+        <div class="price"><b>Free consultation</b><span>On site visit</span></div>
+      </div>
+    </article>
+  </div>
+  <p class="note" data-reveal>Prices shown are sample prices for this preview. Final quotes come after a look at your pool.</p>
+</section>
+
+<!-- SECTION 3 · SHOWCASE + STATS -->
+<section class="section showcase" id="builds">
+  <div class="showcase-grid">
+    <div class="showcase-copy">
+      <span class="eyebrow" data-reveal>Built the Wright way</span>
+      <h2 data-reveal style="--rd:90ms">See every step from dig day to first swim</h2>
+      <p data-reveal style="--rd:180ms">Building a pool should not feel like a mystery. William Wright and the crew walk you through the plan, keep you posted as it comes together, and do not leave until the water is balanced and you are swimming.</p>
+      <ol class="steps" data-reveal style="--rd:230ms">
+        <li><span class="n">01</span><span><b>Free yard visit.</b> We measure, check access and grade, and talk through size, steps and budget.</span></li>
+        <li><span class="n">02</span><span><b>Clear written quote.</b> Pool, liner, steps, plumbing and fill, all spelled out before work starts.</span></li>
+        <li><span class="n">03</span><span><b>Build, fill, balance.</b> Level base, walls and liner set right, then a full startup and a walkthrough.</span></li>
+      </ol>
+      <a class="btn btn-primary" data-reveal style="--rd:270ms" href="#contact">Plan your pool <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <div class="stack" data-reveal style="--rd:160ms">
+      <figure class="stack-photo">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1784407379809-79d04ed0bfff?auto=format&fit=crop&w=1100&q=80" alt="Pool with a ladder and a wooden deck">
+        <figcaption>Finished and swim ready</figcaption>
+      </figure>
+      <div class="dashboard">
+        <div class="dash-top"><div>Build tracker<small>Sample 27 ft semi inground pool</small></div><span class="dash-live"><i></i>On schedule</span></div>
+        <div class="dash-bars">
+          <div class="dash-bar" style="--i:0;--h:62%"><i></i><span>Dig</span></div>
+          <div class="dash-bar" style="--i:1;--h:88%"><i></i><span>Base</span></div>
+          <div class="dash-bar" style="--i:2;--h:47%"><i></i><span>Walls</span></div>
+          <div class="dash-bar" style="--i:3;--h:95%"><i></i><span>Steps</span></div>
+          <div class="dash-bar" style="--i:4;--h:71%"><i></i><span>Liner</span></div>
+          <div class="dash-bar" style="--i:5;--h:80%"><i></i><span>Fill</span></div>
+          <div class="dash-bar" style="--i:6;--h:58%"><i></i><span>Swim</span></div>
+        </div>
+        <div class="dash-rows">
+          <div class="dash-row">Ground prep<div class="dash-track"><div class="dash-fill" style="--w:90%"></div></div><em>90%</em></div>
+          <div class="dash-row">Walls and steps<div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div><em>72%</em></div>
+          <div class="dash-row">Liner and plumbing<div class="dash-track"><div class="dash-fill" style="--w:48%"></div></div><em>48%</em></div>
+          <div class="dash-row">Fill and balance<div class="dash-track"><div class="dash-fill" style="--w:34%"></div></div><em>34%</em></div>
+        </div>
+        <div class="dash-foot">Sample project tracker for illustration</div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">4.6★</div><div class="stat-label">Google rating</div></div>
+    <div class="stat" data-reveal style="--rd:80ms"><div class="stat-value">16</div><div class="stat-label">Google reviews</div></div>
+    <div class="stat" data-reveal style="--rd:160ms"><div class="stat-value">20 ft</div><div class="stat-label">Custom walk in steps on a recent build</div></div>
+    <div class="stat" data-reveal style="--rd:240ms"><div class="stat-value">6 days</div><div class="stat-label">A week, Monday to Saturday</div></div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="section" id="plans">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Service plans</span>
+    <h2 data-reveal style="--rd:80ms">Pick a plan, then just <span class="grad">swim</span></h2>
+    <p data-reveal style="--rd:160ms">Simple monthly pool care for the Shoals summer. Skip the weekend chemistry and the green surprises. Sample pricing below.</p>
+  </div>
+  <div class="plans">
+    <div class="plan" data-reveal style="--rd:0ms">
+      <h3>Every Other Week</h3>
+      <div class="amt">$85<small> / month</small></div>
+      <div class="sub">2 visits a month · chemicals billed as used</div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Skim, brush and vacuum</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Water test and balance</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Skimmer and pump baskets emptied</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Equipment check each visit</li>
+      </ul>
+      <a class="btn btn-outline" href="#contact" data-plan="Every Other Week plan">Choose plan</a>
+    </div>
+    <div class="plan hot" data-reveal style="--rd:90ms">
+      <span class="tag">Most popular</span>
+      <h3>Weekly Clear</h3>
+      <div class="amt">$150<small> / month</small></div>
+      <div class="sub">4 visits a month · routine chemicals included</div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Everything in Every Other Week</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Chlorine and balancing chemicals included</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Monthly filter cleaning</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Text update after every visit</li>
+      </ul>
+      <a class="btn btn-primary" href="#contact" data-plan="Weekly Clear plan">Choose plan <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <div class="plan" data-reveal style="--rd:180ms">
+      <h3>Full Season Care</h3>
+      <div class="amt">$1,350<small> / season</small></div>
+      <div class="sub">May to September · open to close</div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Spring opening included</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Weekly Clear service all summer</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Fall closing and winter chemicals</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Priority repair scheduling</li>
+      </ul>
+      <a class="btn btn-outline" href="#contact" data-plan="Full Season Care plan">Choose plan</a>
+    </div>
+  </div>
+  <p class="note" data-reveal>Plan names and prices are sample content for this preview.</p>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Real Google reviews</span>
+    <h2 data-reveal style="--rd:80ms">Neighbors who stopped worrying about their pool</h2>
+    <p data-reveal style="--rd:160ms">Rated 4.6 stars across 16 Google reviews. Here is what a few customers wrote, word for word.</p>
+  </div>
+  <div class="reviews">
+    <figure class="review-feature" data-reveal style="--rd:0ms">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1782203601219-c772fac676dc?auto=format&fit=crop&w=1200&q=80" alt="Pool with a patio and flowers">
+      <div class="q">
+        <span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg></span>
+        <blockquote style="margin-top:14px">“We have been very impressed with William Wright and Wright Pools. They are a hard working team, very patient, and very honest. William is very knowledgeable, friendly, and does a great job with everything. We are thrilled with our new semi-inground pool provided and installed by Wright Pools.”</blockquote>
+        <div class="who"><span class="avatar">K</span><span><b>Karol Bloyer</b>Google review · semi inground pool install</span></div>
+      </div>
+    </figure>
+    <div class="review-col">
+      <div class="quote" data-reveal style="--rd:90ms">
+        <blockquote>“The guys came and installed my liner. They were very professional, friendly, answered my questions I had. Met my expectations cause over the last month I've ran into some bad experiences with others almost got scammed by a guy. I'll definitely be using them in the near future. Highly recommend them for all your pool needs.”</blockquote>
+        <div class="who"><span class="avatar">K</span><span><b>Kimberly Goliday</b>Google review · liner install</span></div>
+      </div>
+      <div class="quote" data-reveal style="--rd:180ms">
+        <blockquote>“Very professional did an excellent job on pool installation and communication all the way through. Would recommend them anytime to anyone and would buy a pool again in the future!!”</blockquote>
+        <div class="who"><span class="avatar">A</span><span><b>Amy Harmon</b>Google review · pool installation</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="review-meta" data-reveal>
+    <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg></span>
+    <span>4.6 average from 16 Google reviews</span>
+    <a href="https://www.google.com/maps/place/Wright+Pools/data=!4m7!3m6!1s0x887d176da5664677:0x92eae08a35405d65!8m2!3d35.3713229!4d-87.2304786!16s%2Fg%2F11hfxx2cm6" target="_blank" rel="noopener">Read them on Google</a>
+  </div>
+</section>
+
+<!-- SECTION 4 · CTA + CONTACT + FOOTER -->
+<section class="section cta" id="cta">
+  <div class="cta-card">
+    <span class="eyebrow" data-reveal style="--rd:60ms">Ready when you are</span>
+    <h2 data-reveal style="--rd:140ms">Let's get your water done <span class="grad">Wright</span></h2>
+    <p data-reveal style="--rd:220ms">A new pool, a new liner, or a pool that turned green last week. Tell us what you have and William will get back to you with a plan and a straight price.</p>
+    <div class="hero-actions" data-reveal style="--rd:300ms">
+      <a class="btn btn-primary" href="#contact">Request a Quote <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="btn btn-outline" href="tel:+12562843094">Call Now</a>
+    </div>
+  </div>
+
+  <div class="contact" id="contact">
+    <div class="panel" data-reveal style="--rd:0ms">
+      <h3>Request a quote</h3>
+      <p class="lead">Fill this in and tap send. It opens a text message to Wright Pools with your details ready to go.</p>
+      <form id="quote" novalidate>
+        <label>Your name<input name="name" autocomplete="name" placeholder="Jordan Smith" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(256) 555-0142" required></label>
+        <label>Town<select name="town">
+          <option>Florence</option><option>Muscle Shoals</option><option>Sheffield</option><option>Tuscumbia</option><option>Killen</option><option>Rogersville</option><option>Somewhere else nearby</option>
+        </select></label>
+        <label>Service<select name="service" id="service">
+          <option>Weekly pool service</option><option>Opening or closing</option><option>Green pool cleanup</option><option>Equipment repair</option><option>Liner replacement</option><option>New pool build</option><option>Every Other Week plan</option><option>Weekly Clear plan</option><option>Full Season Care plan</option>
+        </select></label>
+        <label class="full">Pool type<select name="pool">
+          <option>Above ground</option><option>Semi inground</option><option>Inground</option><option>Hot tub</option><option>No pool yet</option>
+        </select></label>
+        <label class="full">Tell us about it<textarea name="msg" placeholder="Example: 24 ft round above ground, liner is torn near the steps, hoping to have it fixed before Memorial Day."></textarea></label>
+        <button class="btn btn-primary" type="submit">Send by text <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <p class="form-note">Prefer to talk? Call <a href="tel:+12562843094" style="color:var(--accent)">(256) 284-3094</a></p>
+      </form>
+    </div>
+    <div class="panel" data-reveal style="--rd:120ms">
+      <h3>Reach Wright Pools</h3>
+      <p class="lead">A service area business working homes across Florence and the Shoals.</p>
+      <div class="info-list">
+        <a class="info" href="tel:+12562843094"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span><span><small>Call or text</small><b>(256) 284-3094</b></span></a>
+        <a class="info" href="mailto:Wrightpoolpro@gmail.com"><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span><small>Email</small><b>Wrightpoolpro@gmail.com</b></span></a>
+        <div class="info"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Service area</small><b>Florence, AL and the Shoals</b></span></div>
+      </div>
+      <div class="hours">
+        <div><span>Monday to Saturday</span><b>Open</b></div>
+        <div class="closed"><span>Sunday</span><b>Closed</b></div>
+      </div>
+      <div class="map"><iframe title="Map of Florence, Alabama" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Florence%2C%20AL&z=13&output=embed"></iframe></div>
+      <a class="maplink" href="https://www.google.com/maps/place/Wright+Pools/data=!4m7!3m6!1s0x887d176da5664677:0x92eae08a35405d65!8m2!3d35.3713229!4d-87.2304786!16s%2Fg%2F11hfxx2cm6" target="_blank" rel="noopener">View Wright Pools on Google Maps <svg class="i arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><svg class="i brand-mark" viewBox="0 0 24 24"><path d="M12 2.7s6 6.3 6 10.3a6 6 0 0 1-12 0C6 9 12 2.7 12 2.7Z"/></svg>Wright Pools</a>
+      <p>Pool installs, liner replacement, service and repair for Florence and the Shoals. Pools done Wright.</p>
+    </div>
+    <div class="footer-cols">
+      <div><h4>Services</h4><a href="#services">Weekly service</a><a href="#services">Openings and closings</a><a href="#services">Repairs and liners</a></div>
+      <div><h4>Company</h4><a href="#builds">Pool builds</a><a href="#reviews">Reviews</a><a href="#plans">Service plans</a></div>
+      <div><h4>Reach us</h4><a href="tel:+12562843094">Call</a><a href="sms:+12562843094">Text</a><a href="mailto:Wrightpoolpro@gmail.com">Email</a></div>
+    </div>
+  </footer>
+  <p class="copyright">© <span id="yr">2026</span> Wright Pools · Florence, Alabama · Pools done Wright.</p>
+</section>
+</div>
+
+<div class="preview-pill" id="pill" role="note">
+  <span class="dot"></span>
+  <span>Preview built by Diland for Wright Pools. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note" id="pillClose">×</button>
+</div>
+
+<script type="module">
+const root = document.documentElement;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reveal = () => root.classList.add('ready');
+setTimeout(reveal, 6000); // hard timeout: the veil can never stick
+
+/* ---------- small UI ---------- */
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('pillClose').addEventListener('click', () => document.getElementById('pill').classList.add('hide'));
+
+/* ---------- staggered reveal ---------- */
+root.classList.add('js');
+const revealEls = document.querySelectorAll('[data-reveal]');
+if (reduced || !('IntersectionObserver' in window)) {
+  revealEls.forEach(el => el.classList.add('in'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+  revealEls.forEach(el => io.observe(el));
+  // safety: anything still hidden after 6s gets shown
+  setTimeout(() => revealEls.forEach(el => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); }), 6000);
+}
+
+/* ---------- quote form -> sms ---------- */
+const svc = document.getElementById('service');
+document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => { svc.value = a.dataset.plan; }));
+document.getElementById('quote').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const name = (f.get('name') || '').toString().trim();
+  const phone = (f.get('phone') || '').toString().trim();
+  if (!name || !phone) {
+    const el = e.target.querySelector(!name ? '[name=name]' : '[name=phone]');
+    el.focus(); el.style.borderColor = '#ff8a7a';
+    return;
+  }
+  const lines = [
+    'Hi Wright Pools, I would like a quote.',
+    'Name: ' + name,
+    'Phone: ' + phone,
+    'Town: ' + f.get('town'),
+    'Service: ' + f.get('service'),
+    'Pool type: ' + f.get('pool'),
+  ];
+  const msg = (f.get('msg') || '').toString().trim();
+  if (msg) lines.push('Details: ' + msg);
+  location.href = 'sms:+12562843094?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---------- Lenis smooth scroll (optional, CDN may fail) ---------- */
+let lenis = null;
+if (!reduced) {
+  import('https://unpkg.com/lenis@1.3.23/dist/lenis.mjs').then(m => {
+    const Lenis = m.default || m.Lenis;
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.5 });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }).catch(() => {});
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href');
+  const target = id === '#top' ? document.body : document.querySelector(id);
+  if (!target) return;
+  e.preventDefault();
+  if (lenis) lenis.scrollTo(id === '#top' ? 0 : target, { offset: -10 });
+  else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+}));
+
+/* ---------- the fixed WebGL water surface ---------- */
+const STOPS_X     = [{p:0,v:0},{p:0.32,v:-3.1},{p:0.64,v:3.2},{p:1,v:0}];     // lateral swing
+const STOPS_H     = [{p:0,v:1.55},{p:0.32,v:3.3},{p:0.64,v:3.7},{p:1,v:2.6}]; // camera height (zoom out)
+const STOPS_PITCH = [{p:0,v:-1.30},{p:0.32,v:-0.80},{p:0.64,v:-0.88},{p:1,v:-1.08}];
+const STOPS_YAW   = [{p:0,v:0},{p:0.32,v:0.13},{p:0.64,v:-0.15},{p:1,v:0}];
+const STOPS_DEPTH = [{p:0,v:1.3},{p:0.32,v:2.1},{p:0.64,v:3.0},{p:1,v:4.3}];   // shallow end to deep end
+const ENTRY_DUR = 1.9, ENTRY_START_H = 5.5;
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+function sample(stops, p) {
+  if (p <= stops[0].p) return stops[0].v;
+  for (let i = 0; i < stops.length - 1; i++) {
+    const a = stops[i], b = stops[i + 1];
+    if (p <= b.p) { let t = (p - a.p) / (b.p - a.p); t = t * t * (3 - 2 * t); return a.v + (b.v - a.v) * t; }
+  }
+  return stops[stops.length - 1].v;
+}
+
+const VERT = `attribute vec2 aPos; void main(){ gl_Position = vec4(aPos, 0.0, 1.0); }`;
+const FRAG = `
+precision highp float;
+uniform vec2 uRes;
+uniform float uTime;
+uniform vec3 uCam;
+uniform vec2 uAng;
+uniform float uDepth;
+uniform float uFade;
+uniform vec4 uRip[8];
+#define TAU 6.28318530718
+
+float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+
+float caustic(vec2 uv, float time){
+  vec2 p = mod(uv * TAU, TAU) - 250.0;
+  vec2 i = p;
+  float c = 1.0;
+  float inten = 0.005;
+  for (int n = 0; n < 5; n++) {
+    float t = time * (1.0 - (3.5 / float(n + 1)));
+    i = p + vec2(cos(t - i.x) + sin(t + i.y), sin(t - i.y) + cos(t + i.x));
+    c += 1.0 / length(vec2(p.x / (sin(i.x + t) / inten), p.y / (cos(i.y + t) / inten)));
+  }
+  c /= 5.0;
+  c = 1.17 - pow(c, 1.4);
+  return pow(abs(c), 8.0);
+}
+
+void addWave(inout vec3 r, vec2 p, vec2 dir, float f, float a, float s, float t){
+  float ph = dot(dir, p) * f + t * s;
+  r.x += a * sin(ph);
+  r.yz += a * f * cos(ph) * dir;
+}
+
+vec3 waves(vec2 p, float t){
+  vec3 r = vec3(0.0);
+  addWave(r, p, normalize(vec2(1.0, 0.3)), 1.7, 0.035, 1.3, t);
+  addWave(r, p, normalize(vec2(-0.4, 1.0)), 2.6, 0.022, 1.7, t);
+  addWave(r, p, normalize(vec2(0.7, -0.8)), 4.3, 0.012, 2.3, t);
+  addWave(r, p, normalize(vec2(-0.9, -0.2)), 7.1, 0.006, 3.1, t);
+  addWave(r, p, normalize(vec2(0.2, 0.9)), 11.0, 0.003, 4.0, t);
+  for (int k = 0; k < 8; k++) {
+    vec4 R = uRip[k];
+    float age = t - R.z;
+    if (R.w <= 0.0 || age < 0.0 || age > 5.0) continue;
+    vec2 dv = p - R.xy;
+    float d = length(dv) + 0.0001;
+    float x = d - age * 1.5;
+    float env = exp(-x * x * 3.0) * exp(-age * 0.85) * R.w / (1.0 + d * 0.8);
+    r.x += env * sin(x * 10.0) * 0.05;
+    r.yz += (dv / d) * env * cos(x * 10.0) * 0.5;
+  }
+  return r;
+}
+
+void main(){
+  vec2 uv = (gl_FragCoord.xy * 2.0 - uRes) / uRes.y;
+  float pitch = uAng.x;
+  float yaw = uAng.y;
+  vec3 fw = normalize(vec3(sin(yaw) * cos(pitch), sin(pitch), -cos(yaw) * cos(pitch)));
+  vec3 rt = normalize(cross(fw, vec3(0.0, 1.0, 0.0)));
+  vec3 up = cross(rt, fw);
+  vec3 rd = normalize(fw * 1.6 + uv.x * rt + uv.y * up);
+  vec3 ro = uCam;
+
+  vec3 skyTop = vec3(0.012, 0.045, 0.075);
+  vec3 skyHz = vec3(0.07, 0.20, 0.25);
+  vec3 sunD = normalize(vec3(-0.35, 0.75, -0.55));
+  vec3 col;
+
+  if (rd.y < -0.002) {
+    float tH = -ro.y / rd.y;
+    vec3 P = ro + rd * tH;
+    vec3 w = waves(P.xz, uTime);
+    vec3 n = normalize(vec3(-w.y, 1.0, -w.z));
+    float fres = 0.02 + 0.98 * pow(1.0 - max(dot(-rd, n), 0.0), 5.0);
+
+    vec3 rr = refract(rd, n, 1.0 / 1.333);
+    float tF = (-uDepth - P.y) / min(rr.y, -0.05);
+    vec3 F = P + rr * tF;
+
+    vec2 tp = F.xz / 0.32;
+    vec2 g = fract(tp);
+    vec2 id = floor(tp);
+    float grout = smoothstep(0.0, 0.07, g.x) * (1.0 - smoothstep(0.93, 1.0, g.x)) * smoothstep(0.0, 0.07, g.y) * (1.0 - smoothstep(0.93, 1.0, g.y));
+    vec3 tile = mix(vec3(0.50, 0.78, 0.84), vec3(0.66, 0.89, 0.93), hash(id));
+    tile = mix(tile * 0.72, tile, grout);
+    float lx = abs(mod(F.x + 2.5, 5.0) - 2.5);
+    float lane = 1.0 - smoothstep(0.22, 0.27, lx);
+    float laneEnd = step(0.0, sin(F.z * 0.35));
+    tile = mix(tile, vec3(0.04, 0.12, 0.30), lane * (0.75 + 0.25 * laneEnd));
+
+    vec2 cuv = F.xz * 0.22 + w.yz * 0.5;
+    float ca = caustic(cuv, uTime * 0.5);
+    float cb = caustic(cuv * 1.02 + vec2(0.012), uTime * 0.5);
+    vec3 caus = vec3(ca, (ca + cb) * 0.5, cb);
+    vec3 floorCol = tile * (0.32 + 1.45 * caus);
+
+    float L = length(F - P);
+    vec3 absorb = exp(-L * vec3(0.55, 0.17, 0.10));
+    vec3 tint = vec3(0.0, 0.20, 0.30);
+    vec3 refrCol = floorCol * absorb + tint * (1.0 - exp(-L * 0.35));
+
+    vec3 rf = reflect(rd, n);
+    vec3 sky = mix(skyHz, skyTop, clamp(rf.y, 0.0, 1.0));
+    float spec = pow(max(dot(rf, sunD), 0.0), 220.0) * 2.0;
+    vec3 hv = normalize(sunD - rd);
+    float spark = pow(max(dot(n, hv), 0.0), 900.0) * 2.4;
+
+    col = mix(refrCol, sky, fres) + (spec + spark) * vec3(1.0, 0.95, 0.84);
+    float fog = 1.0 - exp(-tH * 0.05);
+    col = mix(col, skyHz * 0.75, fog);
+  } else {
+    col = mix(skyHz, skyTop, clamp(rd.y * 3.0, 0.0, 1.0));
+  }
+
+  vec2 q = gl_FragCoord.xy / uRes;
+  float corner = 1.0 - smoothstep(0.0, 0.95, length(q - vec2(1.0, 1.0)));
+  float corner2 = 1.0 - smoothstep(0.0, 0.95, length(q - vec2(0.0, 0.0)));
+  col += vec3(0.95, 0.80, 0.50) * corner * corner * 0.10;
+  col += vec3(0.20, 0.70, 0.75) * corner2 * corner2 * 0.10;
+
+  col *= 1.0 - 0.28 * dot(uv * 0.6, uv * 0.6);
+  col = col / (1.0 + col * 0.55);
+  col *= 0.88;
+  gl_FragColor = vec4(col * uFade, 1.0);
+}`;
+
+function startWater() {
+  const canvas = document.getElementById('water');
+  let gl = null;
+  try { gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' }) || canvas.getContext('experimental-webgl'); } catch (e) { gl = null; }
+  if (!gl) return false;
+  const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.warn(gl.getShaderInfoLog(s)); return null; } return s; };
+  const vs = mk(gl.VERTEX_SHADER, VERT), fs = mk(gl.FRAGMENT_SHADER, FRAG);
+  if (!vs || !fs) return false;
+  const prog = gl.createProgram();
+  gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { console.warn(gl.getProgramInfoLog(prog)); return false; }
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const aPos = gl.getAttribLocation(prog, 'aPos');
+  gl.enableVertexAttribArray(aPos);
+  gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+  const U = {};
+  ['uRes', 'uTime', 'uCam', 'uAng', 'uDepth', 'uFade', 'uRip'].forEach(n => { U[n] = gl.getUniformLocation(prog, n); });
+
+  let scale = Math.min(window.devicePixelRatio || 1, innerWidth < 720 ? 1.25 : 1.5) * (innerWidth < 720 ? 0.85 : 1);
+  function resize() {
+    const w = Math.max(1, Math.floor(innerWidth * scale)), h = Math.max(1, Math.floor(innerHeight * scale));
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    gl.viewport(0, 0, w, h);
+    gl.uniform2f(U.uRes, w, h);
+  }
+  resize();
+  addEventListener('resize', resize);
+
+  // camera state, damped toward the scroll keyframes
+  const cam = { p: 0, x: 0, h: STOPS_H[0].v, pitch: STOPS_PITCH[0].v, yaw: 0, depth: STOPS_DEPTH[0].v, z: 0, entryH: 0 };
+  const scrollP = () => { const max = document.documentElement.scrollHeight - innerHeight; return max > 0 ? clamp(scrollY / max, 0, 1) : 0; };
+  cam.p = scrollP();
+  cam.x = sample(STOPS_X, cam.p); cam.h = sample(STOPS_H, cam.p); cam.pitch = sample(STOPS_PITCH, cam.p);
+  cam.yaw = sample(STOPS_YAW, cam.p); cam.depth = sample(STOPS_DEPTH, cam.p);
+
+  // ripples: ring buffer of 8 (x, z, startTime, strength)
+  const rip = new Float32Array(32);
+  let ripIdx = 0, time = 0;
+  function addRipple(x, z, s) { const o = ripIdx * 4; rip[o] = x; rip[o + 1] = z; rip[o + 2] = time; rip[o + 3] = s; ripIdx = (ripIdx + 1) % 8; }
+  function screenToWater(cx, cy) {
+    const W = innerWidth, H = innerHeight;
+    const ux = (cx * 2 - W) / H, uy = ((H - cy) * 2 - H) / H;
+    const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch), cyw = Math.cos(cam.yaw), syw = Math.sin(cam.yaw);
+    const fw = [syw * cp, sp, -cyw * cp];
+    let rt = [-fw[2], 0, fw[0]]; // cross(fw, up)
+    const rl = Math.hypot(rt[0], rt[2]) || 1; rt = [rt[0] / rl, 0, rt[2] / rl];
+    const up = [rt[1] * fw[2] - rt[2] * fw[1], rt[2] * fw[0] - rt[0] * fw[2], rt[0] * fw[1] - rt[1] * fw[0]];
+    const d = [fw[0] * 1.6 + ux * rt[0] + uy * up[0], fw[1] * 1.6 + ux * rt[1] + uy * up[1], fw[2] * 1.6 + ux * rt[2] + uy * up[2]];
+    if (d[1] > -0.01) return null;
+    const camY = cam.h + cam.entryH;
+    const t = -camY / d[1];
+    return [cam.x + d[0] * t, cam.z + d[2] * t];
+  }
+  let lastMove = 0, lastX = -999, lastY = -999;
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    const now = performance.now();
+    if (now - lastMove < 70 || Math.hypot(e.clientX - lastX, e.clientY - lastY) < 18) return;
+    lastMove = now; lastX = e.clientX; lastY = e.clientY;
+    const w = screenToWater(e.clientX, e.clientY); if (w) addRipple(w[0], w[1], 0.32);
+  }, { passive: true });
+  addEventListener('pointerdown', e => { const w = screenToWater(e.clientX, e.clientY); if (w) addRipple(w[0], w[1], 1.0); }, { passive: true });
+
+  let last = performance.now(), entryT = reduced ? ENTRY_DUR : 0, splashed = reduced, first = true, frames = 0, slow = 0, fade = reduced ? 1 : 0;
+  function frame(now) {
+    let dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (document.hidden) { requestAnimationFrame(frame); return; }
+    time += reduced ? dt * 0.35 : dt;
+    // scroll storytelling
+    const pT = scrollP();
+    cam.p += (pT - cam.p) * Math.min(1, dt * 4.5);
+    const side = clamp(innerWidth / 1200, 0.5, 1);
+    const k = Math.min(1, dt * 3.2);
+    cam.x += (sample(STOPS_X, cam.p) * side - cam.x) * k;
+    cam.h += (sample(STOPS_H, cam.p) - cam.h) * k;
+    cam.pitch += (sample(STOPS_PITCH, cam.p) - cam.pitch) * k;
+    cam.yaw += (sample(STOPS_YAW, cam.p) - cam.yaw) * k;
+    cam.depth += (sample(STOPS_DEPTH, cam.p) - cam.depth) * k;
+    cam.z -= dt * (reduced ? 0.02 : 0.09); // slow drift across the pool
+    // one time entrance: the camera settles down onto the water, then a splash
+    if (entryT < ENTRY_DUR) entryT += dt;
+    const et = clamp(entryT / ENTRY_DUR, 0, 1);
+    cam.entryH = ENTRY_START_H * (1 - (1 - Math.pow(1 - et, 3)));
+    if (!splashed && et > 0.72) {
+      splashed = true;
+      const w = screenToWater(innerWidth / 2, innerHeight * 0.58);
+      if (w) addRipple(w[0], w[1], 1.15);
+    }
+    fade = Math.min(1, fade + dt * 1.2);
+    gl.uniform1f(U.uTime, time);
+    gl.uniform3f(U.uCam, cam.x, cam.h + cam.entryH, cam.z);
+    gl.uniform2f(U.uAng, cam.pitch, cam.yaw);
+    gl.uniform1f(U.uDepth, cam.depth);
+    gl.uniform1f(U.uFade, fade);
+    gl.uniform4fv(U.uRip, rip);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    if (first) { first = false; reveal(); }
+    // adaptive resolution on slow GPUs
+    if (frames < 90) { frames++; if (dt > 0.03) slow++; if (frames === 90 && slow > 40 && scale > 0.55) { scale *= 0.7; resize(); } }
+    requestAnimationFrame(frame);
+  }
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); root.classList.add('no-gl'); });
+  requestAnimationFrame(frame);
+  return true;
+}
+
+let ok = false;
+try { ok = startWater(); } catch (e) { console.warn(e); ok = false; }
+if (!ok) { root.classList.add('no-gl'); reveal(); }
+</script>
+</body>
+</html>
