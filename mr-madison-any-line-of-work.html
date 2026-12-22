@@ -93,8 +93,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);text-transfor
 .pans{display:none;flex-direction:column;gap:2rem;width:14.5rem;--y:1.25rem;--d:900ms;--dur:1.2s}
 @media (min-width:640px){.pans{display:flex}}
 .pan{position:relative;padding:1rem 1.375rem 1.2rem;background:rgb(246 248 248/.55);backdrop-filter:blur(6px)}
+.pv-note{text-transform:none}
 .br{position:absolute;width:.625rem;height:.625rem;color:var(--ink)}
-.br.tr{top:0;right:0}.br.tl{top:0;left:0;transform:scaleX(-1)}.br.bl{bottom:0;left:0;transform:scale(-1)}.br.brr{bottom:0;right:0;transform:scaleY(-1)}
+.br.tr{top:0;right:0}.br.btl{top:0;left:0;transform:scaleX(-1)}.br.bl{bottom:0;left:0;transform:scale(-1)}.br.brr{bottom:0;right:0;transform:scaleY(-1)}
 .pan dl{margin-top:1rem;display:grid;gap:.375rem;font-size:.875rem;line-height:.9}
 .pan dl dt{font-weight:700}
 .pan .now{display:inline-flex;align-items:center;gap:.4rem;margin-top:.9rem;font-size:.75rem}
@@ -286,11 +287,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);text-transfor
 </ul>
 </div>
 <div class="pans" data-rv data-gate>
-<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
+<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
 <p class="eye">Hours</p><dl><dt>Mon to Sat</dt><dd>7am to 6pm</dd><dt>Sunday</dt><dd>10am to 5pm</dd></dl><p class="now" id="now"><i></i><span>Open now</span></p></div>
-<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
+<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
 <p class="eye">On Google</p><dl class="st3"><div><dt>Rating</dt><dd data-split="letters" data-gate>4.2</dd></div><div><dt>Reviews</dt><dd data-split="letters" data-gate style="--d:90ms">25</dd></div><div><dt>Days</dt><dd data-split="letters" data-gate style="--d:180ms">7</dd></div></dl></div>
-<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
+<div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
 <p class="eye">Build it</p><div class="phase" id="phase"><button data-p="0" class="on">Frame</button><button data-p="1">Dry-in</button><button data-p="2">Finish</button></div></div>
 </div>
 </div>
@@ -309,14 +310,14 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);text-transfor
 <h2 class="D" data-split="words">Any line of work.</h2>
 <p class="intro" data-rv>From a full home rebuild to a stubborn repair, Mr. Madison takes the job, explains your options in plain words, and builds it the way you pictured it.</p>
 <div class="sv">
-<div class="pan" data-rv style="--i:0"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">01</p><h3>Remodels</h3><p>Kitchens, bathrooms and living spaces rebuilt to the picture in your head.</p><p class="fr">Kitchens from <b>$18,000</b></p></div>
-<div class="pan" data-rv style="--i:1"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">02</p><h3>Rebuilds</h3><p>Storm, fire or age. Whole homes brought back, stud by stud, over the months it takes.</p><p class="fr">Priced per project</p></div>
-<div class="pan" data-rv style="--i:2"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">03</p><h3>Repairs</h3><p>Doors, drywall, decks, floors, rot and leaks. The list that keeps growing.</p><p class="fr">From <b>$150</b> a visit</p></div>
-<div class="pan" data-rv style="--i:3"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">04</p><h3>Additions</h3><p>Extra bedrooms, porches and garages framed, dried in and finished.</p><p class="fr">From <b>$140</b> / sq ft</p></div>
-<div class="pan" data-rv style="--i:4"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">05</p><h3>Commercial</h3><p>Prompt, efficient site work for businesses, including equipment surveys and documentation.</p><p class="fr">Quoted on site</p></div>
-<div class="pan" data-rv style="--i:5"><svg class="br tr"><use href="#brk"/></svg><svg class="br tl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">06</p><h3>Decks &amp; Outdoor</h3><p>Decks, ramps, fences and covered porches built for Mississippi weather.</p><p class="fr">From <b>$38</b> / sq ft</p></div>
+<div class="pan" data-rv style="--i:0"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">01</p><h3>Remodels</h3><p>Kitchens, bathrooms and living spaces rebuilt to the picture in your head.</p><p class="fr">Kitchens from <b>$18,000</b></p></div>
+<div class="pan" data-rv style="--i:1"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">02</p><h3>Rebuilds</h3><p>Storm, fire or age. Whole homes brought back, stud by stud, over the months it takes.</p><p class="fr">Priced per project</p></div>
+<div class="pan" data-rv style="--i:2"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">03</p><h3>Repairs</h3><p>Doors, drywall, decks, floors, rot and leaks. The list that keeps growing.</p><p class="fr">From <b>$150</b> a visit</p></div>
+<div class="pan" data-rv style="--i:3"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">04</p><h3>Additions</h3><p>Extra bedrooms, porches and garages framed, dried in and finished.</p><p class="fr">From <b>$140</b> / sq ft</p></div>
+<div class="pan" data-rv style="--i:4"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">05</p><h3>Commercial</h3><p>Prompt, efficient site work for businesses, including equipment surveys and documentation.</p><p class="fr">Quoted on site</p></div>
+<div class="pan" data-rv style="--i:5"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg><p class="eye">06</p><h3>Decks &amp; Outdoor</h3><p>Decks, ramps, fences and covered porches built for Mississippi weather.</p><p class="fr">From <b>$38</b> / sq ft</p></div>
 </div>
-<div class="pan calc" id="estimate" data-rv style="margin-top:1rem;background:rgb(14 15 20/.85);color:#fff"><svg class="br tr" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br tl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br bl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br brr" style="color:var(--accent)"><use href="#brk"/></svg>
+<div class="pan calc" id="estimate" data-rv style="margin-top:1rem;background:rgb(14 15 20/.85);color:#fff"><svg class="br tr" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br btl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br bl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br brr" style="color:var(--accent)"><use href="#brk"/></svg>
 <label><span>Project</span><select id="cp"><option value="150,300">Kitchen remodel</option><option value="250,450">Bathroom remodel</option><option value="140,220">Room addition</option><option value="38,60">Deck or porch</option><option value="8,15">New flooring</option><option value="3,6">Interior painting</option></select></label>
 <label><span>Size · <b id="cs">200</b> sq ft</span><input type="range" id="cr" min="50" max="1500" step="10" value="200"></label>
 <p class="out" id="co">$30,000 to $60,000<small>Sample ballpark for this preview. Your written estimate comes after a walkthrough.</small></p>
