@@ -204,8 +204,13 @@ h1,h2,h3{font-family:var(--serif);font-weight:350;letter-spacing:-.015em;line-he
 
 /* rooms zig zag */
 .rooms-note{margin-top:1.5rem;max-width:52ch;color:var(--ink-m)}
-.rgrid{display:grid;gap:4rem;margin-top:4rem}
-@media(min-width:1024px){.rgrid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;row-gap:6rem;margin-top:6rem}.rm{grid-column:1/span 7}.rm:nth-child(even){grid-column:6/span 7}}
+.rgrid{display:grid;grid-template-columns:1fr;gap:2rem;margin-top:4rem;align-items:stretch}
+@media(min-width:768px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}}
+@media(min-width:1024px){.rgrid{margin-top:5rem}}
+.rm{display:flex;min-width:0}
+.rm figure{display:flex;flex-direction:column;width:100%;height:100%}
+.rm .plate{aspect-ratio:4/3;max-height:520px;width:100%}
+.rm figcaption{flex:1;align-items:flex-start}
 .rm .rn{position:absolute;left:1rem;top:.75rem;font:italic 300 3.5rem/1 var(--serif);color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
 .rm figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;margin-top:1.5rem;padding-top:1.25rem;border-top:1px dashed var(--line)}
 .rm h3{font-family:var(--sans);font-size:1.25rem;font-weight:500;letter-spacing:-.01em}
@@ -247,7 +252,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:350;letter-spacing:-.015em;line-he
 .ab-r p{max-width:52ch;line-height:1.7;color:var(--ink-m)}
 .ab-r p+p{margin-top:1.5rem}
 .phg{display:grid;gap:1.5rem;margin-top:4rem}
-@media(min-width:640px){.phg{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:640px){.phg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1024px){.phg{margin-top:5rem}}
 .phg .plate{aspect-ratio:3/2}
 .phg img{transition:transform .7s var(--eo)}
@@ -260,8 +265,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:350;letter-spacing:-.015em;line-he
 @media(min-width:1024px){.pr-l{grid-column:1/span 5}.pr-l .sh{position:sticky;top:calc(var(--hh) + 3rem)}.pr-r{grid-column:6/span 7}}
 .steps li{display:flex;flex-direction:column;gap:1rem;padding-block:2.5rem;border-top:1px dashed var(--line)}
 @media(min-width:640px){.steps li{flex-direction:row;gap:3rem;padding-block:3rem}.steps li div{padding-top:.75rem}}
-.si{font:300 4.5rem/1 var(--serif);color:var(--ink-f);font-variant-numeric:tabular-nums}
-@media(min-width:640px){.si{font-size:6rem}}
+.si{font:300 4.5rem/1 var(--serif);color:var(--ink-f);font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1,"lnum" 1}
+@media(min-width:640px){.si{font-size:6rem;flex:0 0 8.5rem;width:8.5rem;text-align:left;white-space:nowrap}.steps li div{flex:1;min-width:0}}
 .steps h3{font-family:var(--sans);font-size:1.5rem;font-weight:500}
 @media(min-width:1024px){.steps h3{font-size:1.875rem}}
 .steps p{margin-top:1rem;max-width:48ch;font-size:1.125rem;line-height:1.65;color:var(--ink-m)}
@@ -452,6 +457,8 @@ table{width:100%;border-collapse:collapse}
 .pv-note{z-index:800}
 @media(max-width:639px){.pv-note{font-size:11px}}
 
+/* final: desktop nav shows, menu toggle hidden */
+@media(min-width:900px){html body .hdr .menu-b,html body button.menu-b[data-open="menu"]{display:none!important}}
 </style>
 </head>
 <body>
@@ -530,37 +537,37 @@ table{width:100%;border-collapse:collapse}
     <div class="rgrid">
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 2;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="Modern white kitchen with an island" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">01</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="Modern white kitchen with an island" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">01</span></div>
     <figcaption><div><h3>Kitchens</h3><p>Counters, stovetop, sink and cabinet fronts wiped down and shined</p></div><span class="tag">Every clean</span></figcaption>
   </figure>
 </article>
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 2;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="Woman with headphones mopping a wooden floor" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">02</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="Woman with headphones mopping a wooden floor" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">02</span></div>
     <figcaption><div><h3>Floors</h3><p>Hardwood, tile and vinyl vacuumed, then mopped edge to edge</p></div><span class="tag">Every clean</span></figcaption>
   </figure>
 </article>
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 4;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="Gloved hand holding a blue spray bottle" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">03</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="Gloved hand holding a blue spray bottle" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">03</span></div>
     <figcaption><div><h3>Bathrooms</h3><p>Tubs, tile, toilets, mirrors and vanities scrubbed and polished</p></div><span class="tag">Every clean</span></figcaption>
   </figure>
 </article>
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 2;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="Person in yellow and blue gloves cleaning a floor" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">04</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="Person in yellow and blue gloves cleaning a floor" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">04</span></div>
     <figcaption><div><h3>Deep detail</h3><p>Baseboards, grout lines, corners and the spots that get skipped</p></div><span class="tag">Deep clean</span></figcaption>
   </figure>
 </article>
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 2;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="White and black bed linen" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">05</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="A bedroom with a bed, nightstand and lamp" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">05</span></div>
     <figcaption><div><h3>Bedrooms</h3><p>Beds made, surfaces dusted, floors vacuumed under and around the furniture</p></div><span class="tag">Every clean</span></figcaption>
   </figure>
 </article>
 <article class="rm">
   <figure>
-    <div class="plate" data-rv style="aspect-ratio:3 / 2;--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:1024px) 100vw, 60vw" alt="Cozy living room with an armchair and sofa" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">06</span></div>
+    <div class="plate" data-rv style="--y:3.5rem;--s:1.04;--dur:.7s"><div class="px"><img src="https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=1500&q=80" srcset="https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=750&q=80 750w, https://images.unsplash.com/photo-1774578342476-64792463751d?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:767px) 100vw, 50vw" alt="Cozy living room with an armchair and sofa" loading="lazy" decoding="async"></div><span class="rn" aria-hidden="true">06</span></div>
     <figcaption><div><h3>Living rooms</h3><p>Sofas, shelves and touch points like switches, handles and remotes wiped down</p></div><span class="tag">Every clean</span></figcaption>
   </figure>
 </article>
@@ -610,9 +617,8 @@ table{width:100%;border-collapse:collapse}
       </div>
     </div>
     <div class="phg">
-      <div class="plate" data-rv style="--d:0ms;--y:3.5rem;--s:1.04;--dur:.7s"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width:1024px) 100vw, 60vw" alt="Person holding a yellow spray bottle" loading="lazy" decoding="async"></div>
-      <div class="plate" data-rv style="--d:100ms;--y:3.5rem;--s:1.04;--dur:.7s"><img src="https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width:1024px) 100vw, 60vw" alt="Teal couch and red area rug" loading="lazy" decoding="async"></div>
-      <div class="plate" data-rv style="--d:200ms;--y:3.5rem;--s:1.04;--dur:.7s"><img src="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width:1024px) 100vw, 60vw" alt="Woman mops a bright modern living room floor" loading="lazy" decoding="async"></div>
+      <div class="plate" data-rv style="--d:0ms;--y:3.5rem;--s:1.04;--dur:.7s"><img src="https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1534889156217-d643df14f14a?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width:1024px) 100vw, 60vw" alt="Teal couch and red area rug" loading="lazy" decoding="async"></div>
+      <div class="plate" data-rv style="--d:100ms;--y:3.5rem;--s:1.04;--dur:.7s"><img src="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=450&q=80 450w, https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=900&q=80 900w" sizes="(max-width:1024px) 100vw, 60vw" alt="Woman mops a bright modern living room floor" loading="lazy" decoding="async"></div>
     </div>
     <dl class="ledger" data-rv style="--y:2.5rem">
       <div><dt>Based</dt><dd>Hammond, Louisiana</dd></div>
@@ -677,6 +683,21 @@ table{width:100%;border-collapse:collapse}
   </div>
 </section>
 
+<!-- ============ REVIEWS ============ -->
+<section class="sec" id="reviews" aria-labelledby="t-h">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eb" data-rv style="--y:0px;--dur:.64s">In their words</p>
+      <h2 class="hl h2" id="t-h">What Hammond neighbors <span class="ac">say.</span></h2>
+    </div>
+    <div class="rvg">
+      <figure class="rv big" data-rv style="--d:0ms;--y:2.5rem"><blockquote>“I cannot say enough good things about these ladies! They showed up last minute, stayed late, and went above and beyond to make my home move-in ready. Not only did they do an incredible job cleaning, but they were also so kind and professional the entire time. They truly took a huge weight off my shoulders. I will absolutely be using their services again and highly recommend them to anyone looking for reliable, high-quality cleaning. They helped make my new house feel like home.”</blockquote><figcaption><p>Stormie fugler</p><p>Google review, 5 stars</p></figcaption></figure>
+      <figure class="rv" data-rv style="--d:110ms;--y:2.5rem"><blockquote>“Beverly did an excellent job at cleaning my Mom’s house. She was so accommodating knowing we were coming in out of town for the Thanksgiving Holiday. We have had other cleaning services and we were always dissatisfied. Beverly went over and beyond to make sure we were happy. Thank you again Beverly! You were a life saver”</blockquote><figcaption><p>Aliza Daniel</p><p>Google review, 5 stars</p></figcaption></figure>
+      <div class="rate" data-rv style="--d:220ms;--y:2.5rem"><b data-count="4.8" data-dec="1">4.8</b><p class="stars" aria-label="Rated 4.8 out of 5">★★★★★</p><p>Average Google rating from 21 reviews. Customers mention last minute help, hard workers and going above and beyond.</p><a href="https://www.google.com/maps/place/BAM+BAM+Cleaning+Services+LLC/data=!4m7!3m6!1s0x86273d52b3e5d4ed:0x8fd7938485e41de3!8m2!3d30.5167!4d-90.4499708!16s%2Fg%2F11gcpkb2d9!19sChIJ7dTls1I9J4YR4x3khYST148" target="_blank" rel="noopener noreferrer">Read the reviews on Google</a></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ BOOK (pinned CTA 2, centered) ============ -->
 <section class="book dark" id="book" aria-labelledby="bk-h">
   <div class="bk-c">
@@ -703,21 +724,6 @@ table{width:100%;border-collapse:collapse}
     <p class="bok" id="bookok" hidden>Your text app should open with the details filled in. Just press send. If it does not open, call or text (985) 415-2204.</p>
   </form>
   <p class="bk-alt">Prefer email? Write to <a href="mailto:BAMBAMCleaningServicesLLC17@gmail.com">BAMBAMCleaningServicesLLC17@gmail.com</a></p>
-</section>
-
-<!-- ============ REVIEWS ============ -->
-<section class="sec" id="reviews" aria-labelledby="t-h">
-  <div class="wrap">
-    <div class="sh">
-      <p class="eb" data-rv style="--y:0px;--dur:.64s">In their words</p>
-      <h2 class="hl h2" id="t-h">What Hammond neighbors <span class="ac">say.</span></h2>
-    </div>
-    <div class="rvg">
-      <figure class="rv big" data-rv style="--d:0ms;--y:2.5rem"><blockquote>“I cannot say enough good things about these ladies! They showed up last minute, stayed late, and went above and beyond to make my home move-in ready. Not only did they do an incredible job cleaning, but they were also so kind and professional the entire time. They truly took a huge weight off my shoulders. I will absolutely be using their services again and highly recommend them to anyone looking for reliable, high-quality cleaning. They helped make my new house feel like home.”</blockquote><figcaption><p>Stormie fugler</p><p>Google review, 5 stars</p></figcaption></figure>
-      <figure class="rv" data-rv style="--d:110ms;--y:2.5rem"><blockquote>“Beverly did an excellent job at cleaning my Mom’s house. She was so accommodating knowing we were coming in out of town for the Thanksgiving Holiday. We have had other cleaning services and we were always dissatisfied. Beverly went over and beyond to make sure we were happy. Thank you again Beverly! You were a life saver”</blockquote><figcaption><p>Aliza Daniel</p><p>Google review, 5 stars</p></figcaption></figure>
-      <div class="rate" data-rv style="--d:220ms;--y:2.5rem"><b data-count="4.8" data-dec="1">4.8</b><p class="stars" aria-label="Rated 4.8 out of 5">★★★★★</p><p>Average Google rating from 21 reviews. Customers mention last minute help, hard workers and going above and beyond.</p><a href="https://www.google.com/maps/place/BAM+BAM+Cleaning+Services+LLC/data=!4m7!3m6!1s0x86273d52b3e5d4ed:0x8fd7938485e41de3!8m2!3d30.5167!4d-90.4499708!16s%2Fg%2F11gcpkb2d9!19sChIJ7dTls1I9J4YR4x3khYST148" target="_blank" rel="noopener noreferrer">Read the reviews on Google</a></div>
-    </div>
-  </div>
 </section>
 
 <!-- ============ AREA + HOURS (exhibitions) ============ -->

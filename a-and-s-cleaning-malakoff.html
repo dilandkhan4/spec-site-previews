@@ -84,7 +84,8 @@ body{background:#fff;color:var(--fg);font-family:"Plus Jakarta Sans",sans-serif;
 .brand{display:flex;align-items:center;gap:.5rem;font-size:1.125rem;font-weight:600;letter-spacing:-.01em;transition:transform .35s var(--es)}
 .brand:hover{transform:scale(1.04)}.brand .ic{font-size:1.25rem;color:var(--accent)}
 .pnav{display:none;gap:2rem;font-size:.875rem;font-weight:500}
-@media (min-width:1024px){.pnav{display:flex}}
+@media (min-width:900px){.pnav{display:flex}}
+@media (min-width:900px) and (max-width:1023px){.pnav{gap:1.1rem}.hdr .chip{display:none!important}}
 .pnav a,.pnav button{opacity:.8;transition:opacity .3s,transform .3s var(--es);display:inline-block}
 .pnav a:hover,.pnav button:hover{opacity:1;transform:translateY(-2px)}
 .hdr .r{display:flex;align-items:center;gap:.75rem}
@@ -189,17 +190,19 @@ body{background:#fff;color:var(--fg);font-family:"Plus Jakarta Sans",sans-serif;
 .wc{position:relative;min-height:22rem;overflow:hidden;border-radius:var(--rc);background:var(--ink);padding:1.5rem;color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.05);transition:transform .5s var(--es);display:block}
 @media (min-width:640px){.wc{min-height:26rem;padding:2rem}}
 .wc:hover{transform:translateY(-8px) scale(1.012)}
-.wc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38;transition:opacity .6s,transform 1.2s var(--eo)}
-.wc:hover img{opacity:.5;transform:scale(1.05)}
-.wc::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,10,.7),rgba(10,10,10,.15) 40%,rgba(10,10,10,.88))}
+.wc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:opacity .6s,transform 1.2s var(--eo)}
+.wc:hover img{opacity:1;transform:scale(1.05)}
+.wc::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.7) 0%,rgba(10,10,10,0) 45%)}
 .wc>*{position:relative;z-index:2}
-.wc .mt{display:flex;justify-content:space-between;align-items:flex-start;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-.wc .bdg{width:2.75rem;height:2.75rem;border-radius:999px;background:rgba(255,255,255,.1);display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.15);transition:transform .4s var(--es)}
+.wc .mt span:first-child{padding:.35rem .6rem;border-radius:999px;background:rgba(13,27,32,.55);backdrop-filter:blur(6px)}
+.wc .mt{display:flex;justify-content:space-between;align-items:flex-start;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55),0 1px 12px rgba(0,0,0,.45)}
+.wc .bdg{width:2.75rem;height:2.75rem;border-radius:999px;background:rgba(13,27,32,.45);backdrop-filter:blur(6px);display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.15);transition:transform .4s var(--es)}
 .wc:hover .bdg{transform:rotate(45deg) scale(1.08)}
 .wc .bb{position:absolute;left:1.5rem;right:1.5rem;bottom:1.5rem}
 @media (min-width:640px){.wc .bb{left:2rem;right:2rem;bottom:2rem}}
 .wc h3{font-size:1.5rem;font-weight:500;letter-spacing:-.01em}@media (min-width:640px){.wc h3{font-size:1.875rem}}
-.wc p{margin-top:.5rem;max-width:28rem;font-size:.875rem;color:rgba(255,255,255,.88)}
+.wc p{margin-top:.5rem;max-width:28rem;font-size:.875rem;color:rgba(255,255,255,.92)}
+.wc h3,.wc p{text-shadow:0 1px 12px rgba(0,0,0,.5)}
 .tags{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}.tags span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.5rem 1rem;font-size:.875rem}
 
 /* services */
@@ -271,7 +274,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .fcols ul a:hover{opacity:1;transform:translateX(4px)}
 .lgl{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid rgba(255,255,255,.1);padding-top:2rem;font-size:.75rem;color:rgba(255,255,255,.62)}
 @media (min-width:640px){.lgl{flex-direction:row}}
-.fwm{position:absolute;left:0;right:0;bottom:-1.5rem;z-index:0;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:1;font-size:13rem;color:rgba(255,255,255,.05);white-space:nowrap}
+.fwm{position:relative;z-index:0;display:block;width:100%;overflow:hidden;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:.78;letter-spacing:-.04em;font-size:min(12vw,13rem);color:rgba(255,255,255,.06);white-space:nowrap;margin-top:-1rem;margin-bottom:-.06em;padding-inline:1rem}
 
 /* nav menu */
 #nm{z-index:115;display:flex;flex-direction:column;background:var(--ink);color:#fff;opacity:0;transition:opacity .45s,visibility 0s linear .45s}
@@ -357,18 +360,25 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .lake ol b{font-size:.85rem;font-weight:500;color:var(--af)}
 .lake ol h3{font-size:1.1rem;font-weight:500}.lake ol p{margin-top:.25rem;font-size:.85rem;color:rgba(255,255,255,.55)}
 .lake .pics{position:relative;min-height:24rem}
-.lake .pics{background:radial-gradient(110% 70% at 85% 0%,rgba(111,196,210,.38),rgba(111,196,210,0) 60%),radial-gradient(90% 70% at 0% 100%,rgba(29,111,132,.6),rgba(29,111,132,0) 65%),linear-gradient(165deg,#1a6276,#124f60 40%,#0d1b20 90%)}
-.lake .pics::after{content:"";position:absolute;inset:auto 0 0;height:60%;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.06) 0 1px,rgba(255,255,255,0) 1px 22px);-webkit-mask:linear-gradient(to bottom,transparent,#000 70%);mask:linear-gradient(to bottom,transparent,#000 70%);pointer-events:none}
-.lake .lk{position:absolute;z-index:1;left:2rem;top:2rem;font-size:3.5rem;font-weight:600;line-height:.95;letter-spacing:-.03em;color:rgba(255,255,255,.14)}@media (min-width:1024px){.lake .lk{font-size:5rem;left:3rem;top:3rem}}
-@media (max-width:1023px){.lake .pics{min-height:30rem}}
-.lake .pics::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,rgba(13,27,32,.55),rgba(13,27,32,0) 40%)}
-@media (max-width:1023px){.lake .pics::before{background:linear-gradient(to bottom,rgba(13,27,32,.6),rgba(13,27,32,0) 40%)}}
+@property --rip{syntax:"<length>";inherits:false;initial-value:0px}
+.lake .pics{overflow:hidden;background-color:#0d1b20;background-image:radial-gradient(70% 55% at 68% 38%,rgba(29,111,132,.42),rgba(29,111,132,0) 70%),radial-gradient(60% 45% at 15% 95%,rgba(111,196,210,.14),rgba(111,196,210,0) 70%),linear-gradient(180deg,#10262d 0%,#0d1b20 70%)}
+.lake .pics::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-radial-gradient(circle at 68% 38%,rgba(232,244,246,0) 0,rgba(232,244,246,0) var(--rip),rgba(232,244,246,.10) calc(var(--rip) + 1px),rgba(232,244,246,0) calc(var(--rip) + 3px),rgba(232,244,246,0) 34px);-webkit-mask:radial-gradient(75% 70% at 68% 38%,#000 20%,transparent 75%);mask:radial-gradient(75% 70% at 68% 38%,#000 20%,transparent 75%);animation:lkrip 5s linear infinite}
+.lake .pics::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:repeating-radial-gradient(circle at 22% 88%,rgba(111,196,210,0) 0,rgba(111,196,210,0) var(--rip),rgba(111,196,210,.09) calc(var(--rip) + 1px),rgba(111,196,210,0) calc(var(--rip) + 2px),rgba(111,196,210,0) 26px),repeating-linear-gradient(to bottom,rgba(232,244,246,.035) 0 1px,rgba(232,244,246,0) 1px 18px);-webkit-mask:radial-gradient(60% 55% at 22% 88%,#000 15%,transparent 72%);mask:radial-gradient(60% 55% at 22% 88%,#000 15%,transparent 72%);animation:lkrip2 6.5s linear infinite}
+@keyframes lkrip{from{--rip:0px}to{--rip:31px}}
+@keyframes lkrip2{from{--rip:0px}to{--rip:24px}}
+.lake .lk{position:absolute;z-index:2;left:1.5rem;top:2rem;font-size:3.5rem;font-weight:600;line-height:.95;letter-spacing:-.03em;color:#e8f4f6;text-shadow:0 2px 30px rgba(13,27,32,.6)}
+.lake .lk small{display:block;margin-top:1rem;font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:rgba(232,244,246,.78);text-shadow:none}
+@media (min-width:640px){.lake .lk{left:2rem;font-size:4.25rem}}
+@media (min-width:1024px){.lake .lk{font-size:5.5rem;left:3rem;top:3rem}}
+@media (max-width:1023px){.lake .pics{min-height:34rem}}
+@media (max-width:639px){.lake .pics{min-height:40rem}}
 .lake .plans{position:absolute;z-index:2;left:1.25rem;right:1.25rem;bottom:1.25rem;display:grid;gap:.75rem}
 @media (min-width:640px){.lake .plans{grid-template-columns:1fr 1fr;left:2rem;right:2rem;bottom:2rem}}
-.lake .pl{border-radius:var(--rcs);background:rgba(255,255,255,.9);color:var(--fg);padding:1.25rem;backdrop-filter:blur(12px);--y:24px;--d:calc(300ms + var(--i)*140ms)}
+.lake .pl{border-radius:var(--rcs);background:#fff;color:var(--fg);padding:1.25rem;border-top:4px solid var(--accent);box-shadow:0 24px 48px -24px rgba(0,0,0,.55);--y:24px;--d:calc(300ms + var(--i)*140ms)}
 .lake .pl .k{font-size:.7rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
-.lake .pl .v{margin-top:.35rem;font-size:1.875rem;font-weight:600;letter-spacing:-.02em;line-height:1}.lake .pl .v small{font-size:.8rem;font-weight:500;letter-spacing:0;color:rgba(16,25,28,.66)}
-.lake .pl p{margin-top:.6rem;font-size:.8rem;color:rgba(16,25,28,.65)}
+.lake .pl .v{margin-top:.35rem;font-size:1.875rem;font-weight:600;letter-spacing:-.02em;line-height:1}.lake .pl .v small{font-size:.8rem;font-weight:500;letter-spacing:0;color:#4a565b}
+.lake .pl .k{color:var(--at)}.lake .pl .v{color:var(--fg)}
+.lake .pl p:not(.k):not(.v){margin-top:.6rem;font-size:.8rem;color:#3d4a4f}
 
 /* checklist */
 .chk{padding-block:5rem}@media (min-width:1024px){.chk{padding-block:7rem}}
@@ -378,7 +388,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 @media (min-width:1024px){.ctabs button{font-size:1.1rem;padding:1.1rem 1.5rem}}
 .ctabs button:hover{transform:translateX(4px)}
 .ctabs button[aria-selected="true"]{background:var(--ink);color:#fff}
-.ctabs button em{font-style:normal;font-size:.75rem;color:var(--af);display:none}@media (min-width:1024px){.ctabs button em{display:inline}}
+.ctabs button em{font-style:normal;font-size:.75rem;font-weight:600;color:var(--at);display:none}.ctabs button[aria-selected="true"] em{color:var(--af)}@media (min-width:1024px){.ctabs button em{display:inline}}
 .cpan{position:relative;border-radius:var(--rc);background:var(--surface);padding:1.5rem;min-height:24rem;overflow:hidden}
 @media (min-width:640px){.cpan{padding:2.5rem}}
 .cpan .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1.25rem}
@@ -401,6 +411,8 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .faq summary span{flex:none;width:2.25rem;height:2.25rem;border-radius:999px;background:var(--surface);display:grid;place-items:center;transition:transform .4s var(--es),background .3s,color .3s}
 .faq details[open] summary span{transform:rotate(45deg);background:var(--ink);color:#fff}
 .faq details p{padding:0 3.5rem 1.5rem 0;font-size:.95rem;line-height:1.6;color:rgba(16,25,28,.65)}
+/* final: desktop nav shows, menu toggle hidden */
+@media (min-width:900px){html body .hdr .mbtn,html body button.mbtn[data-open="nm"]{display:none!important}}
 </style>
 </head>
 <body>
@@ -447,7 +459,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <div class="hr">
       <div class="hcard" data-rv data-gate>
         <div class="row" id="hc">
-          <div class="tile"><img src="https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=240&h=240&q=70" alt="White and black bed linen"><svg class="ic"><use href="#lg"/></svg></div>
+          <div class="tile"><img src="https://images.unsplash.com/photo-1713365963723-655fa464b681?auto=format&fit=crop&w=240&h=240&q=70" alt="A bedroom with a neatly made bed and a dresser"><svg class="ic"><use href="#lg"/></svg></div>
           <div class="pn"><div class="slot" id="slot"></div>
             <div class="bt"><div class="dsh" id="dsh"><i class="on"></i><i></i><i></i></div><div class="cb"><button id="hp" aria-label="Previous"><svg class="ic" style="transform:rotate(180deg)"><use href="#arr"/></svg></button><button id="hn" aria-label="Next"><svg class="ic"><use href="#arr"/></svg></button></div></div>
           </div>
@@ -459,7 +471,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
       </div>
     </div>
   </div>
-  <div class="shell"><div class="status" data-rv data-gate><span>Mon to Fri · from 6am</span><span class="c">Serving Malakoff, Cedar Creek Lake &amp; the Athens area</span><span>Scroll to explore ↓</span></div></div>
+  <div class="shell"><div class="status" data-rv data-gate><span>Mon to Fri · early starts</span><span class="c">Serving Malakoff, Cedar Creek Lake &amp; the Athens area</span><span>Scroll to explore ↓</span></div></div>
 </section>
 
 <section id="about"><div class="shell about">
@@ -519,7 +531,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
   <p class="eb" data-rv>Airbnb and short term rentals</p>
   <h2 data-split="lines" data-lines="Turnovers that keep|your reviews shining">Turnovers that keep your reviews shining</h2>
   <div class="tgrid">
-    <div class="tph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=1400&q=75" alt="White and black bed linen"><div>
+    <div class="tph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1713365963723-655fa464b681?auto=format&fit=crop&w=1400&q=75" alt="A bedroom with a neatly made bed and a dresser"><div>
       <h3>Between checkout and check in, the house is ours.</h3>
       <div class="tl2"><span>11:00 Checkout</span><span>3:00 Guest ready</span></div>
       <div class="bar"><i></i></div>
@@ -547,7 +559,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
         <li data-rv style="--i:3"><b>04</b><div><h3>Opening, closing or selling</h3><p>Seasonal open up and close down, or a home emptied and prepared for its next owner.</p></div></li>
       </ol>
     </div>
-    <div class="pics"><p class="lk" aria-hidden="true">Cedar Creek<br>Lake</p>
+    <div class="pics"><p class="lk" aria-hidden="true">Cedar Creek<br>Lake<small>Lake homes · Malakoff, Texas</small></p>
       <div class="plans">
         <div class="pl" data-rv style="--i:0"><p class="k">Lake Watch</p><p class="v">$149 <small>per month</small></p><p>Two walkthroughs a month, storm checks, photo updates and vendor visits let in.</p></div>
         <div class="pl" data-rv style="--i:1"><p class="k">Full Management</p><p class="v">18% <small>of bookings</small></p><p>Lake Watch plus turnovers scheduled, guest questions answered and repairs coordinated.</p></div>
@@ -627,7 +639,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <div><p class="bl"><svg class="ic"><use href="#lg"/></svg>A&amp;S Cleaning</p><p class="tl">House cleaning, rental turnovers and vacation home management for Malakoff and Cedar Creek Lake.</p></div>
     <div><h4>Services</h4><ul><li><a href="#services">House cleaning</a></li><li><a href="#rentals">Airbnb turnovers</a></li><li><a href="#pricing">Move in and move out</a></li><li><a href="#lake">Lake home management</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#pricing">Plans</a></li><li><a href="#checklist">Checklist</a></li><li><a href="#reviews">Reviews</a></li><li><a href="https://www.google.com/maps/place/A%26S+cleaning%2Fproperty+management/data=!4m7!3m6!1s0x8648e1ce13dc69d5:0x70798593d09c4b6a!8m2!3d32.1736875!4d-96.0026441!16s%2Fg%2F11kgmxtx6d!19sChIJ1WncE87hSIYRakuc0JOFeXA" target="_blank" rel="noopener">Google profile</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+19035194166">(903) 519-4166</a></li><li><a href="mailto:Shelbyhammer6@gmail.com">Shelbyhammer6@gmail.com</a></li><li><span>815 E Royall Blvd, Suite 5B, Malakoff, TX</span></li><li><span>Mon to Fri, from 6am</span></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+19035194166">(903) 519-4166</a></li><li><a href="mailto:Shelbyhammer6@gmail.com">Shelbyhammer6@gmail.com</a></li><li><span>815 E Royall Blvd, Suite 5B, Malakoff, TX</span></li><li><span>Mon to Wed from 6am, Thu and Fri from 6:30am</span></li></ul></div>
   </div>
   <div class="lgl"><p>© <span data-year>2026</span> A&amp;S Cleaning and Property Management. All rights reserved.</p><p>Malakoff, Texas</p></div>
 </div><div class="fwm" aria-hidden="true">A&amp;S CLEANING</div></footer>
