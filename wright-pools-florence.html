@@ -778,9 +778,9 @@ void main(){
 
     vec3 rf = reflect(rd, n);
     vec3 sky = mix(skyHz, skyTop, clamp(rf.y, 0.0, 1.0));
-    float spec = pow(max(dot(rf, sunD), 0.0), 220.0) * 2.0;
+    float spec = pow(max(dot(rf, sunD), 0.0), 600.0) * 0.6;
     vec3 hv = normalize(sunD - rd);
-    float spark = pow(max(dot(n, hv), 0.0), 900.0) * 2.4;
+    float spark = pow(max(dot(n, hv), 0.0), 1400.0) * 0.8;
 
     col = mix(refrCol, sky, fres) + (spec + spark) * vec3(1.0, 0.95, 0.84);
     float fog = 1.0 - exp(-tH * 0.05);

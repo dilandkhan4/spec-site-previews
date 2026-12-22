@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crossroads Roofing LLC | Roofing, Gutters and Repairs in Greenville, MS</title>
+<meta name="description" content="Crossroads Roofing LLC in Greenville, Mississippi. New roofs, roof replacement, repairs, gutters and free storm inspections. Rated 5.0 on Google. Call (662) 336-0333.">
+<meta name="theme-color" content="#0d1014">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>
+document.documentElement.classList.add('js');
+/* hard safety: reveal everything after 6s no matter what loads */
+setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in')});},6000);
+</script>
+<style>
+:root{
+  --bg:#0d1014; --bg-2:#13171c; --ink:#f5f0e9; --muted:#b0b3b9; --muted-2:#7b8089;
+  --line:rgba(235,214,192,.12); --line-strong:rgba(235,214,192,.24);
+  --accent:#f28c4c; --accent-2:#cf6730; --accent-ink:#200d03;
+  --glass:rgba(17,21,27,.6); --glass-2:rgba(21,26,33,.72);
+  --radius:18px; --radius-lg:26px; --maxw:1180px;
+  --shadow:0 30px 80px -30px rgba(0,0,0,.8);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* staggered scroll reveal (only hidden when JS runs) */
+.js [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.7,.2,1),transform .7s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms);will-change:opacity,transform}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* fixed scene layer: photo fallback underneath, WebGL canvas on top */
+.scene-fallback{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#0d1014}
+.scene-fallback .ph{position:absolute;inset:-4%;background:
+  linear-gradient(180deg,rgba(13,16,20,.78) 0%,rgba(13,16,20,.38) 38%,rgba(13,16,20,.55) 70%,rgba(13,16,20,.92) 100%),
+  radial-gradient(90% 70% at 15% 100%,rgba(242,140,76,.32),transparent 60%),
+  url("https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1920&q=80") center/cover no-repeat;
+  animation:kb 38s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.5%,-1%)}}
+.roof-canvas{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;display:block;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.4s ease}
+.gl-ready .roof-canvas{opacity:1}
+.gl-ready .scene-fallback{opacity:0;transition:opacity 1.6s ease 1s}
+.no-webgl .roof-canvas{display:none}
+.page{position:relative;z-index:1}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(80px,12vw,160px) 24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.section-head{max-width:700px;margin:0 auto clamp(48px,6vw,80px);text-align:center}
+.section-head h2,.showcase-copy h2,.cta-card h2,.contact-copy h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
+.section-head p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.6)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap;min-height:46px}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-primary{color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px -8px rgba(242,140,76,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(242,140,76,.75)}
+.btn-outline{color:var(--ink);background:rgba(255,255,255,.04);border-color:var(--line-strong);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn-outline:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:rgba(255,255,255,.05);border-color:var(--line-strong);padding:9px 18px;min-height:42px}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.lbl-short{display:none}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(125% 62% at 50% -10%,rgba(13,16,20,.86) 0%,rgba(13,16,20,.32) 44%,transparent 68%)}
+.nav{width:100%;max-width:var(--maxw);margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:.16em;text-transform:uppercase}
+.brand-mark{color:var(--accent);font-size:14px;transform:translateY(-1px)}
+.brand-sub{font-weight:500;color:var(--muted);letter-spacing:.14em;font-size:13px}
+.nav-links{display:flex;gap:30px;font-size:14.5px;color:var(--muted)}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px;transform:translateY(-10vh)}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--ink);padding:7px 14px;border-radius:999px;background:rgba(13,16,20,.45);border:1px solid var(--line-strong);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);margin-bottom:26px}
+.hero-badge .stars{color:var(--accent);letter-spacing:1px}
+.hero-title{font-size:clamp(36px,5.6vw,68px);font-weight:800;line-height:1.04;letter-spacing:-.03em;max-width:15ch;text-shadow:0 2px 50px rgba(0,0,0,.6)}
+.hero-title em{font-style:normal;background:linear-gradient(180deg,#ffb27a,var(--accent) 45%,var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{margin-top:24px;max-width:580px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:#c9ccd1;text-shadow:0 1px 24px rgba(0,0,0,.7)}
+.hero-actions{margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.logos{text-align:center;padding:0 24px clamp(36px,6vw,64px)}
+.logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9a9fa8;margin-bottom:18px}
+.logos-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(24px,5vw,56px)}
+.logo{font-size:16px;font-weight:700;color:#c3c6cc;opacity:.85;transition:color .2s,opacity .2s;text-shadow:0 1px 20px rgba(0,0,0,.8)}
+.logo b{color:var(--accent);font-weight:800}
+.logo:hover{color:var(--ink);opacity:1}
+
+/* FEATURES */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;padding:30px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);overflow:hidden;transition:transform .3s ease,border-color .3s ease,background .3s ease}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 0% 0%,rgba(242,140,76,.1),transparent 45%);opacity:0;transition:opacity .35s ease;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
+.card:hover::before{opacity:1}
+.card-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:var(--accent);background:rgba(242,140,76,.1);border:1px solid rgba(242,140,76,.2);margin-bottom:22px}
+.card h3{font-size:19px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+.card p{font-size:15px;line-height:1.6;color:var(--muted)}
+.card .from{margin-top:16px;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.02em}
+
+/* SHOWCASE */
+.showcase-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:center}
+.showcase-copy p{margin-top:20px;color:var(--muted);font-size:17px;line-height:1.7;text-shadow:0 1px 24px rgba(0,0,0,.65)}
+.showcase-copy .btn{margin-top:32px}
+.checks{list-style:none;margin-top:24px;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#d4d6da}
+.checks svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:1px}
+.dashboard{position:relative;padding:24px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.dashboard::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(242,140,76,.45),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+.dash-title{font-size:15px;font-weight:700}
+.dash-title small{display:block;font-size:12px;font-weight:500;color:var(--muted-2);margin-top:3px}
+.dash-live{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--accent);padding:5px 11px;border-radius:999px;background:rgba(242,140,76,.1);border:1px solid rgba(242,140,76,.22);white-space:nowrap}
+.dash-live i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(242,140,76,.6);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(242,140,76,.6)}80%,100%{box-shadow:0 0 0 8px rgba(242,140,76,0)}}
+.dash-bars{display:flex;align-items:flex-end;gap:10px;height:150px;padding:16px 16px 0;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px}
+.dash-bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:6px}
+.dash-bar span{display:block;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--accent),rgba(207,103,48,.25));transform-origin:bottom;animation:grow 1.1s cubic-bezier(.22,.7,.2,1) both;animation-delay:var(--d,0ms)}
+.dash-bar em{font-style:normal;font-size:11px;color:var(--muted-2);text-align:center;padding-bottom:8px}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.dash-rows{margin-top:20px;display:grid;gap:12px}
+.dash-row{display:grid;grid-template-columns:150px 1fr 38px;gap:14px;align-items:center;font-size:13.5px;color:var(--muted)}
+.dash-row b{font-weight:600;color:var(--ink);text-align:right;font-size:12.5px}
+.dash-track{height:8px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+.dash-fill{height:100%;width:var(--w);border-radius:999px;background:linear-gradient(90deg,var(--accent-2),var(--accent));animation:fill 1.4s cubic-bezier(.22,.7,.2,1) .3s both}
+@keyframes fill{from{width:0}to{width:var(--w)}}
+.dash-note{margin-top:16px;font-size:12px;color:var(--muted-2)}
+.stats{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{text-align:center;padding:30px 18px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.stat-value{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-label{margin-top:8px;font-size:14px;color:var(--muted)}
+
+/* PRICING */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price{display:flex;flex-direction:column}
+.price .tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+.price h3{margin-top:10px}
+.amount{margin:14px 0 4px;font-size:38px;font-weight:800;letter-spacing:-.03em}
+.amount small{font-size:15px;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:4px}
+.amount .lbl{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-right:6px}
+.price ul{list-style:none;margin-top:18px;display:grid;gap:9px;font-size:14.5px;color:#cfd2d6}
+.price li{display:flex;gap:9px}
+.price li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--accent)}
+.price.featured{background:radial-gradient(120% 120% at 50% 0%,rgba(242,140,76,.16),transparent 55%),var(--glass-2);border-color:rgba(242,140,76,.35)}
+.price .pill{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.fine{margin-top:26px;text-align:center;font-size:13.5px;color:var(--muted-2);text-shadow:0 1px 16px rgba(0,0,0,.7)}
+
+/* WORK GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:14px}
+.shot{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#1b2027}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.7,.2,1);filter:saturate(.9) contrast(1.05)}
+.shot:hover img{transform:scale(1.06)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,12,15,.85));pointer-events:none}
+.shot figcaption{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;font-size:14px;font-weight:600}
+.shot figcaption small{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-top:2px}
+.g-big{grid-column:span 2;grid-row:span 2}
+.g-wide{grid-column:span 2}
+
+/* REVIEWS */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{display:flex;flex-direction:column}
+.review .stars{display:flex;gap:3px;color:var(--accent);margin-bottom:18px}
+.review .stars svg{width:17px;height:17px;fill:currentColor}
+.review blockquote{font-size:16.5px;line-height:1.65;color:#e4e1dc;flex:1}
+.review figcaption{margin-top:22px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2))}
+.review figcaption small{display:block;font-weight:500;color:var(--muted-2);font-size:12.5px}
+.reviews-more{margin-top:34px;text-align:center}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;align-items:stretch}
+.contact-copy{margin-bottom:clamp(40px,5vw,64px);text-align:center;max-width:700px;margin-left:auto;margin-right:auto}
+.contact-copy p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.form-card h3,.info-card h3{font-size:21px;font-weight:700;margin-bottom:6px}
+.form-card > p{font-size:14.5px;color:var(--muted);margin-bottom:22px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line-strong);background:rgba(8,10,13,.5);font-size:15px;outline:none;transition:border-color .2s,background .2s;min-height:48px}
+.field textarea{min-height:104px;resize:vertical}
+.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#b0b3b9 50%),linear-gradient(135deg,#b0b3b9 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field select option{background:#13171c;color:#f5f0e9}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);background:rgba(8,10,13,.7)}
+.form .btn{grid-column:1 / -1;margin-top:6px;width:100%}
+.form-note{grid-column:1 / -1;font-size:12.5px;color:var(--muted-2);text-align:center}
+.info-list{list-style:none;display:grid;gap:16px;margin:20px 0 22px}
+.info-list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.5}
+.info-list .card-icon{margin:0;width:40px;height:40px;flex:none}
+.info-list .card-icon svg{width:19px;height:19px}
+.info-list small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-bottom:2px}
+.info-list a:hover{color:var(--accent)}
+.hours{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:20px}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours td:last-child{text-align:right;color:var(--ink);font-weight:500}
+.hours tr.today td{color:var(--accent)}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line-strong);height:220px;background:#1b2027}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) contrast(1.05)}
+.map-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;font-size:14px;font-weight:600;color:var(--accent)}
+.map-link svg{width:15px;height:15px}
+
+/* CTA + FOOTER */
+.cta-card{max-width:760px;margin:0 auto;text-align:center;padding:clamp(48px,7vw,80px) clamp(28px,5vw,64px);border-radius:var(--radius-lg);background:radial-gradient(120% 140% at 50% 0%,rgba(242,140,76,.14),transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.cta-card p{margin:20px auto 36px;max-width:520px;color:var(--muted);font-size:17px;line-height:1.65}
+.cta-card .hero-actions{margin-top:0}
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(64px,9vw,110px);padding-top:48px;border-top:1px solid var(--line)}
+.footer-brand p{margin-top:14px;max-width:320px;font-size:14.5px;line-height:1.6;color:var(--muted)}
+.footer-cols{display:flex;gap:clamp(36px,6vw,80px);flex-wrap:wrap}
+.footer-cols h4{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:16px}
+.footer-cols a{display:block;font-size:14.5px;color:var(--muted);margin-bottom:11px;transition:color .2s}
+.footer-cols a:hover{color:var(--ink)}
+.copyright{margin-top:56px;text-align:center;font-size:13px;color:var(--muted-2)}
+
+/* preview note */
+.preview-note{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;max-width:min(420px,calc(100vw - 32px));padding:9px 10px 9px 16px;border-radius:999px;background:rgba(13,16,20,.82);border:1px solid var(--line-strong);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 12px 40px -12px rgba(0,0,0,.8);font-size:12.5px;line-height:1.4;color:#d8d9dc}
+.preview-note b{color:var(--accent);font-weight:600}
+.preview-note button{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(255,255,255,.06);cursor:pointer;display:grid;place-items:center;font-size:15px;line-height:1}
+.preview-note button:hover{background:rgba(255,255,255,.14)}
+.preview-note.hide{display:none}
+
+/* responsive */
+@media (max-width:980px){
+  .feature-grid,.price-grid,.review-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr;text-align:center}
+  .showcase-copy .checks{max-width:440px;margin-left:auto;margin-right:auto;text-align:left}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+}
+@media (max-width:720px){
+  .nav-links{display:none}
+  .nav{padding:18px 20px}
+  .section{padding:clamp(64px,16vw,110px) 20px}
+  .brand{font-size:16px;letter-spacing:.12em}
+  .brand-sub{display:none}
+  .review-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .feature-grid,.price-grid{grid-template-columns:1fr}
+  .dash-row{grid-template-columns:96px 1fr 34px;gap:10px;font-size:12.5px}
+  .hero-actions .btn{flex:1;width:100%}
+  .hero-actions{width:100%;max-width:360px;margin-left:auto;margin-right:auto}
+  .cta-card{padding:40px 22px}
+  .footer{flex-direction:column}
+  .form{grid-template-columns:1fr}
+  .gallery{grid-auto-rows:150px;gap:10px}
+  .shot figcaption{font-size:13px;left:12px;bottom:10px}
+  .shot figcaption small{display:none}
+  .card{padding:24px}
+  .nav .btn-ghost .lbl-long{display:none}
+  .nav .btn-ghost .lbl-short{display:inline}
+  .preview-note{font-size:11.5px;left:10px;bottom:10px;max-width:calc(100vw - 20px)}
+}
+@media (max-width:380px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .dash-bar span,.dash-fill,.dash-live i,.scene-fallback .ph{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="scene-fallback" aria-hidden="true"><div class="ph"></div></div>
+<canvas class="roof-canvas" aria-hidden="true"></canvas>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14" stroke-width="2"/><path d="m12 5 7 7-7 7" stroke-width="2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-roof" viewBox="0 0 24 24"><path d="M2.5 11.5 12 4l9.5 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/><path d="M16 6.5V4h2.5v4.5"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-storm" viewBox="0 0 24 24"><path d="M17 16.5a4.5 4.5 0 0 0-.9-8.9A6 6 0 0 0 4.4 10 3.5 3.5 0 0 0 6 16.5"/><path d="m12.5 12-2.5 4.5h3.5L11 21"/></symbol>
+  <symbol id="i-gutter" viewBox="0 0 24 24"><path d="M3 5h18v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M17 11v5"/><path d="M17 21a1.6 1.6 0 0 1-1.6-1.6c0-1 1.6-2.9 1.6-2.9s1.6 1.9 1.6 2.9A1.6 1.6 0 0 1 17 21z"/></symbol>
+  <symbol id="i-metal" viewBox="0 0 24 24"><path d="M3 20 7 5h10l4 15z"/><path d="M10 5 8.5 20"/><path d="m14 5 1.5 15"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24"><path d="m14.5 4.5 5 5-7 7-5-5z"/><path d="M7.5 11.5 5 14a3 3 0 0 0 0 4.2l.8.8a3 3 0 0 0 4.2 0l2.5-2.5"/><path d="m17 2 5 5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 2.6 2.6L16 9.6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></symbol>
+</svg>
+
+<div class="page" id="top">
+
+  <!-- SECTION 1 HERO -->
+  <header class="hero">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Crossroads Roofing home"><span class="brand-mark">&#9650;</span>Crossroads <span class="brand-sub">Roofing</span></a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#storm">Inspections</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#work">Work</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <a class="btn btn-ghost" href="tel:+16623360333"><svg class="ico"><use href="#i-phone"/></svg><span class="lbl-long">(662) 336-0333</span><span class="lbl-short">Call</span></a>
+    </nav>
+
+    <div class="hero-inner">
+      <div class="hero-badge" data-reveal style="--rd:0ms"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>5.0 on Google &middot; 23 reviews &middot; Greenville, MS</div>
+      <h1 class="hero-title" data-reveal style="--rd:60ms">Roofs Done Right,<br>Rain or <em>Shine</em></h1>
+      <p class="hero-sub" data-reveal style="--rd:180ms">New roofs, full replacements, repairs and seamless gutters for homes across Greenville and the Delta. Quick estimates, a professional crew, and work you can see from the curb.</p>
+      <div class="hero-actions" data-reveal style="--rd:300ms">
+        <a class="btn btn-primary" href="#contact">Book a Free Inspection <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-outline" href="tel:+16623360333"><svg class="ico"><use href="#i-phone"/></svg>Call (662) 336-0333</a>
+      </div>
+    </div>
+
+    <div class="logos" data-reveal style="--rd:420ms">
+      <div class="logos-label">Why Greenville homeowners call Crossroads</div>
+      <div class="logos-row">
+        <span class="logo"><b>5.0</b> Google Rating</span>
+        <span class="logo"><b>23</b> Five Star Reviews</span>
+        <span class="logo"><b>100%</b> Recommend on Facebook</span>
+        <span class="logo">Free Inspections</span>
+        <span class="logo">Open Mon to Sat</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 2 SERVICES -->
+  <section class="section features" id="services">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Everything under one roof</span>
+      <h2 data-reveal style="--rd:80ms">One crew for the whole job, from ridge to downspout</h2>
+      <p data-reveal style="--rd:160ms">Crossroads Roofing handles the roof and the work around it, so you are not juggling three contractors to get one house finished.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="card" data-reveal style="--rd:0ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-roof"/></svg></div>
+        <h3>New roofs and replacement</h3>
+        <p>Full tear off down to the deck, new synthetic underlayment, drip edge, flashing and architectural shingles, finished with a ridge vent and a clean yard.</p>
+        <div class="from">Sample: from $425 per square</div>
+      </article>
+      <article class="card" data-reveal style="--rd:90ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-wrench"/></svg></div>
+        <h3>Roof repair</h3>
+        <p>Leaks, lifted or missing shingles, soft spots and worn flashing found fast and fixed before a small drip turns into a stained ceiling.</p>
+        <div class="from">Sample: from $295 per visit</div>
+      </article>
+      <article class="card" data-reveal style="--rd:180ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-storm"/></svg></div>
+        <h3>Storm and insurance inspections</h3>
+        <p>A free inspection after hail or high wind, with clear photos and notes you can hand straight to your insurance adjuster.</p>
+        <div class="from">Free inspection</div>
+      </article>
+      <article class="card" data-reveal style="--rd:270ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-gutter"/></svg></div>
+        <h3>Seamless gutters</h3>
+        <p>Gutters and downspouts sized for Delta downpours, so water comes off the roof and stays away from your foundation and flower beds.</p>
+        <div class="from">Sample: from $11 per linear foot</div>
+      </article>
+      <article class="card" data-reveal style="--rd:360ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-metal"/></svg></div>
+        <h3>Metal roofs</h3>
+        <p>Standing seam and exposed fastener metal for homes, porches, shops and barns that need a roof built to shrug off decades of weather.</p>
+        <div class="from">Sample: from $750 per square</div>
+      </article>
+      <article class="card" data-reveal style="--rd:450ms">
+        <div class="card-icon"><svg class="ico"><use href="#i-brush"/></svg></div>
+        <h3>Painting and carpentry</h3>
+        <p>Fascia, soffit and trim repairs, exterior painting and new doors handled by the same team, so the house looks finished when the roof is.</p>
+        <div class="from">Sample: from $65 per hour</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 3 SHOWCASE + STATS (the scene turns stormy here) -->
+  <section class="section showcase" id="storm">
+    <div class="showcase-grid">
+      <div class="showcase-copy">
+        <span class="eyebrow" data-reveal>Built for storm season</span>
+        <h2 data-reveal style="--rd:90ms">After the storm, know exactly where your roof stands</h2>
+        <p data-reveal style="--rd:180ms">Delta weather is hard on a roof. Call for a free inspection and Sam and the crew will walk the roof, document what they find, and lay out your options in a clear written estimate.</p>
+        <ul class="checks" data-reveal style="--rd:230ms">
+          <li><svg class="ico"><use href="#i-check"/></svg>Free inspection with photos of every problem spot</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Quick written estimate, no pressure to sign</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Notes your insurance adjuster can actually use</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact" data-reveal style="--rd:270ms">Schedule a Free Inspection <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="dashboard" data-reveal style="--rd:160ms" aria-label="Sample job tracker">
+        <div class="dash-top">
+          <div class="dash-title">Job tracker &middot; Full replacement<small>Sample 28 square home, Greenville</small></div>
+          <span class="dash-live"><i></i>On schedule</span>
+        </div>
+        <div class="dash-bars" aria-hidden="true">
+          <div class="dash-bar"><span style="height:58%;--d:0ms"></span><em>Mon</em></div>
+          <div class="dash-bar"><span style="height:92%;--d:90ms"></span><em>Tue</em></div>
+          <div class="dash-bar"><span style="height:80%;--d:180ms"></span><em>Wed</em></div>
+          <div class="dash-bar"><span style="height:95%;--d:270ms"></span><em>Thu</em></div>
+          <div class="dash-bar"><span style="height:64%;--d:360ms"></span><em>Fri</em></div>
+          <div class="dash-bar"><span style="height:38%;--d:450ms"></span><em>Sat</em></div>
+        </div>
+        <div class="dash-rows">
+          <div class="dash-row"><span>Inspection and estimate</span><div class="dash-track"><div class="dash-fill" style="--w:100%"></div></div><b>100%</b></div>
+          <div class="dash-row"><span>Tear off and decking</span><div class="dash-track"><div class="dash-fill" style="--w:100%"></div></div><b>100%</b></div>
+          <div class="dash-row"><span>Shingles and ridge vent</span><div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div><b>72%</b></div>
+          <div class="dash-row"><span>Gutters and cleanup</span><div class="dash-track"><div class="dash-fill" style="--w:34%"></div></div><b>34%</b></div>
+        </div>
+        <p class="dash-note">Sample job for this preview. Bars show crew hours on site each day.</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">5.0</div><div class="stat-label">Google rating</div></div>
+      <div class="stat" data-reveal style="--rd:80ms"><div class="stat-value">23</div><div class="stat-label">Five star Google reviews</div></div>
+      <div class="stat" data-reveal style="--rd:160ms"><div class="stat-value">100%</div><div class="stat-label">Recommend on Facebook</div></div>
+      <div class="stat" data-reveal style="--rd:240ms"><div class="stat-value">6 days</div><div class="stat-label">Open Monday to Saturday</div></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Sample pricing</span>
+      <h2 data-reveal style="--rd:80ms">Straight numbers before anyone climbs a ladder</h2>
+      <p data-reveal style="--rd:160ms">Every roof is different, so your written price comes after a free inspection. These sample starting prices show how jobs are usually quoted.</p>
+    </div>
+    <div class="price-grid">
+      <article class="card price featured" data-reveal style="--rd:0ms">
+        <span class="pill">Most requested</span>
+        <span class="tag">Replacement</span>
+        <h3>Full roof replacement</h3>
+        <div class="amount"><span class="lbl">from</span>$425<small>/ square</small></div>
+        <ul>
+          <li>Architectural shingles, one square covers 100 sq ft</li>
+          <li>Tear off, synthetic underlayment and drip edge</li>
+          <li>Ridge vent, new pipe boots and magnetic nail sweep</li>
+        </ul>
+      </article>
+      <article class="card price" data-reveal style="--rd:90ms">
+        <span class="tag">Repair</span>
+        <h3>Roof repair</h3>
+        <div class="amount"><span class="lbl">from</span>$295<small>/ visit</small></div>
+        <ul>
+          <li>Leak tracing from attic and roof</li>
+          <li>Up to one square of matched shingles</li>
+          <li>Flashing and pipe boot reseal</li>
+        </ul>
+      </article>
+      <article class="card price" data-reveal style="--rd:180ms">
+        <span class="tag">Inspection</span>
+        <h3>Storm and insurance inspection</h3>
+        <div class="amount">Free</div>
+        <ul>
+          <li>Full roof walk after hail or wind</li>
+          <li>Photo report of every damaged area</li>
+          <li>Adjuster meeting on request</li>
+        </ul>
+      </article>
+      <article class="card price" data-reveal style="--rd:0ms">
+        <span class="tag">Gutters</span>
+        <h3>Seamless gutters</h3>
+        <div class="amount"><span class="lbl">from</span>$11<small>/ linear ft</small></div>
+        <ul>
+          <li>5 or 6 inch aluminum, color matched</li>
+          <li>Downspouts and hidden hangers</li>
+          <li>Old gutter removal and haul off</li>
+        </ul>
+      </article>
+      <article class="card price" data-reveal style="--rd:90ms">
+        <span class="tag">Metal</span>
+        <h3>Metal roofs</h3>
+        <div class="amount"><span class="lbl">from</span>$750<small>/ square</small></div>
+        <ul>
+          <li>26 gauge panels with matching trim</li>
+          <li>Closures, flashing and ridge cap</li>
+          <li>Homes, porches, shops and barns</li>
+        </ul>
+      </article>
+      <article class="card price" data-reveal style="--rd:180ms">
+        <span class="tag">Add ons</span>
+        <h3>Painting and carpentry</h3>
+        <div class="amount"><span class="lbl">from</span>$65<small>/ hour</small></div>
+        <ul>
+          <li>Fascia, soffit and rotten trim replaced</li>
+          <li>Exterior painting to finish the job</li>
+          <li>Door and window trim work</li>
+        </ul>
+      </article>
+    </div>
+    <p class="fine" data-reveal>Sample prices for this preview. Final pricing depends on roof size, pitch, layers and materials.</p>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>On the roof</span>
+      <h2 data-reveal style="--rd:80ms">Shingle, metal and everything in between</h2>
+      <p data-reveal style="--rd:160ms">Bungalows, farmhouses, porches and shops. A look at the kind of roofing work the crew takes on around Greenville.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot g-big" data-reveal style="--rd:0ms"><img loading="lazy" src="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?auto=format&fit=crop&w=1100&q=80" alt="Roofers installing a new roof"><figcaption>Full replacement in progress<small>Tear off to finished shingles</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:80ms"><img loading="lazy" src="https://images.unsplash.com/photo-1635424709961-f3a150459ad4?auto=format&fit=crop&w=700&q=80" alt="Roofing crew working on a roof"><figcaption>Crew on the deck<small>Safety first, every job</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:160ms"><img loading="lazy" src="https://images.unsplash.com/photo-1643225523483-e2c434191bba?auto=format&fit=crop&w=700&q=80" alt="Roofer working on shingles"><figcaption>Detail work<small>Flashing and valleys</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:80ms"><img loading="lazy" src="https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=700&q=80" alt="Roofing work on a house"><figcaption>Course by course<small>Straight lines, tight seams</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:160ms"><img loading="lazy" src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=700&q=80" alt="Finished roof"><figcaption>The finished roof<small>Built for Delta weather</small></figcaption></figure>
+      <figure class="shot g-wide" data-reveal style="--rd:0ms"><img loading="lazy" src="https://images.unsplash.com/photo-1654848232800-20fbc9cdbc10?auto=format&fit=crop&w=1100&q=80" alt="Aerial view of neighborhood rooftops"><figcaption>Roofs all over town<small>Homes across the neighborhood</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:80ms"><img loading="lazy" src="https://images.unsplash.com/photo-1761808555866-e61df285a1b7?auto=format&fit=crop&w=700&q=80" alt="Bungalow style home"><figcaption>Bungalows<small>Roof and gutters together</small></figcaption></figure>
+      <figure class="shot" data-reveal style="--rd:160ms"><img loading="lazy" src="https://images.unsplash.com/photo-1783815808000-b03e2018592e?auto=format&fit=crop&w=700&q=80" alt="Farmhouse with a front porch"><figcaption>Farmhouse porches<small>Porch roofs and trim</small></figcaption></figure>
+    </div>
+    <p class="fine" data-reveal>Photos are sample imagery for this preview.</p>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Reviews</span>
+      <h2 data-reveal style="--rd:80ms">5.0 stars across 23 Google reviews</h2>
+      <p data-reveal style="--rd:160ms">Every Google review so far is five stars, and customers keep coming back for job after job. Here is what they say, word for word.</p>
+    </div>
+    <div class="review-grid">
+      <figure class="card review" data-reveal style="--rd:0ms">
+        <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>&ldquo;We&rsquo;ve used Crossroads Roofing for several jobs! Very quick and professional! Sam and his crew do outstanding work! Highly recommend for all your roofing needs!&rdquo;</blockquote>
+        <figcaption><span class="avatar">MH</span><span>Marlaina Heigle<small>Google review</small></span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal style="--rd:90ms">
+        <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>&ldquo;I called crossroads roofing to have a new roof put on and i ended up needing additional work done that they were able to accomplish. They responded quickly with an estimate. Very Professional, And Great quality Work.&rdquo;</blockquote>
+        <figcaption><span class="avatar">LM</span><span>Lisa Moore<small>Google review</small></span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal style="--rd:180ms">
+        <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>&ldquo;Sam did Excellent work, timely completion weather permitting. I am very pleased with my roof , also did my gutters and hired the painter Brian , carpenter Austin did great work on the house and is completing my doors&rdquo;</blockquote>
+        <figcaption><span class="avatar">PA</span><span>P A<small>Google review</small></span></figcaption>
+      </figure>
+    </div>
+    <div class="reviews-more" data-reveal><a class="btn btn-outline" href="https://www.google.com/maps/place/Crossroads+Roofing+LLC/@33.3158461,-91.0442249,17z/data=!3m1!4b1!4m6!3m5!1s0x862beff7b6203f19:0x57d29d241908171b!8m2!3d33.3158461!4d-91.0442249!16s%2Fg%2F11sybq48sj" target="_blank" rel="noopener">Read all reviews on Google <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  </section>
+
+  <!-- CONTACT / BOOKING -->
+  <section class="section" id="contact">
+    <div class="contact-copy">
+      <span class="eyebrow" data-reveal>Free inspection</span>
+      <h2 data-reveal style="--rd:80ms">Tell us about your roof</h2>
+      <p data-reveal style="--rd:160ms">Send the details by text and the crew will get back to you to set a time. Prefer to talk? Call during business hours, Monday to Saturday.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card form-card" data-reveal style="--rd:0ms">
+        <h3>Request a free inspection</h3>
+        <p>Fill this in and tap send. Your phone opens a text to Crossroads Roofing with everything filled in.</p>
+        <form class="form" id="quote-form" novalidate>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="First and last name"></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(662) 555 0100"></div>
+          <div class="field full"><label for="f-addr">Property address</label><input id="f-addr" name="address" autocomplete="street-address" placeholder="Street and town"></div>
+          <div class="field"><label for="f-service">What do you need?</label>
+            <select id="f-service" name="service">
+              <option>Free storm or insurance inspection</option>
+              <option>Full roof replacement</option>
+              <option>New roof</option>
+              <option>Roof repair or leak</option>
+              <option>Gutters</option>
+              <option>Metal roof</option>
+              <option>Painting or carpentry</option>
+              <option>Something else</option>
+            </select></div>
+          <div class="field"><label for="f-day">Best day for a visit</label>
+            <select id="f-day" name="day">
+              <option>Any day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+            </select></div>
+          <div class="field full"><label for="f-msg">Details</label><textarea id="f-msg" name="details" placeholder="Roof age, leaks, storm damage, anything that helps"></textarea></div>
+          <button class="btn btn-primary" type="submit"><svg class="ico"><use href="#i-text"/></svg>Send by text</button>
+          <p class="form-note" id="form-note">Opens your phone&rsquo;s messaging app. Nothing is sent until you hit send there.</p>
+        </form>
+      </div>
+
+      <div class="card info-card" data-reveal style="--rd:120ms">
+        <h3>Crossroads Roofing LLC</h3>
+        <ul class="info-list">
+          <li><span class="card-icon"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Call or text</small><a href="tel:+16623360333">(662) 336-0333</a></span></li>
+          <li><span class="card-icon"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small><a href="mailto:Crossroadsroofingofgreenville@gmail.com" style="word-break:break-all">Crossroadsroofingofgreenville@gmail.com</a></span></li>
+          <li><span class="card-icon"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Address</small>2858 MS-1, Greenville, MS 38701</span></li>
+        </ul>
+        <table class="hours" aria-label="Business hours">
+          <tbody>
+            <tr data-day="1"><td>Monday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="5"><td>Friday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>8 AM to 5 PM</td></tr>
+            <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <div class="map"><iframe title="Map to Crossroads Roofing LLC" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=2858%20MS-1%2C%20Greenville%2C%20MS%2038701&amp;z=13&amp;output=embed"></iframe></div>
+        <a class="map-link" href="https://www.google.com/maps/place/Crossroads+Roofing+LLC/@33.3158461,-91.0442249,17z/data=!3m1!4b1!4m6!3m5!1s0x862beff7b6203f19:0x57d29d241908171b!8m2!3d33.3158461!4d-91.0442249!16s%2Fg%2F11sybq48sj" target="_blank" rel="noopener">Open in Google Maps <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 CTA + FOOTER -->
+  <section class="section cta" id="cta">
+    <div class="cta-card">
+      <span class="eyebrow" data-reveal style="--rd:60ms">Ready when you are</span>
+      <h2 data-reveal style="--rd:140ms">Put a roof over your head you never have to think about</h2>
+      <p data-reveal style="--rd:220ms">Free inspections, quick estimates and a crew Greenville homeowners call back for job after job.</p>
+      <div class="hero-actions" data-reveal style="--rd:300ms">
+        <a class="btn btn-primary" href="#contact">Book a Free Inspection <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-outline" href="tel:+16623360333"><svg class="ico"><use href="#i-phone"/></svg>Call (662) 336-0333</a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark">&#9650;</span>Crossroads <span class="brand-sub">Roofing</span></a>
+        <p>Roofing, gutters and exterior repairs for Greenville, Mississippi and the surrounding Delta. Monday to Saturday, 8 AM to 5 PM.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Services</h4><a href="#services">Roof replacement</a><a href="#services">Roof repair</a><a href="#services">Gutters</a><a href="#storm">Free inspections</a></div>
+        <div><h4>Company</h4><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a></div>
+        <div><h4>Contact</h4><a href="tel:+16623360333">Call</a><a href="sms:+16623360333">Text</a><a href="mailto:Crossroadsroofingofgreenville@gmail.com">Email</a></div>
+      </div>
+    </footer>
+    <p class="copyright">&copy; <span id="yr">2026</span> Crossroads Roofing LLC &middot; Greenville, Mississippi &middot; Built for Delta weather.</p>
+  </section>
+</div>
+
+<div class="preview-note" id="preview-note" role="note">
+  <span>Preview built by <b>Diland</b> for Crossroads Roofing LLC. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note" id="note-close">&times;</button>
+</div>
+
+<!-- classic script: reveals, form, small UI (works even if CDNs fail) -->
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function(e){ io.observe(e); });
+  }
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var today = new Date().getDay();
+  var row = document.querySelector('.hours tr[data-day="' + today + '"]');
+  if (row) row.classList.add('today');
+  document.getElementById('note-close').addEventListener('click', function(){ document.getElementById('preview-note').classList.add('hide'); });
+
+  var form = document.getElementById('quote-form');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = form.elements;
+    var note = document.getElementById('form-note');
+    if (!f.name.value.trim() || !f.phone.value.trim()) {
+      note.textContent = 'Please add your name and phone number so the crew can reach you.';
+      note.style.color = '#f28c4c';
+      (f.name.value.trim() ? f.phone : f.name).focus();
+      return;
+    }
+    var lines = [
+      'Hi Crossroads Roofing, I would like to request a visit.',
+      'Name: ' + f.name.value.trim(),
+      'Phone: ' + f.phone.value.trim()
+    ];
+    if (f.address.value.trim()) lines.push('Address: ' + f.address.value.trim());
+    lines.push('Service: ' + f.service.value);
+    lines.push('Best day: ' + f.day.value);
+    if (f.details.value.trim()) lines.push('Details: ' + f.details.value.trim());
+    note.textContent = 'Opening your messaging app...';
+    note.style.color = '';
+    window.location.href = 'sms:+16623360333?&body=' + encodeURIComponent(lines.join('\n'));
+  });
+})();
+</script>
+
+<script type="module">
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+
+/* ---------- Lenis smooth scroll (optional) ---------- */
+async function initLenis() {
+  if (reduce) return;
+  try {
+    const mod = await import('https://cdn.jsdelivr.net/npm/lenis@1.1.18/+esm');
+    const Lenis = mod.default || mod.Lenis;
+    const lenis = new Lenis({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.5 });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = id.length > 1 ? document.querySelector(id) : document.body;
+        if (!el) return;
+        e.preventDefault();
+        lenis.scrollTo(id === '#top' ? 0 : el, { offset: -8 });
+      });
+    });
+  } catch (e) { /* native scrolling stays */ }
+}
+
+/* ---------- helpers ---------- */
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const ss = (t) => t * t * (3 - 2 * t);
+function sample(stops, p) {
+  if (p <= stops[0].p) return stops[0].v;
+  for (let i = 0; i < stops.length - 1; i++) {
+    const a = stops[i], b = stops[i + 1];
+    if (p <= b.p) return lerp(a.v, b.v, ss((p - a.p) / (b.p - a.p)));
+  }
+  return stops[stops.length - 1].v;
+}
+function hasWebGL() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) { return false; }
+}
+function fail() {
+  root.classList.remove('gl-ready');
+  root.classList.add('no-webgl');
+}
+function prng(seed) {
+  let s = seed % 2147483647; if (s <= 0) s += 2147483646;
+  return () => (s = (s * 16807) % 2147483647) / 2147483647;
+}
+
+/* ---------- procedural textures ---------- */
+function shingleCanvas() {
+  const S = 512, rows = 8, rh = S / rows;
+  const c = document.createElement('canvas'); c.width = c.height = S;
+  const g = c.getContext('2d');
+  const rnd = prng(11);
+  g.fillStyle = '#15181c'; g.fillRect(0, 0, S, S);
+  for (let r = 0; r < rows; r++) {
+    const y = r * rh;
+    let x = (r % 2 ? -rh * 0.85 : 0) - rnd() * 18;
+    while (x < S) {
+      const w = rh * (1.15 + rnd() * 0.9);
+      const tone = 46 + rnd() * 30;
+      const warm = rnd() * 7;
+      g.fillStyle = 'rgb(' + ((tone + warm) | 0) + ',' + ((tone + 3) | 0) + ',' + ((tone + 9) | 0) + ')';
+      g.fillRect(x + 1.5, y + 1, w - 3, rh - 2);
+      const gr = g.createLinearGradient(0, y, 0, y + rh);
+      gr.addColorStop(0, 'rgba(0,0,0,0.55)');
+      gr.addColorStop(0.18, 'rgba(0,0,0,0.12)');
+      gr.addColorStop(0.7, 'rgba(255,255,255,0.03)');
+      gr.addColorStop(1, 'rgba(255,255,255,0.07)');
+      g.fillStyle = gr; g.fillRect(x + 1.5, y + 1, w - 3, rh - 2);
+      x += w;
+    }
+  }
+  const img = g.getImageData(0, 0, S, S), d = img.data;
+  for (let i = 0; i < d.length; i += 4) {
+    const n = (rnd() - 0.5) * 26;
+    d[i] = clamp(d[i] + n, 0, 255); d[i + 1] = clamp(d[i + 1] + n, 0, 255); d[i + 2] = clamp(d[i + 2] + n, 0, 255);
+  }
+  g.putImageData(img, 0, 0);
+  return c;
+}
+function sidingCanvas() {
+  const S = 256, boards = 16, bh = S / boards;
+  const c = document.createElement('canvas'); c.width = c.height = S;
+  const g = c.getContext('2d');
+  for (let b = 0; b < boards; b++) {
+    const y = b * bh;
+    const gr = g.createLinearGradient(0, y, 0, y + bh);
+    gr.addColorStop(0, '#efe9df'); gr.addColorStop(0.8, '#d9d1c4'); gr.addColorStop(1, '#a79e90');
+    g.fillStyle = gr; g.fillRect(0, y, S, bh);
+  }
+  return c;
+}
+function brickCanvas() {
+  const S = 128, c = document.createElement('canvas'); c.width = c.height = S;
+  const g = c.getContext('2d'); const rnd = prng(5);
+  g.fillStyle = '#3a2a24'; g.fillRect(0, 0, S, S);
+  const bh = 16, bw = 32;
+  for (let r = 0; r < S / bh; r++) {
+    for (let x = (r % 2) * -bw / 2; x < S; x += bw) {
+      const t = 0.8 + rnd() * 0.35;
+      g.fillStyle = 'rgb(' + (120 * t | 0) + ',' + (58 * t | 0) + ',' + (40 * t | 0) + ')';
+      g.fillRect(x + 1.5, r * bh + 1.5, bw - 3, bh - 3);
+    }
+  }
+  return c;
+}
+function signCanvas() {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 288;
+  const g = c.getContext('2d');
+  g.fillStyle = '#1a1e24'; g.fillRect(0, 0, 512, 288);
+  g.strokeStyle = '#f28c4c'; g.lineWidth = 8; g.strokeRect(14, 14, 484, 260);
+  g.fillStyle = '#f28c4c';
+  g.beginPath(); g.moveTo(256, 44); g.lineTo(296, 96); g.lineTo(216, 96); g.closePath(); g.fill();
+  g.fillStyle = '#f5f0e9'; g.textAlign = 'center';
+  g.font = '800 58px Inter, Arial, sans-serif'; g.fillText('CROSSROADS', 256, 162);
+  g.fillStyle = '#b0b3b9'; g.font = '600 30px Inter, Arial, sans-serif'; g.fillText('ROOFING LLC', 256, 204);
+  g.fillStyle = '#f28c4c'; g.font = '700 30px Inter, Arial, sans-serif'; g.fillText('(662) 336-0333', 256, 250);
+  return c;
+}
+
+/* ---------- shaders ---------- */
+const SKY_VS = `
+varying vec3 vDir;
+void main(){
+  vDir = normalize(position);
+  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+}`;
+const SKY_FS = `
+uniform float uTime; uniform float uStorm; uniform float uFlash; uniform vec3 uSun;
+uniform vec3 uZenG; uniform vec3 uMidG; uniform vec3 uHorG;
+uniform vec3 uZenS; uniform vec3 uMidS; uniform vec3 uHorS;
+uniform vec3 uSunC; uniform vec3 uCDG; uniform vec3 uCLG; uniform vec3 uCDS; uniform vec3 uCLS; uniform vec3 uGround;
+varying vec3 vDir;
+float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float vnoise(vec2 p){
+  vec2 i = floor(p); vec2 f = fract(p); vec2 u = f * f * (3.0 - 2.0 * f);
+  return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);
+}
+float fbm(vec2 p){
+  float v = 0.0; float a = 0.5;
+  for (int i = 0; i < 5; i++){ v += a * vnoise(p); p = p * 2.03 + vec2(1.7, 9.2); a *= 0.5; }
+  return v;
+}
+void main(){
+  vec3 d = normalize(vDir);
+  float h = d.y;
+  vec3 zen = mix(uZenG, uZenS, uStorm);
+  vec3 mid = mix(uMidG, uMidS, uStorm);
+  vec3 hor = mix(uHorG, uHorS, uStorm);
+  float t = clamp(h, 0.0, 1.0);
+  vec3 col = mix(hor, mid, smoothstep(0.0, 0.2, t));
+  col = mix(col, zen, smoothstep(0.16, 0.7, t));
+  col = mix(col, uGround, smoothstep(0.0, -0.22, h));
+  float sd = max(dot(d, normalize(uSun)), 0.0);
+  float sunVis = 1.0 - uStorm * 0.9;
+  col += uSunC * (pow(sd, 6.0) * 0.45 + pow(sd, 48.0) * 0.7) * sunVis;
+  col += vec3(1.0, 0.86, 0.62) * smoothstep(0.9992, 0.9996, sd) * 4.0 * (1.0 - uStorm);
+  if (h > -0.05) {
+    vec2 uv = d.xz / (h + 0.24);
+    float tt = uTime * 0.014;
+    float n1 = fbm(uv * 0.9 + vec2(tt, tt * 0.35));
+    float n2 = fbm(uv * 2.2 - vec2(tt * 1.7, tt * 0.2));
+    float cov = mix(0.56, 0.3, uStorm);
+    float c = smoothstep(cov, cov + 0.26, n1 * 0.72 + n2 * 0.36);
+    c *= smoothstep(-0.02, 0.14, h);
+    vec3 cDark = mix(uCDG, uCDS, uStorm);
+    vec3 cLit = mix(uCLG, uCLS, uStorm);
+    float lit = clamp(pow(sd, 3.0) * 0.95 + (1.0 - n2) * 0.22, 0.0, 1.0);
+    vec3 cc = mix(cDark, cLit, lit);
+    cc += vec3(0.75, 0.8, 1.0) * uFlash * (0.5 + n2);
+    col = mix(col, cc, c * mix(0.82, 0.97, uStorm));
+  }
+  col += vec3(0.55, 0.6, 0.8) * uFlash * 0.22;
+  gl_FragColor = vec4(col, 1.0);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+}`;
+const MOTE_VS = `
+attribute float aSeed;
+uniform float uTime; uniform float uPix; uniform float uAmt;
+varying float vA;
+void main(){
+  vec3 p = position;
+  p.y += sin(uTime * 0.3 + aSeed * 6.2831) * 0.45;
+  p.x += cos(uTime * 0.21 + aSeed * 12.0) * 0.35;
+  vec4 mv = modelViewMatrix * vec4(p, 1.0);
+  gl_PointSize = max(uPix * (0.5 + aSeed) * 24.0 / max(-mv.z, 0.5), 1.0);
+  vA = uAmt * (0.3 + 0.7 * abs(sin(uTime * 0.7 + aSeed * 40.0)));
+  gl_Position = projectionMatrix * mv;
+}`;
+const MOTE_FS = `
+varying float vA;
+void main(){
+  vec2 c = gl_PointCoord - 0.5; float l = length(c);
+  if (l > 0.5) discard;
+  float a = smoothstep(0.5, 0.0, l) * vA;
+  gl_FragColor = vec4(vec3(1.0, 0.62, 0.32) * a * 1.6, a);
+}`;
+const RAIN_VS = `
+attribute float aSeed; attribute float aTail;
+uniform float uTime; uniform float uStorm;
+varying float vA;
+void main(){
+  vec3 p = position;
+  float fall = mod(p.y - uTime * 13.0 * (0.8 + aSeed * 0.45), 18.0) - 4.0;
+  p.y = fall + aTail * 0.6;
+  p.x += aTail * 0.14;
+  vA = uStorm * (0.18 + aSeed * 0.3) * (1.0 - aTail * 0.85);
+  gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
+}`;
+const RAIN_FS = `
+varying float vA;
+void main(){ gl_FragColor = vec4(vec3(0.72, 0.78, 0.9) * vA, vA); }`;
+
+/* ---------- scene ---------- */
+async function initScene() {
+  if (!hasWebGL()) return fail();
+  let THREE;
+  try { THREE = await import('three'); } catch (e) { return fail(); }
+  let post = null;
+  try {
+    const mods = await Promise.all([
+      import('three/addons/postprocessing/EffectComposer.js'),
+      import('three/addons/postprocessing/RenderPass.js'),
+      import('three/addons/postprocessing/UnrealBloomPass.js'),
+      import('three/addons/postprocessing/ShaderPass.js'),
+      import('three/addons/postprocessing/OutputPass.js'),
+    ]);
+    post = {
+      EffectComposer: mods[0].EffectComposer, RenderPass: mods[1].RenderPass,
+      UnrealBloomPass: mods[2].UnrealBloomPass, ShaderPass: mods[3].ShaderPass, OutputPass: mods[4].OutputPass,
+    };
+  } catch (e) { post = null; }
+  try { buildScene(THREE, post); } catch (e) { console.warn('Scene failed, showing photo fallback', e); fail(); }
+}
+
+function buildScene(THREE, post) {
+  const canvas = document.querySelector('.roof-canvas');
+  const small = innerWidth < 720;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, small ? 1.5 : 1.75));
+  renderer.setSize(innerWidth, innerHeight, false);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.1;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); stopped = true; fail(); });
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(34, innerWidth / innerHeight, 0.1, 500);
+  camera.position.set(0, 3.4, 15);
+  camera.lookAt(0, 1.1, 0);
+
+  const C = (hex) => new THREE.Color(hex);
+  const canvasTex = (cv, rep) => {
+    const t = new THREE.CanvasTexture(cv);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+    if (rep) t.repeat.set(rep[0], rep[1]);
+    return t;
+  };
+
+  /* sky dome: golden hour that rolls into a storm */
+  const SUN = new THREE.Vector3(-0.62, 0.15, -0.77).normalize();
+  const skyU = {
+    uTime: { value: 0 }, uStorm: { value: 0 }, uFlash: { value: 0 }, uSun: { value: SUN },
+    uZenG: { value: C('#141a25') }, uMidG: { value: C('#5c3b36') }, uHorG: { value: C('#f08a4b') },
+    uZenS: { value: C('#07090c') }, uMidS: { value: C('#1a1e24') }, uHorS: { value: C('#3a3e45') },
+    uSunC: { value: C('#ffae6c') }, uCDG: { value: C('#2a2228') }, uCLG: { value: C('#ff9a5c') },
+    uCDS: { value: C('#0e1115') }, uCLS: { value: C('#4e545e') }, uGround: { value: C('#110e0d') },
+  };
+  const sky = new THREE.Mesh(
+    new THREE.SphereGeometry(200, 48, 24),
+    new THREE.ShaderMaterial({ uniforms: skyU, vertexShader: SKY_VS, fragmentShader: SKY_FS, side: THREE.BackSide, depthWrite: false })
+  );
+  sky.renderOrder = -1; sky.frustumCulled = false;
+  scene.add(sky);
+
+  /* lights */
+  const hemiG = C('#a7b4c8'), hemiS = C('#7d8796');
+  const hemi = new THREE.HemisphereLight(hemiG.clone(), C('#3a2a1e'), 0.85);
+  scene.add(hemi);
+  const world = new THREE.Group();
+  scene.add(world);
+  const keyG = C('#ffb07a'), keyS = C('#9aa8c2');
+  const key = new THREE.DirectionalLight(keyG.clone(), 2.8);
+  key.position.set(-7, 7.5, 6.5);
+  key.castShadow = true;
+  key.shadow.mapSize.set(small ? 1024 : 2048, small ? 1024 : 2048);
+  const sc = key.shadow.camera;
+  sc.left = -9; sc.right = 9; sc.top = 9; sc.bottom = -9; sc.near = 0.5; sc.far = 45;
+  key.shadow.bias = -0.0004; key.shadow.normalBias = 0.03;
+  world.add(key); world.add(key.target);
+  const rim = new THREE.DirectionalLight(C('#ff9a5c'), 1.4);
+  rim.position.set(-6, 3, -9);
+  world.add(rim); world.add(rim.target);
+  const flashL = new THREE.DirectionalLight(C('#d4dcff'), 0);
+  flashL.position.set(3, 10, 5);
+  scene.add(flashL);
+
+  /* floating lot */
+  const lot = new THREE.Group();
+  world.add(lot);
+  const mat = (color, o) => new THREE.MeshStandardMaterial(Object.assign({ color, roughness: 0.9, metalness: 0 }, o || {}));
+  const put = (geo, m, x, y, z, parent, cast) => {
+    const me = new THREE.Mesh(geo, m);
+    me.position.set(x || 0, y || 0, z || 0);
+    me.castShadow = cast !== false; me.receiveShadow = true;
+    (parent || lot).add(me);
+    return me;
+  };
+  const r3 = (v) => Math.round(v * 1000) / 1000;
+  function jitter(geo, amt, keep) {
+    const p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+      if (keep(y)) continue;
+      const hx = Math.sin(r3(x) * 12.9898 + r3(y) * 78.233 + r3(z) * 37.719) * 43758.5453;
+      const hy = Math.sin(r3(x) * 93.989 + r3(y) * 67.345 + r3(z) * 12.345) * 24634.6345;
+      const a = hx - Math.floor(hx), b = hy - Math.floor(hy);
+      const s = 1 + (a - 0.5) * amt;
+      p.setXYZ(i, x * s, y + (b - 0.5) * amt * 0.9, z * s);
+    }
+    geo.computeVertexNormals();
+  }
+  function remapUV(geo, uAxis, vAxis, su, sv, vSign) {
+    const p = geo.attributes.position, uv = geo.attributes.uv;
+    const get = { x: (i) => p.getX(i), y: (i) => p.getY(i), z: (i) => p.getZ(i) };
+    for (let i = 0; i < p.count; i++) uv.setXY(i, get[uAxis](i) / su, (vSign || 1) * get[vAxis](i) / sv);
+    uv.needsUpdate = true;
+  }
+
+  put(new THREE.CylinderGeometry(5.2, 5.05, 0.36, 30, 1), mat('#34432b', { flatShading: true, roughness: 1 }), 0, -0.18, 0, lot, false);
+  const soilG = new THREE.ConeGeometry(5.05, 3.4, 30, 4);
+  soilG.rotateX(Math.PI);
+  jitter(soilG, 0.24, (y) => y > 1.65);
+  put(soilG, mat('#4a3326', { flatShading: true, roughness: 1 }), 0, -0.36 - 1.7, 0, lot, false);
+  const stoneM = mat('#6b6762', { flatShading: true });
+  const rr = prng(3);
+  for (let i = 0; i < 9; i++) {
+    const a = rr() * Math.PI * 2, rad = 4.3 + rr() * 0.6;
+    const st = put(new THREE.DodecahedronGeometry(0.16 + rr() * 0.18, 0), stoneM, Math.cos(a) * rad, 0.05, Math.sin(a) * rad);
+    st.rotation.set(rr() * 3, rr() * 3, rr() * 3);
+  }
+
+  /* house */
+  const house = new THREE.Group();
+  house.position.set(0, 0, -0.45);
+  lot.add(house);
+  const W = 4.2, D = 3.2, H = 2.0, B = 0.26, R = 1.35, TOP = B + H;
+  const trimM = mat('#ece6dc', { roughness: 0.7 });
+  put(new THREE.BoxGeometry(W + 0.14, B, D + 0.14), mat('#6f6a64'), 0, B / 2, 0, house);
+  const sidingTex = canvasTex(sidingCanvas(), [1, H / 2.56]);
+  put(new THREE.BoxGeometry(W, H, D), mat('#ffffff', { map: sidingTex, roughness: 0.85 }), 0, B + H / 2, 0, house);
+  const tri = new THREE.Shape();
+  tri.moveTo(-W / 2, 0); tri.lineTo(W / 2, 0); tri.lineTo(0, R); tri.lineTo(-W / 2, 0);
+  const gableTex = canvasTex(sidingCanvas(), [1, 1 / 2.56]);
+  put(new THREE.ExtrudeGeometry(tri, { depth: D, bevelEnabled: false }), mat('#ffffff', { map: gableTex, roughness: 0.85 }), 0, TOP, -D / 2, house);
+
+  const pitch = Math.atan2(R, W / 2), slope = Math.hypot(W / 2, R), over = 0.42;
+  const L = slope + over, RD = D + 0.7, T = 0.1;
+  const roofMat = mat('#ffffff', { map: canvasTex(shingleCanvas()), roughness: 0.86, metalness: 0.04 });
+  for (const s of [-1, 1]) {
+    const g = new THREE.BoxGeometry(L, T, RD);
+    remapUV(g, 'z', 'x', 2.6, 1.7, s);
+    const m = put(g, roofMat, 0, 0, 0, house);
+    const cx = s * Math.cos(pitch) * (L / 2), cy = TOP + R - Math.sin(pitch) * (L / 2);
+    m.position.set(cx + s * Math.sin(pitch) * T / 2, cy + Math.cos(pitch) * T / 2, 0);
+    m.rotation.z = -s * pitch;
+    for (const zs of [-1, 1]) {
+      const rake = put(new THREE.BoxGeometry(L, 0.17, 0.06), trimM, m.position.x, m.position.y - 0.04, zs * (RD / 2 + 0.03), house);
+      rake.rotation.z = -s * pitch;
+    }
+  }
+  const ridge = put(new THREE.BoxGeometry(0.24, 0.24, RD + 0.04), mat('#202429', { roughness: 0.8 }), 0, TOP + R + 0.04, 0, house);
+  ridge.rotation.z = Math.PI / 4;
+
+  /* copper gutters and downspouts */
+  const copper = new THREE.MeshStandardMaterial({ color: C('#c46f36'), metalness: 0.85, roughness: 0.32 });
+  const eaveX = Math.cos(pitch) * L, eaveY = TOP + R - Math.sin(pitch) * L;
+  for (const s of [-1, 1]) {
+    const gx = s * (eaveX + 0.06);
+    put(new THREE.BoxGeometry(0.16, 0.16, RD + 0.04), copper, gx, eaveY - 0.04, 0, house);
+    for (const zs of [-1, 1]) {
+      const zz = zs * (D / 2 - 0.15);
+      const ex = s * (W / 2 + 0.07);
+      put(new THREE.BoxGeometry(0.08, 0.16, 0.08), copper, gx, eaveY - 0.17, zz, house);
+      put(new THREE.BoxGeometry(Math.abs(gx - ex) + 0.08, 0.08, 0.08), copper, (gx + ex) / 2, eaveY - 0.24, zz, house);
+      put(new THREE.BoxGeometry(0.09, eaveY - 0.24 - B + 0.02, 0.09), copper, ex, (eaveY - 0.24 + B) / 2, zz, house);
+    }
+  }
+
+  /* chimney */
+  const brick = canvasTex(brickCanvas(), [1.2, 3]);
+  put(new THREE.BoxGeometry(0.52, 1.5, 0.52), mat('#ffffff', { map: brick }), 1.05, 3.44, -0.7, house);
+  put(new THREE.BoxGeometry(0.64, 0.1, 0.64), mat('#2a2d31'), 1.05, 4.22, -0.7, house);
+
+  /* windows (shared glowing glass) */
+  const glassM = new THREE.MeshStandardMaterial({ color: C('#1b130c'), emissive: C('#ffad5e'), emissiveIntensity: 1.5, roughness: 0.25 });
+  const shutterM = mat('#28303a', { roughness: 0.7 });
+  function addWindow(x, y, z, rotY) {
+    const g = new THREE.Group();
+    g.position.set(x, y, z); g.rotation.y = rotY;
+    house.add(g);
+    put(new THREE.BoxGeometry(0.96, 1.06, 0.06), trimM, 0, 0, 0, g);
+    put(new THREE.BoxGeometry(0.78, 0.88, 0.07), glassM, 0, 0, 0.005, g, false);
+    put(new THREE.BoxGeometry(0.04, 0.88, 0.09), trimM, 0, 0, 0.01, g, false);
+    put(new THREE.BoxGeometry(0.78, 0.04, 0.09), trimM, 0, 0, 0.01, g, false);
+    put(new THREE.BoxGeometry(1.08, 0.07, 0.14), trimM, 0, -0.56, 0.04, g);
+    for (const s of [-1, 1]) put(new THREE.BoxGeometry(0.24, 1.06, 0.05), shutterM, s * 0.62, 0, 0, g);
+  }
+  const fz = D / 2 + 0.03;
+  addWindow(-1.3, B + 1.12, fz, 0); addWindow(1.3, B + 1.12, fz, 0);
+  addWindow(-1.0, B + 1.12, -fz, Math.PI); addWindow(1.0, B + 1.12, -fz, Math.PI);
+  for (const s of [-1, 1]) addWindow(s * (W / 2 + 0.03), B + 1.12, 0, s * Math.PI / 2);
+  put(new THREE.BoxGeometry(0.55, 0.36, 0.05), trimM, 0, TOP + 0.5, D / 2 + 0.03, house);
+
+  /* door */
+  put(new THREE.BoxGeometry(0.96, 1.52, 0.05), trimM, 0, B + 0.76, D / 2 + 0.025, house);
+  put(new THREE.BoxGeometry(0.78, 1.4, 0.07), mat('#6a3a22', { roughness: 0.6 }), 0, B + 0.7, D / 2 + 0.04, house);
+  put(new THREE.BoxGeometry(0.42, 0.26, 0.075), glassM, 0, B + 1.14, D / 2 + 0.045, house, false);
+  put(new THREE.SphereGeometry(0.04, 10, 8), copper, 0.28, B + 0.68, D / 2 + 0.09, house, false);
+
+  /* porch */
+  const pz = D / 2;
+  const deckM = mat('#7b756d');
+  put(new THREE.BoxGeometry(2.4, 0.2, 1.3), deckM, 0, 0.1, pz + 0.65, house);
+  put(new THREE.BoxGeometry(1.0, 0.1, 0.32), deckM, 0, 0.05, pz + 1.44, house);
+  for (const s of [-1, 1]) put(new THREE.CylinderGeometry(0.055, 0.06, 1.56, 8), trimM, s * 1.05, 0.2 + 0.78, pz + 1.15, house);
+  const prG = new THREE.BoxGeometry(2.7, 0.08, 1.55);
+  remapUV(prG, 'x', 'z', 2.6, 1.7, 1);
+  const pr = put(prG, roofMat, 0, 1.94, pz + 0.72, house);
+  pr.rotation.x = 0.2;
+  put(new THREE.BoxGeometry(2.74, 0.12, 0.12), copper, 0, 1.94 - Math.sin(0.2) * 0.78 - 0.05, pz + 0.72 + Math.cos(0.2) * 0.78 + 0.04, house);
+
+  /* yard: trees, bushes, path, sign */
+  const leafM = mat('#2e4a31', { flatShading: true });
+  const leafM2 = mat('#3d5a35', { flatShading: true });
+  const barkM = mat('#4a3324');
+  function pine(x, z, s) {
+    const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(s); lot.add(g);
+    put(new THREE.CylinderGeometry(0.08, 0.11, 0.7, 6), barkM, 0, 0.35, 0, g);
+    put(new THREE.ConeGeometry(0.95, 1.45, 7), leafM, 0, 1.15, 0, g);
+    put(new THREE.ConeGeometry(0.72, 1.2, 7), leafM, 0, 1.85, 0, g);
+    put(new THREE.ConeGeometry(0.48, 0.95, 7), leafM, 0, 2.45, 0, g);
+  }
+  function roundTree(x, z, s) {
+    const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(s); lot.add(g);
+    put(new THREE.CylinderGeometry(0.09, 0.13, 1.1, 6), barkM, 0, 0.55, 0, g);
+    put(new THREE.IcosahedronGeometry(0.95, 0), leafM2, 0, 1.75, 0, g);
+    put(new THREE.IcosahedronGeometry(0.6, 0), leafM2, 0.55, 1.45, 0.2, g);
+  }
+  pine(-3.7, -1.7, 1.15); pine(3.8, -2.0, 1.3); pine(-2.6, -3.4, 0.9); roundTree(-3.3, 2.3, 0.85);
+  for (const [bx, bz, bs] of [[-1.9, 1.55, 0.36], [1.9, 1.55, 0.36], [-2.5, 0.6, 0.3], [2.5, -0.3, 0.32]]) {
+    put(new THREE.IcosahedronGeometry(bs, 0), leafM2, bx, bs * 0.8, bz - 0.45 + 0.3);
+  }
+  const pathM = mat('#8b857c', { flatShading: true });
+  for (let i = 0; i < 5; i++) {
+    const st = put(new THREE.CylinderGeometry(0.26, 0.28, 0.05, 6), pathM, (i % 2 ? 0.08 : -0.08), 0.02, 2.9 + i * 0.5);
+    st.rotation.y = i * 0.7;
+  }
+  const signG = new THREE.Group(); signG.position.set(1.75, 0, 3.4); signG.rotation.y = -0.25; lot.add(signG);
+  for (const s of [-1, 1]) put(new THREE.BoxGeometry(0.05, 1.0, 0.05), mat('#2b2f35'), s * 0.42, 0.5, 0, signG);
+  const signTex = canvasTex(signCanvas());
+  put(new THREE.BoxGeometry(0.96, 0.54, 0.03), [mat('#1a1e24'), mat('#1a1e24'), mat('#1a1e24'), mat('#1a1e24'), mat('#ffffff', { map: signTex, roughness: 0.6 }), mat('#1a1e24')], 0, 0.78, 0.03, signG);
+
+  /* golden dust motes */
+  const MOTES = small ? 140 : 240;
+  const mPos = new Float32Array(MOTES * 3), mSeed = new Float32Array(MOTES);
+  const mr = prng(21);
+  for (let i = 0; i < MOTES; i++) {
+    mPos[i * 3] = (mr() - 0.5) * 18; mPos[i * 3 + 1] = mr() * 8 - 1; mPos[i * 3 + 2] = (mr() - 0.5) * 10;
+    mSeed[i] = mr();
+  }
+  const mGeo = new THREE.BufferGeometry();
+  mGeo.setAttribute('position', new THREE.BufferAttribute(mPos, 3));
+  mGeo.setAttribute('aSeed', new THREE.BufferAttribute(mSeed, 1));
+  const moteU = { uTime: { value: 0 }, uPix: { value: 1 }, uAmt: { value: 1 } };
+  const motes = new THREE.Points(mGeo, new THREE.ShaderMaterial({ uniforms: moteU, vertexShader: MOTE_VS, fragmentShader: MOTE_FS, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  motes.frustumCulled = false;
+  scene.add(motes);
+
+  /* rain streaks (only visible as the storm rolls in) */
+  const DROPS = small ? 700 : 1400;
+  const rPos = new Float32Array(DROPS * 6), rSeed = new Float32Array(DROPS * 2), rTail = new Float32Array(DROPS * 2);
+  const rn = prng(77);
+  for (let i = 0; i < DROPS; i++) {
+    const x = (rn() - 0.5) * 30, y = rn() * 18, z = (rn() - 0.5) * 16 - 1, sd = rn();
+    rPos.set([x, y, z, x, y, z], i * 6);
+    rSeed[i * 2] = sd; rSeed[i * 2 + 1] = sd;
+    rTail[i * 2] = 0; rTail[i * 2 + 1] = 1;
+  }
+  const rGeo = new THREE.BufferGeometry();
+  rGeo.setAttribute('position', new THREE.BufferAttribute(rPos, 3));
+  rGeo.setAttribute('aSeed', new THREE.BufferAttribute(rSeed, 1));
+  rGeo.setAttribute('aTail', new THREE.BufferAttribute(rTail, 1));
+  const rainU = { uTime: { value: 0 }, uStorm: { value: 0 } };
+  const rain = new THREE.LineSegments(rGeo, new THREE.ShaderMaterial({ uniforms: rainU, vertexShader: RAIN_VS, fragmentShader: RAIN_FS, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  rain.frustumCulled = false;
+  scene.add(rain);
+
+  /* post: bloom, then a copper corner glow + vignette + grain pass */
+  let composer = null, finalPass = null;
+  if (post) {
+    try {
+      composer = new post.EffectComposer(renderer);
+      composer.setPixelRatio(renderer.getPixelRatio());
+      composer.setSize(innerWidth, innerHeight);
+      composer.addPass(new post.RenderPass(scene, camera));
+      composer.addPass(new post.UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.5, 0.55, 0.85));
+      composer.addPass(new post.OutputPass());
+      finalPass = new post.ShaderPass({
+        uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uStorm: { value: 0 }, uRes: { value: new THREE.Vector2(innerWidth, innerHeight) } },
+        vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+        fragmentShader: `
+          uniform sampler2D tDiffuse; uniform float uTime; uniform float uStorm; uniform vec2 uRes;
+          varying vec2 vUv;
+          void main(){
+            vec3 c = texture2D(tDiffuse, vUv).rgb;
+            vec2 uv = vUv * 2.0 - 1.0;
+            float w = 0.5 + 0.5 * sin(uv.x * 2.3 + uTime * 0.35) * cos(uv.y * 1.7 - uTime * 0.27);
+            vec2 a = uv - vec2(-1.1, -1.1);
+            float glowA = exp(-dot(a, a) * 1.3) * (0.55 + 0.45 * w);
+            vec2 b = uv - vec2(1.15, 1.1);
+            float glowB = exp(-dot(b, b) * 1.8);
+            c += vec3(0.95, 0.45, 0.18) * glowA * 0.16 * (1.0 - uStorm * 0.6);
+            c += vec3(0.35, 0.45, 0.7) * glowB * 0.05;
+            c *= 1.0 - 0.38 * smoothstep(0.55, 1.5, length(uv * vec2(0.9, 1.0)));
+            float n = fract(sin(dot(vUv * uRes + uTime * 61.0, vec2(12.9898, 78.233))) * 43758.5453);
+            c += (n - 0.5) * 0.028;
+            gl_FragColor = vec4(c, 1.0);
+          }`,
+      });
+      composer.addPass(finalPass);
+    } catch (e) { composer = null; finalPass = null; }
+  }
+
+  /* scroll story: lot rises in huge and low, then swings side to side */
+  const STOPS_X = [{ p: 0, v: 0 }, { p: 0.2, v: -2.9 }, { p: 0.45, v: 3.0 }, { p: 0.72, v: -2.6 }, { p: 1, v: 0 }];
+  const STOPS_Y = [{ p: 0, v: -3.0 }, { p: 0.2, v: -0.4 }, { p: 0.45, v: -0.2 }, { p: 0.72, v: -0.3 }, { p: 1, v: -0.9 }];
+  const STOPS_S = [{ p: 0, v: 1.55 }, { p: 0.2, v: 0.84 }, { p: 0.45, v: 0.8 }, { p: 0.72, v: 0.82 }, { p: 1, v: 1.05 }];
+  const ENTRY_DUR = 1.9, ENTRY_START_Y = -6.5, INIT_ROT = -0.6;
+  const fitScale = () => clamp((innerWidth / innerHeight) / 1.25, 0.5, 1);
+  let curP = 0, curX = sample(STOPS_X, 0), curY = sample(STOPS_Y, 0), curS = sample(STOPS_S, 0) * fitScale();
+  let storm = 0, spin = 0, t = 0, last = performance.now(), entryT = reduce ? ENTRY_DUR : 0;
+  let flash = 0, nextFlash = 1.5, first = true, stopped = false;
+  const stormEl = document.getElementById('storm');
+  function stormTarget() {
+    if (!stormEl) return 0;
+    const r = stormEl.getBoundingClientRect();
+    const d = Math.abs(r.top + r.height / 2 - innerHeight / 2) / (innerHeight * 0.55 + r.height / 2);
+    return ss(1 - clamp((d - 0.2) / 0.8, 0, 1));
+  }
+
+  function resize() {
+    const w = innerWidth, h = innerHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    if (composer) composer.setSize(w, h);
+    if (finalPass) finalPass.uniforms.uRes.value.set(w, h);
+    moteU.uPix.value = renderer.getPixelRatio() * h / 900;
+  }
+  addEventListener('resize', resize);
+  resize();
+
+  function frame(now) {
+    if (stopped) return;
+    requestAnimationFrame(frame);
+    try {
+      const dt = Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; t += dt;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const pT = clamp(max > 0 ? scrollY / max : 0, 0, 1);
+      curP += (pT - curP) * Math.min(1, dt * 4.5);
+      const side = clamp(innerWidth / 1200, 0.5, 1);
+      const k = Math.min(1, dt * 3.2);
+      curX += (sample(STOPS_X, curP) * side - curX) * k;
+      curY += (sample(STOPS_Y, curP) - curY) * k;
+      curS += (sample(STOPS_S, curP) * fitScale() - curS) * k;
+      let entryY = 0;
+      if (entryT < ENTRY_DUR) {
+        entryT += dt;
+        const e = Math.min(1, entryT / ENTRY_DUR);
+        entryY = ENTRY_START_Y * (1 - (1 - Math.pow(1 - e, 3)));
+      }
+      world.position.set(curX, curY + entryY, 0);
+      world.scale.setScalar(curS);
+      if (!reduce) spin += dt * 0.05;
+      lot.rotation.y = INIT_ROT + spin + curP * Math.PI * 1.6;
+
+      storm += (stormTarget() - storm) * Math.min(1, dt * 1.6);
+      if (!reduce && storm > 0.55) {
+        nextFlash -= dt;
+        if (nextFlash <= 0) { flash = 1; nextFlash = 2.8 + Math.random() * 4.5; }
+      }
+      flash = Math.max(0, flash - dt * 3.0);
+      const fl = flash > 0 ? flash * (0.55 + 0.45 * Math.sin(t * 55.0)) : 0;
+      const tm = reduce ? 0 : t;
+
+      skyU.uTime.value = tm; skyU.uStorm.value = storm; skyU.uFlash.value = fl;
+      key.intensity = lerp(2.8, 0.6, storm); key.color.copy(keyG).lerp(keyS, storm);
+      rim.intensity = lerp(1.4, 0.25, storm);
+      hemi.intensity = lerp(0.85, 0.7, storm); hemi.color.copy(hemiG).lerp(hemiS, storm);
+      flashL.intensity = fl * 4.0;
+      glassM.emissiveIntensity = lerp(1.5, 2.7, storm);
+      moteU.uTime.value = tm; moteU.uAmt.value = 1 - storm * 0.92;
+      rainU.uTime.value = t; rainU.uStorm.value = reduce ? storm * 0.5 : storm;
+      if (finalPass) { finalPass.uniforms.uTime.value = t; finalPass.uniforms.uStorm.value = storm; }
+
+      if (composer) composer.render(); else renderer.render(scene, camera);
+
+      if (first) {
+        first = false;
+        const progs = renderer.info.programs || [];
+        const broken = progs.some((p) => p.diagnostics && p.diagnostics.runnable === false);
+        if (broken) { stopped = true; fail(); return; }
+        root.classList.add('gl-ready');
+      }
+    } catch (err) {
+      console.warn('Render loop stopped, showing photo fallback', err);
+      stopped = true; fail();
+    }
+  }
+  requestAnimationFrame(frame);
+}
+
+initLenis();
+initScene();
+</script>
+</body>
+</html>
