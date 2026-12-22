@@ -1,0 +1,2466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jireh Cleaning and Care Services | House Cleaning in Thibodaux, LA</title>
+<meta name="description" content="Deep cleaning, post construction cleanup, move in and move out cleans and recurring house cleaning in Thibodaux, Houma and Bayou Lafourche. Rated 5.0 on Google from 45 reviews. Call (985) 381-6640.">
+<meta name="theme-color" content="#061a17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+input, select, textarea { font: inherit; color: inherit; }
+img { display: block; max-width: 100%; }
+
+:root {
+  --hero-base: #061a17;
+  --heading: #f1f6f3;
+  --body-muted: #c3d3cd;
+  --on-media: #ffffff;
+  --action-inverse: #ffffff;
+  --action-inverse-fg: #0f1f1c;
+  --glass-fill: rgba(255,255,255,0.08);
+  --glass-border: rgba(255,255,255,0.18);
+  --scrim: rgba(6,26,23,0.5);
+  --scrim-strong: rgba(6,26,23,0.72);
+  --scrim-soft: rgba(6,26,23,0.14);
+  --duration-fast: 150ms;
+  --ease-entrance: cubic-bezier(0.2, 0, 0, 1);
+
+  --paper: #f5f7f2;
+  --paper-2: #e8eee8;
+  --card: #ffffff;
+  --ink: #0f1f1c;
+  --ink-muted: #465853;
+  --teal: #0d5c54;
+  --teal-deep: #0a3d38;
+  --mint: #9fe3cf;
+  --accent: #e8895a;
+  --accent-ink: #1d120c;
+  --line: rgba(15,31,28,0.12);
+}
+
+html { font-size: 16px; overflow-x: clip; scroll-behavior: auto; }
+@media (max-width: 1920px) { html { font-size: 0.833333vw; } }
+@media (max-width: 1440px) { html { font-size: 1.111111vw; } }
+@media (max-width: 1024px) { html { font-size: 1.5625vw; } }
+@media (max-width: 640px)  { html { font-size: 4.444444vw; } }
+
+body {
+  font-family: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 400;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- shared pill button ---------- */
+.pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  height: 2.5rem; border-radius: 9999px; background: var(--action-inverse);
+  padding: 0 1.125rem; font-size: 0.85rem; font-weight: 500; color: var(--action-inverse-fg);
+  box-shadow: 0 1px 2px rgba(0,0,0,.05); white-space: nowrap;
+  transition: background var(--duration-fast) var(--ease-entrance), transform var(--duration-fast) var(--ease-entrance);
+}
+.pill:hover { background: rgba(255,255,255,0.86); }
+.pill:focus-visible { outline: none; box-shadow: 0 0 0 2px rgba(255,255,255,.75); }
+.pill.dark { background: var(--teal-deep); color: #fff; }
+.pill.dark:hover { background: var(--teal); }
+.pill.dark:focus-visible { box-shadow: 0 0 0 3px rgba(13,92,84,.35); }
+.pill.warm { background: var(--accent); color: var(--accent-ink); }
+.pill.warm:hover { background: #f09a6e; }
+.pill.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.pill.ghost:hover { background: rgba(15,31,28,0.05); }
+@media (min-width: 640px) {
+  .pill { height: 2.75rem; padding: 0 1.375rem; font-size: 0.95rem; }
+}
+
+/* ---------- HERO (Flowstate structure) ---------- */
+.hero {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 100lvh; min-height: 100vh; width: 100%; overflow: hidden; background: var(--hero-base);
+  text-align: center; padding: 6rem 1.25rem 9.5rem; color: var(--heading);
+}
+@supports (min-height: 100lvh) { .hero { min-height: 100lvh; } }
+@media (min-width: 640px) { .hero { padding: 6rem 2.5rem 6rem; } }
+
+.hero-fallback {
+  position: absolute; inset: 0; z-index: 0; opacity: 0; transition: opacity 900ms var(--ease-entrance);
+  background:
+    radial-gradient(60% 50% at 30% 35%, rgba(159,227,207,0.28), transparent 70%),
+    radial-gradient(55% 55% at 75% 65%, rgba(13,92,84,0.6), transparent 70%),
+    linear-gradient(180deg, rgba(6,26,23,0.55), rgba(6,26,23,0.85)),
+    url("https://images.unsplash.com/photo-1757387240036-d7eb9b096c40?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat;
+}
+.no-gl .hero-fallback { opacity: 1; }
+.no-gl #fluid { display: none; }
+#fluid { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; display: block; }
+.scrim {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(115% 95% at 50% 46%, var(--scrim-strong) 0%, var(--scrim-strong) 24%, var(--scrim) 52%, var(--scrim-soft) 100%);
+}
+
+.topnav {
+  position: absolute; inset-inline: 0; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between;
+  padding: 1.25rem;
+}
+@media (min-width: 640px) { .topnav { padding: 1.75rem 2.5rem; } }
+.brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 500; font-size: 1.15rem; color: var(--on-media); letter-spacing: -0.01em; white-space: nowrap; text-shadow: 0 1px 12px rgba(6,26,23,0.7); }
+.brand svg { width: 1.35rem; height: 1.35rem; flex: none; }
+@media (min-width: 640px) { .brand { font-size: 1.3rem; } .brand svg { width: 1.5rem; height: 1.5rem; } }
+.navpill {
+  display: none; position: absolute; left: 50%; transform: translateX(-50%); height: 3rem; align-items: center; gap: 1.75rem;
+  border-radius: 9999px; border: 1px solid var(--glass-border); background: rgba(6,26,23,0.42); padding: 0 1.6rem;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+}
+.navpill a { font-size: 0.95rem; color: var(--body-muted); white-space: nowrap; transition: color var(--duration-fast) var(--ease-entrance); }
+.navpill a:hover { color: var(--heading); }
+.nav-right { display: flex; align-items: center; gap: 0.6rem; }
+.nav-call { display: none; font-size: 0.95rem; color: var(--body-muted); white-space: nowrap; }
+.nav-call:hover { color: var(--heading); }
+.menu-btn {
+  display: inline-flex; width: 2.5rem; height: 2.5rem; border-radius: 9999px; align-items: center; justify-content: center;
+  border: 1px solid var(--glass-border); background: var(--glass-fill); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: #fff;
+}
+.menu-btn svg { width: 1.1rem; height: 1.1rem; }
+.nav-cta-desk { display: none; }
+@media (min-width: 640px) {
+  .navpill { display: flex; }
+  .menu-btn { display: none !important; }
+  .nav-cta-desk { display: inline-flex; }
+}
+@media (min-width: 1280px) { .nav-call { display: inline; } }
+
+.mobile-sheet {
+  position: fixed; inset: 0; z-index: 60; background: rgba(6,26,23,0.96); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  display: flex; flex-direction: column; padding: 1.25rem; color: #fff; opacity: 0; pointer-events: none; transition: opacity 250ms var(--ease-entrance);
+}
+.mobile-sheet.open { opacity: 1; pointer-events: auto; }
+.mobile-sheet .sheet-top { display: flex; justify-content: space-between; align-items: center; }
+.mobile-sheet nav { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 2.5rem; }
+.mobile-sheet nav a { font-size: 1.8rem; font-weight: 500; letter-spacing: -0.02em; padding: 0.55rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.mobile-sheet .sheet-foot { margin-top: auto; display: grid; gap: 0.6rem; }
+.mobile-sheet .sheet-foot .pill { width: 100%; height: 3.2rem; font-size: 1rem; }
+@media (min-width: 640px) { .mobile-sheet { display: none; } }
+
+.hero-col { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 22rem; }
+@media (min-width: 640px) { .hero-col { max-width: 40rem; } }
+@media (min-width: 1024px) { .hero-col { max-width: 54rem; } }
+.badge {
+  display: inline-flex; align-items: center; gap: 0.45rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: rgba(6,26,23,0.4);
+  padding: 0.4rem 0.875rem; font-size: 0.72rem; color: var(--body-muted); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+}
+.badge .stars { color: var(--accent); letter-spacing: 0.08em; }
+@media (min-width: 640px) { .badge { font-size: 0.8rem; } }
+.hero h1 {
+  margin-top: 1.25rem; max-width: 20rem; font-size: 2.15rem; font-weight: 500; line-height: 1.1; letter-spacing: -0.02em; color: var(--heading); text-align: center;
+  padding-bottom: 0.08em;
+}
+@media (min-width: 640px) { .hero h1 { margin-top: 1.75rem; max-width: 36rem; font-size: 3.5rem; } }
+@media (min-width: 1024px) { .hero h1 { max-width: 50rem; font-size: 5rem; } }
+.hero h1 em { font-style: normal; color: var(--mint); }
+.hero .sub { margin-top: 1rem; max-width: 20rem; font-size: 1rem; line-height: 1.5; color: var(--body-muted); }
+@media (min-width: 640px) { .hero .sub { margin-top: 1.25rem; max-width: 34rem; font-size: 1.1rem; } }
+@media (min-width: 1024px) { .hero .sub { max-width: 44rem; font-size: 1.2rem; } }
+
+.w { display: inline-block; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+.anim .w { opacity: 0; transform: translateY(var(--wy, 26px)); }
+.anim .w.on { opacity: 1; transform: none; transition: opacity var(--wd, 720ms) cubic-bezier(0.33, 1, 0.68, 1), transform var(--wd, 720ms) cubic-bezier(0.33, 1, 0.68, 1); }
+
+.hero-form-wrap { margin-top: 1.75rem; display: flex; justify-content: center; width: 100%; }
+@media (min-width: 640px) { .hero-form-wrap { margin-top: 2.5rem; } }
+.hero-form { width: 37rem; max-width: 100%; }
+.glassbar {
+  display: flex; align-items: center; height: 3.5rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: var(--glass-fill);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 1px 2px rgba(0,0,0,.05); padding-left: 1.25rem; padding-right: 0.35rem;
+}
+@media (min-width: 640px) { .glassbar { height: 4rem; padding-left: 1.5rem; padding-right: 0.4rem; } }
+.glassbar input { flex: 1; min-width: 0; height: 100%; background: transparent; border: 0; outline: none; color: var(--heading); font-size: 0.95rem; }
+.glassbar input::placeholder { color: var(--body-muted); opacity: 1; }
+@media (min-width: 640px) { .glassbar input { font-size: 1.1rem; } }
+.hero-quick { margin-top: 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem; font-size: 0.85rem; color: var(--body-muted); }
+.hero-quick a { color: var(--heading); border-bottom: 1px solid rgba(255,255,255,0.3); }
+
+.hero-foot {
+  position: absolute; inset-inline: 0; bottom: 0; z-index: 20; display: flex; justify-content: center; padding: 1.25rem 1.25rem 4.6rem;
+  font-size: 0.72rem; color: var(--body-muted);
+}
+@media (min-width: 640px) { .hero-foot { padding: 1.5rem 2.5rem; font-size: 0.8rem; justify-content: flex-end; } }
+.calm-meter {
+  display: flex; align-items: center; gap: 0.75rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: rgba(6,26,23,0.45);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 0.45rem 0.5rem 0.45rem 1rem;
+}
+.calm-meter .lbl { white-space: nowrap; min-width: 8.6rem; text-align: left; color: var(--heading); }
+.calm-meter .track { width: 6rem; height: 0.3rem; border-radius: 9999px; background: rgba(255,255,255,0.14); overflow: hidden; }
+.calm-meter .fill { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(0); border-radius: inherit; background: linear-gradient(90deg, #b5694a, #c98f7a 35%, #6fd2b8 70%, #e9fbf5); }
+.calm-meter button { border-radius: 9999px; padding: 0.35rem 0.75rem; background: rgba(255,255,255,0.1); color: var(--heading); white-space: nowrap; font-size: inherit; }
+.calm-meter button:hover { background: rgba(255,255,255,0.2); }
+@media (min-width: 640px) { .calm-meter .track { width: 9rem; } }
+
+.anim [data-r] { opacity: 0; transform: translateY(var(--ry, 1.25rem)); }
+.anim [data-r].on { opacity: 1; transform: none; transition: opacity 700ms var(--ease-entrance), transform 700ms var(--ease-entrance); }
+.anim .topnav[data-r] { --ry: -0.75rem; }
+
+/* ---------- body sections ---------- */
+.section { position: relative; padding: 4.5rem 1.25rem; }
+@media (min-width: 640px) { .section { padding: 7rem 2.5rem; } }
+.wrap { max-width: 76rem; margin: 0 auto; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 0.5rem; border-radius: 9999px; border: 1px solid var(--line); background: rgba(255,255,255,0.6);
+  padding: 0.35rem 0.85rem; font-size: 0.78rem; color: var(--teal); font-weight: 500;
+}
+.eyebrow::before { content: ""; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--accent); }
+.h2 { margin-top: 1rem; font-size: 2rem; line-height: 1.1; letter-spacing: -0.025em; font-weight: 500; padding-bottom: 0.08em; }
+@media (min-width: 640px) { .h2 { font-size: 3rem; } }
+@media (min-width: 1024px) { .h2 { font-size: 3.6rem; } }
+.lead { margin-top: 1rem; font-size: 1.02rem; line-height: 1.6; color: var(--ink-muted); max-width: 38rem; }
+@media (min-width: 640px) { .lead { font-size: 1.12rem; } }
+.sec-head { display: flex; flex-direction: column; gap: 1.5rem; }
+@media (min-width: 1024px) { .sec-head { flex-direction: row; align-items: flex-end; justify-content: space-between; } }
+.sample-note { font-size: 0.78rem; color: var(--ink-muted); }
+
+.reveal { opacity: 1; }
+.anim .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 800ms var(--ease-entrance), transform 800ms var(--ease-entrance); transition-delay: var(--d, 0ms); }
+.anim .reveal.in { opacity: 1; transform: none; }
+
+/* stats strip */
+.stats { background: var(--hero-base); color: var(--heading); padding: 0 1.25rem; }
+@media (min-width: 640px) { .stats { padding: 0 2.5rem; } }
+.stats .wrap { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid rgba(255,255,255,0.1); }
+@media (min-width: 1024px) { .stats .wrap { grid-template-columns: repeat(4, 1fr); } }
+.stat { padding: 2rem 0.5rem 2.2rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.stat b { display: block; font-size: 2.3rem; font-weight: 500; letter-spacing: -0.03em; line-height: 1.15; }
+.stat b small { font-size: 1rem; color: var(--mint); margin-left: 0.2rem; }
+.stat span { display: block; margin-top: 0.35rem; font-size: 0.88rem; color: var(--body-muted); }
+@media (min-width: 640px) { .stat b { font-size: 3rem; } }
+
+/* intro */
+.intro .wrap { display: grid; gap: 2.5rem; }
+@media (min-width: 1024px) { .intro .wrap { grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: 5rem; } }
+.intro-photo { position: relative; border-radius: 1.75rem; overflow: hidden; aspect-ratio: 4 / 5; background: var(--paper-2); }
+.intro-photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 1.6s var(--ease-entrance); }
+.intro-photo.in img { transform: scale(1); }
+.intro-photo .floater {
+  position: absolute; left: 1rem; bottom: 1rem; right: 1rem; display: flex; gap: 0.75rem; align-items: center; padding: 0.9rem 1rem;
+  background: rgba(255,255,255,0.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 1.1rem; font-size: 0.88rem; color: var(--ink);
+}
+.floater .dot { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--teal-deep); color: #fff; display: grid; place-items: center; flex: none; font-weight: 500; }
+.promise { margin-top: 2rem; display: grid; gap: 1rem; }
+.promise div { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.9rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.promise .num { font-size: 0.85rem; color: var(--teal); font-weight: 500; padding-top: 0.15rem; }
+.promise h3 { font-size: 1.12rem; font-weight: 500; letter-spacing: -0.01em; }
+.promise p { margin-top: 0.3rem; color: var(--ink-muted); line-height: 1.55; font-size: 0.95rem; }
+
+/* services */
+.services { background: var(--paper-2); }
+.size-switch { display: inline-flex; padding: 0.3rem; border-radius: 9999px; background: #fff; border: 1px solid var(--line); flex-wrap: wrap; gap: 0.2rem; }
+.size-switch button { border-radius: 9999px; padding: 0.55rem 0.95rem; font-size: 0.85rem; color: var(--ink-muted); min-height: 2.5rem; }
+.size-switch button[aria-pressed="true"] { background: var(--teal-deep); color: #fff; }
+.svc-grid { margin-top: 2.5rem; display: grid; gap: 1rem; }
+@media (min-width: 640px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .svc-grid { grid-template-columns: repeat(6, 1fr); } .svc:nth-child(1), .svc:nth-child(2) { grid-column: span 3; } .svc:nth-child(n+3) { grid-column: span 2; } }
+.svc { position: relative; display: flex; flex-direction: column; background: var(--card); border-radius: 1.5rem; overflow: hidden; border: 1px solid var(--line); transition: transform 400ms var(--ease-entrance), box-shadow 400ms var(--ease-entrance); }
+.svc:hover { transform: translateY(-0.25rem); box-shadow: 0 1.5rem 3rem -1.5rem rgba(10,61,56,0.35); }
+.svc .ph { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--paper-2); }
+.svc:nth-child(1) .ph, .svc:nth-child(2) .ph { aspect-ratio: 16 / 9; }
+.svc .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--ease-entrance); }
+.svc:hover .ph img { transform: scale(1.05); }
+.svc .tag { position: absolute; top: 0.9rem; left: 0.9rem; font-size: 0.75rem; font-weight: 500; padding: 0.3rem 0.7rem; border-radius: 9999px; background: rgba(255,255,255,0.92); color: var(--teal-deep); }
+.svc .body { padding: 1.4rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+.svc h3 { font-size: 1.3rem; font-weight: 500; letter-spacing: -0.015em; }
+.svc p { color: var(--ink-muted); line-height: 1.55; font-size: 0.95rem; }
+.svc .price { margin-top: auto; padding-top: 0.9rem; display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; border-top: 1px solid var(--line); }
+.svc .price b { font-size: 1.7rem; font-weight: 500; letter-spacing: -0.02em; color: var(--teal-deep); }
+.svc .price span { font-size: 0.8rem; color: var(--ink-muted); }
+
+/* plans */
+.plans-grid { margin-top: 2.5rem; display: grid; gap: 1rem; }
+@media (min-width: 1024px) { .plans-grid { grid-template-columns: repeat(3, 1fr); } }
+.plan { border-radius: 1.5rem; padding: 1.75rem; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 1rem; }
+.plan.featured { background: var(--teal-deep); color: var(--heading); border-color: transparent; box-shadow: 0 2rem 4rem -2rem rgba(10,61,56,0.6); }
+.plan .top { display: flex; justify-content: space-between; align-items: center; }
+.plan h3 { font-size: 1.25rem; font-weight: 500; }
+.plan .chip { font-size: 0.72rem; font-weight: 500; padding: 0.3rem 0.7rem; border-radius: 9999px; background: var(--accent); color: var(--accent-ink); }
+.plan .amt { font-size: 3rem; font-weight: 500; letter-spacing: -0.035em; line-height: 1.1; }
+.plan .amt small { font-size: 0.95rem; font-weight: 400; letter-spacing: 0; color: var(--ink-muted); margin-left: 0.3rem; }
+.plan.featured .amt small, .plan.featured p, .plan.featured li { color: var(--body-muted); }
+.plan p { color: var(--ink-muted); line-height: 1.55; font-size: 0.95rem; }
+.plan ul { list-style: none; display: grid; gap: 0.55rem; font-size: 0.93rem; color: var(--ink-muted); }
+.plan li { display: flex; gap: 0.6rem; align-items: flex-start; line-height: 1.45; }
+.plan li::before { content: ""; flex: none; width: 1rem; height: 1rem; margin-top: 0.15rem; border-radius: 50%; background: radial-gradient(circle at center, var(--teal) 0 32%, rgba(13,92,84,0.14) 34%); }
+.plan.featured li::before { background: radial-gradient(circle at center, var(--mint) 0 32%, rgba(159,227,207,0.2) 34%); }
+.plan .pill { margin-top: auto; width: 100%; height: 3rem; }
+
+/* before / after */
+.ba { background: var(--hero-base); color: var(--heading); overflow: hidden; }
+.ba .lead { color: var(--body-muted); }
+.ba .eyebrow { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.16); color: var(--mint); }
+.ba .wrap { display: grid; gap: 2.5rem; }
+@media (min-width: 1024px) { .ba .wrap { grid-template-columns: 0.8fr 1.2fr; align-items: center; gap: 4rem; } }
+.ba-frame { position: relative; border-radius: 1.75rem; overflow: hidden; aspect-ratio: 4 / 3; background: #0c2a26; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.ba-frame img, .ba-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ba-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos, 50%)) 0 0); }
+.ba-before img { filter: saturate(0.5) sepia(0.35) brightness(0.72) contrast(0.88); }
+.ba-handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; margin-left: -1px; background: rgba(255,255,255,0.9); pointer-events: none; }
+.ba-handle::after {
+  content: ""; position: absolute; top: 50%; left: 50%; width: 3rem; height: 3rem; margin: -1.5rem 0 0 -1.5rem; border-radius: 50%;
+  background: rgba(255,255,255,0.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a3d38' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/1.3rem no-repeat;
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.3);
+}
+.ba-label { position: absolute; top: 1rem; font-size: 0.78rem; font-weight: 500; padding: 0.35rem 0.8rem; border-radius: 9999px; background: rgba(6,26,23,0.7); color: #fff; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.ba-label.l { left: 1rem; } .ba-label.r { right: 1rem; background: rgba(255,255,255,0.9); color: var(--teal-deep); }
+.ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.ba-cap { margin-top: 0.8rem; font-size: 0.78rem; color: var(--body-muted); }
+.ba-points { margin-top: 2rem; display: grid; gap: 0.9rem; }
+.ba-points div { display: flex; gap: 0.8rem; align-items: baseline; padding-bottom: 0.9rem; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 0.98rem; color: var(--body-muted); line-height: 1.5; }
+.ba-points b { color: var(--heading); font-weight: 500; min-width: 6.5rem; }
+
+/* checklist */
+.tabs { margin-top: 2.5rem; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.tabs button { border-radius: 9999px; padding: 0.65rem 1.1rem; min-height: 2.75rem; font-size: 0.92rem; border: 1px solid var(--line); background: #fff; color: var(--ink-muted); transition: background var(--duration-fast), color var(--duration-fast); }
+.tabs button[aria-selected="true"] { background: var(--teal-deep); color: #fff; border-color: transparent; }
+.panel { margin-top: 1.5rem; display: grid; gap: 1.5rem; background: #fff; border: 1px solid var(--line); border-radius: 1.75rem; padding: 1rem; }
+@media (min-width: 1024px) { .panel { grid-template-columns: 0.9fr 1.1fr; padding: 1.25rem; gap: 2.5rem; } }
+.panel[hidden] { display: none; }
+.panel .ph { border-radius: 1.25rem; overflow: hidden; aspect-ratio: 4 / 3; background: var(--paper-2); }
+.panel .ph img { width: 100%; height: 100%; object-fit: cover; }
+.panel .list { padding: 0.5rem 0.5rem 1rem; }
+@media (min-width: 1024px) { .panel .list { padding: 1.25rem 1.25rem 1.25rem 0; } }
+.panel h3 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; }
+.panel ul { list-style: none; margin-top: 1.25rem; display: grid; gap: 0.15rem; }
+.panel li { display: flex; gap: 0.8rem; align-items: center; padding: 0.7rem 0; border-bottom: 1px solid var(--line); font-size: 0.97rem; line-height: 1.4; }
+.panel li .cb { flex: none; width: 1.35rem; height: 1.35rem; border-radius: 0.4rem; border: 1.5px solid rgba(13,92,84,0.4); display: grid; place-items: center; transition: background 300ms, border-color 300ms; }
+.panel li .cb svg { width: 0.85rem; height: 0.85rem; stroke: #fff; stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset 400ms var(--ease-entrance); }
+.panel li.done .cb { background: var(--teal); border-color: var(--teal); }
+.panel li.done .cb svg { stroke-dashoffset: 0; }
+.panel li .deep { margin-left: auto; font-size: 0.7rem; font-weight: 500; padding: 0.2rem 0.55rem; border-radius: 9999px; background: rgba(232,137,90,0.16); color: #8a4220; white-space: nowrap; }
+
+/* steps */
+.steps { background: var(--paper-2); }
+.steps-grid { margin-top: 2.5rem; display: grid; gap: 1rem; counter-reset: s; }
+@media (min-width: 640px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .steps-grid { grid-template-columns: repeat(4, 1fr); } }
+.step { background: #fff; border: 1px solid var(--line); border-radius: 1.5rem; padding: 1.5rem; min-height: 13rem; display: flex; flex-direction: column; }
+.step .n { font-size: 0.85rem; color: var(--teal); font-weight: 500; }
+.step h3 { margin-top: auto; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.015em; padding-top: 2rem; }
+.step p { margin-top: 0.45rem; font-size: 0.93rem; color: var(--ink-muted); line-height: 1.5; }
+
+/* reviews */
+.reviews { background: radial-gradient(80% 70% at 85% 10%, rgba(13,92,84,0.55), transparent 70%), radial-gradient(60% 60% at 10% 90%, rgba(159,227,207,0.12), transparent 70%), var(--hero-base); color: var(--heading); }
+.reviews .eyebrow { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.16); color: var(--mint); }
+.reviews .lead { color: var(--body-muted); }
+.score { display: flex; align-items: center; gap: 1rem; }
+.score b { font-size: 4rem; font-weight: 500; letter-spacing: -0.04em; line-height: 1.1; }
+.score .s { color: var(--accent); font-size: 1.1rem; letter-spacing: 0.1em; }
+.score span { display: block; font-size: 0.88rem; color: var(--body-muted); margin-top: 0.2rem; }
+.rev-grid { margin-top: 2.5rem; display: grid; gap: 1rem; }
+@media (min-width: 1024px) { .rev-grid { grid-template-columns: 1.2fr 1fr 1fr; } }
+.rev { border-radius: 1.5rem; padding: 1.75rem; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); display: flex; flex-direction: column; gap: 1.25rem; }
+.rev:first-child { background: rgba(159,227,207,0.1); }
+.rev .s { color: var(--accent); letter-spacing: 0.1em; font-size: 0.95rem; }
+.rev blockquote { font-size: 1.08rem; line-height: 1.55; color: var(--heading); }
+.rev:first-child blockquote { font-size: 1.25rem; }
+.rev .who { margin-top: auto; display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; }
+.rev .who i { font-style: normal; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,0.12); font-weight: 500; text-transform: uppercase; }
+.rev .who span { display: block; color: var(--body-muted); font-size: 0.8rem; }
+.rev-link { margin-top: 1.75rem; display: inline-flex; gap: 0.5rem; align-items: center; color: var(--mint); font-size: 0.95rem; border-bottom: 1px solid rgba(159,227,207,0.4); padding-bottom: 0.15rem; }
+
+/* area + map */
+.area .wrap { display: grid; gap: 2.5rem; }
+@media (min-width: 1024px) { .area .wrap { grid-template-columns: 0.9fr 1.1fr; gap: 4rem; align-items: start; } }
+.towns { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.towns span { padding: 0.55rem 1rem; border-radius: 9999px; background: #fff; border: 1px solid var(--line); font-size: 0.92rem; }
+.towns span.home { background: var(--teal-deep); color: #fff; border-color: transparent; }
+.hours { margin-top: 2rem; border-radius: 1.25rem; background: #fff; border: 1px solid var(--line); padding: 0.5rem 1.25rem; }
+.hours div { display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.hours div:last-child { border-bottom: 0; }
+.hours div span:last-child { color: var(--ink-muted); }
+.hours div.today span { color: var(--teal); font-weight: 500; }
+.map { border-radius: 1.75rem; overflow: hidden; border: 1px solid var(--line); background: var(--paper-2); aspect-ratio: 4 / 3.4; }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; filter: saturate(0.85); }
+.map-link { margin-top: 1rem; display: inline-flex; color: var(--teal); font-weight: 500; font-size: 0.95rem; border-bottom: 1px solid rgba(13,92,84,0.35); }
+
+/* faq */
+.faq { background: var(--paper-2); }
+.faq .wrap { display: grid; gap: 2.5rem; }
+@media (min-width: 1024px) { .faq .wrap { grid-template-columns: 0.8fr 1.2fr; gap: 4rem; } }
+.faq-list { display: grid; gap: 0.6rem; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 1.25rem; padding: 0 1.25rem; }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 0; font-size: 1.05rem; font-weight: 500; letter-spacing: -0.01em; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: var(--paper-2); color: var(--teal-deep); font-size: 1.2rem; transition: transform 300ms var(--ease-entrance); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 0 1.25rem; color: var(--ink-muted); line-height: 1.6; font-size: 0.97rem; }
+
+/* booking */
+.book { background: var(--hero-base); color: var(--heading); overflow: hidden; }
+.book::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 60% at 15% 20%, rgba(13,92,84,0.6), transparent 70%), radial-gradient(50% 50% at 90% 90%, rgba(232,137,90,0.14), transparent 70%); pointer-events: none; }
+.book .wrap { position: relative; display: grid; gap: 2.5rem; }
+@media (min-width: 1024px) { .book .wrap { grid-template-columns: 0.85fr 1.15fr; gap: 4rem; align-items: start; } }
+.book .eyebrow { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.16); color: var(--mint); }
+.book .lead { color: var(--body-muted); }
+.book-contact { margin-top: 2rem; display: grid; gap: 0.75rem; }
+.book-contact a, .book-contact div { display: flex; align-items: center; gap: 0.9rem; padding: 1rem 1.1rem; border-radius: 1.1rem; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); font-size: 0.98rem; }
+.book-contact small { display: block; color: var(--body-muted); font-size: 0.8rem; }
+.book-contact i { font-style: normal; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; background: rgba(159,227,207,0.16); color: var(--mint); flex: none; }
+.book-contact i svg { width: 1.1rem; height: 1.1rem; }
+.bform { background: rgba(255,255,255,0.97); color: var(--ink); border-radius: 1.75rem; padding: 1.5rem; display: grid; gap: 1rem; box-shadow: 0 2rem 5rem -2rem rgba(0,0,0,0.5); }
+@media (min-width: 640px) { .bform { padding: 2rem; grid-template-columns: 1fr 1fr; } }
+.bform .full { grid-column: 1 / -1; }
+.bform h3 { font-size: 1.4rem; font-weight: 500; letter-spacing: -0.02em; }
+.bform h3 + p { margin-top: 0.3rem; font-size: 0.9rem; color: var(--ink-muted); }
+.field { display: grid; gap: 0.4rem; }
+.field label { font-size: 0.82rem; font-weight: 500; color: var(--ink); }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 3rem; border-radius: 0.85rem; border: 1px solid rgba(15,31,28,0.2); background: #fbfcfa; padding: 0.7rem 0.9rem; font-size: 1rem; color: var(--ink);
+  transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+}
+.field textarea { min-height: 6rem; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(13,92,84,0.15); }
+.bform .pill { height: 3.25rem; width: 100%; font-size: 1rem; }
+.form-msg { font-size: 0.88rem; color: var(--teal); min-height: 1.2rem; }
+.form-fine { font-size: 0.78rem; color: var(--ink-muted); }
+
+/* footer */
+.foot { background: #04130f; color: var(--body-muted); padding: 3.5rem 1.25rem 7rem; }
+@media (min-width: 640px) { .foot { padding: 4.5rem 2.5rem 3rem; } }
+.foot .wrap { display: grid; gap: 2rem; }
+@media (min-width: 1024px) { .foot .wrap { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+.foot .brand { color: #fff; }
+.foot p { margin-top: 0.9rem; line-height: 1.6; font-size: 0.92rem; max-width: 22rem; }
+.foot h4 { font-size: 0.8rem; font-weight: 500; color: #fff; letter-spacing: 0.04em; text-transform: uppercase; }
+.foot ul { list-style: none; margin-top: 0.9rem; display: grid; gap: 0.5rem; font-size: 0.92rem; }
+.foot a:hover { color: #fff; }
+.foot .base { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; font-size: 0.8rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; }
+
+/* preview pill */
+.preview-pill {
+  position: fixed; left: 1rem; bottom: 1rem; z-index: 70; display: flex; align-items: center; gap: 0.6rem; max-width: calc(100% - 2rem);
+  padding: 0.55rem 0.55rem 0.55rem 1rem; border-radius: 9999px; background: rgba(255,255,255,0.95); color: var(--ink); font-size: 0.78rem; line-height: 1.35;
+  box-shadow: 0 0.75rem 2rem -0.5rem rgba(0,0,0,0.35); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.preview-pill button { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--paper-2); display: grid; place-items: center; font-size: 1rem; line-height: 1; color: var(--ink); }
+.preview-pill button:hover { background: #dfe7df; }
+@media (min-width: 640px) { .preview-pill { max-width: 25rem; border-radius: 1.2rem; } }
+@media (max-width: 639px) { .preview-pill { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; max-width: none; border-radius: 1.2rem; font-size: 0.72rem; } }
+
+/* mobile sticky call */
+.m-call { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim .w, .anim [data-r], .anim .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<section class="hero" id="top">
+  <div class="hero-fallback" aria-hidden="true"></div>
+  <canvas id="fluid" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <header class="topnav" data-r data-delay="150">
+    <a class="brand" href="#top" aria-label="Jireh Cleaning, back to top">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M2.5 9c2.5 0 2.5 4.2 5 4.2S10 9 12 9s2.5 4.2 5 4.2S19.5 9 21.5 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M2.5 15c2.5 0 2.5 4.2 5 4.2S10 15 12 15s2.5 4.2 5 4.2S19.5 15 21.5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+      </svg>
+      Jireh Cleaning
+    </a>
+    <nav class="navpill" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#plans">Plans</a>
+      <a href="#checklist">Checklist</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-call" href="tel:+19853816640">(985) 381-6640</a>
+      <a class="pill nav-cta-desk" href="#book">Book a Clean</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="hero-col">
+    <p class="badge" data-r data-delay="320"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google from 45 reviews</p>
+    <h1 data-words data-delay="480" data-stagger="85" data-dur="720" data-y="26">From Busy and Messy to <em>Calm and Spotless</em></h1>
+    <p class="sub" data-words data-delay="1150" data-stagger="22" data-dur="600" data-y="14">Deep cleaning, post construction cleanup and recurring house cleaning for homes across Thibodaux and Bayou Lafourche.</p>
+    <div class="hero-form-wrap" data-r data-delay="1450">
+      <form class="hero-form" id="heroForm" autocomplete="on">
+        <div class="glassbar">
+          <label class="sr-only" for="heroTown">Your town</label>
+          <input id="heroTown" type="text" placeholder="Enter your town" list="townList">
+          <button class="pill" type="submit">Get a Quote</button>
+        </div>
+      </form>
+    </div>
+    <div class="hero-quick" data-r data-delay="1550">
+      <span>Mon to Sat, 8 AM to 5 PM</span>
+      <a href="tel:+19853816640">Call (985) 381-6640</a>
+    </div>
+  </div>
+
+  <div class="hero-foot" data-r data-delay="1650">
+    <div class="calm-meter" role="group" aria-label="Busy to spotless effect">
+      <span class="lbl" id="calmLbl">Busy week</span>
+      <span class="track" aria-hidden="true"><span class="fill" id="calmFill"></span></span>
+      <button type="button" id="replay">Replay</button>
+    </div>
+  </div>
+</section>
+
+<datalist id="townList">
+  <option value="Thibodaux"></option><option value="Houma"></option><option value="Raceland"></option>
+  <option value="Lockport"></option><option value="Napoleonville"></option><option value="Schriever"></option>
+</datalist>
+
+<div class="mobile-sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-top">
+    <span class="brand">Jireh Cleaning</span>
+    <button class="menu-btn" type="button" id="sheetClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#plans">Plans</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#area">Service area</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="sheet-foot">
+    <a class="pill" href="#book">Book a Clean</a>
+    <a class="pill warm" href="tel:+19853816640">Call (985) 381-6640</a>
+  </div>
+</div>
+
+<section class="stats" aria-label="Quick facts">
+  <div class="wrap">
+    <div class="stat reveal"><b>5.0<small>★</small></b><span>Google rating</span></div>
+    <div class="stat reveal" style="--d:80ms"><b>45</b><span>Google reviews</span></div>
+    <div class="stat reveal" style="--d:160ms"><b>6</b><span>Days a week, Mon to Sat</span></div>
+    <div class="stat reveal" style="--d:240ms"><b>6</b><span>Towns in our service area</span></div>
+  </div>
+</section>
+
+<section class="section intro" id="about">
+  <div class="wrap">
+    <div class="intro-photo reveal">
+      <img src="https://images.unsplash.com/photo-1646980241033-cd7abda2ee88?auto=format&fit=crop&w=1100&q=80" alt="Woman carrying a cleaning caddy and broom up tiled stairs in a home" loading="lazy">
+      <div class="floater"><span class="dot">J</span><span><b>Our mission</b><br>Always provide a professional cleaning service to our clients.</span></div>
+    </div>
+    <div>
+      <span class="eyebrow reveal">Jireh Cleaning and Care Services</span>
+      <h2 class="h2 reveal" style="--d:80ms">A calmer home starts with the details nobody else sees.</h2>
+      <p class="lead reveal" style="--d:160ms">Our team cleans homes across Thibodaux, Houma and the bayou parishes, from weekly upkeep to the dusty aftermath of a remodel. We arrive prepared, work room by room and leave your home looking like the busy week never happened.</p>
+      <div class="promise">
+        <div class="reveal" style="--d:200ms"><span class="num">01</span><div><h3>Detail oriented, every visit</h3><p>Baseboards, faucets, light switches and the corners behind the door. Our checklist covers what a quick wipe misses.</p></div></div>
+        <div class="reveal" style="--d:260ms"><span class="num">02</span><div><h3>We bring everything we need</h3><p>Supplies, cloths, vacuums and mops come with us. Prefer a certain product? Leave it out and we will use it.</p></div></div>
+        <div class="reveal" style="--d:320ms"><span class="num">03</span><div><h3>Flexible scheduling</h3><p>One time deep cleans, move outs or a standing weekly slot. We work Monday through Saturday, 8 AM to 5 PM.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Services and sample prices</span>
+        <h2 class="h2 reveal" style="--d:80ms">Pick the clean your home needs.</h2>
+        <p class="lead reveal" style="--d:140ms">Choose your home size to see sample starting prices. Final quotes depend on size, condition and add ons, and we always confirm before we start.</p>
+      </div>
+      <div class="reveal" style="--d:200ms">
+        <div class="size-switch" role="group" aria-label="Home size">
+          <button type="button" data-size="s" aria-pressed="false">1 to 2 bedrooms</button>
+          <button type="button" data-size="m" aria-pressed="true">3 bedrooms</button>
+          <button type="button" data-size="l" aria-pressed="false">4+ bedrooms</button>
+        </div>
+        <p class="sample-note" style="margin-top:0.6rem">Sample prices for this preview.</p>
+      </div>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=1200&q=80" alt="Person in yellow and blue gloves cleaning a floor" loading="lazy"><span class="tag">Most requested</span></div>
+        <div class="body">
+          <h3>Deep cleaning</h3>
+          <p>A top to bottom reset. Baseboards, door frames, inside the microwave, built up soap scum, ceiling fans and every edge of the floor.</p>
+          <div class="price"><span>Starting at</span><b data-p="deep">$290</b></div>
+        </div>
+      </article>
+      <article class="svc reveal" style="--d:80ms">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1646980241033-cd7abda2ee88?auto=format&fit=crop&w=1200&q=80" alt="Woman carrying a cleaning caddy and broom up tiled stairs in a home" loading="lazy"><span class="tag">After the contractors</span></div>
+        <div class="body">
+          <h3>Post construction cleanup</h3>
+          <p>Fine drywall dust, paint specks, sticker residue and debris. We clean vents, sills, tracks, cabinets inside and out, and every floor.</p>
+          <div class="price"><span>Starting at</span><b data-p="post">$420</b></div>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1642505172378-a6f5e5b15580?auto=format&fit=crop&w=900&q=80" alt="Woman cleaning a kitchen sink with a rag" loading="lazy"></div>
+        <div class="body">
+          <h3>Standard home cleaning</h3>
+          <p>Kitchen, bathrooms, bedrooms and living areas dusted, wiped, vacuumed and mopped.</p>
+          <div class="price"><span>Starting at</span><b data-p="std">$160</b></div>
+        </div>
+      </article>
+      <article class="svc reveal" style="--d:80ms">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=900&q=80" alt="Bedroom with a bed, nightstand and lamp" loading="lazy"></div>
+        <div class="body">
+          <h3>Move in and move out</h3>
+          <p>Empty home detailing for renters, buyers and landlords, inside cabinets, closets and appliances.</p>
+          <div class="price"><span>Starting at</span><b data-p="move">$340</b></div>
+        </div>
+      </article>
+      <article class="svc reveal" style="--d:160ms">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" alt="Person holding a yellow spray bottle" loading="lazy"></div>
+        <div class="body">
+          <h3>Recurring plans</h3>
+          <p>Weekly, biweekly or monthly visits on a set day, so the house stays calm between deep cleans.</p>
+          <div class="price"><span>From, per visit</span><b data-p="weekly">$125</b></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section plans" id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Recurring plans</span>
+        <h2 class="h2 reveal" style="--d:80ms">Keep it calm, week after week.</h2>
+        <p class="lead reveal" style="--d:140ms">Most recurring clients start with one deep clean, then switch to a plan. Same day, same checklist, less to think about.</p>
+      </div>
+      <p class="sample-note reveal">Sample prices per visit for the home size picked above.</p>
+    </div>
+    <div class="plans-grid">
+      <article class="plan reveal">
+        <div class="top"><h3>Weekly</h3></div>
+        <div class="amt"><span data-p="weekly">$125</span><small>per visit</small></div>
+        <p>For busy households, kids and pets. The home never gets a chance to slip.</p>
+        <ul><li>Full standard checklist every visit</li><li>Kitchen and bathrooms sanitized weekly</li><li>Rotating extra task each visit, like baseboards or blinds</li><li>Same day and arrival window each week</li></ul>
+        <a class="pill ghost" href="#book" data-plan="Weekly plan">Choose weekly</a>
+      </article>
+      <article class="plan featured reveal" style="--d:80ms">
+        <div class="top"><h3>Biweekly</h3><span class="chip">Most popular</span></div>
+        <div class="amt"><span data-p="biweekly">$140</span><small>per visit</small></div>
+        <p>Every other week. The sweet spot between price and a home that always feels fresh.</p>
+        <ul><li>Full standard checklist every visit</li><li>Bathrooms detailed, kitchen degreased</li><li>Floors vacuumed and mopped edge to edge</li><li>Easy to pause for holidays or travel</li></ul>
+        <a class="pill warm" href="#book" data-plan="Biweekly plan">Choose biweekly</a>
+      </article>
+      <article class="plan reveal" style="--d:160ms">
+        <div class="top"><h3>Monthly</h3></div>
+        <div class="amt"><span data-p="monthly">$160</span><small>per visit</small></div>
+        <p>A monthly reset for tidy homes that want the deeper jobs handled on schedule.</p>
+        <ul><li>Standard checklist plus light deep tasks</li><li>Dusting of fans, vents and high shelves</li><li>Appliance fronts and cabinet doors detailed</li><li>Priority booking for extra visits</li></ul>
+        <a class="pill ghost" href="#book" data-plan="Monthly plan">Choose monthly</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section ba" id="spotless">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">Busy to spotless</span>
+      <h2 class="h2 reveal" style="--d:80ms">Drag the line. Watch the week wash away.</h2>
+      <p class="lead reveal" style="--d:140ms">Dull counters, fingerprints, dust on every surface. A deep clean takes the kitchen from tired to bright, the same way the swirl at the top of this page settles into calm.</p>
+      <div class="ba-points">
+        <div class="reveal" style="--d:180ms"><b>Counters</b>Cleared, wiped and sanitized, backsplash included.</div>
+        <div class="reveal" style="--d:220ms"><b>Appliances</b>Fronts and handles shined, stovetop degreased.</div>
+        <div class="reveal" style="--d:260ms"><b>Floors</b>Vacuumed, then mopped edge to edge.</div>
+      </div>
+    </div>
+    <div class="reveal" style="--d:120ms">
+      <div class="ba-frame" id="baFrame" style="--pos:58%">
+        <img src="https://images.unsplash.com/photo-1757387240036-d7eb9b096c40?auto=format&fit=crop&w=1400&q=80" alt="Bright modern kitchen with white cabinets and stainless appliances" loading="lazy">
+        <div class="ba-before" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1757387240036-d7eb9b096c40?auto=format&fit=crop&w=1400&q=80" alt="">
+          <canvas id="grime"></canvas>
+        </div>
+        <div class="ba-handle" aria-hidden="true"></div>
+        <span class="ba-label l">Busy week</span>
+        <span class="ba-label r">Spotless</span>
+        <label class="sr-only" for="baRange">Compare busy and spotless</label>
+        <input class="ba-range" id="baRange" type="range" min="0" max="100" value="58">
+      </div>
+      <p class="ba-cap">Illustration made from a stock photo to show the idea. Not a photo of a real job.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section checklist" id="checklist">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Sample checklist by room</span>
+        <h2 class="h2 reveal" style="--d:80ms">Room by room, nothing skipped.</h2>
+        <p class="lead reveal" style="--d:140ms">Every standard clean follows the list. Items marked Deep are added on deep cleans, move outs and post construction jobs.</p>
+      </div>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="Rooms">
+      <button role="tab" id="t-k" aria-controls="p-k" aria-selected="true">Kitchen</button>
+      <button role="tab" id="t-b" aria-controls="p-b" aria-selected="false" tabindex="-1">Bathrooms</button>
+      <button role="tab" id="t-r" aria-controls="p-r" aria-selected="false" tabindex="-1">Bedrooms</button>
+      <button role="tab" id="t-l" aria-controls="p-l" aria-selected="false" tabindex="-1">Living areas</button>
+    </div>
+    <div class="panel reveal" role="tabpanel" id="p-k" aria-labelledby="t-k">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1642505172378-a6f5e5b15580?auto=format&fit=crop&w=1000&q=80" alt="Woman cleaning a kitchen sink with a rag" loading="lazy"></div>
+      <div class="list"><h3>Kitchen</h3><ul>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Counters and backsplash wiped and sanitized</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Sink and faucet scrubbed and polished</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Stovetop degreased, appliance fronts shined</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Microwave cleaned inside and out</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Floors vacuumed and mopped, trash taken out</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Inside oven and fridge<span class="deep">Deep</span></li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Cabinet interiors and baseboards<span class="deep">Deep</span></li>
+      </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=1000&q=80" alt="Person holding a yellow spray bottle" loading="lazy"></div>
+      <div class="list"><h3>Bathrooms</h3><ul>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Tub, shower walls and tile scrubbed</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Toilet cleaned inside, outside and behind</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Sinks, counters and mirrors polished</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Fixtures and handles shined and sanitized</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Floors washed along every edge</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Grout detailing and soap scum removal<span class="deep">Deep</span></li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Vent covers and light fixtures dusted<span class="deep">Deep</span></li>
+      </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-r" aria-labelledby="t-r" hidden>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=1000&q=80" alt="Bedroom with a bed, nightstand and lamp" loading="lazy"></div>
+      <div class="list"><h3>Bedrooms</h3><ul>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Beds made, fresh linens if left out</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Nightstands, lamps and dressers dusted</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Mirrors and glass streak free</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Floors vacuumed, including under the bed where reachable</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Trash emptied</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Ceiling fans, window sills and door frames<span class="deep">Deep</span></li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Baseboards wiped by hand<span class="deep">Deep</span></li>
+      </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-l" aria-labelledby="t-l" hidden>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1713110824336-f78c320dcf8e?auto=format&fit=crop&w=1000&q=80" alt="Person in white gloves cleaning a chair" loading="lazy"></div>
+      <div class="list"><h3>Living areas</h3><ul>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Furniture, shelves and decor dusted</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Upholstery vacuumed, cushions fluffed</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Glass tables and TV stand wiped</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Light switches and door handles sanitized</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Floors vacuumed and mopped</li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Blinds and air vents detailed<span class="deep">Deep</span></li>
+        <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Wall spot cleaning and behind furniture<span class="deep">Deep</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section steps" id="how">
+  <div class="wrap">
+    <span class="eyebrow reveal">How it works</span>
+    <h2 class="h2 reveal" style="--d:80ms">Four steps to a calmer house.</h2>
+    <div class="steps-grid">
+      <div class="step reveal"><span class="n">01</span><h3>Send a quick text</h3><p>Use the form below or call. Tell us your town, home size and the clean you need.</p></div>
+      <div class="step reveal" style="--d:80ms"><span class="n">02</span><h3>Get your quote</h3><p>We confirm the price and pick a day that works, Monday through Saturday.</p></div>
+      <div class="step reveal" style="--d:160ms"><span class="n">03</span><h3>Our team cleans</h3><p>We arrive with supplies and work through the checklist, room by room.</p></div>
+      <div class="step reveal" style="--d:240ms"><span class="n">04</span><h3>Come home to calm</h3><p>Fresh floors, shining sinks and a home that feels lighter. Book the next one when you are ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Google reviews</span>
+        <h2 class="h2 reveal" style="--d:80ms">Clients say it better.</h2>
+      </div>
+      <div class="score reveal" style="--d:140ms"><b>5.0</b><div><span class="s" aria-hidden="true">★★★★★</span><span>45 reviews on Google</span></div></div>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev reveal">
+        <span class="s" aria-label="5 stars">★★★★★</span>
+        <blockquote>“Best cleaners! I had construction in my house for the past 3 weeks and they came and cleaned everything leaving my house like nothing happened. I’m just so glad I hired them and I will for sure call them again every time I need my house clean!”</blockquote>
+        <figcaption class="who"><i>J</i><div>Jamielee Vargas<span>Google review</span></div></figcaption>
+      </figure>
+      <figure class="rev reveal" style="--d:80ms">
+        <span class="s" aria-label="5 stars">★★★★★</span>
+        <blockquote>“Just had our first cleaning with Jireh Cleaning and I was almost in tears! They did such a great job! Truly meticulous! This will definitely be our regular cleaning service moving forward!”</blockquote>
+        <figcaption class="who"><i>M</i><div>Morgan Scott<span>Google review, Local Guide</span></div></figcaption>
+      </figure>
+      <figure class="rev reveal" style="--d:160ms">
+        <span class="s" aria-label="5 stars">★★★★★</span>
+        <blockquote>“Jireh Cleaning did an amazing job cleaning our home. They were extremely professional and came prepared with everything they needed. It’s such a relief to have someone you can trust to take care of your home. We truly appreciate their hard work, reliability, and the pride they take in what they are doing.”</blockquote>
+        <figcaption class="who"><i>R</i><div>rebecca breaux<span>Google review</span></div></figcaption>
+      </figure>
+    </div>
+    <a class="rev-link reveal" href="https://www.google.com/maps/place/Jireh+Cleaning+and+Care+Services/data=!4m7!3m6!1s0x86213fc0cc1b80f5:0xe0c82b1ac540f75e!8m2!3d30.9373736!4d-91.40087!16s%2Fg%2F11jj6n48h6!19sChIJ9YAbzMA_IYYRXvdAxRoryOA" target="_blank" rel="noopener">Read all 45 reviews on Google Maps</a>
+  </div>
+</section>
+
+<section class="section area" id="area">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">Service area</span>
+      <h2 class="h2 reveal" style="--d:80ms">Based in Thibodaux. Cleaning across the bayou.</h2>
+      <p class="lead reveal" style="--d:140ms">We come to you. Not sure if your street is covered? Send a text and we will let you know.</p>
+      <div class="towns reveal" style="--d:180ms">
+        <span class="home">Thibodaux</span><span>Houma</span><span>Raceland</span><span>Lockport</span><span>Napoleonville</span><span>Schriever</span>
+      </div>
+      <div class="hours reveal" style="--d:220ms" id="hours">
+        <div data-day="1"><span>Monday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="2"><span>Tuesday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="3"><span>Wednesday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="4"><span>Thursday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="5"><span>Friday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="6"><span>Saturday</span><span>8 AM to 5 PM</span></div>
+        <div data-day="0"><span>Sunday</span><span>Closed</span></div>
+      </div>
+    </div>
+    <div class="reveal" style="--d:120ms">
+      <div class="map">
+        <iframe title="Map of Thibodaux, LA" src="https://maps.google.com/maps?q=Thibodaux%2C%20LA&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="map-link" href="https://www.google.com/maps/place/Jireh+Cleaning+and+Care+Services/data=!4m7!3m6!1s0x86213fc0cc1b80f5:0xe0c82b1ac540f75e!8m2!3d30.9373736!4d-91.40087!16s%2Fg%2F11jj6n48h6!19sChIJ9YAbzMA_IYYRXvdAxRoryOA" target="_blank" rel="noopener">View Jireh Cleaning and Care Services on Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">FAQ</span>
+      <h2 class="h2 reveal" style="--d:80ms">Good questions, quick answers.</h2>
+      <p class="lead reveal" style="--d:140ms">Anything else? Call or text (985) 381-6640, Monday to Saturday.</p>
+    </div>
+    <div class="faq-list">
+      <details class="reveal" open><summary>Do you bring your own supplies?</summary><p>Yes. Our team arrives with cleaning products, cloths, vacuums and mops. If you prefer a certain product for your floors or counters, leave it out and we will use it.</p></details>
+      <details class="reveal"><summary>What is the difference between a standard and a deep clean?</summary><p>A standard clean keeps a home in good shape: surfaces, bathrooms, kitchen and floors. A deep clean adds the build up jobs, like baseboards, inside the oven and fridge, grout, ceiling fans and door frames. Most first visits are a deep clean.</p></details>
+      <details class="reveal"><summary>What does post construction cleanup include?</summary><p>After the contractors finish, we remove the fine dust and debris left behind: vents, light fixtures, window sills and tracks, cabinets inside and out, fixtures, and every floor, usually with more than one pass.</p></details>
+      <details class="reveal"><summary>Do I need to be home during the clean?</summary><p>No. Many clients leave a key or share a door code. Tell us what works best for you when you book.</p></details>
+      <details class="reveal"><summary>Are the prices on this page final?</summary><p>The prices shown are samples. Your quote depends on the size of the home, its condition and any add ons. We confirm the price with you before we start.</p></details>
+      <details class="reveal"><summary>Which days do you work?</summary><p>Monday through Saturday, 8 AM to 5 PM. We are closed on Sundays, and holiday hours may differ.</p></details>
+      <details class="reveal"><summary>Which areas do you serve?</summary><p>Thibodaux, Houma, Raceland, Lockport, Napoleonville and Schriever. Nearby and not on the list? Send a text and ask.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section book" id="book">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">Book a clean</span>
+      <h2 class="h2 reveal" style="--d:80ms">Ready for a calm, spotless home?</h2>
+      <p class="lead reveal" style="--d:140ms">Fill this in and tap send. Your phone opens a text to our team with your details already written, so you can review it before it goes.</p>
+      <div class="book-contact">
+        <a class="reveal" style="--d:180ms" href="tel:+19853816640"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Call or text</small>(985) 381-6640</span></a>
+        <div class="reveal" style="--d:220ms"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><small>Hours</small>Mon to Sat, 8 AM to 5 PM. Sun closed.</span></div>
+        <div class="reveal" style="--d:260ms"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><span><small>Service area</small>Thibodaux, LA and nearby towns</span></div>
+      </div>
+    </div>
+    <form class="bform reveal" id="bookForm" style="--d:120ms" novalidate>
+      <div class="full"><h3>Request a quote</h3><p>Takes about a minute. Sample form for this preview.</p></div>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required placeholder="First and last name"></div>
+      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(985) 555 0123"></div>
+      <div class="field"><label for="f-town">Town</label>
+        <select id="f-town" name="town"><option>Thibodaux</option><option>Houma</option><option>Raceland</option><option>Lockport</option><option>Napoleonville</option><option>Schriever</option><option>Other nearby town</option></select></div>
+      <div class="field"><label for="f-service">Service</label>
+        <select id="f-service" name="service"><option>Standard home cleaning</option><option selected>Deep cleaning</option><option>Post construction cleanup</option><option>Move in or move out</option><option>Weekly plan</option><option>Biweekly plan</option><option>Monthly plan</option></select></div>
+      <div class="field"><label for="f-size">Home size</label>
+        <select id="f-size" name="size"><option>1 to 2 bedrooms</option><option selected>3 bedrooms</option><option>4+ bedrooms</option></select></div>
+      <div class="field"><label for="f-day">Preferred day</label><input id="f-day" name="day" type="date"></div>
+      <div class="field full"><label for="f-notes">Anything we should know?</label><textarea id="f-notes" name="notes" placeholder="Pets, gate codes, recent renovation, rooms to focus on"></textarea></div>
+      <div class="full"><button class="pill dark" type="submit">Send by text</button></div>
+      <p class="form-msg full" id="formMsg" role="status" aria-live="polite"></p>
+      <p class="form-fine full">Opens your messaging app with a text to (985) 381-6640. Nothing is sent until you tap send there.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M2.5 9c2.5 0 2.5 4.2 5 4.2S10 9 12 9s2.5 4.2 5 4.2S19.5 9 21.5 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M2.5 15c2.5 0 2.5 4.2 5 4.2S10 15 12 15s2.5 4.2 5 4.2S19.5 15 21.5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+        </svg>
+        Jireh Cleaning
+      </a>
+      <p>Jireh Cleaning and Care Services. Professional residential cleaning, deep cleaning and post construction cleanup in Thibodaux, LA.</p>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="#services">Standard cleaning</a></li><li><a href="#services">Deep cleaning</a></li><li><a href="#services">Post construction</a></li><li><a href="#plans">Recurring plans</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+19853816640">(985) 381-6640</a></li><li>Mon to Sat, 8 AM to 5 PM</li><li>Sunday closed</li></ul></div>
+    <div><h4>Find us</h4><ul><li><a href="https://www.google.com/maps/place/Jireh+Cleaning+and+Care+Services/data=!4m7!3m6!1s0x86213fc0cc1b80f5:0xe0c82b1ac540f75e!8m2!3d30.9373736!4d-91.40087!16s%2Fg%2F11jj6n48h6!19sChIJ9YAbzMA_IYYRXvdAxRoryOA" target="_blank" rel="noopener">Google Maps</a></li><li><a href="#area">Service area</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div class="base"><span>© 2026 Jireh Cleaning and Care Services. Thibodaux, LA.</span><span>Sample prices shown for preview purposes.</span></div>
+  </div>
+</footer>
+
+<div class="preview-pill" id="previewPill" role="note">
+  <span>Preview built by Diland for Jireh Cleaning and Care Services. Some details are sample content.</span>
+  <button type="button" aria-label="Close note" id="pillClose">×</button>
+</div>
+
+<script type="module">
+const root = document.documentElement;
+root.classList.add("anim");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- Lenis smooth scroll (dynamic import so a CDN failure never blocks the page) ---------- */
+let lenis = null;
+import("https://unpkg.com/lenis@1.3.19/dist/lenis.mjs")
+  .then((mod) => {
+    const Lenis = mod.default || mod.Lenis;
+    lenis = new Lenis({ smoothWheel: true });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  })
+  .catch(() => { root.style.scrollBehavior = "smooth"; });
+
+function scrollToTarget(el) {
+  if (!el) return;
+  if (lenis) lenis.scrollTo(el, { offset: 0, duration: 1.2 });
+  else el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const id = a.getAttribute("href");
+  if (id.length < 2) return;
+  const el = document.querySelector(id);
+  if (!el) return;
+  e.preventDefault();
+  closeSheet();
+  if (a.dataset.plan) setSelect("f-service", a.dataset.plan);
+  scrollToTarget(el);
+});
+
+/* ---------- hero entrance (Flowstate stagger) ---------- */
+document.querySelectorAll("[data-words]").forEach((el) => {
+  const base = +el.dataset.delay, stagger = +el.dataset.stagger, dur = +el.dataset.dur, y = el.dataset.y + "px";
+  let i = 0;
+  const wrapText = (node) => {
+    const frag = document.createDocumentFragment();
+    node.textContent.split(/(\s+)/).forEach((part) => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
+      const s = document.createElement("span");
+      s.className = "w";
+      s.textContent = part;
+      s.style.setProperty("--wy", y);
+      s.style.setProperty("--wd", dur + "ms");
+      s.style.transitionDelay = (base + i * stagger) + "ms";
+      s.dataset.wi = i++;
+      frag.appendChild(s);
+    });
+    return frag;
+  };
+  [...el.childNodes].forEach((n) => {
+    if (n.nodeType === 3) el.replaceChild(wrapText(n), n);
+    else if (n.nodeType === 1) { const f = wrapText(n); n.textContent = ""; n.appendChild(f); }
+  });
+});
+function revealHero() {
+  document.querySelectorAll(".hero [data-r], .hero [data-r].topnav").forEach((el) => {
+    setTimeout(() => el.classList.add("on"), reduceMotion ? 0 : +(el.dataset.delay || 0));
+  });
+  document.querySelectorAll(".hero .w").forEach((w) => w.classList.add("on"));
+}
+requestAnimationFrame(() => requestAnimationFrame(revealHero));
+// Hard failsafe: everything in the hero is visible after 6s no matter what.
+setTimeout(() => {
+  document.querySelectorAll(".hero [data-r], .hero .w").forEach((el) => { el.classList.add("on"); el.style.transitionDelay = "0ms"; });
+}, 6000);
+
+/* ---------- scroll reveals ---------- */
+const revealEls = document.querySelectorAll(".reveal, .intro-photo");
+if ("IntersectionObserver" in window && !reduceMotion) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (en.isIntersecting) {
+        en.target.classList.add("in");
+        if (en.target.classList.contains("panel")) tickPanel(en.target);
+        io.unobserve(en.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.01 });
+  revealEls.forEach((el) => io.observe(el));
+} else {
+  revealEls.forEach((el) => el.classList.add("in"));
+}
+
+/* ---------- the signature: busy to calm fluid ---------- */
+const hero = document.querySelector(".hero");
+const canvas = document.getElementById("fluid");
+let calmStart = performance.now();
+let heroVisible = true;
+const smooth = (a, b, x) => { const t = Math.min(Math.max((x - a) / (b - a), 0), 1); return t * t * (3 - 2 * t); };
+function getCalm() {
+  if (reduceMotion) return 1;
+  const t = (performance.now() - calmStart) / 1000;
+  const timeCalm = smooth(1.4, 6.5, t);
+  const scrollCalm = smooth(0, hero.offsetHeight * 0.55, window.scrollY);
+  return Math.max(timeCalm, scrollCalm);
+}
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver((en) => { heroVisible = en[0].isIntersecting; }).observe(hero);
+}
+
+function fluidSimulation(canvas, opts = {}) {
+    const getCalm = opts.getCalm || (() => 1);
+    const isActive = opts.isActive || (() => true);
+    let calmNow = 0;
+    const lerp = (a, b, t) => a + (b - a) * t;
+    canvas.width = canvas.clientWidth;
+    canvas.height = canvas.clientHeight;
+
+    let config = {
+        SIM_RESOLUTION: 200,
+        DYE_RESOLUTION: 512,
+        DENSITY_DISSIPATION: 0.958, // trails fade so idle swirls stay dynamic, not saturated
+        VELOCITY_DISSIPATION: 0.96,
+        PRESSURE_DISSIPATION: 0.8,
+        PRESSURE_ITERATIONS: 20,
+        CURL: 42,                   // extra swirl for the marbled look
+        SPLAT_RADIUS: 0.22,         // fatter ink blobs
+        SHADING: true,
+        COLORFUL: true,
+        PAUSED: false,
+        BACK_COLOR: { r: 5, g: 24, b: 21 }, // deep bayou green base
+        TRANSPARENT: false,
+        BLOOM: false,
+        BLOOM_ITERATIONS: 8,
+        BLOOM_RESOLUTION: 256,
+        BLOOM_INTENSITY: 0.8,
+        BLOOM_THRESHOLD: 0.8,
+        BLOOM_SOFT_KNEE: 0.7
+    }
+
+    function pointerPrototype() {
+        this.id = -1;
+        this.x = 0;
+        this.y = 0;
+        this.dx = 0;
+        this.dy = 0;
+        this.down = false;
+        this.moved = false;
+        this.color = [30, 0, 300];
+    }
+
+    let pointers = [];
+    let splatStack = [];
+    let bloomFramebuffers = [];
+    pointers.push(new pointerPrototype());
+
+    const { gl, ext } = getWebGLContext(canvas);
+
+    if (isMobile())
+        config.SHADING = false;
+    if (!ext.supportLinearFiltering) {
+        config.SHADING = false;
+        config.BLOOM = false;
+    }
+
+    function getWebGLContext(canvas) {
+        const params = { alpha: true, depth: false, stencil: false, antialias: false, preserveDrawingBuffer: false };
+
+        let gl = canvas.getContext('webgl2', params);
+        const isWebGL2 = !!gl;
+        if (!isWebGL2)
+            gl = canvas.getContext('webgl', params) || canvas.getContext('experimental-webgl', params);
+        if (!gl) throw new Error('WebGL unavailable');
+
+        let halfFloat;
+        let supportLinearFiltering;
+        if (isWebGL2) {
+            gl.getExtension('EXT_color_buffer_float');
+            supportLinearFiltering = gl.getExtension('OES_texture_float_linear');
+        } else {
+            halfFloat = gl.getExtension('OES_texture_half_float');
+            if (!halfFloat) throw new Error('No half float support');
+            supportLinearFiltering = gl.getExtension('OES_texture_half_float_linear');
+        }
+
+        gl.clearColor(0.0, 0.0, 0.0, 1.0);
+
+        const halfFloatTexType = isWebGL2 ? gl.HALF_FLOAT : halfFloat.HALF_FLOAT_OES;
+        let formatRGBA;
+        let formatRG;
+        let formatR;
+
+        if (isWebGL2) {
+            formatRGBA = getSupportedFormat(gl, gl.RGBA16F, gl.RGBA, halfFloatTexType);
+            formatRG = getSupportedFormat(gl, gl.RG16F, gl.RG, halfFloatTexType);
+            formatR = getSupportedFormat(gl, gl.R16F, gl.RED, halfFloatTexType);
+        }
+        else {
+            formatRGBA = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+            formatRG = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+            formatR = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+        }
+
+        if (!formatRGBA || !formatRG || !formatR) throw new Error('No render texture format');
+        return {
+            gl,
+            ext: {
+                formatRGBA,
+                formatRG,
+                formatR,
+                halfFloatTexType,
+                supportLinearFiltering
+            }
+        };
+    }
+
+    function getSupportedFormat(gl, internalFormat, format, type) {
+        if (!supportRenderTextureFormat(gl, internalFormat, format, type)) {
+            switch (internalFormat) {
+                case gl.R16F:
+                    return getSupportedFormat(gl, gl.RG16F, gl.RG, type);
+                case gl.RG16F:
+                    return getSupportedFormat(gl, gl.RGBA16F, gl.RGBA, type);
+                default:
+                    return null;
+            }
+        }
+
+        return {
+            internalFormat,
+            format
+        }
+    }
+
+    function supportRenderTextureFormat(gl, internalFormat, format, type) {
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, internalFormat, 4, 4, 0, format, type, null);
+
+        let fbo = gl.createFramebuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+
+        const status = gl.checkFramebufferStatus(gl.FRAMEBUFFER);
+        if (status != gl.FRAMEBUFFER_COMPLETE)
+            return false;
+        return true;
+    }
+
+    function clamp01(input) {
+        return Math.min(Math.max(input, 0), 1);
+    }
+
+    function isMobile() {
+        return /Mobi|Android/i.test(navigator.userAgent);
+    }
+
+    class GLProgram {
+        constructor(vertexShader, fragmentShader) {
+            this.uniforms = {};
+            this.program = gl.createProgram();
+
+            gl.attachShader(this.program, vertexShader);
+            gl.attachShader(this.program, fragmentShader);
+            gl.linkProgram(this.program);
+
+            if (!gl.getProgramParameter(this.program, gl.LINK_STATUS))
+                throw gl.getProgramInfoLog(this.program);
+
+            const uniformCount = gl.getProgramParameter(this.program, gl.ACTIVE_UNIFORMS);
+            for (let i = 0; i < uniformCount; i++) {
+                const uniformName = gl.getActiveUniform(this.program, i).name;
+                this.uniforms[uniformName] = gl.getUniformLocation(this.program, uniformName);
+            }
+        }
+
+        bind() {
+            gl.useProgram(this.program);
+        }
+    }
+
+    function compileShader(type, source) {
+        const shader = gl.createShader(type);
+        gl.shaderSource(shader, source);
+        gl.compileShader(shader);
+
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS))
+            throw gl.getShaderInfoLog(shader);
+
+        return shader;
+    };
+
+    const baseVertexShader = compileShader(gl.VERTEX_SHADER, `
+        precision highp float;
+        attribute vec2 aPosition;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform vec2 texelSize;
+        void main () {
+            vUv = aPosition * 0.5 + 0.5;
+            vL = vUv - vec2(texelSize.x, 0.0);
+            vR = vUv + vec2(texelSize.x, 0.0);
+            vT = vUv + vec2(0.0, texelSize.y);
+            vB = vUv - vec2(0.0, texelSize.y);
+            gl_Position = vec4(aPosition, 0.0, 1.0);
+        }
+    `);
+
+    const clearShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform float value;
+        void main () {
+            gl_FragColor = value * texture2D(uTexture, vUv);
+        }
+    `);
+
+    const colorShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        uniform vec4 color;
+        void main () {
+            gl_FragColor = color;
+        }
+    `);
+
+    const backgroundShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform float aspectRatio;
+        #define SCALE 25.0
+        void main () {
+            vec2 uv = floor(vUv * SCALE * vec2(aspectRatio, 1.0));
+            float v = mod(uv.x + uv.y, 2.0);
+            v = v * 0.1 + 0.8;
+            gl_FragColor = vec4(vec3(v), 1.0);
+        }
+    `);
+
+    const displayShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        void main () {
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayBloomShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform sampler2D uBloom;
+        uniform sampler2D uDithering;
+        uniform vec2 ditherScale;
+        void main () {
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            vec3 bloom = texture2D(uBloom, vUv).rgb;
+            vec3 noise = texture2D(uDithering, vUv * ditherScale).rgb;
+            noise = noise * 2.0 - 1.0;
+            bloom += noise / 800.0;
+            bloom = pow(bloom.rgb, vec3(1.0 / 2.2));
+            C += bloom;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayShadingShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform vec2 texelSize;
+        void main () {
+            vec3 L = texture2D(uTexture, vL).rgb;
+            vec3 R = texture2D(uTexture, vR).rgb;
+            vec3 T = texture2D(uTexture, vT).rgb;
+            vec3 B = texture2D(uTexture, vB).rgb;
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float dx = length(R) - length(L);
+            float dy = length(T) - length(B);
+            vec3 n = normalize(vec3(dx, dy, length(texelSize)));
+            vec3 l = vec3(0.0, 0.0, 1.0);
+            float diffuse = clamp(dot(n, l) + 0.7, 0.7, 1.0);
+            C.rgb *= diffuse;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayBloomShadingShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform sampler2D uBloom;
+        uniform sampler2D uDithering;
+        uniform vec2 ditherScale;
+        uniform vec2 texelSize;
+        void main () {
+            vec3 L = texture2D(uTexture, vL).rgb;
+            vec3 R = texture2D(uTexture, vR).rgb;
+            vec3 T = texture2D(uTexture, vT).rgb;
+            vec3 B = texture2D(uTexture, vB).rgb;
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float dx = length(R) - length(L);
+            float dy = length(T) - length(B);
+            vec3 n = normalize(vec3(dx, dy, length(texelSize)));
+            vec3 l = vec3(0.0, 0.0, 1.0);
+            float diffuse = clamp(dot(n, l) + 0.7, 0.7, 1.0);
+            C *= diffuse;
+            vec3 bloom = texture2D(uBloom, vUv).rgb;
+            vec3 noise = texture2D(uDithering, vUv * ditherScale).rgb;
+            noise = noise * 2.0 - 1.0;
+            bloom += noise / 800.0;
+            bloom = pow(bloom.rgb, vec3(1.0 / 2.2));
+            C += bloom;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const bloomPrefilterShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform vec3 curve;
+        uniform float threshold;
+        void main () {
+            vec3 c = texture2D(uTexture, vUv).rgb;
+            float br = max(c.r, max(c.g, c.b));
+            float rq = clamp(br - curve.x, 0.0, curve.y);
+            rq = curve.z * rq * rq;
+            c *= max(rq, br - threshold) / max(br, 0.0001);
+            gl_FragColor = vec4(c, 0.0);
+        }
+    `);
+
+    const bloomBlurShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        void main () {
+            vec4 sum = vec4(0.0);
+            sum += texture2D(uTexture, vL);
+            sum += texture2D(uTexture, vR);
+            sum += texture2D(uTexture, vT);
+            sum += texture2D(uTexture, vB);
+            sum *= 0.25;
+            gl_FragColor = sum;
+        }
+    `);
+
+    const bloomFinalShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform float intensity;
+        void main () {
+            vec4 sum = vec4(0.0);
+            sum += texture2D(uTexture, vL);
+            sum += texture2D(uTexture, vR);
+            sum += texture2D(uTexture, vT);
+            sum += texture2D(uTexture, vB);
+            sum *= 0.25;
+            gl_FragColor = sum * intensity;
+        }
+    `);
+
+    const splatShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTarget;
+        uniform float aspectRatio;
+        uniform vec3 color;
+        uniform vec2 point;
+        uniform float radius;
+        void main () {
+            vec2 p = vUv - point.xy;
+            p.x *= aspectRatio;
+            vec3 splat = exp(-dot(p, p) / radius) * color;
+            vec3 base = texture2D(uTarget, vUv).xyz;
+            gl_FragColor = vec4(base + splat, 1.0);
+        }
+    `);
+
+    const advectionManualFilteringShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uSource;
+        uniform vec2 texelSize;
+        uniform vec2 dyeTexelSize;
+        uniform float dt;
+        uniform float dissipation;
+        vec4 bilerp (sampler2D sam, vec2 uv, vec2 tsize) {
+            vec2 st = uv / tsize - 0.5;
+            vec2 iuv = floor(st);
+            vec2 fuv = fract(st);
+            vec4 a = texture2D(sam, (iuv + vec2(0.5, 0.5)) * tsize);
+            vec4 b = texture2D(sam, (iuv + vec2(1.5, 0.5)) * tsize);
+            vec4 c = texture2D(sam, (iuv + vec2(0.5, 1.5)) * tsize);
+            vec4 d = texture2D(sam, (iuv + vec2(1.5, 1.5)) * tsize);
+            return mix(mix(a, b, fuv.x), mix(c, d, fuv.x), fuv.y);
+        }
+        void main () {
+            vec2 coord = vUv - dt * bilerp(uVelocity, vUv, texelSize).xy * texelSize;
+            gl_FragColor = dissipation * bilerp(uSource, coord, dyeTexelSize);
+            gl_FragColor.a = 1.0;
+        }
+    `);
+
+    const advectionShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uSource;
+        uniform vec2 texelSize;
+        uniform float dt;
+        uniform float dissipation;
+        void main () {
+            vec2 coord = vUv - dt * texture2D(uVelocity, vUv).xy * texelSize;
+            gl_FragColor = dissipation * texture2D(uSource, coord);
+            gl_FragColor.a = 1.0;
+        }
+    `);
+
+    const divergenceShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uVelocity;
+        void main () {
+            float L = texture2D(uVelocity, vL).x;
+            float R = texture2D(uVelocity, vR).x;
+            float T = texture2D(uVelocity, vT).y;
+            float B = texture2D(uVelocity, vB).y;
+            vec2 C = texture2D(uVelocity, vUv).xy;
+            if (vL.x < 0.0) { L = -C.x; }
+            if (vR.x > 1.0) { R = -C.x; }
+            if (vT.y > 1.0) { T = -C.y; }
+            if (vB.y < 0.0) { B = -C.y; }
+            float div = 0.5 * (R - L + T - B);
+            gl_FragColor = vec4(div, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const curlShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uVelocity;
+        void main () {
+            float L = texture2D(uVelocity, vL).y;
+            float R = texture2D(uVelocity, vR).y;
+            float T = texture2D(uVelocity, vT).x;
+            float B = texture2D(uVelocity, vB).x;
+            float vorticity = R - L - T + B;
+            gl_FragColor = vec4(0.5 * vorticity, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const vorticityShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uCurl;
+        uniform float curl;
+        uniform float dt;
+        void main () {
+            float L = texture2D(uCurl, vL).x;
+            float R = texture2D(uCurl, vR).x;
+            float T = texture2D(uCurl, vT).x;
+            float B = texture2D(uCurl, vB).x;
+            float C = texture2D(uCurl, vUv).x;
+            vec2 force = 0.5 * vec2(abs(T) - abs(B), abs(R) - abs(L));
+            force /= length(force) + 0.0001;
+            force *= curl * C;
+            force.y *= -1.0;
+            vec2 vel = texture2D(uVelocity, vUv).xy;
+            gl_FragColor = vec4(vel + force * dt, 0.0, 1.0);
+        }
+    `);
+
+    const pressureShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uPressure;
+        uniform sampler2D uDivergence;
+        vec2 boundary (vec2 uv) {
+            return uv;
+        }
+        void main () {
+            float L = texture2D(uPressure, boundary(vL)).x;
+            float R = texture2D(uPressure, boundary(vR)).x;
+            float T = texture2D(uPressure, boundary(vT)).x;
+            float B = texture2D(uPressure, boundary(vB)).x;
+            float C = texture2D(uPressure, vUv).x;
+            float divergence = texture2D(uDivergence, vUv).x;
+            float pressure = (L + R + B + T - divergence) * 0.25;
+            gl_FragColor = vec4(pressure, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const gradientSubtractShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uPressure;
+        uniform sampler2D uVelocity;
+        vec2 boundary (vec2 uv) {
+            return uv;
+        }
+        void main () {
+            float L = texture2D(uPressure, boundary(vL)).x;
+            float R = texture2D(uPressure, boundary(vR)).x;
+            float T = texture2D(uPressure, boundary(vT)).x;
+            float B = texture2D(uPressure, boundary(vB)).x;
+            vec2 velocity = texture2D(uVelocity, vUv).xy;
+            velocity.xy -= vec2(R - L, T - B);
+            gl_FragColor = vec4(velocity, 0.0, 1.0);
+        }
+    `);
+
+    const blit = (() => {
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, -1, 1, 1, 1, 1, -1]), gl.STATIC_DRAW);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array([0, 1, 2, 0, 2, 3]), gl.STATIC_DRAW);
+        gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+        gl.enableVertexAttribArray(0);
+
+        return (destination) => {
+            gl.bindFramebuffer(gl.FRAMEBUFFER, destination);
+            gl.drawElements(gl.TRIANGLES, 6, gl.UNSIGNED_SHORT, 0);
+        }
+    })();
+
+    let simWidth;
+    let simHeight;
+    let dyeWidth;
+    let dyeHeight;
+    let density;
+    let velocity;
+    let divergence;
+    let curl;
+    let pressure;
+    let bloom;
+
+    let ditheringTexture = createNoiseTexture(256);
+
+    const clearProgram = new GLProgram(baseVertexShader, clearShader);
+    const colorProgram = new GLProgram(baseVertexShader, colorShader);
+    const backgroundProgram = new GLProgram(baseVertexShader, backgroundShader);
+    const displayProgram = new GLProgram(baseVertexShader, displayShader);
+    const displayBloomProgram = new GLProgram(baseVertexShader, displayBloomShader);
+    const displayShadingProgram = new GLProgram(baseVertexShader, displayShadingShader);
+    const displayBloomShadingProgram = new GLProgram(baseVertexShader, displayBloomShadingShader);
+    const bloomPrefilterProgram = new GLProgram(baseVertexShader, bloomPrefilterShader);
+    const bloomBlurProgram = new GLProgram(baseVertexShader, bloomBlurShader);
+    const bloomFinalProgram = new GLProgram(baseVertexShader, bloomFinalShader);
+    const splatProgram = new GLProgram(baseVertexShader, splatShader);
+    const advectionProgram = new GLProgram(baseVertexShader, ext.supportLinearFiltering ? advectionShader : advectionManualFilteringShader);
+    const divergenceProgram = new GLProgram(baseVertexShader, divergenceShader);
+    const curlProgram = new GLProgram(baseVertexShader, curlShader);
+    const vorticityProgram = new GLProgram(baseVertexShader, vorticityShader);
+    const pressureProgram = new GLProgram(baseVertexShader, pressureShader);
+    const gradienSubtractProgram = new GLProgram(baseVertexShader, gradientSubtractShader);
+
+    function initFramebuffers() {
+        let simRes = getResolution(config.SIM_RESOLUTION);
+        let dyeRes = getResolution(config.DYE_RESOLUTION);
+
+        simWidth = simRes.width;
+        simHeight = simRes.height;
+        dyeWidth = dyeRes.width;
+        dyeHeight = dyeRes.height;
+
+        const texType = ext.halfFloatTexType;
+        const rgba = ext.formatRGBA;
+        const rg = ext.formatRG;
+        const r = ext.formatR;
+        const filtering = ext.supportLinearFiltering ? gl.LINEAR : gl.NEAREST;
+
+        if (density == null)
+            density = createDoubleFBO(dyeWidth, dyeHeight, rgba.internalFormat, rgba.format, texType, filtering);
+        else
+            density = resizeDoubleFBO(density, dyeWidth, dyeHeight, rgba.internalFormat, rgba.format, texType, filtering);
+
+        if (velocity == null)
+            velocity = createDoubleFBO(simWidth, simHeight, rg.internalFormat, rg.format, texType, filtering);
+        else
+            velocity = resizeDoubleFBO(velocity, simWidth, simHeight, rg.internalFormat, rg.format, texType, filtering);
+
+        divergence = createFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+        curl = createFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+        pressure = createDoubleFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+
+        initBloomFramebuffers();
+    }
+
+    function initBloomFramebuffers() {
+        let res = getResolution(config.BLOOM_RESOLUTION);
+
+        const texType = ext.halfFloatTexType;
+        const rgba = ext.formatRGBA;
+        const filtering = ext.supportLinearFiltering ? gl.LINEAR : gl.NEAREST;
+
+        bloom = createFBO(res.width, res.height, rgba.internalFormat, rgba.format, texType, filtering);
+
+        bloomFramebuffers.length = 0;
+        for (let i = 0; i < config.BLOOM_ITERATIONS; i++) {
+            let width = res.width >> (i + 1);
+            let height = res.height >> (i + 1);
+
+            if (width < 2 || height < 2) break;
+
+            let fbo = createFBO(width, height, rgba.internalFormat, rgba.format, texType, filtering);
+            bloomFramebuffers.push(fbo);
+        }
+    }
+
+    function createFBO(w, h, internalFormat, format, type, param) {
+        gl.activeTexture(gl.TEXTURE0);
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, param);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, param);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, internalFormat, w, h, 0, format, type, null);
+
+        let fbo = gl.createFramebuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+        gl.viewport(0, 0, w, h);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+
+        return {
+            texture,
+            fbo,
+            width: w,
+            height: h,
+            attach(id) {
+                gl.activeTexture(gl.TEXTURE0 + id);
+                gl.bindTexture(gl.TEXTURE_2D, texture);
+                return id;
+            }
+        };
+    }
+
+    function createDoubleFBO(w, h, internalFormat, format, type, param) {
+        let fbo1 = createFBO(w, h, internalFormat, format, type, param);
+        let fbo2 = createFBO(w, h, internalFormat, format, type, param);
+
+        return {
+            get read() { return fbo1; },
+            set read(value) { fbo1 = value; },
+            get write() { return fbo2; },
+            set write(value) { fbo2 = value; },
+            swap() {
+                let temp = fbo1;
+                fbo1 = fbo2;
+                fbo2 = temp;
+            }
+        }
+    }
+
+    function resizeFBO(target, w, h, internalFormat, format, type, param) {
+        let newFBO = createFBO(w, h, internalFormat, format, type, param);
+        clearProgram.bind();
+        gl.uniform1i(clearProgram.uniforms.uTexture, target.attach(0));
+        gl.uniform1f(clearProgram.uniforms.value, 1);
+        blit(newFBO.fbo);
+        return newFBO;
+    }
+
+    function resizeDoubleFBO(target, w, h, internalFormat, format, type, param) {
+        target.read = resizeFBO(target.read, w, h, internalFormat, format, type, param);
+        target.write = createFBO(w, h, internalFormat, format, type, param);
+        return target;
+    }
+
+    // Procedural noise for dithering (replaces the external LDR texture).
+    function createNoiseTexture(size) {
+        const data = new Uint8Array(size * size * 3);
+        for (let i = 0; i < data.length; i++)
+            data[i] = Math.floor(Math.random() * 256);
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, size, size, 0, gl.RGB, gl.UNSIGNED_BYTE, data);
+        return {
+            texture,
+            width: size,
+            height: size,
+            attach(id) {
+                gl.activeTexture(gl.TEXTURE0 + id);
+                gl.bindTexture(gl.TEXTURE_2D, texture);
+                return id;
+            }
+        };
+    }
+
+    initFramebuffers();
+    // Strong entrance: a dense burst plus several rapid follow-up waves
+    // (drained one-per-frame by input() via splatStack).
+    multipleSplats(34);
+    for (let i = 0; i < 8; i++)
+        splatStack.push(10 + parseInt(Math.random() * 10));
+
+    let lastColorChangeTime = Date.now();
+    let virtualSeeded = false;
+    let orbitAngle = 0;
+    let vPrevX = 0, vPrevY = 0;
+    let virtualColor = null;
+    let lastVColorTime = 0;
+    const engineStart = Date.now();
+    const ORBIT_RADIUS = 300;      // px — the auto-cursor circles the centre at this radius
+    const ORBIT_SPEED = 0.026;     // rad/frame (~4 s per loop)
+    const ORBIT_START_DELAY = 700; // ms after load before the auto-cursor begins (burst plays first)
+
+    let rafHandle = 0;
+    let destroyed = false;
+
+    update();
+
+    function update() {
+        if (destroyed) return;
+        if (!isActive()) {
+            rafHandle = requestAnimationFrame(update);
+            return;
+        }
+        // "Busy to calm": as calm rises the swirl relaxes, murky ink clears
+        // and only soft mint and pearl highlights keep drifting.
+        calmNow = Math.min(Math.max(getCalm(), 0), 1);
+        config.CURL = lerp(56, 12, calmNow);
+        config.DENSITY_DISSIPATION = lerp(0.975, 0.952, calmNow);
+        config.VELOCITY_DISSIPATION = lerp(0.975, 0.955, calmNow);
+        resizeCanvas();
+        driveVirtualPointer();
+        driveClutter();
+        input();
+        if (!config.PAUSED)
+            step(0.016);
+        render(null);
+        rafHandle = requestAnimationFrame(update);
+    }
+
+    // While the home is still "busy", random clutter splats keep landing.
+    function driveClutter() {
+        const mess = 1 - calmNow;
+        if (mess < 0.05) return;
+        if (Math.random() < mess * 0.28) {
+            const color = generateColor(0);
+            color.r *= 5.0;
+            color.g *= 5.0;
+            color.b *= 5.0;
+            const x = canvas.width * Math.random();
+            const y = canvas.height * Math.random();
+            const dx = 700 * mess * (Math.random() - 0.5);
+            const dy = 700 * mess * (Math.random() - 0.5);
+            splat(x, y, dx, dy, color);
+        }
+    }
+
+    function burst() {
+        multipleSplats(34);
+        for (let i = 0; i < 8; i++)
+            splatStack.push(10 + parseInt(Math.random() * 10));
+    }
+
+    // An invisible auto-cursor orbits the centre FOREVER, independent of the real
+    // pointer, splatting bright ink along a gently breathing orbit. Starts a beat
+    // after load so the burst plays first.
+    function driveVirtualPointer() {
+        if (Date.now() - engineStart < ORBIT_START_DELAY)
+            return;
+        const cx = canvas.width / 2;
+        const cy = canvas.height / 2;
+        const base = Math.min(ORBIT_RADIUS, canvas.width * 0.35, canvas.height * 0.35);
+        const r = base * (0.72 + 0.28 * Math.sin(orbitAngle * 0.37) + (1 - calmNow) * 0.22 * Math.sin(orbitAngle * 3.1));
+        orbitAngle += ORBIT_SPEED * (1.9 - 1.3 * calmNow);
+        const x = cx + Math.cos(orbitAngle) * r;
+        const y = cy + Math.sin(orbitAngle) * r;
+        if (!virtualSeeded) {
+            virtualSeeded = true;
+            vPrevX = x;
+            vPrevY = y;
+            return;
+        }
+        if (!virtualColor || Date.now() - lastVColorTime > 120) {
+            virtualColor = generateColor();
+            const vBoost = 3.4 - 1.6 * calmNow;
+            virtualColor.r *= vBoost;
+            virtualColor.g *= vBoost;
+            virtualColor.b *= vBoost;
+            lastVColorTime = Date.now();
+        }
+        const dx = (x - vPrevX) * 9.0;
+        const dy = (y - vPrevY) * 9.0;
+        vPrevX = x;
+        vPrevY = y;
+        splat(x, y, dx, dy, virtualColor);
+    }
+
+    function input() {
+        if (splatStack.length > 0)
+            multipleSplats(splatStack.pop());
+
+        for (let i = 0; i < pointers.length; i++) {
+            const p = pointers[i];
+            if (p.moved) {
+                splat(p.x, p.y, p.dx, p.dy, p.color);
+                p.moved = false;
+            }
+        }
+
+        if (!config.COLORFUL)
+            return;
+
+        if (lastColorChangeTime + 100 < Date.now()) {
+            lastColorChangeTime = Date.now();
+            for (let i = 0; i < pointers.length; i++) {
+                const p = pointers[i];
+                p.color = generateColor(1);
+            }
+        }
+    }
+
+    function step(dt) {
+        gl.disable(gl.BLEND);
+        gl.viewport(0, 0, simWidth, simHeight);
+
+        curlProgram.bind();
+        gl.uniform2f(curlProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(curlProgram.uniforms.uVelocity, velocity.read.attach(0));
+        blit(curl.fbo);
+
+        vorticityProgram.bind();
+        gl.uniform2f(vorticityProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(vorticityProgram.uniforms.uVelocity, velocity.read.attach(0));
+        gl.uniform1i(vorticityProgram.uniforms.uCurl, curl.attach(1));
+        gl.uniform1f(vorticityProgram.uniforms.curl, config.CURL);
+        gl.uniform1f(vorticityProgram.uniforms.dt, dt);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        divergenceProgram.bind();
+        gl.uniform2f(divergenceProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(divergenceProgram.uniforms.uVelocity, velocity.read.attach(0));
+        blit(divergence.fbo);
+
+        clearProgram.bind();
+        gl.uniform1i(clearProgram.uniforms.uTexture, pressure.read.attach(0));
+        gl.uniform1f(clearProgram.uniforms.value, config.PRESSURE_DISSIPATION);
+        blit(pressure.write.fbo);
+        pressure.swap();
+
+        pressureProgram.bind();
+        gl.uniform2f(pressureProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(pressureProgram.uniforms.uDivergence, divergence.attach(0));
+        for (let i = 0; i < config.PRESSURE_ITERATIONS; i++) {
+            gl.uniform1i(pressureProgram.uniforms.uPressure, pressure.read.attach(1));
+            blit(pressure.write.fbo);
+            pressure.swap();
+        }
+
+        gradienSubtractProgram.bind();
+        gl.uniform2f(gradienSubtractProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(gradienSubtractProgram.uniforms.uPressure, pressure.read.attach(0));
+        gl.uniform1i(gradienSubtractProgram.uniforms.uVelocity, velocity.read.attach(1));
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        advectionProgram.bind();
+        gl.uniform2f(advectionProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        if (!ext.supportLinearFiltering)
+            gl.uniform2f(advectionProgram.uniforms.dyeTexelSize, 1.0 / simWidth, 1.0 / simHeight);
+        let velocityId = velocity.read.attach(0);
+        gl.uniform1i(advectionProgram.uniforms.uVelocity, velocityId);
+        gl.uniform1i(advectionProgram.uniforms.uSource, velocityId);
+        gl.uniform1f(advectionProgram.uniforms.dt, dt);
+        gl.uniform1f(advectionProgram.uniforms.dissipation, config.VELOCITY_DISSIPATION);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        gl.viewport(0, 0, dyeWidth, dyeHeight);
+
+        if (!ext.supportLinearFiltering)
+            gl.uniform2f(advectionProgram.uniforms.dyeTexelSize, 1.0 / dyeWidth, 1.0 / dyeHeight);
+        gl.uniform1i(advectionProgram.uniforms.uVelocity, velocity.read.attach(0));
+        gl.uniform1i(advectionProgram.uniforms.uSource, density.read.attach(1));
+        gl.uniform1f(advectionProgram.uniforms.dissipation, config.DENSITY_DISSIPATION);
+        blit(density.write.fbo);
+        density.swap();
+    }
+
+    function render(target) {
+        if (config.BLOOM)
+            applyBloom(density.read, bloom);
+
+        if (target == null || !config.TRANSPARENT) {
+            gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+            gl.enable(gl.BLEND);
+        }
+        else {
+            gl.disable(gl.BLEND);
+        }
+
+        let width = target == null ? gl.drawingBufferWidth : dyeWidth;
+        let height = target == null ? gl.drawingBufferHeight : dyeHeight;
+
+        gl.viewport(0, 0, width, height);
+
+        if (!config.TRANSPARENT) {
+            colorProgram.bind();
+            let bc = config.BACK_COLOR;
+            gl.uniform4f(colorProgram.uniforms.color, bc.r / 255, bc.g / 255, bc.b / 255, 1);
+            blit(target);
+        }
+
+        if (target == null && config.TRANSPARENT) {
+            backgroundProgram.bind();
+            gl.uniform1f(backgroundProgram.uniforms.aspectRatio, canvas.width / canvas.height);
+            blit(null);
+        }
+
+        if (config.SHADING) {
+            let program = config.BLOOM ? displayBloomShadingProgram : displayShadingProgram;
+            program.bind();
+            gl.uniform2f(program.uniforms.texelSize, 1.0 / width, 1.0 / height);
+            gl.uniform1i(program.uniforms.uTexture, density.read.attach(0));
+            if (config.BLOOM) {
+                gl.uniform1i(program.uniforms.uBloom, bloom.attach(1));
+                gl.uniform1i(program.uniforms.uDithering, ditheringTexture.attach(2));
+                let scale = getTextureScale(ditheringTexture, width, height);
+                gl.uniform2f(program.uniforms.ditherScale, scale.x, scale.y);
+            }
+        }
+        else {
+            let program = config.BLOOM ? displayBloomProgram : displayProgram;
+            program.bind();
+            gl.uniform1i(program.uniforms.uTexture, density.read.attach(0));
+            if (config.BLOOM) {
+                gl.uniform1i(program.uniforms.uBloom, bloom.attach(1));
+                gl.uniform1i(program.uniforms.uDithering, ditheringTexture.attach(2));
+                let scale = getTextureScale(ditheringTexture, width, height);
+                gl.uniform2f(program.uniforms.ditherScale, scale.x, scale.y);
+            }
+        }
+
+        blit(target);
+    }
+
+    function applyBloom(source, destination) {
+        if (bloomFramebuffers.length < 2)
+            return;
+
+        let last = destination;
+
+        gl.disable(gl.BLEND);
+        bloomPrefilterProgram.bind();
+        let knee = config.BLOOM_THRESHOLD * config.BLOOM_SOFT_KNEE + 0.0001;
+        let curve0 = config.BLOOM_THRESHOLD - knee;
+        let curve1 = knee * 2;
+        let curve2 = 0.25 / knee;
+        gl.uniform3f(bloomPrefilterProgram.uniforms.curve, curve0, curve1, curve2);
+        gl.uniform1f(bloomPrefilterProgram.uniforms.threshold, config.BLOOM_THRESHOLD);
+        gl.uniform1i(bloomPrefilterProgram.uniforms.uTexture, source.attach(0));
+        gl.viewport(0, 0, last.width, last.height);
+        blit(last.fbo);
+
+        bloomBlurProgram.bind();
+        for (let i = 0; i < bloomFramebuffers.length; i++) {
+            let dest = bloomFramebuffers[i];
+            gl.uniform2f(bloomBlurProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+            gl.uniform1i(bloomBlurProgram.uniforms.uTexture, last.attach(0));
+            gl.viewport(0, 0, dest.width, dest.height);
+            blit(dest.fbo);
+            last = dest;
+        }
+
+        gl.blendFunc(gl.ONE, gl.ONE);
+        gl.enable(gl.BLEND);
+
+        for (let i = bloomFramebuffers.length - 2; i >= 0; i--) {
+            let baseTex = bloomFramebuffers[i];
+            gl.uniform2f(bloomBlurProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+            gl.uniform1i(bloomBlurProgram.uniforms.uTexture, last.attach(0));
+            gl.viewport(0, 0, baseTex.width, baseTex.height);
+            blit(baseTex.fbo);
+            last = baseTex;
+        }
+
+        gl.disable(gl.BLEND);
+        bloomFinalProgram.bind();
+        gl.uniform2f(bloomFinalProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+        gl.uniform1i(bloomFinalProgram.uniforms.uTexture, last.attach(0));
+        gl.uniform1f(bloomFinalProgram.uniforms.intensity, config.BLOOM_INTENSITY);
+        gl.viewport(0, 0, destination.width, destination.height);
+        blit(destination.fbo);
+    }
+
+    function splat(x, y, dx, dy, color) {
+        gl.viewport(0, 0, simWidth, simHeight);
+        splatProgram.bind();
+        gl.uniform1i(splatProgram.uniforms.uTarget, velocity.read.attach(0));
+        gl.uniform1f(splatProgram.uniforms.aspectRatio, canvas.width / canvas.height);
+        gl.uniform2f(splatProgram.uniforms.point, x / canvas.width, 1.0 - y / canvas.height);
+        gl.uniform3f(splatProgram.uniforms.color, dx, -dy, 1.0);
+        gl.uniform1f(splatProgram.uniforms.radius, config.SPLAT_RADIUS / 100.0);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        gl.viewport(0, 0, dyeWidth, dyeHeight);
+        gl.uniform1i(splatProgram.uniforms.uTarget, density.read.attach(0));
+        gl.uniform3f(splatProgram.uniforms.color, color.r, color.g, color.b);
+        blit(density.write.fbo);
+        density.swap();
+    }
+
+    function multipleSplats(amount) {
+        for (let i = 0; i < amount; i++) {
+            const color = generateColor();
+            color.r *= 10.0;
+            color.g *= 10.0;
+            color.b *= 10.0;
+            const x = canvas.width * Math.random();
+            const y = canvas.height * Math.random();
+            const dx = 1000 * (Math.random() - 0.5);
+            const dy = 1000 * (Math.random() - 0.5);
+            splat(x, y, dx, dy, color);
+        }
+    }
+
+    function resizeCanvas() {
+        if (canvas.width != canvas.clientWidth || canvas.height != canvas.clientHeight) {
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+            initFramebuffers();
+        }
+    }
+
+    // The canvas renders BEHIND page content, so pointer data is read from window
+    // events and mapped into canvas space via its bounding rect. Listeners are
+    // passive and never preventDefault, so page scroll is untouched.
+    function pointerPos(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+
+    const teardown = [];
+    function on(target, type, handler, opts) {
+        target.addEventListener(type, handler, opts);
+        teardown.push(() => target.removeEventListener(type, handler, opts));
+    }
+
+    on(window, 'mousemove', e => {
+        const { x, y } = pointerPos(e.clientX, e.clientY);
+        const p = pointers[0];
+        if (!p.everMoved) {
+            p.everMoved = true;
+            p.x = x;
+            p.y = y;
+            p.down = true;
+            return;
+        }
+        p.down = true;
+        p.moved = true;
+        p.dx = (x - p.x) * 5.0;
+        p.dy = (y - p.y) * 5.0;
+        p.x = x;
+        p.y = y;
+        p.color = generateColor(1);
+    });
+
+    on(window, 'touchmove', e => {
+        const touches = e.targetTouches;
+        for (let i = 0; i < touches.length; i++) {
+            if (i >= pointers.length)
+                pointers.push(new pointerPrototype());
+            const p = pointers[i];
+            const { x, y } = pointerPos(touches[i].clientX, touches[i].clientY);
+            p.down = true;
+            p.moved = p.everMoved === true;
+            p.everMoved = true;
+            p.dx = (x - p.x) * 8.0;
+            p.dy = (y - p.y) * 8.0;
+            p.x = x;
+            p.y = y;
+        }
+    }, { passive: true });
+
+    on(window, 'touchstart', e => {
+        const touches = e.targetTouches;
+        for (let i = 0; i < touches.length; i++) {
+            if (i >= pointers.length)
+                pointers.push(new pointerPrototype());
+            const p = pointers[i];
+            const { x, y } = pointerPos(touches[i].clientX, touches[i].clientY);
+            p.id = touches[i].identifier;
+            p.down = true;
+            p.x = x;
+            p.y = y;
+            p.color = generateColor(1);
+        }
+    }, { passive: true });
+
+    on(window, 'mouseup', () => {
+        pointers[0].down = false;
+    });
+
+    on(window, 'touchend', e => {
+        const touches = e.changedTouches;
+        for (let i = 0; i < touches.length; i++)
+            for (let j = 0; j < pointers.length; j++)
+                if (touches[i].identifier == pointers[j].id)
+                    pointers[j].down = false;
+    });
+
+    return {
+        burst,
+        destroy() {
+            destroyed = true;
+            if (rafHandle) cancelAnimationFrame(rafHandle);
+            for (const off of teardown) off();
+        }
+    };
+
+    function generateColor(calmOverride) {
+        // Two ink families. "Busy": murky clay, rust and dusty mauve.
+        // "Calm": clean mint, aqua and teal with pearly white glints.
+        const calm = calmOverride === undefined ? calmNow : calmOverride;
+        let c;
+        if (Math.random() >= calm) {
+            const roll = Math.random();
+            if (roll < 0.5) c = HSVtoRGB(0.02 + Math.random() * 0.06, 0.7, 0.62);
+            else if (roll < 0.8) c = HSVtoRGB(0.86 + Math.random() * 0.1, 0.42, 0.5);
+            else c = HSVtoRGB(0.1 + Math.random() * 0.06, 0.55, 0.42);
+        } else {
+            if (Math.random() < 0.22) c = HSVtoRGB(0.45, 0.08, 0.95);
+            else c = HSVtoRGB(0.42 + Math.random() * 0.12, 0.55 + Math.random() * 0.2, 1.0);
+        }
+        c.r *= 0.92;
+        c.g *= 0.92;
+        c.b *= 0.92;
+        return c;
+    }
+
+    function HSVtoRGB(h, s, v) {
+        let r, g, b, i, f, p, q, t;
+        i = Math.floor(h * 6);
+        f = h * 6 - i;
+        p = v * (1 - s);
+        q = v * (1 - f * s);
+        t = v * (1 - (1 - f) * s);
+
+        switch (i % 6) {
+            case 0: r = v, g = t, b = p; break;
+            case 1: r = q, g = v, b = p; break;
+            case 2: r = p, g = v, b = t; break;
+            case 3: r = p, g = q, b = v; break;
+            case 4: r = t, g = p, b = v; break;
+            case 5: r = v, g = p, b = q; break;
+        }
+        return { r, g, b };
+    }
+
+    function getResolution(resolution) {
+        let aspectRatio = gl.drawingBufferWidth / gl.drawingBufferHeight;
+        if (aspectRatio < 1)
+            aspectRatio = 1.0 / aspectRatio;
+
+        let max = Math.round(resolution * aspectRatio);
+        let min = Math.round(resolution);
+
+        if (gl.drawingBufferWidth > gl.drawingBufferHeight)
+            return { width: max, height: min };
+        else
+            return { width: min, height: max };
+    }
+
+    function getTextureScale(texture, width, height) {
+        return { x: width / texture.width, y: height / texture.height };
+    }
+}
+
+
+let fluid = null;
+try {
+  fluid = fluidSimulation(canvas, { getCalm, isActive: () => heroVisible && !document.hidden });
+} catch (err) {
+  root.classList.add("no-gl");
+}
+
+const calmLbl = document.getElementById("calmLbl");
+const calmFill = document.getElementById("calmFill");
+const labels = [[0.0, "Busy week"], [0.35, "Wiping it down"], [0.7, "Almost there"], [0.97, "Calm and spotless"]];
+function tickMeter() {
+  const c = getCalm();
+  calmFill.style.transform = "scaleX(" + c.toFixed(3) + ")";
+  let txt = labels[0][1];
+  for (const [th, l] of labels) if (c >= th) txt = l;
+  if (calmLbl.textContent !== txt) calmLbl.textContent = txt;
+  requestAnimationFrame(tickMeter);
+}
+requestAnimationFrame(tickMeter);
+document.getElementById("replay").addEventListener("click", () => {
+  calmStart = performance.now();
+  if (fluid) fluid.burst();
+  if (window.scrollY > 0) scrollToTarget(hero);
+});
+
+/* ---------- mobile menu ---------- */
+const sheet = document.getElementById("sheet");
+const menuBtn = document.querySelector(".topnav .menu-btn");
+function closeSheet() {
+  sheet.classList.remove("open");
+  sheet.setAttribute("aria-hidden", "true");
+  menuBtn.setAttribute("aria-expanded", "false");
+}
+menuBtn.addEventListener("click", () => {
+  sheet.classList.add("open");
+  sheet.setAttribute("aria-hidden", "false");
+  menuBtn.setAttribute("aria-expanded", "true");
+});
+document.getElementById("sheetClose").addEventListener("click", closeSheet);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
+
+/* ---------- sample price switch ---------- */
+const PRICES = {
+  s: { std: 130, deep: 240, post: 350, move: 280, weekly: 105, biweekly: 115, monthly: 135 },
+  m: { std: 160, deep: 290, post: 420, move: 340, weekly: 125, biweekly: 140, monthly: 160 },
+  l: { std: 210, deep: 370, post: 540, move: 430, weekly: 160, biweekly: 180, monthly: 205 }
+};
+const SIZE_LABEL = { s: "1 to 2 bedrooms", m: "3 bedrooms", l: "4+ bedrooms" };
+function animateNumber(el, to) {
+  const from = parseInt(el.textContent.replace(/\D/g, ""), 10) || to;
+  const t0 = performance.now(), d = 500;
+  const step = (t) => {
+    const k = Math.min((t - t0) / d, 1), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = "$" + Math.round(from + (to - from) * e);
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+document.querySelectorAll(".size-switch button").forEach((b) => {
+  b.addEventListener("click", () => {
+    const size = b.dataset.size;
+    document.querySelectorAll(".size-switch button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    document.querySelectorAll("[data-p]").forEach((el) => animateNumber(el, PRICES[size][el.dataset.p]));
+    setSelect("f-size", SIZE_LABEL[size]);
+  });
+});
+
+/* ---------- before / after ---------- */
+const baFrame = document.getElementById("baFrame");
+const baRange = document.getElementById("baRange");
+baRange.addEventListener("input", () => baFrame.style.setProperty("--pos", baRange.value + "%"));
+const grime = document.getElementById("grime");
+function paintGrime() {
+  const r = baFrame.getBoundingClientRect();
+  if (!r.width) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  grime.width = Math.round(r.width * dpr);
+  grime.height = Math.round(r.height * dpr);
+  const g = grime.getContext("2d");
+  const W = grime.width, H = grime.height;
+  let seed = 7;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  g.clearRect(0, 0, W, H);
+  g.fillStyle = "rgba(70,52,30,0.16)";
+  g.fillRect(0, 0, W, H);
+  for (let i = 0; i < 26; i++) {
+    const x = rnd() * W, y = rnd() * H, rad = (0.04 + rnd() * 0.12) * W;
+    const grd = g.createRadialGradient(x, y, 0, x, y, rad);
+    grd.addColorStop(0, "rgba(92,70,40," + (0.18 + rnd() * 0.18) + ")");
+    grd.addColorStop(1, "rgba(92,70,40,0)");
+    g.fillStyle = grd;
+    g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
+  }
+  g.lineCap = "round";
+  for (let i = 0; i < 18; i++) {
+    const x = rnd() * W, y = rnd() * H;
+    g.strokeStyle = "rgba(240,232,215," + (0.05 + rnd() * 0.08) + ")";
+    g.lineWidth = (8 + rnd() * 26) * dpr;
+    g.beginPath();
+    g.moveTo(x, y);
+    g.bezierCurveTo(x + rnd() * 160 * dpr, y - 40 * dpr, x + rnd() * 220 * dpr, y + 60 * dpr, x + (120 + rnd() * 200) * dpr, y + (rnd() - 0.5) * 80 * dpr);
+    g.stroke();
+  }
+  for (let i = 0; i < 900; i++) {
+    g.fillStyle = rnd() > 0.5 ? "rgba(40,30,18,0.5)" : "rgba(235,225,205,0.35)";
+    const s = (0.6 + rnd() * 2.2) * dpr;
+    g.fillRect(rnd() * W, rnd() * H, s, s);
+  }
+}
+paintGrime();
+let rT;
+window.addEventListener("resize", () => { clearTimeout(rT); rT = setTimeout(paintGrime, 200); });
+if ("ResizeObserver" in window) new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(paintGrime, 120); }).observe(baFrame);
+
+/* ---------- checklist tabs ---------- */
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function tickPanel(panel) {
+  panel.querySelectorAll("li").forEach((li, i) => {
+    li.classList.remove("done");
+    setTimeout(() => li.classList.add("done"), reduceMotion ? 0 : 160 + i * 110);
+  });
+}
+function selectTab(tab) {
+  tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute("aria-selected", String(on));
+    t.tabIndex = on ? 0 : -1;
+    const p = document.getElementById(t.getAttribute("aria-controls"));
+    p.hidden = !on;
+    if (on) { p.classList.add("in", "reveal"); tickPanel(p); }
+  });
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => selectTab(t));
+  t.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      const n = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+      n.focus(); selectTab(n);
+    }
+  });
+});
+
+/* ---------- hours: highlight today (Central time) ---------- */
+try {
+  const day = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", weekday: "short" }).format(new Date());
+  const idx = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(day);
+  const row = document.querySelector('#hours [data-day="' + idx + '"]');
+  if (row) row.classList.add("today");
+} catch (e) { /* ignore */ }
+
+/* ---------- forms: open a text to the business ---------- */
+function setSelect(id, value) {
+  const s = document.getElementById(id);
+  if (!s) return;
+  const opt = [...s.options].find((o) => o.text.toLowerCase() === String(value).toLowerCase());
+  if (opt) s.value = opt.value;
+}
+document.getElementById("heroForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const v = document.getElementById("heroTown").value.trim();
+  if (v) {
+    const s = document.getElementById("f-town");
+    const match = [...s.options].find((o) => v.toLowerCase().includes(o.text.toLowerCase()));
+    s.value = match ? match.value : "Other nearby town";
+    if (!match) document.getElementById("f-notes").value = "Town: " + v;
+  }
+  scrollToTarget(document.getElementById("book"));
+  setTimeout(() => document.getElementById("f-name").focus({ preventScroll: true }), 900);
+});
+
+const bookForm = document.getElementById("bookForm");
+const formMsg = document.getElementById("formMsg");
+bookForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const f = new FormData(bookForm);
+  const name = (f.get("name") || "").toString().trim();
+  if (!name) {
+    formMsg.textContent = "Please add your name so our team knows who is texting.";
+    document.getElementById("f-name").focus();
+    return;
+  }
+  const lines = [
+    "Hi Jireh Cleaning, I would like a quote.",
+    "Name: " + name,
+    f.get("phone") ? "Phone: " + f.get("phone") : "",
+    "Town: " + f.get("town"),
+    "Service: " + f.get("service"),
+    "Home size: " + f.get("size"),
+    f.get("day") ? "Preferred day: " + f.get("day") : "",
+    f.get("notes") ? "Notes: " + f.get("notes") : ""
+  ].filter(Boolean);
+  const body = encodeURIComponent(lines.join("\n"));
+  formMsg.textContent = "Opening your messages app. If nothing happens, call (985) 381-6640.";
+  window.location.href = "sms:9853816640?&body=" + body;
+});
+
+/* ---------- preview pill ---------- */
+document.getElementById("pillClose").addEventListener("click", () => {
+  document.getElementById("previewPill").remove();
+});
+
+</script>
+</body>
+</html>
