@@ -66,7 +66,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .bgs i:nth-child(3){background:radial-gradient(circle at 50% 45%,#2e2c66 0%,#161532 44%,#09091a 100%)}
 .bgs i:nth-child(4){background:var(--bg)}
 .bgs[data-s="0"] i:nth-child(1),.bgs[data-s="1"] i:nth-child(2),.bgs[data-s="2"] i:nth-child(3),.bgs[data-s="3"] i:nth-child(4){opacity:1}
-.bgs .fb{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(14,12,11,.55),rgba(14,12,11,.92)),url("https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=1800&q=80") center/cover}
+.bgs .fb{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(14,12,11,.55),rgba(14,12,11,.92)),url("https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=1800&q=80") center/cover}
 .nogl .bgs .fb{opacity:1}
 .nogl .bgs[data-s="3"] .fb{opacity:0}
 .field{position:fixed;inset:0;z-index:0;pointer-events:none}
@@ -85,7 +85,10 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .ld-ct{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;font-weight:600;color:var(--ember);font-variant-numeric:tabular-nums}
 
 /* header */
-.top{position:fixed;top:0;left:0;right:0;z-index:30;height:6rem;padding:0 3rem;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:80;height:6rem;padding:0 3rem;display:flex;align-items:center;justify-content:space-between;pointer-events:none;background:linear-gradient(180deg,rgba(14,12,11,.55),rgba(14,12,11,0));border-bottom:1px solid transparent;transition:background-color .35s,border-color .35s,opacity .8s var(--eo),transform .8s var(--eo)}
+.top.scrolled{pointer-events:auto;background:rgba(14,12,11,.92);border-bottom-color:rgba(255,255,255,.08);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);box-shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+.js .top[data-rv]{transition:background-color .35s,border-color .35s,box-shadow .35s,opacity .8s var(--eo),transform .8s var(--eo)}
+.anchor{position:relative;top:-7rem;height:0;pointer-events:none}
 .top>*{pointer-events:auto}
 .top[data-rv]{--y:-16px;--dur:.8s}
 .wm{display:flex;flex-direction:column;line-height:1}
@@ -158,6 +161,13 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 #release{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:10rem;padding-bottom:10rem}
 .h-rel{font-weight:500;font-stretch:112%;font-size:5.5rem;line-height:.93;letter-spacing:-.04em;margin-top:1.7rem}
 #release .p-sec{margin-left:auto;margin-right:auto;max-width:28rem}
+/* no WebGL: story stages become compact text blocks on a solid background */
+.nogl .gl-only{display:none!important}
+.nogl #drop,.nogl #shape,.nogl #release{min-height:0;background:var(--bg);padding-top:7rem;padding-bottom:7rem}
+.nogl #shape{background:var(--bg2);gap:2.5rem}
+.nogl #release{padding-bottom:9rem}
+@media (min-width:641px){.nogl .h-sec,.nogl .h-rel{font-size:4rem}}
+@media (max-width:640px){.nogl #drop,.nogl #shape,.nogl #release{padding-top:4.5rem;padding-bottom:4.5rem}}
 
 /* content blocks */
 .blk{position:relative;z-index:10;background:var(--bg);padding:8rem 3rem}
@@ -165,7 +175,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .wrap{max-width:84rem;margin:0 auto}
 .bh{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
 .h-blk{font-weight:500;font-stretch:110%;font-size:3.8rem;line-height:.95;letter-spacing:-.035em;margin-top:1.2rem}
-.bh p{font-size:1.05rem;line-height:1.55;color:var(--ink7);max-width:30rem;justify-self:end}
+.bh>div:last-child>p{font-size:1.05rem;line-height:1.55;color:var(--ink7);max-width:30rem;margin-left:auto}
+.bh>div:last-child{text-align:left}
+.bh .lbl-m{display:block;margin:0}
 .sample{display:inline-block;margin-top:1rem;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ember2);border:1px dashed rgba(255,178,122,.4);padding:.35rem .7rem;border-radius:99px}
 
 .first{position:relative;z-index:10;background:var(--bg);border-radius:2.5rem 2.5rem 0 0;margin-top:-2rem}
@@ -250,6 +262,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .score{display:flex;align-items:center;gap:1.4rem}
 .score b{font-weight:600;font-stretch:125%;font-size:5.5rem;line-height:1;letter-spacing:-.04em}
 .score .stars{color:var(--ember);font-size:1.2rem;letter-spacing:.15em}
+.score .stars .half{color:transparent;background:linear-gradient(90deg,var(--ember) 50%,rgba(255,255,255,.2) 50%);-webkit-background-clip:text;background-clip:text;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .score small{display:block;font-size:.86rem;color:var(--ink5);margin-top:.3rem}
 .quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1rem}
 .q{border-radius:1.4rem;border:1px solid var(--line);background:#14110f;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
@@ -285,7 +298,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .bk-r h3{font-size:1.5rem;font-weight:600}
 .bk-r .sub{font-size:.88rem;color:var(--ink5);margin-top:.4rem}
 .f{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
-.f label{display:flex;flex-direction:column;gap:.4rem;font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink4)}
+.f label{display:flex;flex-direction:column;gap:.45rem;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink7)}
+.f ::placeholder{color:var(--ink5);opacity:1}
 .f label.full{grid-column:1/-1}
 .f input,.f select,.f textarea{font-family:var(--display);font-size:.95rem;color:var(--ink);background:#0e0c0b;border:1px solid var(--line);border-radius:.9rem;padding:.9rem 1rem;text-transform:none;letter-spacing:0;outline:none;transition:border-color .3s;width:100%}
 .f select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9d958d 50%),linear-gradient(135deg,#9d958d 50%,transparent 50%);background-position:calc(100% - 1.2rem) 55%,calc(100% - .9rem) 55%;background-size:.3rem .3rem;background-repeat:no-repeat}
@@ -342,7 +356,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
 .fbar-pad{height:3.5rem}
 
 /* finish drawer */
-#finish{z-index:50}
+#finish{z-index:90}
 #finish .scrim{position:absolute;inset:0;background:rgba(5,4,3,.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;transition:opacity .5s}
 #finish.open .scrim{opacity:1}
 #finish .dr{position:absolute;top:0;right:0;bottom:0;width:26rem;max-width:100%;background:rgba(20,16,14,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-left:1px solid var(--line);padding:2rem;transform:translateX(100%);transition:transform .7s cubic-bezier(.22,1.2,.36,1);display:flex;flex-direction:column;overflow:auto}
@@ -390,7 +404,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
   #drop,#shape,#release{padding-top:6rem;padding-bottom:6rem}
   #shape .bot{text-align:left;align-self:flex-start}#shape .dots{justify-content:flex-start}
   .blk{padding:5rem 1.2rem}
-  .bh{grid-template-columns:1fr;gap:1.2rem;margin-bottom:2.4rem}.bh p{justify-self:start}
+  .bh{grid-template-columns:1fr;gap:1.2rem;margin-bottom:2.4rem}.bh>div:last-child>p{margin-left:0}
   .h-blk{font-size:2.4rem}
   .stats{grid-template-columns:1fr 1fr;gap:1.4rem 1rem;margin-bottom:4rem}.stat b{font-size:2.4rem}
   .svc{grid-template-columns:1fr}.svc-ph{position:relative;top:0;aspect-ratio:4/3;order:-1}
@@ -407,6 +421,38 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
   .cols{grid-template-columns:1fr 1fr}
   .mail{font-size:.85rem;padding-left:1.1rem}
   .fbar-pad{height:5rem}
+}
+
+/* print */
+@media print{
+  @page{margin:12mm}
+  html{font-size:11px!important}
+  html,body{background:#0e0c0b!important;height:auto!important;overflow:visible!important;position:static!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .loader,.field,.grain,.bgs,.pv-note,.ov,.tr,.nav,.hero-r .cue,.swipe,.dots,.mq,.map,.foot .g1,.foot .g2,.fbar .r,.fbar-pad{display:none!important}
+  .top{position:static;height:auto;padding:0 0 1.5rem;background:none!important;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+  .hin,.js [data-rv],.js [data-split] .li,.js [data-split] .wi,.rvb{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+  .stage{min-height:0!important;padding:2.5rem 0!important;background:none!important}
+  #hero{display:block}
+  .hero-row{display:block}.hero-r{width:auto;margin-top:2rem}
+  .h-hero{white-space:normal;font-size:4rem}
+  .h-sec,.h-rel{font-size:3rem}
+  .blk,.first{padding:2.5rem 0;margin:0;border-radius:0}
+  .bh{grid-template-columns:1fr;gap:1rem}.bh>div:last-child>p{margin-left:0}
+  .svc-list{display:block!important}.svc-list+.svc-list{margin-top:1.5rem}
+  .svc-tabs,.svc-ph{display:none}
+  .svc{grid-template-columns:1fr}
+  .picker,.pk-l,.pk-r{display:block}.pk-r{min-height:0}
+  .step{min-height:14rem}
+  .builds,.steps{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}.q.big{grid-column:1/-1}
+  .book,.visit{grid-template-columns:1fr}
+  .bk-l{min-height:14rem}
+  .f input,.f select,.f textarea{border-color:rgba(255,255,255,.25)}
+  .gcard .in2,.pill,.glass-btn{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .faq{grid-template-columns:1fr;gap:1.5rem}
+  .stat,.row,.bcard,.step,.q,.gcard,.faq details,.vi,.bk-r,.bk-l,.picker{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .foot{border-radius:0}.fb2{padding:2.5rem 0}
 }
 </style>
 </head>
@@ -425,7 +471,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
   <a href="#hero" class="wm" aria-label="Chad's Auto and Exhaust, back to top"><b>CHAD'S</b><small>Auto &amp; Exhaust</small></a>
   <nav class="nav" aria-label="Sections"><a href="#services">Services</a><a href="#builds">Exhaust Builds</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
   <div class="tr">
-    <button class="glass-btn" data-open="finish" aria-label="Pick a tip finish for the 3D scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg></button>
+    <button class="glass-btn gl-only" data-open="finish" aria-label="Pick a tip finish for the 3D scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg></button>
     <a class="glass-btn" href="tel:+13183772385" aria-label="Call (318) 377-2385"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
     <a class="pill" href="#book"><span class="t">Book a visit</span><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></a>
   </div>
@@ -458,7 +504,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
     <div class="c7">
       <p class="lbl-m rvb" data-rv>[ 02 · The rattle ]</p>
       <h2 class="h-sec rvb" data-rv style="--d:100ms">When a hanger<br>lets go.</h2>
-      <p class="p-sec rvb" data-rv style="--d:200ms">A snapped hanger, a rusted flange or a blown muffler turns a quiet ride into a rattle the whole street can hear. Keep scrolling and watch everything drop. Then bring it in: it goes up on the lift and we find exactly what failed before anything gets cut.</p>
+      <p class="p-sec rvb" data-rv style="--d:200ms">A snapped hanger, a rusted flange or a blown muffler turns a quiet ride into a rattle the whole street can hear. Bring it in: it goes up on the lift and we find exactly what failed before anything gets cut.</p>
     </div>
     <div class="c5">
       <div class="cards rvb" data-rv style="--d:250ms">
@@ -477,9 +523,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
     <h2 class="h-sec rvb" data-rv style="--d:100ms;max-width:44rem">Loose parts,<br>then dual tips.</h2>
   </div>
   <div class="bot">
-    <p class="p-sec rvb" data-rv style="--d:150ms">Out of the pile, every piece finds its place and the field pulls together into a pair of tips, the same way a custom dual system comes together on the bender. Move your cursor through it and watch it scatter and settle.</p>
-    <span class="swipe rvb" data-rv style="--d:280ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>Swipe through it</span>
-    <p class="dots rvb" data-rv style="--d:340ms">Burnt titanium finish</p>
+    <p class="p-sec rvb" data-rv style="--d:150ms">Straight pipe, mufflers, hangers and tips come together on our bender into a system made for your truck, from a single muffler swap to a full custom dual setup with matching tips.</p>
+    <span class="swipe rvb gl-only" data-rv style="--d:280ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>Interactive 3D</span>
+    <p class="dots rvb gl-only" data-rv style="--d:340ms">Burnt titanium finish</p>
   </div>
 </section>
 
@@ -586,7 +632,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
       <div class="step plain" data-rv><span class="big">01</span><div><span class="sn">STEP 01</span><h3>Call or text</h3><p>Tell us what you hear or feel. A rattle, a drone, a light on the dash. We set a time that works.</p></div></div>
       <div class="step" data-rv style="--d:80ms"><img loading="lazy" src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=700&h=900&q=80" alt="Mechanic inspecting an engine with the hood open"><div><span class="sn">STEP 02</span><h3>Inspect &amp; diagnose</h3><p>Up on the lift or under the hood. We find the real cause and show you what we found.</p></div></div>
       <div class="step" data-rv style="--d:160ms"><img loading="lazy" src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=700&h=900&q=80" alt="Mechanic in a grey uniform checking an engine"><div><span class="sn">STEP 03</span><h3>Straight quote</h3><p>A clear price and timeline before any work starts. You decide, no pressure.</p></div></div>
-      <div class="step" data-rv style="--d:240ms"><img loading="lazy" src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=700&h=900&q=80" alt="Cars being repaired in a workshop"><div><span class="sn">STEP 04</span><h3>Fixed &amp; road tested</h3><p>Repaired, test driven and handed back with a walk through of what was done.</p></div></div>
+      <div class="step" data-rv style="--d:240ms"><img loading="lazy" src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?auto=format&fit=crop&w=700&h=900&q=80" alt="Mechanic using a wrench on an engine"><div><span class="sn">STEP 04</span><h3>Fixed &amp; road tested</h3><p>Repaired, test driven and handed back with a walk through of what was done.</p></div></div>
     </div>
   </div>
 </section>
@@ -596,7 +642,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
   <div class="wrap">
     <div class="rv-top">
       <div><p class="lbl-m" data-rv>[ Reviews ]</p><h2 class="h-blk" data-rv style="--d:100ms">Minden keeps<br>coming back.</h2></div>
-      <div class="score" data-rv style="--d:150ms"><b>4.5</b><div><span class="stars">★★★★★</span><small>Google rating · 62 reviews</small><small>100% recommend on Facebook</small></div></div>
+      <div class="score" data-rv style="--d:150ms"><b>4.5</b><div><span class="stars" role="img" aria-label="4.5 out of 5 stars"><span aria-hidden="true">★★★★<span class="half">★</span></span></span><small>Google rating · 62 reviews</small><small>100% recommend on Facebook</small></div></div>
     </div>
     <div class="quotes">
       <figure class="q big" data-rv><blockquote>Top notch service, professional technicians, worked on my vehicle in a timely manner, kept me informed with the process and they were able to get me back on the road without taking an arm and leg as far as pricing! Always a blessing on a single Mama budget!</blockquote><cite><i>A</i><span><b>Alyson Garcia</b><small>Google review · 5 stars</small></span></cite></figure>
@@ -644,7 +690,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--display);font-stret
         <div class="ok"><h3>Ready to send</h3><p>Thanks, <span data-first>there</span>. Your text app is open with the details. Send it and the shop will get back to you.</p></div>
       </div>
     </div>
-    <div class="visit" id="visit">
+    <div class="anchor" id="visit" aria-hidden="true"></div>
+    <div class="visit">
       <div class="vi" data-rv>
         <p class="lbl-m">[ Visit the shop ]</p>
         <div><span>Address</span><p>2333 Jack Martin Rd<br>Minden, LA 71055</p></div>
@@ -784,8 +831,8 @@ function onReady(f) { ready ? f() : readyCbs.push(f); }
 function countUp(el, dur = 1600) {
   const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '';
   if (reduce) { el.textContent = pre + to.toFixed(dec) + suf; return; }
-  const t0 = performance.now();
-  const step = (t) => { const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 4); el.textContent = pre + (to * e).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
+  let t0 = null;
+  const step = (t) => { if (t0 === null) t0 = t; const k = Math.min(1, Math.max(0, (t - t0) / dur)); const e = k >= 1 ? 1 : 1 - Math.pow(1 - k, 3); el.textContent = pre + (to * Math.min(1, Math.max(0, e))).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 document.querySelectorAll('[data-count]').forEach((el) => {
@@ -867,6 +914,13 @@ setTimeout(markReady, 6000);
   requestAnimationFrame(tick);
 })(performance.now());
 function finishIntro() { if (control.started) return; control.started = true; setReady(); unlock(); }
+
+/* ---------- header turns solid once the page scrolls ---------- */
+const topBar = $('.top');
+function headerState() { topBar.classList.toggle('scrolled', scrollY > 24); }
+headerState();
+addEventListener('scroll', headerState, { passive: true });
+addEventListener('resize', headerState);
 
 /* ---------- pointer ---------- */
 const mousePos = { x: 99, y: 99, isDown: false };
@@ -1257,7 +1311,22 @@ $$('#pkv button').forEach((b) => b.addEventListener('click', () => { pv = b.data
 $$('#pks button').forEach((b) => b.addEventListener('click', () => { ps = b.dataset.s; $$('#pks button').forEach((x) => x.classList.toggle('on', x === b)); renderPick(); }));
 
 /* ---------- faq: one open at a time ---------- */
-$$('.faq details').forEach((d) => d.addEventListener('toggle', () => { if (d.open) $$('.faq details').forEach((o) => { if (o !== d) o.open = false; }); }));
+let printing = false, openBefore = [];
+$$('.faq details').forEach((d) => d.addEventListener('toggle', () => { if (printing) return; if (d.open) $$('.faq details').forEach((o) => { if (o !== d) o.open = false; }); }));
+
+/* ---------- print: open every answer, show final numbers, draw the pipe ---------- */
+addEventListener('beforeprint', () => {
+  printing = true;
+  openBefore = $$('.faq details').map((d) => d.open);
+  $$('.faq details').forEach((d) => { d.open = true; });
+  $$('[data-count]').forEach((el) => { el.textContent = (el.dataset.prefix || '') + parseFloat(el.dataset.count).toFixed(+(el.dataset.dec || 0)) + (el.dataset.suffix || ''); });
+  pp.forEach((p) => { p.style.strokeDashoffset = 0; });
+});
+addEventListener('afterprint', () => {
+  $$('.faq details').forEach((d, i) => { d.open = openBefore[i]; });
+  setTimeout(() => { printing = false; }, 0);
+  drawPipe();
+});
 </script>
 </body>
 </html>

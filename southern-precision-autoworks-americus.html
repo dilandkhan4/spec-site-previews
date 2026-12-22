@@ -63,9 +63,9 @@ body.rep #rise i{background:radial-gradient(circle,rgba(255,210,170,1),rgba(255,
 @keyframes riseUp{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translate(30px,-110vh) rotate(360deg);opacity:0}}
 
 /* header */
-.header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.6rem 4%;transition:background .4s,padding .4s}
-.header.solid{background:rgba(2,13,9,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:1rem}
-body.rep .header.solid{background:rgba(18,3,6,.5)}
+.header{position:fixed;top:0;left:0;right:0;z-index:130;display:flex;justify-content:space-between;align-items:center;padding:1.6rem 4%;transition:background .4s,padding .4s}
+.header.solid{background:rgba(2,13,9,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:1rem}
+body.rep .header.solid{background:rgba(18,3,6,.82)}
 .logo{display:flex;align-items:center;gap:.55rem;font-family:var(--serif);font-size:1.9rem;line-height:1;white-space:nowrap}
 .logo em{font-style:italic;color:var(--acc);transition:color .6s}
 .logo svg{width:1.6rem;height:1.6rem;color:var(--acc);transition:color .6s}
@@ -80,12 +80,13 @@ body.rep .header.solid{background:rgba(18,3,6,.5)}
 @media (max-width:640px){.cbtn{padding:.7rem 1.1rem}.cbtn .n{display:none}}
 
 /* hero */
-.hero{position:relative;height:100vh;height:100svh;min-height:40rem;overflow:hidden}
+.hero{position:relative;z-index:1;isolation:isolate;height:100vh;height:100svh;min-height:40rem;overflow:hidden}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#back{z-index:1}#front{z-index:110}
+#back{z-index:1}#front{z-index:4}
+.hero.nogl canvas{display:none}
 .glow{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 50% 50%,rgba(233,199,123,.13),transparent 60%);transition:background 1.2s}
 body.rep .glow{background:radial-gradient(circle at 50% 50%,rgba(255,110,90,.15),transparent 60%)}
-.hc{position:relative;z-index:100;height:100%;display:flex;justify-content:space-between;align-items:stretch;padding:6.5rem 4% 2.5rem;pointer-events:none}
+.hc{position:relative;z-index:3;height:100%;display:flex;justify-content:space-between;align-items:stretch;padding:6.5rem 4% 2.5rem;pointer-events:none}
 .hc a,.hc button,.hc .card{pointer-events:auto}
 .left{display:flex;flex-direction:column;gap:2rem;padding:1rem 0}
 .title{font-family:var(--serif);font-weight:400;font-size:clamp(5rem,10vw,12rem);line-height:.8;white-space:nowrap}
@@ -99,7 +100,7 @@ body.rep .glow{background:radial-gradient(circle at 50% 50%,rgba(255,110,90,.15)
 .award{display:flex;align-items:center;gap:1rem;margin-top:auto}
 .award .ic{width:48px;height:48px;border-radius:12px;background:var(--glass);border:1px solid var(--gb);display:grid;place-items:center;font-size:1.1rem;color:var(--acc)}
 .award small{display:block;font-size:.7rem;letter-spacing:.1em;color:var(--muted)}.award b{font-size:.9rem;font-weight:600}
-.right{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right;width:28rem;padding:1rem 0}
+.right{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right;width:28rem;padding:6rem 0 1rem}
 .carousel{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-end}
 .cards{display:flex;gap:1rem}
 .card{width:9.5rem;padding:5rem 1rem 1rem;border-radius:28px;background:var(--glass);border:1px solid var(--gb);backdrop-filter:blur(10px);display:flex;flex-direction:column;align-items:center;gap:1.1rem;text-align:center;cursor:pointer;transition:all .4s cubic-bezier(.175,.885,.32,1.275);position:relative}
@@ -120,12 +121,22 @@ body.rep .glow{background:radial-gradient(circle at 50% 50%,rgba(255,110,90,.15)
   .side{display:none}.carousel{align-items:stretch}.cards{justify-content:flex-end}.card{width:8rem;padding-top:4.2rem}.card .ph{width:6rem;height:6rem;margin-top:-7rem}.cnav{display:none}
 }
 
+/* hero photo fallback (shown until WebGL renders; stays if WebGL or three.js is unavailable) */
+.hfb{position:absolute;inset:0;z-index:0;pointer-events:none;transition:opacity 1s ease}
+.hfb .im{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity 1.2s ease}
+.hfb .im.b{opacity:0}
+body.rep .hfb .im.a{opacity:0}body.rep .hfb .im.b{opacity:1}
+.hfb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,13,9,.9) 0%,rgba(4,26,19,.66) 45%,rgba(2,13,9,.82) 100%),linear-gradient(180deg,rgba(2,13,9,.55) 0%,rgba(11,51,38,.35) 45%,rgba(2,13,9,.9) 100%);transition:background 1.2s}
+body.rep .hfb::after{background:linear-gradient(90deg,rgba(18,3,6,.9) 0%,rgba(40,8,12,.66) 45%,rgba(18,3,6,.82) 100%),linear-gradient(180deg,rgba(18,3,6,.55) 0%,rgba(61,11,20,.35) 45%,rgba(18,3,6,.9) 100%)}
+.hero.gl .hfb{opacity:0}
+
 /* sections below */
-section.blk{position:relative;z-index:2;padding:7rem 4%}
+section.blk{position:relative;z-index:2;padding:4.5rem 4%}
+section.blk#services{padding-top:6rem}section.blk#contact{padding-bottom:6rem}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--acc);transition:background .6s}
 .h2{font-family:var(--serif);font-weight:400;font-size:4.6rem;line-height:.92;letter-spacing:-.01em;margin-top:1rem}
-@media (max-width:640px){.h2{font-size:3rem}}
+@media (max-width:640px){.h2{font-size:3rem}section.blk{padding-block:3.5rem}}
 .h2 em{font-style:italic;color:var(--acc);transition:color .6s}
 [data-split="lines"]{--st:110ms;--dur:1s}
 .g3{margin-top:3.5rem;display:grid;gap:1rem}
@@ -238,6 +249,7 @@ body.rep #mn{background:rgba(18,3,6,.92)}
 
 <main>
 <section class="hero" id="top">
+  <div class="hfb" aria-hidden="true"><div class="im a" style="background-image:url('https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1800&q=80')"></div><div class="im b" data-bg="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=1800&q=80"></div></div>
   <canvas id="back" aria-hidden="true"></canvas>
   <div class="glow"></div>
   <div class="hc">
@@ -275,7 +287,7 @@ body.rep #mn{background:rgba(18,3,6,.92)}
     <div class="gc ap" data-rv style="--i:7"><p class="no">08</p><h3>Inspections</h3><p>Pre-purchase and road trip checks with a written report on what needs attention now and later.</p><div class="pw"></div><div class="pr"><span>Full inspection</span><b>$49</b></div></div>
   </div>
   <div class="strip">
-    <figure data-rv style="--i:0"><img loading="lazy" src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=1200&h=825&q=80" alt="Cars being repaired in a workshop"><figcaption><b>Bays ready to go</b><span>Most oil changes same day</span></figcaption></figure>
+    <figure data-rv style="--i:0"><img loading="lazy" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&h=825&q=80" alt="Greasy hands holding a wrench"><figcaption><b>Bays ready to go</b><span>Most oil changes same day</span></figcaption></figure>
     <figure data-rv style="--i:1"><img loading="lazy" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&h=620&q=80" alt="Mechanic working on a car engine"><figcaption><b>Under the hood</b><span>Found, then fixed</span></figcaption></figure>
     <figure data-rv style="--i:2"><img loading="lazy" src="https://images.unsplash.com/photo-1637640125496-31852f042a60?auto=format&fit=crop&w=900&h=620&q=80" alt="Box of wrenches and tools"><figcaption><b>The right tools</b><span>Cars and trucks</span></figcaption></figure>
   </div>
@@ -301,7 +313,7 @@ body.rep #mn{background:rgba(18,3,6,.92)}
     <div>
       <p class="eyebrow">What drivers say</p>
       <h2 class="h2" data-split="lines" data-lines="Informed from|<em>drop off</em> to pickup.">Informed from drop off to pickup.</h2>
-      <div class="stats" data-rv><div><b data-count="4.6" data-dec="1">4.6</b><span>Google rating</span></div><div><b data-count="116">116</b><span>Google reviews</span></div><div><b data-count="2">2</b><span>Shop locations</span></div><div><b>8 to 5</b><span>Monday to Friday</span></div></div>
+      <div class="stats" data-rv><div><b data-cnt="4.6" data-dec="1">4.6</b><span>Google rating</span></div><div><b data-cnt="116">116</b><span>Google reviews</span></div><div><b data-cnt="2">2</b><span>Shop locations</span></div><div><b>8 to 5</b><span>Monday to Friday</span></div></div>
       <div class="qt" data-rv style="--d:120ms"><blockquote>“Exceptional service. Kept me informed and was very transparent on everything. Timely in the repairs and they even provided me the opportunity to get the car after hours so I would be able to have it for the weekend.”</blockquote><footer>Luna Bass · Google review</footer></div>
       <div class="hl2">
         <div class="gc" data-rv style="--i:1"><p>“Super friendly staff, super quick service, &amp; a GREAT value!”</p><small>Google review highlight</small></div>
@@ -435,8 +447,8 @@ function onReady(f) { ready ? f() : readyCbs.push(f); }
 function countUp(el, dur = 1600) {
   const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '';
   if (reduce) { el.textContent = pre + to.toFixed(dec) + suf; return; }
-  const t0 = performance.now();
-  const step = (t) => { const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 4); el.textContent = pre + (to * e).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
+  let t0 = null;
+  const step = (t) => { if (t0 === null) t0 = t; const k = Math.min(1, Math.max(0, (t - t0) / dur)); const e = k >= 1 ? 1 : 1 - Math.pow(1 - k, 3); el.textContent = pre + (to * Math.min(1, Math.max(0, e))).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 document.querySelectorAll('[data-count]').forEach((el) => {
@@ -493,7 +505,38 @@ const KIT = { lenis, lock, unlock, goTo, ready: () => ready, setReady, onReady, 
 window.KIT = KIT;
 
 const $ = (s) => document.querySelector(s);
-const hdr = $('#hdr'); addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 40), { passive: true });
+const hdr = $('#hdr'); const hdrSolid = () => hdr.classList.toggle('solid', scrollY > 40); addEventListener('scroll', hdrSolid, { passive: true }); hdrSolid();
+
+/* nav active state follows the section in view */
+const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+const navSecs = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const navSync = () => {
+  const line = innerHeight * .4; let cur = navSecs[0];
+  for (const sec of navSecs) if (sec.getBoundingClientRect().top <= line) cur = sec;
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = navSecs[navSecs.length - 1];
+  navLinks.forEach((a) => { const on = a.getAttribute('href') === '#' + cur.id; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+};
+addEventListener('scroll', navSync, { passive: true }); addEventListener('resize', navSync); navSync();
+
+/* stat counters: monotonic 0 -> target, progress clamped to 0..1, no overshoot */
+function countTo(el) {
+  const to = parseFloat(el.dataset.cnt), dec = +(el.dataset.dec || 0), dur = 1600;
+  const show = (v) => { el.textContent = Math.min(to, Math.max(0, v)).toFixed(dec); };
+  if (reduce) { show(to); return; }
+  let t0 = null;
+  const step = (now) => {
+    if (t0 === null) t0 = now;
+    const k = Math.min(1, Math.max(0, (now - t0) / dur));
+    show(to * (1 - Math.pow(1 - k, 3)));
+    if (k < 1) requestAnimationFrame(step); else show(to);
+  };
+  requestAnimationFrame(step);
+}
+document.querySelectorAll('[data-cnt]').forEach((el) => {
+  el.textContent = (0).toFixed(+(el.dataset.dec || 0));
+  const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { o.disconnect(); countTo(el); } }, { threshold: 0.3 });
+  o.observe(el);
+});
 document.querySelectorAll('.h2[aria-label]').forEach((el) => el.setAttribute('aria-label', el.getAttribute('aria-label').replace(/<\/?em>/g, '')));
 
 /* loader */
@@ -529,9 +572,12 @@ document.querySelectorAll('.card').forEach((c) => { c.addEventListener('click', 
 document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.go)));
 
 /* ---------- 3D stage: wheel, rotor and caliper ---------- */
-let THREE = null; try { THREE = await import('three'); } catch (e) { THREE = null; }
-if (!THREE) reveal();
-else {
+const hero = $('.hero');
+const noGL = () => { hero.classList.add('nogl'); hero.classList.remove('gl'); const b = hero.querySelector('.hfb .im.b'); if (b && b.dataset.bg) b.style.backgroundImage = `url('${b.dataset.bg}')`; reveal(); };
+const glOk = (() => { try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl'))); } catch (e) { return false; } })();
+let THREE = null; if (glOk) { try { THREE = await import('three'); } catch (e) { THREE = null; } }
+if (!THREE) noGL();
+else try {
   const { RoundedBoxGeometry } = await import('three/addons/geometries/RoundedBoxGeometry.js').catch(() => ({}));
   const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js').catch(() => ({}));
   const mkR = (cv) => { const r = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15; return r; };
@@ -633,10 +679,10 @@ else {
       p.holder.scale.setScalar(p.s * p.k);
     }
     RB.render(SB, cam); RF.render(SF, cam);
-    if (first) { first = false; setTimeout(reveal, 250); }
+    if (first) { first = false; hero.classList.add('gl'); setTimeout(reveal, 250); }
   };
   frame();
-}
+} catch (e) { noGL(); }
 </script>
 </body>
 </html>

@@ -434,7 +434,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
     <h2 class="h2" data-split="lines" data-lines="First come,|first served">First come, first served</h2>
     <p class="lead" data-rv>No appointment needed. Pull in any weekday between 8am and 5pm and you are next in line. Call ahead if you want to know how busy the shop is today.</p>
     <p class="open" id="open" data-rv><i></i><span>Open Monday to Friday, 8am to 5pm</span></p>
-    <div class="pic" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=900&h=675&q=80" alt="Cars being repaired in a workshop"></div>
+    <div class="pic" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?auto=format&fit=crop&w=900&h=675&q=80" alt="Mechanic using a wrench on an engine"></div>
   </div>
   <ol>
     <li data-rv style="--i:0"><p class="n">01</p><h3>Pull in</h3><p>Drive over to 16255 US 19 in Thomasville. Cars are taken in the order they arrive, no appointment needed.</p></li>
@@ -605,8 +605,8 @@ function onReady(f) { ready ? f() : readyCbs.push(f); }
 function countUp(el, dur = 1600) {
   const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '';
   if (reduce) { el.textContent = pre + to.toFixed(dec) + suf; return; }
-  const t0 = performance.now();
-  const step = (t) => { const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 4); el.textContent = pre + (to * e).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
+  let t0 = null;
+  const step = (t) => { if (t0 === null) t0 = t; const k = Math.min(1, Math.max(0, (t - t0) / dur)); const e = k >= 1 ? 1 : 1 - Math.pow(1 - k, 3); el.textContent = pre + (to * Math.min(1, Math.max(0, e))).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 document.querySelectorAll('[data-count]').forEach((el) => {
@@ -686,7 +686,7 @@ onReady(() => { st = setInterval(() => showS(si + 1), 3800); });
 const SL = [
   { w: ['Honest', 'Fair', 'Fast', 'Fixes'], img: '1771340012378-3c86cb649193', n: 'Diagnostics', r: 'Found, explained, then fixed', alt: 'Mechanic inspecting an engine with the hood open' },
   { w: ['Check', 'Engine', 'Light', 'Solved'], img: '1775590766345-c117265f0c1b', n: 'Check engine &amp; EVAP', r: 'Purge valves, sensors and leaks', alt: 'Mechanic using a wrench on an engine' },
-  { w: ['Custom', 'Exhaust', 'Built', 'Right'], img: '1767681092416-bccf9410bda4', n: 'Exhaust work', r: 'Repairs and custom systems', alt: 'Cars being repaired in a workshop' },
+  { w: ['Custom', 'Exhaust', 'Built', 'Right'], img: '1619642751034-765dfdf7c58e', n: 'Exhaust work', r: 'Repairs and custom systems', alt: 'Greasy hands holding a wrench' },
 ];
 const gws = [...document.querySelectorAll('#ghost .gw')], c0 = document.getElementById('c0'), c1 = document.getElementById('c1'), cn = document.getElementById('cn'), cr = document.getElementById('cr'), td = [...document.querySelectorAll('#tdots button')];
 let ti = 0, front = c0, back = c1;
