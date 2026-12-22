@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Southern Precision AutoWorks | Auto Repair, Oil Changes &amp; Brakes in Americus, GA</title>
+<meta name="description" content="Southern Precision AutoWorks in Americus, Georgia, with a second shop in Montezuma. Oil changes, brakes, tires, diagnostics and A/C. 4.6 stars from 116 Google reviews. Call (229) 944-4995.">
+<meta name="theme-color" content="#0b3326">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>(function(){var h=document.documentElement;h.classList.add('js');setTimeout(function(){if(h.classList.contains('ready'))return;h.classList.add('ready');document.querySelectorAll('[data-rv],[data-split]').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.gw').forEach(function(e){e.classList.add('go')});var l=document.querySelector('.loader');if(l)l.remove();h.style.overflow='';h.style.position='';h.style.height='';},7000)})();</script>
+<style>
+/* shared: adaptive rem grid, reveal primitives, overlay base, preview note */
+html{font-size:16px}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+*{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+ul,ol{list-style:none}
+input,textarea{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:root{--eo:cubic-bezier(.16,1,.3,1);--eq:cubic-bezier(.165,.84,.44,1);--ec:cubic-bezier(.215,.61,.355,1);--es:cubic-bezier(.2,.8,.2,1)}
+/* split text */
+[data-split]{display:block}
+.ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.wd{display:inline-block;white-space:nowrap}
+[data-split="words"] .wd,[data-split="letters"] .lt{overflow:hidden;display:inline-block;padding-bottom:.12em;margin-bottom:-.12em;vertical-align:top}
+.js [data-split] .li,.js [data-split] .wi{display:inline-block;transform:translateY(var(--from,110%));opacity:0;transition:transform var(--dur,.9s) var(--ease,var(--eo)),opacity var(--dur,.9s) var(--ease,var(--eo));transition-delay:calc(var(--d,0ms) + var(--i,0) * var(--st,90ms))}
+.js [data-split].in .li,.js [data-split].in .wi{transform:none;opacity:1}
+/* block reveal */
+.js [data-rv]{opacity:0;transform:translate3d(var(--x,0),var(--y,28px),0) scale(var(--s,1));transition:opacity var(--dur,.8s) var(--ease,var(--eo)),transform var(--dur,.8s) var(--ease,var(--eo));transition-delay:var(--d,0ms)}
+.js [data-rv].in{opacity:1;transform:none}
+/* overlays */
+.ov{position:fixed;inset:0;pointer-events:none;visibility:hidden;transition:visibility 0s linear .6s}
+.ov.open{pointer-events:auto;visibility:visible;transition-delay:0s}
+.ov .ok{display:none}.ov.sent .ok{display:block}.ov.sent form{display:none}
+/* preview note */
+.pv-note{position:fixed;left:12px;bottom:12px;z-index:400;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:8px 8px 8px 14px;border-radius:999px;background:rgba(10,10,10,.82);color:#fff;font:500 12px/1.3 system-ui,sans-serif;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.pv-note button{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--text:#fff;--muted:rgba(255,255,255,.7);--glass:rgba(255,255,255,.06);--gb:rgba(255,255,255,.12);--acc:#e9c77b;--ink2:#1d1606;--bg-inner:#1f6b4f;--bg-mid:#0b3326;--bg-outer:#020d09;--serif:"Instrument Serif",Georgia,serif}
+html{background:#020d09}
+body{background:radial-gradient(circle at 50% 42%,var(--bg-inner) 0%,var(--bg-mid) 50%,var(--bg-outer) 100%) fixed;color:var(--text);font-family:"Inter",sans-serif;overflow-x:hidden}
+body.rep{--acc:#ffb199;--ink2:#2a0a0d}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* loader */
+.loader{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#020d09;transition:opacity .9s ease,visibility 0s linear .9s}
+.loader.out{opacity:0;visibility:hidden}
+.loader p{font-family:var(--serif);font-style:italic;font-size:clamp(2.6rem,9vw,4rem);line-height:1;letter-spacing:-.01em;text-align:center;animation:lp 1.6s ease-in-out infinite alternate}
+@keyframes lp{from{opacity:.35}to{opacity:1}}
+
+/* rising particles (chrome glints / warm sparks) */
+#rise{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#rise i{position:absolute;bottom:-40px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,244,214,.95),rgba(233,199,123,.18) 60%,transparent 70%);animation:riseUp linear forwards}
+body.rep #rise i{background:radial-gradient(circle,rgba(255,210,170,1),rgba(255,90,60,.4) 55%,transparent 70%)}
+@keyframes riseUp{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translate(30px,-110vh) rotate(360deg);opacity:0}}
+
+/* header */
+.header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.6rem 4%;transition:background .4s,padding .4s}
+.header.solid{background:rgba(2,13,9,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:1rem}
+body.rep .header.solid{background:rgba(18,3,6,.5)}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:var(--serif);font-size:1.9rem;line-height:1;white-space:nowrap}
+.logo em{font-style:italic;color:var(--acc);transition:color .6s}
+.logo svg{width:1.6rem;height:1.6rem;color:var(--acc);transition:color .6s}
+@media (max-width:640px){.logo{font-size:1.2rem;gap:.4rem}.logo svg{width:1.15rem;height:1.15rem}}
+.nav{display:none;gap:.3rem;padding:.4rem;border-radius:100px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);box-shadow:0 8px 32px rgba(0,0,0,.1),inset 0 0 0 1px rgba(255,255,255,.1);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+@media (min-width:1024px){.nav{display:flex}}
+.nav a{font-family:"Manrope",sans-serif;color:var(--muted);font-size:.85rem;font-weight:500;padding:.5rem 1.05rem;border-radius:100px;transition:all .3s}
+.nav a:hover,.nav a.on{background:var(--acc);color:var(--ink2)}
+.cbtn{background:rgba(0,0,0,.45);padding:.9rem 1.6rem;border-radius:100px;font-weight:600;font-size:.85rem;transition:all .3s;white-space:nowrap}
+.cbtn:hover{background:rgba(0,0,0,.7);transform:translateY(-2px)}
+@media (min-width:641px) and (max-width:900px){.cbtn .c{display:none}}
+@media (max-width:640px){.cbtn{padding:.7rem 1.1rem}.cbtn .n{display:none}}
+
+/* hero */
+.hero{position:relative;height:100vh;height:100svh;min-height:40rem;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#back{z-index:1}#front{z-index:110}
+.glow{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 50% 50%,rgba(233,199,123,.13),transparent 60%);transition:background 1.2s}
+body.rep .glow{background:radial-gradient(circle at 50% 50%,rgba(255,110,90,.15),transparent 60%)}
+.hc{position:relative;z-index:100;height:100%;display:flex;justify-content:space-between;align-items:stretch;padding:6.5rem 4% 2.5rem;pointer-events:none}
+.hc a,.hc button,.hc .card{pointer-events:auto}
+.left{display:flex;flex-direction:column;gap:2rem;padding:1rem 0}
+.title{font-family:var(--serif);font-weight:400;font-size:clamp(5rem,10vw,12rem);line-height:.8;white-space:nowrap}
+.title em{font-style:italic}
+.title .sw{display:inline-block;color:var(--acc);transition:opacity .35s,transform .45s var(--eo),filter .35s,color .6s}
+.title .sw.x{opacity:0;transform:translateY(.15em);filter:blur(8px)}
+.desc{color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:25rem;transition:opacity .35s}
+.pbtn{display:flex;align-items:center;gap:1.5rem;background:rgba(0,0,0,.45);padding:.4rem .4rem .4rem 1.5rem;border-radius:100px;font-weight:700;width:fit-content;transition:all .3s}
+.pbtn:hover{background:rgba(0,0,0,.7);transform:translateY(-3px)}
+.pbtn .pl{background:var(--acc);color:var(--ink2);width:38px;height:38px;display:grid;place-items:center;border-radius:50%;font-size:1.4rem;font-weight:900;transition:background .6s}
+.award{display:flex;align-items:center;gap:1rem;margin-top:auto}
+.award .ic{width:48px;height:48px;border-radius:12px;background:var(--glass);border:1px solid var(--gb);display:grid;place-items:center;font-size:1.1rem;color:var(--acc)}
+.award small{display:block;font-size:.7rem;letter-spacing:.1em;color:var(--muted)}.award b{font-size:.9rem;font-weight:600}
+.right{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right;width:28rem;padding:1rem 0}
+.carousel{display:flex;flex-direction:column;gap:1.5rem;align-items:flex-end}
+.cards{display:flex;gap:1rem}
+.card{width:9.5rem;padding:5rem 1rem 1rem;border-radius:28px;background:var(--glass);border:1px solid var(--gb);backdrop-filter:blur(10px);display:flex;flex-direction:column;align-items:center;gap:1.1rem;text-align:center;cursor:pointer;transition:all .4s cubic-bezier(.175,.885,.32,1.275);position:relative}
+.card:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4)}
+.card.on{border-color:var(--acc)}
+.card .ph{width:7.5rem;height:7.5rem;margin-top:-8.5rem;border-radius:22px;overflow:hidden;box-shadow:0 20px 35px rgba(0,0,0,.45);transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.card:hover .ph{transform:translateY(-22px) rotate(-8deg) scale(1.1)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .inf{font-size:.72rem;display:flex;flex-direction:column}.card .inf b{font-weight:600}.card .inf span{color:var(--muted)}
+.cnav{display:flex;gap:1rem}.cnav button{width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);transition:background .3s}.cnav button:hover{background:rgba(255,255,255,.12)}
+.side{font-family:var(--serif);font-size:clamp(4rem,8vw,9.5rem);line-height:.82;white-space:nowrap}
+.side em{font-style:italic}
+@media (max-width:1023px){
+  .hc{flex-direction:column;justify-content:flex-start;padding-top:6rem;gap:1rem}
+  .left{padding:0;gap:1.1rem}.title{font-size:4.6rem}.desc{font-size:.95rem;max-width:20rem}
+  .award{display:none}
+  .right{position:absolute;left:4%;right:4%;bottom:1.5rem;width:auto;align-items:stretch;text-align:left;padding:0}
+  .side{display:none}.carousel{align-items:stretch}.cards{justify-content:flex-end}.card{width:8rem;padding-top:4.2rem}.card .ph{width:6rem;height:6rem;margin-top:-7rem}.cnav{display:none}
+}
+
+/* sections below */
+section.blk{position:relative;z-index:2;padding:7rem 4%}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--acc);transition:background .6s}
+.h2{font-family:var(--serif);font-weight:400;font-size:4.6rem;line-height:.92;letter-spacing:-.01em;margin-top:1rem}
+@media (max-width:640px){.h2{font-size:3rem}}
+.h2 em{font-style:italic;color:var(--acc);transition:color .6s}
+[data-split="lines"]{--st:110ms;--dur:1s}
+.g3{margin-top:3.5rem;display:grid;gap:1rem}
+@media (min-width:768px){.g3{grid-template-columns:repeat(3,1fr)}}
+.g4{margin-top:3.5rem;display:grid;gap:1rem}
+@media (min-width:768px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1200px){.g4{grid-template-columns:repeat(4,1fr)}}
+.gc{border-radius:28px;background:var(--glass);border:1px solid var(--gb);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:2rem;--y:32px;--d:calc(var(--i)*90ms);transition:transform .45s var(--es),border-color .3s,background .3s}
+.gc:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.09)}
+.ap{display:flex;flex-direction:column}
+.ap .no{font-family:"Manrope",sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.ap h3{font-family:var(--serif);font-size:2.5rem;font-weight:400;line-height:1;margin-top:1.2rem}
+.ap p{margin-top:.8rem;color:var(--muted);font-size:.95rem;line-height:1.55}
+.ap .pr{margin-top:auto;padding-top:1rem;display:flex;justify-content:space-between;align-items:center;font-size:.85rem;border-top:1px solid var(--gb)}
+.ap .pw{margin-top:1.5rem}
+.ap .pr b{font-weight:600;color:var(--acc);transition:color .6s}
+.strip{margin-top:1rem;display:grid;gap:1rem}
+@media (min-width:768px){.strip{grid-template-columns:1.3fr 1fr 1fr}}
+.strip figure{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/11;--d:calc(var(--i)*90ms)}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--eo)}
+.strip figure:hover img{transform:scale(1.06)}
+.strip figcaption{position:absolute;left:1rem;right:1rem;bottom:1rem;border-radius:18px;background:rgba(0,0,0,.4);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:.8rem 1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem}
+.strip figcaption span{color:var(--muted)}
+.split{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:1024px){.split{grid-template-columns:1fr 1fr;gap:4rem}.split.rev>.ph{order:2}}
+.split .ph{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/5;--y:40px}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.split .ph .tag{position:absolute;left:1rem;bottom:1rem;right:1rem;border-radius:20px;background:rgba(0,0,0,.35);backdrop-filter:blur(12px);padding:1rem 1.2rem;font-size:.9rem;display:flex;justify-content:space-between;gap:1rem}
+.split p.lead{margin-top:1.5rem;color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:34rem}
+.qt{margin-top:2rem;border-left:2px solid var(--acc);padding:.3rem 0 .3rem 1.4rem;transition:border-color .6s}
+.qt blockquote{font-family:var(--serif);font-style:italic;font-size:2rem;line-height:1.15}
+.qt footer{margin-top:.8rem;font-size:.85rem;color:var(--muted)}
+.chips{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.chips span{border:1px solid var(--gb);border-radius:100px;padding:.55rem 1rem;font-size:.85rem;background:var(--glass)}
+.stats{margin-top:2.2rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+@media (min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats div{border-top:1px solid var(--gb);padding-top:.9rem}
+.stats b{display:block;font-family:var(--serif);font-size:3.2rem;font-weight:400;line-height:1}
+.stats span{font-size:.8rem;color:var(--muted)}
+.hl2{margin-top:1.5rem;display:grid;gap:1rem}
+@media (min-width:640px){.hl2{grid-template-columns:1fr 1fr}}
+.hl2 .gc{padding:1.5rem}
+.hl2 p{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.15}
+.hl2 small{display:block;margin-top:.8rem;font-size:.78rem;color:var(--muted)}
+.plans .gc{display:flex;flex-direction:column;gap:1.2rem}
+.plans .k{font-family:"Manrope",sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.plans .v{font-family:var(--serif);font-size:4rem;line-height:.9}.plans .v small{font-family:"Inter",sans-serif;font-size:.9rem;color:var(--muted)}
+.plans ul{display:grid;gap:.6rem;font-size:.92rem}.plans li{display:flex;gap:.6rem}.plans li::before{content:"✓";color:var(--acc);transition:color .6s}
+.plans .gc.hl{background:rgba(255,255,255,.14);border-color:var(--acc)}
+.plans button{margin-top:auto}
+.fine{margin-top:1.2rem;font-size:.82rem;color:var(--muted)}
+.contact{display:grid;gap:1rem}
+@media (min-width:1024px){.contact{grid-template-columns:1fr 1.2fr}}
+.contact .gc{--d:0ms}
+.contact .big{font-family:var(--serif);font-size:3.4rem;line-height:1;display:block;margin-top:.8rem;transition:color .3s}
+.contact .big:hover{color:var(--acc)}
+.contact dl{margin-top:2rem;display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.5rem;font-size:.95rem}
+.contact dt{color:var(--muted)}
+.contact dd a{border-bottom:1px solid var(--acc)}
+.map{position:relative;min-height:22rem;border-radius:28px;overflow:hidden;border:1px solid var(--gb)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.6) contrast(.9)}
+footer.ft{position:relative;z-index:2;padding:3rem 4% 2.5rem;border-top:1px solid var(--gb);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.85rem}
+footer.ft .wm{width:100%;font-family:var(--serif);font-style:italic;font-size:min(18vw,16rem);line-height:.8;color:rgba(255,255,255,.07);text-align:center;margin-bottom:1rem;white-space:nowrap}
+
+/* modal + menu */
+#bk{z-index:150;display:flex;align-items:flex-end;justify-content:center;padding:1rem;background:rgba(0,0,0,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;transition:opacity .4s,visibility 0s linear .4s}
+#bk.open{opacity:1;transition:opacity .4s}
+@media (min-width:640px){#bk{align-items:center}}
+#bk .pn{position:relative;width:100%;max-width:32rem;max-height:92svh;overflow:auto;border-radius:32px;background:rgba(6,30,22,.88);border:1px solid var(--gb);padding:2rem;transform:translateY(24px);transition:transform .5s var(--eo)}
+body.rep #bk .pn{background:rgba(40,8,12,.9)}
+#bk.open .pn{transform:none}
+#bk .x{position:absolute;top:1rem;right:1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--glass);border:1px solid var(--gb)}
+#bk h2{font-family:var(--serif);font-size:3rem;font-weight:400;line-height:.95;margin-top:.6rem}
+#bk h2 em{color:var(--acc)}
+#bk form{margin-top:1.5rem;display:grid;gap:1rem}
+#bk label span{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+#bk input,#bk select,#bk textarea{width:100%;background:rgba(255,255,255,.07);border:1px solid var(--gb);border-radius:16px;padding:.8rem 1rem;color:#fff;font:inherit;font-size:.92rem;outline:none}
+#bk select option{color:#111}
+#bk input:focus,#bk select:focus,#bk textarea:focus{border-color:var(--acc)}
+#bk .seg{display:flex;gap:.5rem}.seg label{flex:1}.seg input{display:none}.seg span{display:block!important;text-align:center;border:1px solid var(--gb);border-radius:100px;padding:.7rem;font-size:.85rem!important;letter-spacing:0!important;text-transform:none!important;color:#fff!important;cursor:pointer;margin:0!important}
+.seg input:checked+span{background:var(--acc);color:var(--ink2)!important;border-color:var(--acc)}
+#bk .note{font-size:.78rem;color:var(--muted)}
+#bk .ok{text-align:center;padding:1.5rem 0}#bk .ok p{margin:.8rem auto 1.4rem;color:var(--muted);max-width:30ch}
+#mn{z-index:140;background:rgba(2,13,9,.92);backdrop-filter:blur(18px);display:flex;flex-direction:column;justify-content:center;padding:0 8%;opacity:0;transition:opacity .4s,visibility 0s linear .4s}
+body.rep #mn{background:rgba(18,3,6,.92)}
+#mn.open{opacity:1;transition:opacity .4s}
+#mn a{font-family:var(--serif);font-size:3.4rem;line-height:1.1;opacity:0;transform:translateY(20px);transition:all .5s var(--eo);transition-delay:calc(80ms + var(--i)*50ms)}
+#mn.open a{opacity:1;transform:none}
+#mn .x{position:absolute;top:1.6rem;right:4%;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--glass);border:1px solid var(--gb)}
+.burger{display:grid;place-content:center;gap:5px;width:2.8rem;height:2.8rem;border-radius:50%;background:rgba(0,0,0,.45);margin-left:.6rem}
+.burger i{width:1rem;height:1.5px;background:#fff;display:block}
+@media (min-width:1024px){.burger{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3"/><path d="M12 9V2.5M14.85 11.07l6.2-2M13.76 14.43l3.83 5.26M10.24 14.43l-3.83 5.26M9.15 11.07l-6.2-2"/></g></symbol>
+</svg>
+<div class="loader" aria-hidden="true"><p>Southern Precision</p></div>
+<div id="rise" aria-hidden="true"></div>
+
+<header class="header" id="hdr">
+  <a href="#top" class="logo"><svg><use href="#mark"/></svg><span>Southern <em>Precision</em></span></a>
+  <nav class="nav" aria-label="Main"><a href="#top" class="on">Home</a><a href="#services">Services</a><a href="#shop">The Shop</a><a href="#reviews">Reviews</a><a href="#packages">Packages</a><a href="#contact">Contact</a></nav>
+  <div style="display:flex;align-items:center"><a class="cbtn" href="tel:+12299444995"><span class="c">Call </span><span class="n">(229) 944-4995</span></a><button class="burger" data-open="mn" aria-label="Open menu"><i></i><i></i></button></div>
+</header>
+
+<div class="ov" id="mn" aria-hidden="true" role="dialog" aria-label="Menu"><button class="x" data-close aria-label="Close">✕</button>
+  <a href="#top" style="--i:0">Home</a><a href="#services" style="--i:1">Services</a><a href="#shop" style="--i:2">The Shop</a><a href="#reviews" style="--i:3">Reviews</a><a href="#packages" style="--i:4">Packages</a><a href="#contact" style="--i:5">Contact</a><a href="#" data-open="bk" style="--i:6"><em>Book service</em></a></div>
+
+<main>
+<section class="hero" id="top">
+  <canvas id="back" aria-hidden="true"></canvas>
+  <div class="glow"></div>
+  <div class="hc">
+    <div class="left">
+      <h1 class="title" data-rv data-gate style="--y:30px;--dur:1.2s"><em>Drive</em><br><span class="sw" id="tw">Easy</span></h1>
+      <p class="desc" id="desc" data-rv data-gate style="--d:150ms">Oil changes, tires, batteries and inspections at 1303 Southerfield Rd. Quick turnaround, fair prices and updates the whole way.</p>
+      <div data-rv data-gate style="--d:280ms"><button class="pbtn" data-open="bk">Book service <span class="pl">+</span></button></div>
+      <div class="award" data-rv data-gate style="--d:420ms"><div class="ic">★</div><div><small>4.6 ON GOOGLE · 116 REVIEWS</small><b>Americus and Montezuma, GA</b></div></div>
+    </div>
+    <div class="right">
+      <div class="carousel" data-rv data-gate style="--d:350ms;--x:30px;--y:0px">
+        <div class="cards">
+          <div class="card on" data-mode="service" role="button" tabindex="0" aria-pressed="true"><div class="ph"><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=300&h=300&q=75" alt="Man working on a tire in a garage"></div><div class="inf"><b>Maintenance</b><span>Oil change from $49</span></div></div>
+          <div class="card" data-mode="repair" role="button" tabindex="0" aria-pressed="false"><div class="ph"><img src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=300&h=300&q=75" alt="Mechanic inspecting an engine with the hood open"></div><div class="inf"><b>Repairs</b><span>Diagnostics $95</span></div></div>
+        </div>
+        <div class="cnav"><button aria-label="Maintenance" data-go="service">←</button><button aria-label="Repairs" data-go="repair">→</button></div>
+      </div>
+      <h2 class="side" data-rv data-gate style="--d:500ms"><em>Fair</em><br>Prices</h2>
+    </div>
+  </div>
+  <canvas id="front" aria-hidden="true"></canvas>
+</section>
+
+<section class="blk" id="services">
+  <p class="eyebrow">Services and starting prices</p>
+  <h2 class="h2" data-split="lines" data-lines="Know the price|<em>before</em> we start.">Know the price before we start.</h2>
+  <div class="g4">
+    <div class="gc ap" data-rv style="--i:0"><p class="no">01</p><h3>Oil Changes</h3><p>Conventional, blend or full synthetic with a new filter, a fluid top-off and a tire pressure check.</p><div class="pw"></div><div class="pr"><span>Starting at</span><b>$49</b></div></div>
+    <div class="gc ap" data-rv style="--i:1"><p class="no">02</p><h3>Brakes &amp; Rotors</h3><p>Pads, rotors and calipers. Squeals, grinding and a soft pedal checked and fixed.</p><div class="pw"></div><div class="pr"><span>Per axle from</span><b>$189</b></div></div>
+    <div class="gc ap" data-rv style="--i:2"><p class="no">03</p><h3>Tires</h3><p>New tires sourced to fit your budget, plus mount, balance, rotation and flat repair.</p><div class="pw"></div><div class="pr"><span>Mount and balance</span><b>$20 / tire</b></div></div>
+    <div class="gc ap" data-rv style="--i:3"><p class="no">04</p><h3>Diagnostics</h3><p>Check engine light, warning lights and strange noises traced to the real cause and explained.</p><div class="pw"></div><div class="pr"><span>Applied to the repair</span><b>$95</b></div></div>
+    <div class="gc ap" data-rv style="--i:4"><p class="no">05</p><h3>A/C Service</h3><p>Leak check, recharge and repair, so the cabin stays cool through a Georgia summer.</p><div class="pw"></div><div class="pr"><span>Recharge from</span><b>$129</b></div></div>
+    <div class="gc ap" data-rv style="--i:5"><p class="no">06</p><h3>Batteries</h3><p>Free battery and charging system test. New batteries installed while you wait.</p><div class="pw"></div><div class="pr"><span>Installed from</span><b>$149</b></div></div>
+    <div class="gc ap" data-rv style="--i:6"><p class="no">07</p><h3>Alignment</h3><p>Four wheel alignment to stop the pull and keep new tires wearing evenly.</p><div class="pw"></div><div class="pr"><span>Four wheel</span><b>$89</b></div></div>
+    <div class="gc ap" data-rv style="--i:7"><p class="no">08</p><h3>Inspections</h3><p>Pre-purchase and road trip checks with a written report on what needs attention now and later.</p><div class="pw"></div><div class="pr"><span>Full inspection</span><b>$49</b></div></div>
+  </div>
+  <div class="strip">
+    <figure data-rv style="--i:0"><img loading="lazy" src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=1200&h=825&q=80" alt="Cars being repaired in a workshop"><figcaption><b>Bays ready to go</b><span>Most oil changes same day</span></figcaption></figure>
+    <figure data-rv style="--i:1"><img loading="lazy" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&h=620&q=80" alt="Mechanic working on a car engine"><figcaption><b>Under the hood</b><span>Found, then fixed</span></figcaption></figure>
+    <figure data-rv style="--i:2"><img loading="lazy" src="https://images.unsplash.com/photo-1637640125496-31852f042a60?auto=format&fit=crop&w=900&h=620&q=80" alt="Box of wrenches and tools"><figcaption><b>The right tools</b><span>Cars and trucks</span></figcaption></figure>
+  </div>
+  <p class="fine">Sample starting prices for this preview. Final price depends on your vehicle, and you approve the quote before any work starts.</p>
+</section>
+
+<section class="blk" id="shop">
+  <div class="split">
+    <div class="ph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1000&h=1250&q=80" alt="Mechanic in a grey uniform checking an engine"><div class="tag"><span>1303 Southerfield Rd, Americus</span><span>Mon to Fri, 8 to 5</span></div></div>
+    <div>
+      <p class="eyebrow">Kept in the loop</p>
+      <h2 class="h2" data-split="lines" data-lines="Repairs with|<em>no</em> runaround.">Repairs with no runaround.</h2>
+      <p class="lead" data-rv>Southern Precision AutoWorks keeps cars and trucks moving in Americus, with a second shop in Montezuma. Reviewers say the same things again and again: clear updates, honest answers, quick work and a fair bill.</p>
+      <div class="qt" data-rv style="--d:120ms"><blockquote>“Natalie was really good! She kept me updated the whole time and made sure I knew what was going on with my car. She was easy to talk to and didn’t give me the runaround.”</blockquote><footer>Jay2k · Google review</footer></div>
+      <div class="chips" data-rv style="--d:200ms"><span>Oil changes</span><span>Brakes &amp; rotors</span><span>Tires</span><span>Diagnostics</span><span>A/C</span><span>Batteries</span><span>Alignment</span><span>Inspections</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="reviews">
+  <div class="split rev">
+    <div class="ph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1771340012319-0b4fca008b54?auto=format&fit=crop&w=1000&h=1250&q=80" alt="Mechanic working in a workshop"><div class="tag"><span>★ 4.6 on Google</span><span>116 reviews</span></div></div>
+    <div>
+      <p class="eyebrow">What drivers say</p>
+      <h2 class="h2" data-split="lines" data-lines="Informed from|<em>drop off</em> to pickup.">Informed from drop off to pickup.</h2>
+      <div class="stats" data-rv><div><b data-count="4.6" data-dec="1">4.6</b><span>Google rating</span></div><div><b data-count="116">116</b><span>Google reviews</span></div><div><b data-count="2">2</b><span>Shop locations</span></div><div><b>8 to 5</b><span>Monday to Friday</span></div></div>
+      <div class="qt" data-rv style="--d:120ms"><blockquote>“Exceptional service. Kept me informed and was very transparent on everything. Timely in the repairs and they even provided me the opportunity to get the car after hours so I would be able to have it for the weekend.”</blockquote><footer>Luna Bass · Google review</footer></div>
+      <div class="hl2">
+        <div class="gc" data-rv style="--i:1"><p>“Super friendly staff, super quick service, &amp; a GREAT value!”</p><small>Google review highlight</small></div>
+        <div class="gc" data-rv style="--i:2"><p>“Excellent customer service, new tires, brakes, rotors and oil change.”</p><small>Google review highlight</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="packages">
+  <p class="eyebrow">Maintenance packages</p>
+  <h2 class="h2" data-split="lines" data-lines="Keep it on|the <em>road</em>.">Keep it on the road.</h2>
+  <div class="g3 plans">
+    <div class="gc" data-rv style="--i:0"><p class="k">Quick Service</p><p class="v">$69<small> / visit</small></p><ul><li>Synthetic blend oil and filter</li><li>Tire rotation</li><li>Fluid top-off and pressure check</li></ul><button class="pbtn" data-open="bk">Choose Quick <span class="pl">+</span></button></div>
+    <div class="gc hl" data-rv style="--i:1"><p class="k">Road Ready · Most picked</p><p class="v">$149<small> / visit</small></p><ul><li>Full synthetic oil and filter</li><li>Rotate and balance all four tires</li><li>Brake and battery check</li><li>A/C performance check</li></ul><button class="pbtn" data-open="bk">Choose Road Ready <span class="pl">+</span></button></div>
+    <div class="gc" data-rv style="--i:2"><p class="k">Full Precision</p><p class="v">$239<small> / visit</small></p><ul><li>Everything in Road Ready</li><li>Four wheel alignment</li><li>Written inspection report</li></ul><button class="pbtn" data-open="bk">Choose Full <span class="pl">+</span></button></div>
+  </div>
+  <p class="fine">Sample packages and prices for this preview. Based on most cars with up to 5 quarts of oil.</p>
+</section>
+
+<section class="blk" id="contact">
+  <div class="contact">
+    <div class="gc" data-rv>
+      <p class="eyebrow">Get in touch</p>
+      <a class="big" href="tel:+12299444995">(229) 944-4995</a>
+      <dl><dt>Address</dt><dd>1303 Southerfield Rd, Americus, GA 31719</dd><dt>Hours</dt><dd>Monday to Friday, 8 AM to 5 PM<br>Saturday and Sunday closed</dd><dt>Email</dt><dd><a href="mailto:Southernprecisionautoworks@gmail.com">Southernprecisionautoworks@gmail.com</a></dd><dt>Montezuma</dt><dd>112 Oglethorpe Road, Montezuma, GA<br><a href="tel:+12295916903">(229) 591-6903</a></dd><dt>Google</dt><dd><a href="https://www.google.com/maps/place/Southern+Precision+Autoworks/data=!4m7!3m6!1s0x88f25762226ef327:0x6e2d50052311331e!8m2!3d32.1148345!4d-84.1990301!16s%2Fg%2F11w48247_w!19sChIJJ_NuImJX8ogRHjMRIwVQLW4" target="_blank" rel="noopener">4.6 stars · 116 reviews ↗</a></dd></dl>
+      <div style="margin-top:2rem"><button class="pbtn" data-open="bk">Book service <span class="pl">+</span></button></div>
+    </div>
+    <div class="map" data-rv style="--d:120ms"><iframe title="Map to Southern Precision AutoWorks" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1303%20Southerfield%20Rd%2C%20Americus%2C%20GA%2031719&z=14&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="ft"><p class="wm" aria-hidden="true">Precision</p><span>© <span data-year>2026</span> Southern Precision AutoWorks · Americus and Montezuma, Georgia</span><span>Oil changes · Brakes · Tires · Diagnostics · A/C</span></footer>
+
+<div class="ov" id="bk" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bk-t">
+  <div class="pn">
+    <button class="x" data-close aria-label="Close">✕</button>
+    <p class="eyebrow">Book service</p><h2 id="bk-t">What does your<br><em>car need?</em></h2>
+    <form data-sms="+12299444995" novalidate>
+      <div class="seg"><label><input type="radio" name="type" value="Maintenance" checked><span>Maintenance</span></label><label><input type="radio" name="type" value="Repair"><span>Repair</span></label><label><input type="radio" name="type" value="Tires"><span>Tires</span></label></div>
+      <label><span>Name</span><input name="name" placeholder="Your name" data-autofocus></label>
+      <label><span>Vehicle</span><input name="vehicle" placeholder="2016 Honda Accord"></label>
+      <label><span>Shop</span><select name="shop"><option>Americus, 1303 Southerfield Rd</option><option>Montezuma, 112 Oglethorpe Road</option></select></label>
+      <label><span>What does it need?</span><textarea name="issue" rows="3" placeholder="Due for an oil change, and the brakes squeak when I stop."></textarea></label>
+      <p class="note">This opens a text to Southern Precision AutoWorks with your details, ready to send.</p>
+      <button class="pbtn" type="submit"><span class="lbl">Send request</span> <span class="pl">→</span></button>
+    </form>
+    <div class="ok"><h2>Almost done</h2><p>Thanks, <span data-first>there</span>. Your text app is open with the request. Send it and the shop will call you back.</p><button class="pbtn" data-close style="margin:0 auto">Close <span class="pl">✓</span></button></div>
+  </div>
+</div>
+
+<div class="pv-note" role="note"><span>Preview built by Diland for Southern Precision AutoWorks. Some details are sample content.</span><button aria-label="Hide note">✕</button></div>
+
+<script type="module">
+/* ---------- shared preview kit: adaptive grid, Lenis, reveals, modal, menu ---------- */
+const html = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch = matchMedia('(hover: none), (max-width: 768px)').matches;
+function applyAdaptiveGrid() {
+  const FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+  const red = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+  const size = FONT_BASE - (FONT_BASE * red) / 100;
+  if (size > FONT_BASE) html.style.fontSize = size + 'px'; else html.style.removeProperty('font-size');
+}
+applyAdaptiveGrid(); addEventListener('resize', applyAdaptiveGrid);
+try { history.scrollRestoration = 'manual'; } catch (e) {}
+scrollTo(0, 0);
+
+let lenis = null;
+if (!reduce) {
+  try {
+    const m = await import('https://cdn.jsdelivr.net/npm/lenis@1.1.18/+esm');
+    lenis = new m.default({ smoothWheel: true });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  } catch (e) { lenis = null; }
+}
+let locks = 0;
+function lock() { locks++; lenis && lenis.stop(); Object.assign(html.style, { position: 'relative', overflow: 'hidden', height: '100%' }); }
+function unlock() { locks = Math.max(0, locks - 1); if (locks) return; lenis && lenis.start(); html.style.removeProperty('position'); html.style.removeProperty('overflow'); html.style.removeProperty('height'); }
+function goTo(sel) {
+  const el = typeof sel === 'string' ? document.querySelector(sel) : sel; if (!el) return;
+  if (lenis) lenis.scrollTo(el, { offset: 0, duration: 1.4 }); else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  const t = document.querySelector(id); if (!t) return;
+  e.preventDefault(); closeAll(); goTo(t);
+});
+
+/* text splitting: data-split="lines|words|letters"; lines separated by | in data-lines (or text) */
+function split(el) {
+  const mode = el.dataset.split;
+  const src = el.dataset.lines || el.textContent.trim();
+  el.setAttribute('aria-label', src.replace(/\|/g, ' '));
+  let i = 0; const out = [];
+  const lines = src.split('|');
+  for (const line of lines) {
+    if (mode === 'lines') { out.push(`<span class="ln" aria-hidden="true"><span class="li" style="--i:${i++}">${line.trim()}</span></span>`); continue; }
+    const words = line.trim().split(/\s+/);
+    const ws = words.map((w) => {
+      if (mode === 'words') return `<span class="wd"><span class="wi" style="--i:${i++}">${w}</span></span>`;
+      return `<span class="wd">${[...w].map((c) => `<span class="lt"><span class="wi" style="--i:${i++}">${c}</span></span>`).join('')}</span>`;
+    }).join(' ');
+    out.push(lines.length > 1 ? `<span class="ln" aria-hidden="true">${ws}</span>` : `<span aria-hidden="true">${ws}</span>`);
+  }
+  el.innerHTML = out.join('');
+}
+document.querySelectorAll('[data-split]').forEach(split);
+
+/* reveals: [data-rv] get .in once visible; [data-gate] wait for intro ready */
+let ready = false; const gated = []; const readyCbs = [];
+const io = new IntersectionObserver((es) => {
+  for (const e of es) if (e.isIntersecting) {
+    const el = e.target; io.unobserve(el);
+    if (el.hasAttribute('data-gate') && !ready) { gated.push(el); continue; }
+    el.classList.add('in'); el.dispatchEvent(new CustomEvent('reveal'));
+  }
+}, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('[data-rv],[data-split]').forEach((el) => io.observe(el));
+function setReady() {
+  if (ready) return; ready = true; html.classList.add('ready');
+  gated.splice(0).forEach((el) => { el.classList.add('in'); el.dispatchEvent(new CustomEvent('reveal')); });
+  readyCbs.splice(0).forEach((f) => f());
+}
+function onReady(f) { ready ? f() : readyCbs.push(f); }
+
+/* count-up on reveal: data-count="150" data-suffix="+" data-dec="1" */
+function countUp(el, dur = 1600) {
+  const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '';
+  if (reduce) { el.textContent = pre + to.toFixed(dec) + suf; return; }
+  const t0 = performance.now();
+  const step = (t) => { const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 4); el.textContent = pre + (to * e).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+document.querySelectorAll('[data-count]').forEach((el) => {
+  el.textContent = (el.dataset.prefix || '') + (0).toFixed(+(el.dataset.dec || 0)) + (el.dataset.suffix || '');
+  const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { o.disconnect(); countUp(el); } }, { threshold: 0.3 });
+  o.observe(el);
+});
+
+/* scroll-progress helper: progress 0 when el top hits viewport bottom, 1 when el bottom hits top */
+function progressOf(el) { const r = el.getBoundingClientRect(); const vh = innerHeight; return Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height))); }
+
+/* overlays: [data-open="id"] opens #id (.open); [data-close] closes; Esc closes */
+const openStack = [];
+function openOv(id) {
+  const ov = document.getElementById(id); if (!ov || ov.classList.contains('open')) return;
+  ov.classList.add('open'); ov.setAttribute('aria-hidden', 'false'); openStack.push(ov); lock();
+  const f = ov.querySelector('[data-autofocus]') || ov.querySelector('input,button'); setTimeout(() => f && f.focus({ preventScroll: true }), 140);
+}
+function closeOv(ov) {
+  if (!ov || !ov.classList.contains('open')) return;
+  ov.classList.remove('open'); ov.setAttribute('aria-hidden', 'true');
+  const i = openStack.indexOf(ov); if (i > -1) openStack.splice(i, 1); unlock();
+  const form = ov.querySelector('form'); if (form) setTimeout(() => { form.reset(); ov.classList.remove('sent'); const b = form.querySelector('[type=submit]'); if (b) { b.disabled = false; b.querySelector('.lbl') && (b.querySelector('.lbl').textContent = b.dataset.label || 'Send'); } }, 350);
+}
+function closeAll() { openStack.slice().forEach(closeOv); }
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); const cur = openStack[openStack.length - 1]; if (cur && cur.id !== o.dataset.open) closeOv(cur); openOv(o.dataset.open); return; }
+  const c = e.target.closest('[data-close]'); if (c) { e.preventDefault(); closeOv(c.closest('.ov')); }
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && openStack.length) closeOv(openStack[openStack.length - 1]); });
+
+/* request forms: compose a text message to the business with the details */
+document.querySelectorAll('form[data-sms]').forEach((form) => {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form); const name = (fd.get('name') || '').toString().trim();
+    const lines = [...fd.entries()].filter(([, v]) => v.toString().trim()).map(([k, v]) => `${k[0].toUpperCase() + k.slice(1)}: ${v}`);
+    const body = encodeURIComponent(`Hi, this is a request from your website.\n${lines.join('\n')}`);
+    const b = form.querySelector('[type=submit]'); const lbl = b && b.querySelector('.lbl');
+    if (b) { b.dataset.label = b.dataset.label || (lbl ? lbl.textContent : 'Send'); b.disabled = true; lbl && (lbl.textContent = 'Sending…'); }
+    const ov = form.closest('.ov') || form.parentElement;
+    const first = ov.querySelector('[data-first]'); if (first) first.textContent = name.split(' ')[0] || 'there';
+    setTimeout(() => { ov.classList.add('sent'); location.href = `sms:${form.dataset.sms}?&body=${body}`; }, 650);
+  });
+});
+
+/* preview note */
+const note = document.querySelector('.pv-note button'); if (note) note.addEventListener('click', () => note.parentElement.remove());
+
+/* live year */
+document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+const KIT = { lenis, lock, unlock, goTo, ready: () => ready, setReady, onReady, reduce, touch, progressOf, openOv, closeOv, countUp, split };
+window.KIT = KIT;
+
+const $ = (s) => document.querySelector(s);
+const hdr = $('#hdr'); addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 40), { passive: true });
+document.querySelectorAll('.h2[aria-label]').forEach((el) => el.setAttribute('aria-label', el.getAttribute('aria-label').replace(/<\/?em>/g, '')));
+
+/* loader */
+const loader = $('.loader'); lock(); let shown = false;
+const reveal = () => { if (shown) return; shown = true; loader.classList.add('out'); setReady(); unlock(); setTimeout(() => loader.remove(), 1000); };
+setTimeout(reveal, 3500);
+
+/* rising glints / sparks */
+const rise = $('#rise');
+const spawn = () => { if (document.hidden) return; const b = document.createElement('i'); const s = Math.random() * 12 + 5; b.style.width = b.style.height = s + 'px'; b.style.left = Math.random() * 100 + '%'; b.style.opacity = Math.random() * .4 + .2; const d = Math.random() * 6 + 5; b.style.animationDuration = d + 's'; rise.appendChild(b); setTimeout(() => b.remove(), d * 1000); };
+if (!reduce) setInterval(spawn, 500);
+
+/* colors */
+const THEMES = { service: ['#1f6b4f', '#0b3326', '#020d09'], repair: ['#8a2230', '#3d0b14', '#120306'] };
+const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mix = (a, b, t) => '#' + a.map((v, i) => Math.round(v + (b[i] - v) * t).toString(16).padStart(2, '0')).join('');
+const ease = { in2: (t) => t * t, io2: (t) => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2, back: (s) => (t) => 1 + (s + 1) * Math.pow(t - 1, 3) + s * Math.pow(t - 1, 2) };
+function tween(dur, fn, ez = (t) => t, done) { const t0 = performance.now(); const st = (n) => { const k = Math.min(1, (n - t0) / (dur * 1000)); fn(ez(k)); if (k < 1) requestAnimationFrame(st); else done && done(); }; requestAnimationFrame(st); }
+let curTheme = THEMES.service.map(hex);
+function bgTo(name) { const from = curTheme.slice(), to = THEMES[name].map(hex); tween(1.5, (t) => { const c = from.map((f, i) => mix(f, to[i], t)); document.body.style.setProperty('--bg-inner', c[0]); document.body.style.setProperty('--bg-mid', c[1]); document.body.style.setProperty('--bg-outer', c[2]); curTheme = c.map(hex); }, ease.io2); }
+
+const COPY = { service: ['Easy', 'Oil changes, tires, batteries and inspections at 1303 Southerfield Rd. Quick turnaround, fair prices and updates the whole way.'], repair: ['Sure', 'Diagnostics, brakes and rotors, A/C and alignment. We find the cause, explain it in plain words, then fix it.'] };
+let mode = 'service', switching = false, stage = null;
+function setMode(m) {
+  if (m === mode || switching) return; mode = m; switching = true; setTimeout(() => { switching = false; }, 1900);
+  document.querySelectorAll('.card').forEach((c) => { const on = c.dataset.mode === m; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on); });
+  bgTo(m);
+  const tw = $('#tw'), desc = $('#desc'); tw.classList.add('x'); desc.style.opacity = 0;
+  setTimeout(() => { tw.textContent = COPY[m][0]; desc.textContent = COPY[m][1]; document.body.classList.toggle('rep', m === 'repair'); tw.classList.remove('x'); desc.style.opacity = 1; }, 600);
+  stage && stage.switchTo(m);
+}
+document.querySelectorAll('.card').forEach((c) => { c.addEventListener('click', () => setMode(c.dataset.mode)); c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setMode(c.dataset.mode); } }); });
+document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.go)));
+
+/* ---------- 3D stage: wheel, rotor and caliper ---------- */
+let THREE = null; try { THREE = await import('three'); } catch (e) { THREE = null; }
+if (!THREE) reveal();
+else {
+  const { RoundedBoxGeometry } = await import('three/addons/geometries/RoundedBoxGeometry.js').catch(() => ({}));
+  const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js').catch(() => ({}));
+  const mkR = (cv) => { const r = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15; return r; };
+  const backCv = $('#back'), frontCv = $('#front');
+  const RB = mkR(backCv), RF = mkR(frontCv);
+  const SB = new THREE.Scene(), SF = new THREE.Scene();
+  if (RoomEnvironment) { SB.environment = new THREE.PMREMGenerator(RB).fromScene(new RoomEnvironment(), .04).texture; SF.environment = new THREE.PMREMGenerator(RF).fromScene(new RoomEnvironment(), .04).texture; }
+  const cam = new THREE.PerspectiveCamera(30, 1, .1, 100); cam.position.set(0, 0, 14);
+  for (const S of [SB, SF]) { const k = new THREE.DirectionalLight(0xffffff, 1.6); k.position.set(4, 6, 8); S.add(k); S.add(new THREE.AmbientLight(0xffffff, .35)); }
+  const rim = new THREE.PointLight(0xe9c77b, 30, 20); rim.position.set(-4, 2, 3); SB.add(rim);
+
+  /* wheel */
+  const wheel = new THREE.Group(); SB.add(wheel);
+  const spinG = new THREE.Group(); wheel.add(spinG);
+  const rubber = new THREE.MeshStandardMaterial({ color: 0x17191b, metalness: .05, roughness: .88 });
+  const alloy = new THREE.MeshStandardMaterial({ color: 0xd9dcdf, metalness: .92, roughness: .2 });
+  const dark = new THREE.MeshStandardMaterial({ color: 0x2b2f34, metalness: .7, roughness: .42 });
+  const rotorM = new THREE.MeshStandardMaterial({ color: 0x8d9196, metalness: .85, roughness: .38 });
+  const caliperM = new THREE.MeshStandardMaterial({ color: 0xd8ad55, metalness: .6, roughness: .3 });
+  const glowM = new THREE.MeshBasicMaterial({ color: 0xe9c77b, transparent: true, opacity: .9 });
+  const R = 1.55, T = .5;
+  const tire = new THREE.Mesh(new THREE.TorusGeometry(R, T, 32, 120), rubber); tire.scale.z = 1.2; spinG.add(tire);
+  const nT = 56, tread = new THREE.InstancedMesh(new THREE.BoxGeometry(.1, .17, .32), rubber, nT * 2); const o = new THREE.Object3D();
+  for (let i = 0; i < nT * 2; i++) { const row = i % 2, a = (Math.floor(i / 2) + row * .5) / nT * Math.PI * 2; o.position.set(Math.cos(a) * 2.03, Math.sin(a) * 2.03, row ? .2 : -.2); o.rotation.set(0, 0, a + (row ? .25 : -.25)); o.updateMatrix(); tread.setMatrixAt(i, o.matrix); }
+  spinG.add(tread);
+  const barrel = new THREE.Mesh(new THREE.CylinderGeometry(1.12, 1.12, .9, 64, 1, true), new THREE.MeshStandardMaterial({ color: 0x9a9ea3, metalness: .9, roughness: .3, side: THREE.DoubleSide })); barrel.rotation.x = Math.PI / 2; spinG.add(barrel);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(1.12, .06, 12, 96), alloy); lip.position.z = .44; spinG.add(lip);
+  const rotor = new THREE.Mesh(new THREE.CylinderGeometry(.92, .92, .07, 64), rotorM); rotor.rotation.x = Math.PI / 2; rotor.position.z = .02; spinG.add(rotor);
+  for (let i = 0; i < 24; i++) { const a = i / 24 * Math.PI * 2; const d = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, .09, 8), dark); d.rotation.x = Math.PI / 2; d.position.set(Math.cos(a) * .7, Math.sin(a) * .7, .02); spinG.add(d); }
+  for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; const arm = new THREE.Group(); arm.rotation.z = a; spinG.add(arm); const sp = new THREE.Mesh(RoundedBoxGeometry ? new RoundedBoxGeometry(.24, .82, .12, 3, .05) : new THREE.BoxGeometry(.24, .82, .12), alloy); sp.position.set(0, .7, .4); arm.add(sp); const sp2 = sp.clone(); sp2.scale.set(.45, 1, 1); sp2.position.z = .34; sp2.rotation.z = .18; arm.add(sp2); }
+  const hub = new THREE.Mesh(new THREE.CylinderGeometry(.34, .36, .22, 40), alloy); hub.rotation.x = Math.PI / 2; hub.position.z = .42; spinG.add(hub);
+  const cap = new THREE.Mesh(new THREE.CircleGeometry(.15, 40), glowM); cap.position.z = .535; spinG.add(cap);
+  for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2 + Math.PI / 5; const lug = new THREE.Mesh(new THREE.CylinderGeometry(.055, .055, .08, 6), dark); lug.rotation.x = Math.PI / 2; lug.position.set(Math.cos(a) * .25, Math.sin(a) * .25, .55); spinG.add(lug); }
+  const caliper = new THREE.Mesh(RoundedBoxGeometry ? new RoundedBoxGeometry(.6, .34, .32, 4, .08) : new THREE.BoxGeometry(.6, .34, .32), caliperM); caliper.position.set(.56, .56, .12); caliper.rotation.z = -Math.PI / 4; wheel.add(caliper);
+  wheel.scale.setScalar(.82);
+
+  /* particle kinds: lug nuts (maintenance) and gears (repair) */
+  const chrome = new THREE.MeshStandardMaterial({ color: 0xf1e6c8, metalness: 1, roughness: .22 });
+  const copper = new THREE.MeshStandardMaterial({ color: 0xe0805a, metalness: 1, roughness: .28, emissive: 0x3a0c06, emissiveIntensity: .6 });
+  const holeM = new THREE.MeshStandardMaterial({ color: 0x0d0f10, metalness: .4, roughness: .7 });
+  const nutG = new THREE.CylinderGeometry(.36, .36, .24, 6), holeG = new THREE.CylinderGeometry(.16, .16, .26, 20);
+  const gearG = new THREE.CylinderGeometry(.38, .38, .16, 32), toothG = new THREE.BoxGeometry(.16, .16, .16);
+  const nut = () => { const g = new THREE.Group(); const m = new THREE.Mesh(nutG, chrome); m.rotation.x = Math.PI / 2; g.add(m); const h = new THREE.Mesh(holeG, holeM); h.rotation.x = Math.PI / 2; g.add(h); return g; };
+  const gear = () => { const g = new THREE.Group(); const b = new THREE.Mesh(gearG, copper); b.rotation.x = Math.PI / 2; g.add(b); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; const t = new THREE.Mesh(toothG, copper); t.position.set(Math.cos(a) * .44, Math.sin(a) * .44, 0); t.rotation.z = a; g.add(t); } const h = new THREE.Mesh(holeG, holeM); h.rotation.x = Math.PI / 2; g.add(h); return g; };
+  const KIND = { service: nut, repair: gear };
+
+  const swarm = [];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const place = (layer) => { let x, y; do { x = rnd(-7.5, 7.5); y = rnd(-3.6, 3.6); } while (Math.hypot(x * .8, y) < 2.4); return new THREE.Vector3(x, y, layer === 'f' ? rnd(2, 4.2) : rnd(-5, -1.5)); };
+  const add = (layer, scene, n, smin, smax) => { for (let i = 0; i < n; i++) { const holder = new THREE.Group(); const obj = KIND.service(); holder.add(obj); scene.add(holder); const s = rnd(smin, smax); swarm.push({ holder, obj, layer, base: place(layer), off: new THREE.Vector2(), s, k: 1, ang: rnd(0, 6.28), spin: rnd(.2, .6) * (Math.random() < .5 ? -1 : 1), axis: new THREE.Vector3(rnd(-1, 1), rnd(-1, 1), rnd(-1, 1)).normalize(), ph: i * .7, dur: [5, 7, 6, 8, 5.5, 6.5, 9, 11, 10][i % 9] }); } };
+  const small = innerWidth < 800;
+  add('b', SB, small ? 6 : 9, .45, .75); add('f', SF, small ? 4 : 6, .7, 1.2);
+
+  const mouse = { x: 0, y: 0, cx: 0, cy: 0, px: -9999, py: -9999 };
+  addEventListener('pointermove', (e) => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; mouse.px = e.clientX; mouse.py = e.clientY; });
+  const size = () => { const w = backCv.clientWidth, h = backCv.clientHeight; if (!w) return; RB.setSize(w, h, false); RF.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < 800 ? 40 : 30; cam.updateProjectionMatrix(); wheel.position.set(0, w < 1024 ? -.7 : 0, 0); };
+  new ResizeObserver(size).observe(backCv); size();
+  let vis = true; new IntersectionObserver((e) => { vis = e[0].isIntersecting; }).observe(backCv);
+
+  let spin = 0, sw = false; const v3 = new THREE.Vector3();
+  stage = {
+    switchTo(m) {
+      sw = true;
+      tween(.6, (t) => { spin = t * Math.PI * 2; backCv.style.filter = `blur(${t * 12}px)`; }, ease.in2, () => {
+        const r = m === 'repair'; glowM.color.set(r ? 0xff8f78 : 0xe9c77b); rim.color.set(r ? 0xff6a5a : 0xe9c77b); caliperM.color.set(r ? 0xc8323c : 0xd8ad55);
+        tween(1.5, (t) => { spin = Math.PI * 2 + t * Math.PI * 2; backCv.style.filter = `blur(${(1 - Math.min(1, t * 1.4)) * 12}px)`; }, ease.back(.7), () => { spin = 0; backCv.style.filter = 'none'; });
+      });
+      let done = 0;
+      swarm.forEach((p) => {
+        const from = p.base.clone(), to = place(p.layer), center = new THREE.Vector3(wheel.position.x, wheel.position.y, p.layer === 'f' ? 2 : -1);
+        tween(.5, (t) => { p.base.lerpVectors(from, center, t); p.k = 1 - t * .95; p.ang += .05; }, ease.in2, () => {
+          p.holder.remove(p.obj); p.obj = KIND[m](); p.holder.add(p.obj);
+          setTimeout(() => tween(.9, (t) => { p.base.lerpVectors(center, to, t); p.k = .05 + t * .95; }, ease.back(1.5), () => { p.base.copy(to); p.off.set(0, 0); if (++done === swarm.length) sw = false; }), 300);
+        });
+      });
+    },
+  };
+
+  const clock = new THREE.Clock(); let first = true;
+  const frame = () => {
+    requestAnimationFrame(frame); if (!vis && !first) return;
+    const t = clock.getElapsedTime();
+    mouse.cx += (mouse.x - mouse.cx) * .05; mouse.cy += (mouse.y - mouse.cy) * .05;
+    wheel.rotation.set(.12 + mouse.cy * .35, -.55 + mouse.cx * .9 + spin, 0);
+    wheel.position.y = (backCv.clientWidth < 1024 ? -.7 : 0) + (reduce ? 0 : Math.sin(t * Math.PI * 2 / 6) * .14);
+    spinG.rotation.z = reduce ? 0 : -t * (mode === 'repair' ? 1.1 : 2.2);
+    const w = backCv.clientWidth, h = backCv.clientHeight;
+    for (const p of swarm) {
+      const par = p.layer === 'f' ? .9 : -.45;
+      if (!sw) {
+        v3.copy(p.base).add(new THREE.Vector3(p.off.x, p.off.y, 0)).project(cam);
+        const sx = (v3.x * .5 + .5) * w, sy = (-v3.y * .5 + .5) * h; const dx = mouse.px - sx, dy = mouse.py - sy, dist = Math.hypot(dx, dy) || 1;
+        let tx = 0, ty = 0, mult = 1; if (dist < 320) { const f = (320 - dist) / 320; tx = -(dx / dist) * f * 1.6; ty = (dy / dist) * f * 1.6; mult = 1 + f * 5; }
+        p.off.x += (tx - p.off.x) * .1; p.off.y += (ty - p.off.y) * .1; p.ang += .004 * mult;
+      }
+      const ph = (t + p.ph) * (Math.PI * 2 / p.dur);
+      p.holder.position.set(p.base.x + p.off.x + mouse.cx * par, p.base.y + p.off.y + (reduce ? 0 : Math.sin(ph) * .22) - mouse.cy * par, p.base.z);
+      p.holder.setRotationFromAxisAngle(p.axis, p.ang + Math.cos(ph) * .1);
+      p.holder.scale.setScalar(p.s * p.k);
+    }
+    RB.render(SB, cam); RF.render(SF, cam);
+    if (first) { first = false; setTimeout(reveal, 250); }
+  };
+  frame();
+}
+</script>
+</body>
+</html>
