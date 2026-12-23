@@ -92,7 +92,7 @@ h3{font-size:clamp(19px,1.6vw,22px);line-height:1.25}
   .links,.acts .req{display:none}
   .m-only{display:inline-flex}
   .nav-in{padding:14px var(--pad)}
-  .menu-btn{min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);color:#fff;font-size:14px;font-weight:600;background:rgba(3,22,42,.35)}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;line-height:1;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);color:#fff;font-size:14px;font-weight:600;background:rgba(3,22,42,.35)}
   .acts .pill.call-short{min-height:42px;padding:0 16px}
   .mnav{display:block;position:absolute;left:0;right:0;top:100%;background:#04203a;padding:6px var(--pad) 18px;box-shadow:0 14px 24px rgba(3,22,42,.3);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}
   .mnav.open{opacity:1;visibility:visible;transform:none}
@@ -148,8 +148,8 @@ h3{font-size:clamp(19px,1.6vw,22px);line-height:1.25}
 .wave{display:block;width:100%;height:46px;margin-top:-45px;position:relative;z-index:12}
 
 /* stats */
-.stats{background:var(--white);padding:0 0 10px}
-.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:-6px}
+.stats{position:relative;z-index:13;background:var(--white);padding:0 0 10px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,36px)}
 .stat{min-width:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 20px;box-shadow:0 10px 30px rgba(6,42,71,.07)}
 .stat b{display:block;font-size:clamp(32px,3.4vw,44px);font-weight:500;letter-spacing:-0.02em;line-height:1.05;color:var(--deep)}
 .stat b em{font-style:normal;color:var(--copper)}
@@ -177,10 +177,10 @@ h3{font-size:clamp(19px,1.6vw,22px);line-height:1.25}
 .services .eyebrow{color:var(--copper-hi)}
 .services .lead{color:#b8cad9}
 .svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;position:relative}
-.svc-grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);margin-top:40px;align-items:start}
-.svc-photos{position:sticky;top:96px;display:grid;gap:14px}
-.svc-photos .ph{aspect-ratio:4/3;max-height:60vh;background:#0a3a60}
-.svc-photos .ph.b{aspect-ratio:16/9}
+.svc-grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);margin-top:40px;align-items:stretch}
+.svc-photos{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:14px;height:100%}
+.svc-photos .ph{min-height:240px;background:#0a3a60}
+.svc-photos .ph img{position:absolute;inset:0}
 .svc-list{border-top:1px solid rgba(255,255,255,.16)}
 .svc{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.16)}
 .svc .n{font-size:14px;font-weight:600;color:var(--copper-hi);font-variant-numeric:tabular-nums}
@@ -288,7 +288,8 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
 .foot-grid p,.foot-grid li{font-size:15px;line-height:1.7}
 .foot-grid ul{list-style:none;padding:0}
 .foot-grid a:hover{color:#fff}
-.foot-grid .mail{word-break:break-all}
+.foot-grid .mail{word-break:normal;overflow-wrap:normal;font-size:clamp(13px,1.2vw,15px)}
+.foot-grid .mail span{white-space:nowrap}
 .copy{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* preview pill */
@@ -300,8 +301,8 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
 @media (max-width:1000px){
   .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .about-grid,.svc-grid,.emer-grid,.rev-grid,.area-grid,.faq-grid,.req-grid{grid-template-columns:minmax(0,1fr)}
-  .svc-photos{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
-  .svc-photos .ph,.svc-photos .ph.b{aspect-ratio:4/3}
+  .svc-photos{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;height:auto}
+  .svc-photos .ph,.svc-photos .ph.b{aspect-ratio:4/3;min-height:0}
   .score{position:static}
   .about .ph{aspect-ratio:16/11;max-height:480px}
   .emer .ph{aspect-ratio:16/10}
@@ -398,7 +399,7 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
     <div class="stat-grid">
       <div class="stat rv"><b>5.0<em>/5</em></b><span>Google rating</span></div>
       <div class="stat rv"><b>27</b><span>Google reviews</span></div>
-      <div class="stat rv"><b>27</b><span>of those are five star reviews</span></div>
+      <div class="stat rv"><b>Next day</b><span>visits mentioned in several reviews</span></div>
       <div class="stat rv"><b>6+</b><span>towns served around the lake</span></div>
     </div>
   </div>
@@ -434,8 +435,8 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
     </div>
     <div class="svc-grid">
       <div class="svc-photos rv">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1000&q=80" alt="Plumber fixing a sink trap" loading="lazy"></div>
-        <div class="ph b"><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=1000&q=80" alt="Plumber fitting a sink trap in a cabinet" loading="lazy"></div>
+        <div class="ph"><img src="https://images.unsplash.com/photo-1654440122140-f1fc995ddb34?auto=format&fit=crop&w=1000&q=80" alt="Close up of a metal sink drain" loading="lazy"></div>
+        <div class="ph b"><img src="https://images.unsplash.com/photo-1503789146722-cf137a3c0fea?auto=format&fit=crop&w=1000&q=80" alt="Adjustable wrench and pipe wrench" loading="lazy"></div>
       </div>
       <div>
         <div class="svc-list">
@@ -451,7 +452,7 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
       </div>
     </div>
     <div class="build rv">
-      <div class="ph"><img src="https://images.unsplash.com/photo-1768321918210-a775e4c88f08?auto=format&fit=crop&w=1100&q=80" alt="Plumbing rough in inside a wall under construction" loading="lazy"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1759020623226-73ec7a068b11?auto=format&fit=crop&w=1100&q=80" alt="Large lake house with a boat dock on the water" loading="lazy"></div>
       <div class="build-txt">
         <h3>Building near the lake?</h3>
         <p>New homes and additions get plumbing planned from the slab up, so every line is where the fixtures need it.</p>
@@ -478,7 +479,7 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
       </div>
     </div>
     <div class="rv">
-      <div class="ph"><img src="https://images.unsplash.com/photo-1768321913920-d3ac011e0683?auto=format&fit=crop&w=900&q=80" alt="Exposed plumbing pipes in a wall" loading="lazy"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=900&q=80" alt="Plumber repairing a pipe inside a wall" loading="lazy"></div>
       <div class="emer-card">
         <b>Find your main valve today</b>
         Knowing where it is before something breaks is the fastest fix there is. Not sure? Ask during any visit and you will be shown where it is.
@@ -496,7 +497,6 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
     </div>
     <div class="rev-grid">
       <aside class="score rv">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=800&q=80" alt="Hands tightening a sink drain" loading="lazy"></div>
         <div class="score-in">
           <div class="big">5.0</div>
           <span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span>
@@ -601,7 +601,7 @@ footer.site{background:#021120;color:#a9bccb;padding:56px 0 40px}
         <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 9c2.5 0 2.5 4.2 5 4.2S10 9 12 9s2.5 4.2 5 4.2S19.5 9 21.5 9" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/><path d="M2.5 15c2.5 0 2.5 4.2 5 4.2S10 15 12 15s2.5 4.2 5 4.2S19.5 15 21.5 15" stroke="#d98a4e" stroke-width="1.8" stroke-linecap="round"/></svg><span>Fussell Plumbing Company</span></a>
         <p style="margin-top:14px;max-width:24em">Residential and commercial plumbing service in Guntersville, AL and Marshall County.</p>
       </div>
-      <div><h4>Contact</h4><ul><li><a href="tel:+12565058606">(256) 505-8606</a></li><li><a class="mail" href="mailto:fussellplumbingco@gmail.com">fussellplumbingco@gmail.com</a></li><li>Hours: call for hours</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+12565058606">(256) 505-8606</a></li><li><a class="mail" href="mailto:fussellplumbingco@gmail.com"><span>fussellplumbingco</span><wbr><span>@gmail.com</span></a></li><li>Hours: call for hours</li></ul></div>
       <div><h4>Services</h4><ul><li><a href="#services">Leak repair</a></li><li><a href="#services">Drain cleaning</a></li><li><a href="#services">Water heaters</a></li><li><a href="#services">Repipes</a></li></ul></div>
       <div><h4>Explore</h4><ul><li><a href="#emergency">Emergency steps</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Service area</a></li><li><a href="#request">Request service</a></li></ul></div>
     </div>

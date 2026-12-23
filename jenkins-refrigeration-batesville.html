@@ -133,7 +133,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 @media (max-width:640px){
   .col{padding:6.2rem 1.25rem 3rem;gap:2rem}
   .id .tag{font-size:.68rem;margin-bottom:.9rem}
-  .id h1{font-size:2.9rem}
+  .id h1{font-size:2.35rem;overflow-wrap:anywhere}
   .lead{font-size:.95rem;margin-top:1rem}
   .acts{flex-direction:column;gap:.7rem;margin-top:1.4rem}
   .cta,.ghost{width:100%;height:3.1rem;font-size:.9rem}
@@ -166,7 +166,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fig{aspect-ratio:4/5;min-height:0}
 .fig.tall{aspect-ratio:4/5;max-height:70vh}
-.fig figcaption{position:absolute;left:0;bottom:0;right:0;padding:2.5rem 1.2rem 1rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:linear-gradient(to top,rgb(15 26 34/.8),rgb(15 26 34/0))}
+.fig figcaption{position:absolute;left:0;bottom:0;right:0;padding:2.5rem 1.4rem 1.4rem calc(8% + 1.2rem);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:linear-gradient(to top,rgb(15 26 34/.8),rgb(15 26 34/0))}
 .badge{background:var(--ink9);color:#fff;padding:1.3rem 1.4rem;position:relative}
 .badge p.big{font-family:var(--display);font-weight:700;font-size:1.9rem;text-transform:uppercase;line-height:1;color:var(--accentL)}
 .badge p.sm{margin-top:.5rem;font-size:.88rem;line-height:1.45;color:var(--steel)}
@@ -214,13 +214,16 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .plate{position:relative;aspect-ratio:16/10;max-height:60vh}
 .plate .fill{position:absolute;inset:0;overflow:hidden;background:rgb(255 255 255/.08);clip-path:polygon(0 0,94% 0,100% 9%,100% 100%,6% 100%,0 91%);transition:inset .5s var(--ep)}
 .plate:hover .fill{inset:3%}
-.plate .fill img,.plate .fill .draw{position:absolute;left:0;top:-5%;width:100%;height:112%;object-fit:cover}
+.plate .fill img{position:absolute;left:0;top:-5%;width:100%;height:112%;object-fit:cover}
 .plate{min-height:0}
-.draw{display:flex;align-items:center;justify-content:center}
-.draw.cool{background:radial-gradient(120% 100% at 25% 20%,#1f6f68 0%,#14424a 50%,#0f1a22 100%)}
-.draw.warm{background:radial-gradient(120% 100% at 75% 25%,#8a5a1c 0%,#4a3421 50%,#16191c 100%)}
-.draw.deep{background:radial-gradient(120% 100% at 50% 15%,#2b4a5c 0%,#1a2b36 55%,#0f1a22 100%)}
-.draw .ln-draw{width:62%;height:auto;max-height:70%}
+.ty{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:1.6rem 2.6rem 1.8rem 2rem}
+.ty.cool{background:linear-gradient(150deg,#14524d 0%,#13212b 70%)}
+.ty.warm{background:linear-gradient(150deg,#6b4615 0%,#13212b 70%)}
+.ty.deep{background:linear-gradient(150deg,#264456 0%,#13212b 70%)}
+.ty .tn{font-family:var(--display);font-weight:700;font-size:9rem;line-height:.85;color:var(--accentL);letter-spacing:-.01em}
+.ty.warm .tn{color:var(--amberL)}
+.ty .tk span{display:block;font-family:var(--display);font-weight:700;font-size:2.6rem;line-height:1;text-transform:uppercase;color:#fff}
+.ty .tk small{display:block;margin-top:.6rem;font-size:.95rem;line-height:1.35;color:var(--steel)}
 .plate svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .cp h3{font-family:var(--display);font-weight:700;font-size:2.2rem;line-height:1.05;text-transform:uppercase}
 .cp p{margin-top:.7rem;font-size:1rem;line-height:1.5;color:var(--steel);max-width:26rem}
@@ -234,6 +237,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
   .stp{justify-self:start;display:flex;align-items:baseline;gap:.6rem;padding:.5rem .8rem}
   .stp b{font-size:1.5rem;margin:0}
   .cp h3{font-size:1.6rem}.cp p{font-size:.88rem}
+  .ty{padding:1.1rem 1.6rem 1.2rem 1.2rem}.ty .tn{font-size:5rem}.ty .tk span{font-size:1.6rem}.ty .tk small{font-size:.78rem;margin-top:.35rem}
 }
 
 /* reviews */
@@ -343,7 +347,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 @media (max-width:640px){#est .pn{padding:1.5rem 1.25rem}#est h2{font-size:2rem}}
 
 /* preview pill: small, hides on its own */
-.pv-note{left:10px;bottom:10px;gap:8px;max-width:min(22rem,calc(100vw - 20px));padding:5px 5px 5px 11px;font-size:10.5px;line-height:1.3;background:rgba(15,26,34,.88);transition:opacity .6s,transform .6s}
+.pv-note{left:10px;bottom:10px;gap:8px;max-width:min(22rem,calc(100vw - 20px));padding:5px 5px 5px 11px;font-size:10.5px;line-height:1.3;background:#0f1a22;color:#eef4f7;border:1px solid rgb(255 255 255/.22);box-shadow:0 6px 20px rgb(0 0 0/.35);backdrop-filter:none;-webkit-backdrop-filter:none;transition:opacity .6s,transform .6s}
 .pv-note button{width:18px;height:18px;font-size:11px;line-height:18px}
 .pv-note.hide{opacity:0;transform:translateY(8px);pointer-events:none}
 </style>
@@ -433,11 +437,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
   </div>
   <div class="rows" id="rows">
     <div class="rail" id="rail" aria-hidden="true"><svg id="railsvg"><line x1="8" y1="0" x2="8" y2="100%" stroke="rgb(255 255 255/.22)" stroke-dasharray="6 6"/><rect id="thread" x="7.5" y="0" width="1" height="0" fill="#5cc6b9"/><rect id="mark" x="-4.5" y="-4.5" width="9" height="9" fill="#5cc6b9"/></svg></div>
-    <div class="row"><p class="stp"><small>Step</small><b>01</b></p><div class="plate"><div class="fill"><div class="draw cool"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of an outdoor air conditioning condenser unit" fill="none" stroke="#dff7f3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="30" width="180" height="140" rx="10"/><path d="M78 46h28M78 58h28M78 70h28M78 82h28M78 94h28M78 106h28M78 118h28M78 130h28M78 142h28M78 154h28" opacity=".55"/><circle cx="182" cy="100" r="54"/><circle cx="182" cy="100" r="42" opacity=".7"/><circle cx="182" cy="100" r="30" opacity=".55"/><circle cx="182" cy="100" r="18" opacity=".45"/><circle cx="182" cy="100" r="6"/><path d="M182 46v108M128 100h108M144 62l76 76M220 62l-76 76" opacity=".4"/><path d="M90 170v10M230 170v10M80 180h160"/><path d="M250 70h22v20M272 90c0 14-8 18-8 30" opacity=".6"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Call</h3><p>Ring (662) 604-0052 and describe what the system is doing and when it started.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>01</b></p><div class="plate"><div class="fill"><div class="ty cool" aria-hidden="true"><b class="tn">01</b><p class="tk"><span>(662) 604-0052</span><small>Tell us what the system is doing</small></p></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Call</h3><p>Ring (662) 604-0052 and describe what the system is doing and when it started.</p></div></div>
     <div class="row flip"><p class="stp"><small>Step</small><b>02</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1400&h=880&q=80" width="1400" height="880" alt="Gloved technician testing an electrical panel with a meter"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Diagnose</h3><p>A technician tests the electrical side, refrigerant and airflow to find the real cause.</p></div></div>
-    <div class="row"><p class="stp"><small>Step</small><b>03</b></p><div class="plate"><div class="fill"><div class="draw warm"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of a written service quote on a clipboard" fill="none" stroke="#fff4e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="100" y="24" width="120" height="160" rx="8"/><rect x="132" y="16" width="56" height="18" rx="5"/><path d="M118 60h84M118 76h84M118 92h60" opacity=".6"/><path d="M118 116h50M118 132h50" opacity=".5"/><path d="M182 116h20M182 132h20"/><path d="M118 152h84"/><path d="M160 166h42" stroke-width="3"/><path d="M226 120l22-22 10 10-22 22-14 4z" opacity=".8"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Quote</h3><p>A clear price before any work starts. Repair or replace, the choice is yours.</p></div></div>
-    <div class="row flip"><p class="stp"><small>Step</small><b>04</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1400&h=880&q=80" width="1400" height="880" alt="Technician in a yellow hard hat at work with arms raised"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Fix</h3><p>Parts in, system tested and running cold or warm again before the truck leaves.</p></div></div>
-    <div class="row"><p class="stp"><small>Step</small><b>05</b></p><div class="plate"><div class="fill"><div class="draw deep"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of a round wall thermostat" fill="none" stroke="#e8f6f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="95" y="20" width="130" height="160" rx="18"/><circle cx="160" cy="92" r="46"/><circle cx="160" cy="92" r="34" opacity=".55"/><path d="M160 46v8M160 130v8M114 92h8M198 92h8M127 59l6 6M187 119l6 6M193 59l-6 6M133 119l-6 6" opacity=".6"/><path d="M160 92l18-20"/><circle cx="160" cy="92" r="4"/><path d="M125 156h70M135 166h50" opacity=".5"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Follow up</h3><p>A check back to make sure you are comfortable, plus a reminder when the next tune up is due.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>03</b></p><div class="plate"><div class="fill"><div class="ty warm" aria-hidden="true"><b class="tn">03</b><p class="tk"><span>In writing</span><small>Price first, then you choose</small></p></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Quote</h3><p>A clear price before any work starts. Repair or replace, the choice is yours.</p></div></div>
+    <div class="row flip"><p class="stp"><small>Step</small><b>04</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1682345262055-8f95f3c513ea?auto=format&fit=crop&w=1400&h=880&q=80" width="1400" height="880" alt="Technician hands holding wires during a repair"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Fix</h3><p>Parts in, system tested and running cold or warm again before the truck leaves.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>05</b></p><div class="plate"><div class="fill"><div class="ty deep" aria-hidden="true"><b class="tn">05</b><p class="tk"><span>Next tune up</span><small>A check back and a reminder</small></p></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Follow up</h3><p>A check back to make sure you are comfortable, plus a reminder when the next tune up is due.</p></div></div>
   </div>
 </section>
 
@@ -519,6 +523,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 </div>
 
 <div class="pv-note" role="note"><span>Preview built by Diland for Jenkins Refrigeration. Some details are sample content.</span><button aria-label="Hide note">✕</button></div>
+<script>setTimeout(function(){var n=document.querySelector('.pv-note');if(n)n.classList.add('hide')},6000);</script>
 
 <script type="module">
 /* ---------- shared preview kit: adaptive grid, Lenis, reveals, modal, menu ---------- */

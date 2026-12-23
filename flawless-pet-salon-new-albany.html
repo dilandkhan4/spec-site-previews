@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flawless Pet Salon | Dog and Cat Grooming in New Albany, MS</title>
+<meta name="description" content="Flawless Pet Salon in New Albany, Mississippi. Dog and cat grooming: baths, full grooms, puppy first grooms, cat grooms, nail trims and de shedding. Rated 4.9 from 82 Google reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap">
+<script>(function(){var h=document.documentElement;h.classList.add('js');setTimeout(function(){h.classList.add('ready');},6000);})();</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+:root{
+  --canvas:#fbf6f1;
+  --surface-grey:#f4e4df;
+  --surface-dark:#3a1f33;
+  --ink:#2e1a28;
+  --ink-muted:rgba(46,26,40,0.68);
+  --ink-faint:rgba(46,26,40,0.45);
+  --on-dark:#fdf7f2;
+  --on-dark-muted:rgba(253,247,242,0.72);
+  --on-dark-faint:rgba(253,247,242,0.45);
+  --line:rgba(46,26,40,0.22);
+  --line-strong:rgba(46,26,40,0.4);
+  --line-on-dark:rgba(253,247,242,0.24);
+  --blush:#e9bdb5;
+  --rose:#9c4d6c;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --ease-q:cubic-bezier(0.165,0.84,0.44,1);
+}
+html{font-size:16px;overflow-x:clip}
+@media (max-width:1920px){html{font-size:max(15px,0.833333vw)}}
+@media (max-width:1440px){html{font-size:max(14.5px,1.111111vw)}}
+@media (max-width:1024px){html{font-size:max(14px,1.5625vw)}}
+@media (max-width:640px){html{font-size:min(17px,4.444444vw)}}
+html,body{overflow-x:clip}
+body{background:var(--canvas);color:var(--ink);font-family:"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.5}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spacing:-0.01em;line-height:1.14;overflow-wrap:break-word}
+::selection{background:var(--surface-dark);color:var(--on-dark)}
+.acc{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--rose)}
+.dark .acc{color:var(--blush)}
+.wrap{max-width:120rem;margin-inline:auto;width:100%}
+.sec{border-top:1px dashed var(--line);padding:4.5rem 1.5rem;scroll-margin-top:5rem}
+@media (min-width:1024px){.sec{padding:5.5rem 3rem}}
+.grey{background:var(--surface-grey)}
+.dark{background:var(--surface-dark);color:var(--on-dark)}
+.g12{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem}
+.g12>*{min-width:0}
+@media (min-width:1024px){.g12{grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
+
+/* eyebrow */
+.eyebrow{display:inline-flex;align-items:center;gap:0.75rem;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--ink-muted);font-weight:500}
+.eyebrow::before{content:"";width:2rem;height:1px;background:var(--ink-muted)}
+.dark .eyebrow{color:var(--on-dark-muted)}
+.dark .eyebrow::before{background:var(--on-dark-muted)}
+.sh .eyebrow{margin-bottom:1.5rem}
+.sh h2{max-width:18ch;font-size:2.25rem;color:var(--ink)}
+@media (min-width:640px){.sh h2{font-size:3rem}}
+@media (min-width:1024px){.sh h2{font-size:4.25rem}}
+.dark .sh h2,.dark h2{color:var(--on-dark)}
+.note{font-size:0.8125rem;color:var(--ink-faint);margin-top:1.25rem;letter-spacing:0.01em}
+.dark .note{color:var(--on-dark-faint)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:0.75rem;padding:1rem 2rem;min-height:48px;font-size:0.875rem;text-transform:uppercase;letter-spacing:0.14em;font-weight:500;border-radius:999px;transition:background .3s,color .3s,opacity .3s,border-color .3s;cursor:pointer;border:0;white-space:nowrap}
+.btn .ar{display:inline-block;transition:transform .4s var(--ease)}
+.btn-solid{background:var(--surface-dark);color:var(--on-dark)}
+.btn-ghost{border:1px dashed var(--line-strong);color:var(--ink);background:transparent}
+.btn-light{background:var(--on-dark);color:var(--surface-dark)}
+.btn-dghost{border:1px dashed var(--line-on-dark);color:var(--on-dark);background:transparent}
+@media (hover:hover) and (min-width:769px){
+  .btn:hover .ar{transform:translateX(0.4rem)}
+  .btn-solid:hover{background:#4d2a44}
+  .btn-ghost:hover{background:var(--surface-dark);color:var(--on-dark);border-color:var(--surface-dark)}
+  .btn-light:hover{opacity:.9}
+  .btn-dghost:hover{background:var(--on-dark);color:var(--surface-dark)}
+}
+
+/* plates */
+.plate{position:relative;overflow:hidden;background:#ead8d1;border-radius:0.25rem}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plate.par img{top:-2.5rem;height:calc(100% + 5rem)}
+.r32{aspect-ratio:3/2}.r34{aspect-ratio:3/4}.r45{aspect-ratio:4/5}
+.cap72{max-height:72vh}
+
+/* reveal system */
+html.js [data-rv]{opacity:0;transition:opacity .6s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+html.js [data-rv="up"]{transform:translateY(2rem)}
+html.js [data-rv="plate"]{transform:translateY(2.5rem) scale(1.03)}
+html.js [data-rv].in,html.ready [data-rv]{opacity:1;transform:none}
+.ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:0.16em;margin-bottom:-0.16em}
+.li{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .7s var(--ease),opacity .5s var(--ease);transition-delay:var(--d,0ms)}
+.in .li,html.ready .li{transform:none;opacity:1}
+.wd{display:inline-block;opacity:0;transform:translateY(0.6rem);transition:transform .55s var(--ease-q),opacity .55s var(--ease-q);transition-delay:var(--d,0ms)}
+.in .wd,html.ready .wd{opacity:1;transform:none}
+html.rm [data-rv],html.rm .li,html.rm .wd{opacity:1!important;transform:none!important;transition:none!important}
+
+/* header */
+.hdr{position:fixed;inset-inline:0;top:0;z-index:50;color:var(--ink);transition:background .3s,border-color .3s;border-bottom:1px dashed transparent;width:100%}
+.hdr.solid{background:#fbf6f1;border-bottom-color:var(--line)}
+.hdr-in{display:grid;grid-template-columns:auto 1fr;align-items:center;padding:0.75rem 1.25rem;gap:1rem;max-width:120rem;margin-inline:auto}
+@media (min-width:1024px){.hdr-in{grid-template-columns:1fr auto 1fr;padding:1.1rem 3rem}}
+.hdr-left{display:none}
+@media (min-width:1024px){.hdr-left{display:block}}
+.hdr-left p:first-child{font-size:0.875rem;letter-spacing:-0.01em}
+.hdr-left p:last-child{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--ink-muted)}
+.logo{display:inline-flex;align-items:center;gap:0.7rem;justify-self:start}
+@media (min-width:1024px){.logo{justify-self:center}}
+.logo .dia{width:0.625rem;height:0.625rem;border:1px solid currentColor;transform:rotate(45deg);flex:none}
+.logo .wm{font-family:"Playfair Display",serif;font-style:italic;font-size:1.25rem;letter-spacing:0.02em;line-height:1;white-space:nowrap}
+.logo .wm small{font-family:"Satoshi",sans-serif;font-style:normal;font-size:0.62rem;text-transform:uppercase;letter-spacing:0.22em;color:var(--ink-muted);margin-left:0.45rem;vertical-align:middle}
+.hdr-right{justify-self:end;display:flex;align-items:center;gap:2rem}
+.nav{display:none;gap:1.75rem}
+@media (min-width:1024px){.nav{display:flex}}
+.nav a{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.8125rem;text-transform:uppercase;letter-spacing:0.14em;font-weight:500}
+.nav a::before{content:"";width:4px;height:4px;border-radius:50%;background:currentColor;opacity:0;transition:opacity .3s}
+.nav a:hover::before{opacity:1}
+.hdr .btn{padding:0.7rem 1.4rem;min-height:44px;font-size:0.75rem}
+.hdr-book{display:none!important}
+@media (min-width:1024px){.hdr-book{display:inline-flex!important}}
+.m-call,.m-menu{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+.m-call{background:var(--surface-dark);color:var(--on-dark);border-radius:999px;padding:0 1.1rem;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.14em;font-weight:500}
+.m-menu{background:none;border:0;cursor:pointer;flex-direction:column;gap:0.375rem}
+.m-menu span{display:block;width:1.5rem;height:1px;background:currentColor}
+@media (min-width:1024px){.m-call,.m-menu{display:none}}
+@media (max-width:1023px){.hdr-right{gap:0.5rem}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;padding:6.5rem 1.5rem 3.5rem}
+@media (min-width:1024px){.hero{padding:7.5rem 3rem 3.5rem;display:flex;align-items:center}}
+.hero .g12{align-items:center}
+@media (min-width:1024px){.hero-copy{grid-column:span 6}.hero-art{grid-column:8 / span 5}}
+.hero h1{max-width:13ch;font-size:3.1rem;line-height:1.06}
+@media (min-width:640px){.hero h1{font-size:4.25rem}}
+@media (min-width:1024px){.hero h1{font-size:5.6rem}}
+.hero .eyebrow{margin-bottom:1.75rem}
+.lead{max-width:46ch;font-size:1.125rem;line-height:1.625;color:var(--ink-muted);margin-top:2rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:0.875rem;margin-top:2.25rem}
+.facts{margin-top:2.75rem;border-top:1px solid var(--line);padding-top:1.75rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.facts dt,.ledger dt{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.18em;color:var(--ink-faint);font-weight:500}
+.facts dd{font-size:0.9375rem;margin-top:0.3rem}
+.facts dd b{font-family:"Playfair Display",serif;font-weight:400;font-size:1.6rem;display:block;line-height:1.1}
+.hero-art{position:relative}
+.hero-tag{position:absolute;left:-1.5rem;bottom:2rem;background:var(--canvas);padding:1rem 1.25rem;border:1px dashed var(--line-strong);border-radius:0.25rem;max-width:15rem}
+.hero-tag b{font-family:"Playfair Display",serif;font-weight:400;font-size:1.9rem;line-height:1;display:block}
+.hero-tag span{font-size:0.8rem;color:var(--ink-muted)}
+@media (max-width:1023px){.hero-tag{left:1rem;bottom:1rem}}
+.cue{display:flex;align-items:center;gap:0.75rem;margin-top:2.5rem;font-size:0.62rem;text-transform:uppercase;letter-spacing:0.3em;color:var(--ink-faint)}
+.cue::after{content:"";width:2.5rem;height:1px;background:var(--line-strong)}
+@media (min-width:1024px){.cue{display:none}}
+
+/* statement */
+.statement{padding:5.5rem 1.5rem}
+@media (min-width:1024px){.statement{padding:6.5rem 3rem}}
+.statement .in-w{max-width:80rem;margin-inline:auto}
+.statement .eyebrow{margin-bottom:2.5rem}
+.passage{font-family:"Playfair Display",serif;font-size:1.75rem;line-height:1.32;color:var(--ink)}
+@media (min-width:640px){.passage{font-size:2.25rem}}
+@media (min-width:1024px){.passage{font-size:3rem;line-height:1.25}}
+.sig{display:block;margin-top:2.5rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.25rem;color:var(--ink-muted)}
+
+/* gallery */
+.gal{margin-top:3.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:3.5rem}
+.gcol{display:flex;flex-direction:column;gap:3.5rem;min-width:0}
+@media (min-width:1024px){
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem;margin-top:4.5rem}
+  .gcol{gap:3rem}
+  .gcol-r{margin-top:7rem}
+}
+.figc{border-top:1px dashed var(--line);margin-top:1.25rem;padding-top:1.1rem;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem}
+.figc h3{font-family:"Satoshi",sans-serif;font-size:1.2rem;font-weight:500;letter-spacing:-0.01em}
+.figc .ba{margin-top:0.4rem;font-size:0.875rem;color:var(--ink-muted);line-height:1.5}
+.figc .ba b{font-weight:500;color:var(--ink);text-transform:uppercase;font-size:0.68rem;letter-spacing:0.16em;margin-right:0.4rem}
+.figc .tag{font-family:"Playfair Display",serif;font-style:italic;font-size:1rem;white-space:nowrap}
+
+/* pinned */
+.pinned{min-height:100svh;display:flex;align-items:center;padding:5rem 1.5rem;border-top:1px dashed var(--line)}
+@media (min-width:1024px){.pinned{padding:5rem 3rem}}
+@media (max-width:1023px){.pinned{min-height:auto}}
+.pinned .g12{align-items:center}
+@media (min-width:1024px){.pin-copy{grid-column:span 6}.pin-art{grid-column:8 / span 5}}
+.pin-copy{max-width:34rem}
+.pin-copy .eyebrow{margin-bottom:1.5rem}
+.pinned h2{font-size:2.25rem}
+@media (min-width:640px){.pinned h2{font-size:3rem}}
+@media (min-width:1024px){.pinned h2{font-size:3.75rem}}
+.pin-body{margin-top:1.75rem;font-size:1.125rem;line-height:1.625;color:var(--on-dark-muted)}
+.pin-list{margin-top:1.75rem;border-top:1px dashed var(--line-on-dark)}
+.pin-list li{border-bottom:1px dashed var(--line-on-dark);padding:0.85rem 0;display:flex;justify-content:space-between;gap:1rem;font-size:0.95rem;color:var(--on-dark-muted)}
+.pin-list li b{font-weight:500;color:var(--on-dark)}
+
+/* principles */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);column-gap:3rem;row-gap:2.5rem;margin-top:3.5rem}
+@media (min-width:640px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards article{border-top:1px dashed var(--line);padding-top:1.75rem}
+.cards .ix{font-family:"Playfair Display",serif;font-size:1.5rem}
+.cards h3{font-family:"Satoshi",sans-serif;margin-top:1.25rem;font-size:1.25rem;font-weight:500;line-height:1.25}
+.cards p{margin-top:0.75rem;line-height:1.625;color:var(--ink-muted)}
+
+/* about */
+@media (min-width:1024px){.ab-l{grid-column:span 7}.ab-r{grid-column:span 5}}
+.ab-l .eyebrow{margin-bottom:1.75rem}
+.ab-l h2{max-width:20ch;font-size:2.25rem;line-height:1.12}
+@media (min-width:640px){.ab-l h2{font-size:3rem}}
+@media (min-width:1024px){.ab-l h2{font-size:3.75rem}}
+.ab-r p{max-width:52ch;line-height:1.65;color:var(--ink-muted)}
+.ab-r p+p{margin-top:1.5rem}
+.photos{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;margin-top:3.5rem}
+@media (min-width:640px){.photos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.photos{margin-top:4.5rem}}
+.photos figure{min-width:0}
+.photos .plate img{transition:transform .7s var(--ease)}
+@media (hover:hover) and (min-width:769px){.photos figure:hover .plate img{transform:scale(1.06)}}
+.photos figcaption{font-size:0.8125rem;color:var(--ink-muted);margin-top:0.75rem;text-transform:uppercase;letter-spacing:0.14em}
+.ledger{margin-top:3.5rem;border-top:1px dashed var(--line);padding-top:2.25rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem;row-gap:1.5rem}
+@media (min-width:640px){.ledger{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ledger>div{min-width:0}
+.ledger dd{margin-top:0.5rem;overflow-wrap:anywhere}
+
+/* process */
+@media (min-width:1024px){.pr-l{grid-column:span 5}.pr-l .stick{position:sticky;top:7rem}.pr-r{grid-column:span 7}}
+.steps li{border-top:1px dashed var(--line);padding-block:2.25rem;display:flex;flex-direction:column;gap:0.75rem}
+@media (min-width:640px){.steps li{flex-direction:row;gap:3rem;padding-block:2.75rem}}
+.steps .ix{font-family:"Playfair Display",serif;font-size:4rem;line-height:1;color:var(--ink-faint);flex:none;min-width:2ch}
+@media (min-width:640px){.steps .ix{font-size:5.5rem}}
+@media (min-width:640px){.steps .tx{padding-top:0.75rem}}
+.steps h3{font-family:"Satoshi",sans-serif;font-size:1.5rem;font-weight:500}
+@media (min-width:1024px){.steps h3{font-size:1.75rem}}
+.steps p{margin-top:0.85rem;max-width:48ch;font-size:1.0625rem;line-height:1.65;color:var(--ink-muted)}
+
+/* menu */
+.mhead{display:flex;flex-direction:column;gap:2rem}
+@media (min-width:1024px){.mhead{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.mhead p{max-width:42ch;line-height:1.65;color:var(--ink-muted)}
+.sale{display:grid;grid-template-columns:minmax(0,1fr);column-gap:2.5rem;row-gap:3rem;margin-top:3.5rem}
+@media (min-width:640px){.sale{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sale article{min-width:0}
+.sale a.card{display:block}
+.sale .plate{transition:transform .6s var(--ease)}
+@media (hover:hover) and (min-width:769px){.sale a.card:hover .plate{transform:translateY(-0.75rem)}}
+.info{border-top:1px dashed var(--line);margin-top:1.25rem;padding-top:1.1rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem}
+.info h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500}
+.info .md{font-size:0.875rem;color:var(--ink-muted);margin-top:0.4rem;line-height:1.5}
+.info .ed{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--ink-faint);margin-top:0.35rem}
+.info .pr{font-family:"Playfair Display",serif;font-size:1.25rem;white-space:nowrap}
+.info .pr small{display:block;font-family:"Satoshi",sans-serif;font-size:0.65rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--ink-faint);text-align:right}
+.ptable{margin-top:4rem;border-top:1px solid var(--line-strong)}
+.prow{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(3,minmax(0,1fr));gap:1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.prow.th{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--ink-faint);font-weight:500}
+.prow .sv{font-weight:500;font-size:1.0625rem}
+.prow .sv small{display:block;font-weight:400;font-size:0.85rem;color:var(--ink-muted);margin-top:0.15rem}
+.prow .p{font-family:"Playfair Display",serif;font-size:1.25rem}
+.prow .p.span{grid-column:span 3}
+.prow .lab{display:none}
+@media (max-width:639px){
+  .prow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:0.5rem}
+  .prow .sv{grid-column:1 / -1}
+  .prow.th{display:none}
+  .prow .lab{display:block;font-family:"Satoshi",sans-serif;font-size:0.62rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--ink-faint)}
+}
+.mbottom{margin-top:3rem;text-align:center}
+
+/* booking */
+.book-in{max-width:46rem;margin-inline:auto;text-align:center}
+.book-in .eyebrow{margin-bottom:1.5rem}
+.form{margin-top:2.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;text-align:left}
+@media (min-width:640px){.form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.form label{display:flex;flex-direction:column;gap:0.45rem;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--on-dark-muted);min-width:0}
+.form .full{grid-column:1 / -1}
+.form input,.form select,.form textarea{background:#462a3e;border:1px dashed var(--line-on-dark);border-radius:0.25rem;padding:0.85rem 1rem;min-height:48px;font-size:1rem;color:var(--on-dark);letter-spacing:0;text-transform:none;width:100%}
+.form select option{color:#2e1a28;background:#fff}
+.form textarea{min-height:6rem;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:1px solid var(--blush);border-color:var(--blush)}
+.form-foot{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:0.875rem;justify-content:center;margin-top:0.75rem}
+
+/* testimonials */
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;margin-top:3.5rem}
+@media (min-width:768px){.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tgrid figure{border-top:1px dashed var(--line);padding-top:1.75rem;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.tgrid blockquote{font-family:"Playfair Display",serif;font-size:1.25rem;line-height:1.55}
+@media (min-width:1024px){.tgrid blockquote{font-size:1.4rem}}
+.tgrid figcaption{margin-top:2rem}
+.tgrid figcaption p:first-child{font-size:1rem}
+.tgrid figcaption p+p{font-size:0.875rem;color:var(--ink-muted);margin-top:0.2rem}
+.rating{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.5rem 1.5rem;margin-top:1.75rem;color:var(--ink-muted)}
+.rating b{font-family:"Playfair Display",serif;font-weight:400;font-size:3rem;color:var(--ink);line-height:1}
+.snips{margin-top:3rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
+@media (min-width:768px){.snips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.snips>div{border-top:1px dashed var(--line);padding-top:1.25rem;min-width:0}
+.snips blockquote{font-family:"Playfair Display",serif;font-style:italic;font-size:1.1rem;line-height:1.5}
+.snips p{font-size:0.8rem;color:var(--ink-muted);margin-top:0.6rem;text-transform:uppercase;letter-spacing:0.14em}
+
+/* breeds */
+.vlist{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.vlist{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}}
+@media (min-width:1024px){.vlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vlist li{border-top:1px dashed var(--line);padding-block:1.4rem;display:flex;align-items:baseline;gap:1.25rem;min-width:0}
+.vlist .ix{font-family:"Playfair Display",serif;font-size:0.875rem;color:var(--ink-muted)}
+.vlist .nm{font-family:"Playfair Display",serif;font-size:1.25rem}
+@media (min-width:1024px){.vlist .nm{font-size:1.5rem}}
+.breeds .sh{margin-bottom:3rem}
+
+/* faq */
+@media (min-width:1024px){.fq-l{grid-column:span 4}.fq-r{grid-column:span 8}}
+.qa{border-top:1px dashed var(--line)}
+.qa:last-child{border-bottom:1px dashed var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:1.6rem;text-align:left;background:none;border:0;cursor:pointer;min-height:48px}
+.qa .q{font-family:"Satoshi",sans-serif;font-size:1.2rem;font-weight:500}
+@media (min-width:1024px){.qa .q{font-size:1.4rem}}
+.qa .pl{font-size:1.5rem;line-height:1;transition:transform .45s var(--ease);flex:none}
+.qa.open .pl{transform:rotate(45deg)}
+.qa .panel{height:0;opacity:0;overflow:hidden;transition:height .55s var(--ease),opacity .55s var(--ease)}
+.qa.open .panel{opacity:1}
+.qa .panel p{padding-bottom:2rem;max-width:60ch;font-size:1.0625rem;line-height:1.65;color:var(--ink-muted)}
+
+/* hours */
+@media (min-width:1024px){.hr-l{grid-column:span 5}.hr-r{grid-column:7 / span 6}}
+.hr-l h2{font-size:2.25rem;max-width:16ch}
+@media (min-width:640px){.hr-l h2{font-size:3rem}}
+@media (min-width:1024px){.hr-l h2{font-size:3.75rem}}
+.hr-l .eyebrow{margin-bottom:1.5rem}
+.hlist{margin-top:2.25rem}
+.hlist div{border-top:1px dashed var(--line);padding:1rem 0;display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1rem}
+.hlist dt{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--ink-faint);padding-top:0.2rem;font-weight:500}
+.hlist dd{font-size:1rem;line-height:1.5}
+.hlist dd a{border-bottom:1px dashed var(--line-strong)}
+.map{aspect-ratio:4/3;border:1px dashed var(--line-strong);border-radius:0.25rem;overflow:hidden;background:#ead8d1}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.75) sepia(.12)}
+@media (max-width:639px){.map{aspect-ratio:1/1}}
+
+/* footer */
+.foot{background:var(--surface-dark);color:var(--on-dark);padding:5rem 1.5rem 3rem}
+@media (min-width:1024px){.foot{padding:5.5rem 3rem 3rem}}
+.foot .g12{gap:3rem}
+@media (min-width:1024px){.f-brand{grid-column:span 5}.f-c1,.f-c2{grid-column:span 2}.f-c3{grid-column:span 3}}
+.foot .logo{justify-self:start}
+.foot .logo .wm small{color:var(--on-dark-faint)}
+.f-tag{margin-top:1.5rem;max-width:28ch;font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--on-dark-muted)}
+.f-mail{display:inline-block;margin-top:1.75rem;font-size:0.8125rem;text-transform:uppercase;letter-spacing:0.12em;overflow-wrap:anywhere}
+.f-mail:hover{color:var(--on-dark-muted)}
+.f-t{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.18em;color:var(--on-dark-faint)}
+.f-l{margin-top:1.25rem;display:flex;flex-direction:column;gap:0.75rem}
+.f-l a{color:var(--on-dark-muted)}
+.f-l a:hover{color:var(--on-dark)}
+.giant{margin-top:4.5rem;overflow:hidden;text-align:center;font-weight:900;font-size:15vw;text-transform:uppercase;line-height:0.86;letter-spacing:-0.04em;color:rgba(253,247,242,0.1);white-space:nowrap;padding-bottom:0.04em}
+.legal{margin-top:2.5rem;border-top:1px dashed var(--line-on-dark);padding-top:1.75rem;display:flex;flex-direction:column;gap:0.75rem;font-size:0.8125rem;color:var(--on-dark-faint)}
+@media (min-width:640px){.legal{flex-direction:row;justify-content:space-between}}
+
+/* modal menu */
+.mm{position:fixed;inset:0;z-index:60;color:var(--on-dark);visibility:hidden;pointer-events:none}
+.mm.open{visibility:visible;pointer-events:auto}
+.mm .bg{position:absolute;inset:0;background:var(--surface-dark);transform-origin:top;transform:scaleY(0);transition:transform .6s var(--ease)}
+.mm.open .bg{transform:scaleY(1)}
+.mm .ct{position:relative;height:100%;display:flex;flex-direction:column;padding:1.25rem 1.5rem 2.25rem}
+.mm .top{display:flex;justify-content:space-between;align-items:center}
+.mm .top span{font-size:0.75rem;text-transform:uppercase;letter-spacing:0.28em;color:var(--on-dark-faint)}
+.mm .close{background:none;border:0;cursor:pointer;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.18em;min-height:44px;padding:0 0.25rem}
+.mm nav{flex:1;display:flex;flex-direction:column;justify-content:center;gap:0.35rem}
+.mm nav a{display:flex;align-items:baseline;gap:1.25rem;opacity:0;transform:translateY(1.5rem);transition:opacity .5s var(--ease),transform .6s var(--ease);transition-delay:0ms}
+.mm.open nav a{opacity:1;transform:none;transition-delay:calc(180ms + var(--i) * 70ms)}
+.mm nav a .ix{width:2rem;font-size:0.875rem;color:var(--on-dark-muted)}
+.mm nav a .lb{font-family:"Playfair Display",serif;font-size:2.75rem;line-height:1.15}
+.mm nav a:hover .lb{font-style:italic}
+.mm .bot{border-top:1px dashed var(--line-on-dark);padding-top:1.5rem;opacity:0;transition:opacity .5s;display:flex;flex-direction:column;gap:0.35rem}
+.mm.open .bot{opacity:1;transition-delay:600ms}
+.mm .bot a{font-size:1.125rem}
+.mm .bot span{font-size:0.875rem;color:var(--on-dark-muted)}
+html.lock{overflow:hidden;height:100%;position:relative}
+
+/* preview pill */
+.pill{position:fixed;left:0.75rem;bottom:0.75rem;z-index:70;display:flex;align-items:center;gap:0.5rem;max-width:min(21rem,calc(100vw - 1.5rem));background:#24121f;color:#fdf7f2;font-size:0.72rem;line-height:1.35;padding:0.45rem 0.45rem 0.45rem 0.85rem;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:opacity .6s,transform .6s}
+.pill.hide{opacity:0;transform:translateY(0.5rem);pointer-events:none}
+.pill button{flex:none;width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font-size:0.9rem;line-height:1}
+</style>
+</head>
+<body id="top">
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <div class="hdr-left">
+      <p>Dog and cat grooming</p>
+      <p>New Albany, Mississippi</p>
+    </div>
+    <a class="logo" href="#top" aria-label="Flawless Pet Salon, back to top"><span class="dia" aria-hidden="true"></span><span class="wm">flawless<small>pet salon</small></span></a>
+    <div class="hdr-right">
+      <nav class="nav" aria-label="Primary">
+        <a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#reviews">Reviews</a>
+      </nav>
+      <a class="btn btn-solid hdr-book" href="#book">Book <span class="ar">&rarr;</span></a>
+      <a class="m-call" href="tel:+16625397007" aria-label="Call Flawless Pet Salon">Call</a>
+      <button class="m-menu" id="openMenu" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap g12">
+    <div class="hero-copy">
+      <p class="eyebrow" data-rv="fade">Dog and cat grooming, New Albany</p>
+      <h1 data-split="lines" data-stagger="70">Every pet leaves <span class="acc">flawless.</span></h1>
+      <p class="lead" data-split="words" data-delay="350" data-stagger="12">A warm, unhurried grooming salon on West Bankhead Street for dogs and cats of every size. Baths, full grooms, puppy first visits and gentle cat grooms, with cuddles and love always free.</p>
+      <div class="cta-row" data-rv="up" style="--d:450ms">
+        <a class="btn btn-solid" href="#book">Book a groom <span class="ar">&rarr;</span></a>
+        <a class="btn btn-ghost" href="tel:+16625397007">Call (662) 539-7007</a>
+      </div>
+      <dl class="facts" data-rv="fade" style="--d:600ms">
+        <div><dt>Google rating</dt><dd><b>4.9</b>82 reviews</dd></div>
+        <div><dt>Experience</dt><dd><b>15 yrs</b>grooming</dd></div>
+        <div><dt>We groom</dt><dd><b>All</b>dogs and cats</dd></div>
+      </dl>
+      <p class="cue" data-rv="fade" style="--d:800ms">Scroll to say hello</p>
+    </div>
+    <div class="hero-art" data-rv="plate" style="--d:150ms">
+      <div class="plate r34 cap72"><img src="https://images.unsplash.com/photo-1528846104175-4fd300ee59da?auto=format&fit=crop&w=1100&q=80" alt="Groomer brushing out a dog's coat with a slicker brush" fetchpriority="high"></div>
+      <div class="hero-tag"><b>100%</b><span>recommend on Facebook, from 39 reviews</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="sec statement">
+  <div class="in-w">
+    <p class="eyebrow" data-rv="fade">Our promise</p>
+    <p class="passage" data-split="words" data-stagger="22">Grooming is more than a haircut. It is a warm bath that feels like a spa day, a brush out that leaves no knot behind, and a team that treats every dog and cat like family. All dogs are welcome here, and cats too.</p>
+    <span class="sig" data-rv="up" style="--d:300ms">Flawless Pet Salon</span>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow" data-rv="fade">Before and after</p>
+      <h2 data-split="lines">Freshly groomed, <span class="acc">ready</span> for pickup.</h2>
+      <p class="note" data-rv="fade">Stock photos for this preview. The salon's own before and after photos from Facebook would go here.</p>
+    </div>
+    <div class="gal">
+      <div class="gcol">
+      <article><figure data-rv="plate"><div class="plate par r45 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1787813583412-48f6101e92e3?auto=format&fit=crop&w=1000&q=80" alt="Person brushing a small white Pomeranian on a grey blanket"></div>
+        <figcaption class="figc"><div><h3>Pomeranian puff</h3><p class="ba"><b>Before</b>Tangles behind the ears</p><p class="ba"><b>After</b>Brushed out, round and fluffy</p></div><span class="tag">Full groom</span></figcaption></figure></article>
+      <article><figure data-rv="plate"><div class="plate par r32 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1586289883499-f11d28aaf52f?auto=format&fit=crop&w=1100&q=80" alt="White and brown long haired cat with a soft combed coat"></div>
+        <figcaption class="figc"><div><h3>Long coat comfort</h3><p class="ba"><b>Before</b>Heavy undercoat before summer</p><p class="ba"><b>After</b>Lighter, combed and comfortable</p></div><span class="tag">Cat groom</span></figcaption></figure></article>
+      <article><figure data-rv="plate"><div class="plate par r45 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1527526029430-319f10814151?auto=format&fit=crop&w=1000&q=80" alt="Brown and white small dog with a red bow on its head"></div>
+        <figcaption class="figc"><div><h3>Finished with a bow</h3><p class="ba"><b>Before</b>Shaggy and hair in the eyes</p><p class="ba"><b>After</b>Trimmed face and a fresh bow</p></div><span class="tag">Full groom</span></figcaption></figure></article>
+      </div>
+      <div class="gcol gcol-r">
+      <article><figure data-rv="plate"><div class="plate par r32 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1647002380358-fc70ed2f04e0?auto=format&fit=crop&w=1100&q=80" alt="Small dog sitting in a bathtub next to a blue towel"></div>
+        <figcaption class="figc"><div><h3>Mud day rescue</h3><p class="ba"><b>Before</b>Muddy paws and a dusty coat</p><p class="ba"><b>After</b>Warm bath, towel dry, fresh and clean</p></div><span class="tag">Bath and brush</span></figcaption></figure></article>
+      <article><figure data-rv="plate"><div class="plate par r45 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1513189643435-49f97650b367?auto=format&fit=crop&w=1000&q=80" alt="White toy poodle with a neat, fluffy coat"></div>
+        <figcaption class="figc"><div><h3>Toy poodle tidy</h3><p class="ba"><b>Before</b>Overgrown face and feet</p><p class="ba"><b>After</b>Clean face, neat feet, soft topknot</p></div><span class="tag">Full groom</span></figcaption></figure></article>
+      <article><figure data-rv="plate"><div class="plate par r32 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1733964659477-35534815c626?auto=format&fit=crop&w=1100&q=80" alt="Small white dog wrapped in a towel after a bath"></div>
+        <figcaption class="figc"><div><h3>Fresh out of the bath</h3><p class="ba"><b>Before</b>Itchy, flaky and overdue</p><p class="ba"><b>After</b>Wrapped up warm, ready to dry</p></div><span class="tag">Bath and brush</span></figcaption></figure></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PINNED CTA 1: CATS -->
+<section class="pinned dark">
+  <div class="wrap g12">
+    <div class="pin-copy">
+      <p class="eyebrow" data-rv="fade">Cats welcome</p>
+      <h2 data-split="lines">Yes, we groom <span class="acc">cats</span> too.</h2>
+      <p class="pin-body" data-split="words" data-stagger="14">Quiet, patient cat grooms with a calm hand. A gentle bath or waterless clean, a full brush out, sanitary trims and lion cuts for long coats that need a lighter feel for summer.</p>
+      <ul class="pin-list" data-rv="up" style="--d:200ms">
+        <li><b>Cat groom</b><span>from $65, sample</span></li>
+        <li><b>Lion cut</b><span>from $80, sample</span></li>
+      </ul>
+      <div class="cta-row" data-rv="up" style="--d:300ms"><a class="btn btn-light" href="#book">Book a cat groom <span class="ar">&rarr;</span></a></div>
+    </div>
+    <div class="pin-art" data-rv="plate"><div class="plate r34 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1625279138876-8910c2af9a30?auto=format&fit=crop&w=1000&q=80" alt="Person holding a fluffy white and brown long haired cat"></div></div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="sec grey">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow" data-rv="fade">How we groom</p>
+      <h2 data-split="lines">Three things every visit gets.</h2>
+    </div>
+    <div class="cards">
+      <article data-rv="up" style="--d:0ms"><span class="ix">01</span><h3>Patience first.</h3><p>Nervous pets get time to settle, breaks when they need them, and a groom that never feels rushed.</p></article>
+      <article data-rv="up" style="--d:90ms"><span class="ix">02</span><h3>Clean and comfortable.</h3><p>Warm water, soft towels and a calm room, with every table and tub cleaned between pets.</p></article>
+      <article data-rv="up" style="--d:180ms"><span class="ix">03</span><h3>Love is free.</h3><p>Cuddles come with every appointment, no charge. That is a promise, straight from the salon.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="g12">
+      <div class="ab-l">
+        <p class="eyebrow" data-rv="fade">About the salon</p>
+        <h2 data-split="lines">A small salon with <span class="acc">fifteen years</span> behind the brush.</h2>
+      </div>
+      <div class="ab-r">
+        <p data-split="words" data-stagger="6">Flawless Pet Salon sits on West Bankhead Street in New Albany, a friendly local grooming salon rated 4.9 from 82 Google reviews. Every dog is welcome, from little Shih Tzus to big fluffy Pyrenees, and cats are welcome too.</p>
+        <p data-split="words" data-stagger="6">Our groomer brings fifteen years of experience to every table. That means knowing how to work through a tough coat, when to pause and give a nervous pup a break, and how to send each pet home clean, comfortable and looking its best.</p>
+        <p data-split="words" data-stagger="6">Cuddles and love are always free. Pets leave happy, so the next visit gets a little easier every time.</p>
+      </div>
+    </div>
+    <div class="photos">
+      <figure data-rv="plate" style="--d:0ms"><div class="plate r32"><img loading="lazy" src="https://images.unsplash.com/photo-1728013309800-404df8c036b6?auto=format&fit=crop&w=900&q=80" alt="Groomer gently blow drying a cat"></div><figcaption>The gentle dry</figcaption></figure>
+      <figure data-rv="plate" style="--d:100ms"><div class="plate r32"><img loading="lazy" src="https://images.unsplash.com/photo-1734777491553-aa413c4d025b?auto=format&fit=crop&w=900&q=80" alt="Person gently holding a small dog's paw"></div><figcaption>Nails and paw care</figcaption></figure>
+      <figure data-rv="plate" style="--d:200ms"><div class="plate r32"><img loading="lazy" src="https://images.unsplash.com/photo-1632236705239-ac6f4908638d?auto=format&fit=crop&w=900&q=80" alt="Person brushing a dog's teeth"></div><figcaption>Fresh breath finish</figcaption></figure>
+    </div>
+    <dl class="ledger" data-rv="up">
+      <div><dt>Address</dt><dd>903 W Bankhead St, New Albany</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+16625397007">(662) 539-7007</a></dd></div>
+      <div><dt>Google</dt><dd>4.9 from 82 reviews</dd></div>
+      <div><dt>Facebook</dt><dd>100% recommend</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- PROCESS: WHAT A VISIT IS LIKE -->
+<section class="sec" id="visit">
+  <div class="wrap g12">
+    <div class="pr-l"><div class="stick sh">
+      <p class="eyebrow" data-rv="fade">What a visit is like</p>
+      <h2 data-split="lines">From drop off to <span class="acc">fluffy.</span></h2>
+      <p class="note" data-rv="fade">Typical visit shown as an example.</p>
+    </div></div>
+    <ol class="steps pr-r">
+      <li data-rv="up"><span class="ix">01</span><div class="tx"><h3>Check in</h3><p>Tell us about your pet: coat, sore spots, the look you want. We confirm vaccine records and note anything special before we start.</p></div></li>
+      <li data-rv="up"><span class="ix">02</span><div class="tx"><h3>Bath and dry</h3><p>A warm bath with gentle shampoo, a thorough rinse, then a careful blow dry and full brush out to lift loose undercoat.</p></div></li>
+      <li data-rv="up"><span class="ix">03</span><div class="tx"><h3>Groom and finish</h3><p>Haircut or tidy, nails, ears and a final comb through. Mats are worked out gently, or clipped short when that is kinder to the skin.</p></div></li>
+      <li data-rv="up"><span class="ix">04</span><div class="tx"><h3>Pickup</h3><p>We call when your pet is ready, usually within two to three hours. Home they go, clean, soft and smelling great.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- GROOMING MENU -->
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="mhead">
+      <div class="sh">
+        <p class="eyebrow" data-rv="fade">Grooming menu</p>
+        <h2 data-split="lines">The grooming <span class="acc">menu.</span></h2>
+      </div>
+      <p data-rv="fade">Example prices by size to show how the menu could look. Final price depends on coat, condition and temperament, so call for an exact quote.</p>
+    </div>
+    <div class="sale">
+      <article data-rv="up" style="--d:0ms"><a class="card" href="#book" aria-label="Book a bath and brush">
+        <div class="plate r32"><img loading="lazy" src="https://images.unsplash.com/photo-1592887302112-b87aca16ad2c?auto=format&fit=crop&w=1000&q=80" alt="Small white and brown long coated dog resting on a blue towel"></div>
+        <div class="info"><div><h3>Bath and brush</h3><p class="md">Shampoo, blow dry, brush out, ears cleaned and nails trimmed</p><p class="ed">Small, medium, large</p></div><p class="pr"><small>from</small>$35</p></div></a></article>
+      <article data-rv="up" style="--d:90ms"><a class="card" href="#book" aria-label="Book a full groom">
+        <div class="plate r34 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1789846958415-e978dfafcd6c?auto=format&fit=crop&w=1000&q=80" alt="Groomed white standard poodle with a red hair clip"></div>
+        <div class="info"><div><h3>Full groom</h3><p class="md">Everything in the bath plus a breed cut or custom style</p><p class="ed">Small, medium, large</p></div><p class="pr"><small>from</small>$50</p></div></a></article>
+      <article data-rv="up" style="--d:0ms"><a class="card" href="#book" aria-label="Book a puppy first groom">
+        <div class="plate r32"><img loading="lazy" src="https://images.unsplash.com/photo-1605197161470-d0261cac6767?auto=format&fit=crop&w=1000&q=80" alt="Brown and black Yorkshire terrier puppy"></div>
+        <div class="info"><div><h3>Puppy first groom</h3><p class="md">A short, gentle intro: bath, face and feet tidy, nails and lots of praise</p><p class="ed">Puppies under 6 months</p></div><p class="pr"><small>from</small>$30</p></div></a></article>
+      <article data-rv="up" style="--d:90ms"><a class="card" href="#book" aria-label="Book a cat groom">
+        <div class="plate r34 cap72"><img loading="lazy" src="https://images.unsplash.com/photo-1455970022149-a8f26b6902dd?auto=format&fit=crop&w=1000&q=80" alt="Long haired brown cat with a soft, brushed coat"></div>
+        <div class="info"><div><h3>Cat groom</h3><p class="md">Bath or waterless clean, brush out, sanitary trim and nails. Lion cuts available.</p><p class="ed">All cats</p></div><p class="pr"><small>from</small>$65</p></div></a></article>
+    </div>
+
+    <div class="ptable" data-rv="up" role="table" aria-label="Example prices by size">
+      <div class="prow th" role="row"><span role="columnheader">Service</span><span role="columnheader">Small, to 20 lb</span><span role="columnheader">Medium, 21 to 50 lb</span><span role="columnheader">Large, 51 lb and up</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Bath and brush<small>Shampoo, dry, brush, ears, nails</small></span><span class="p" role="cell"><span class="lab">Small</span>$35</span><span class="p" role="cell"><span class="lab">Medium</span>$45</span><span class="p" role="cell"><span class="lab">Large</span>$60</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Full groom<small>Bath plus haircut and style</small></span><span class="p" role="cell"><span class="lab">Small</span>$50</span><span class="p" role="cell"><span class="lab">Medium</span>$65</span><span class="p" role="cell"><span class="lab">Large</span>$85</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Puppy first groom<small>Under 6 months, short and gentle</small></span><span class="p" role="cell"><span class="lab">Small</span>$30</span><span class="p" role="cell"><span class="lab">Medium</span>$35</span><span class="p" role="cell"><span class="lab">Large</span>$40</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Cat groom<small>Lion cut from $80</small></span><span class="p span" role="cell">$65, any size</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">De shedding treatment<small>Add on, lifts loose undercoat</small></span><span class="p" role="cell"><span class="lab">Small</span>$20</span><span class="p" role="cell"><span class="lab">Medium</span>$30</span><span class="p" role="cell"><span class="lab">Large</span>$40</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Nail trim<small>Walk in friendly, add a file for $5</small></span><span class="p span" role="cell">$12, any size</span></div>
+      <div class="prow" role="row"><span class="sv" role="cell">Teeth brushing<small>Add on, pet safe paste</small></span><span class="p span" role="cell">$10, any size</span></div>
+    </div>
+    <div class="mbottom" data-rv="up"><a class="btn btn-solid" href="#book">Book a groom <span class="ar">&rarr;</span></a></div>
+  </div>
+</section>
+
+<!-- PINNED CTA 2: BOOKING -->
+<section class="pinned dark" id="book" style="scroll-margin-top:4rem">
+  <div class="wrap">
+    <div class="book-in">
+      <p class="eyebrow" data-rv="fade">Book</p>
+      <h2 data-split="lines">Save your pet a <span class="acc">spot.</span></h2>
+      <p class="pin-body" data-split="words" data-stagger="12">Send a request and the salon will text back with a time. No pressure, just a friendly reply.</p>
+      <form class="form" id="bookForm" data-rv="up" style="--d:200ms" novalidate>
+        <label>Your name<input name="name" autocomplete="name" placeholder="First and last name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(662) 555 0123" required></label>
+        <label>Pet's name<input name="pet" placeholder="Scruffy"></label>
+        <label>Dog or cat
+          <select name="kind"><option>Dog, small (to 20 lb)</option><option>Dog, medium (21 to 50 lb)</option><option>Dog, large (51 lb and up)</option><option>Cat</option></select></label>
+        <label>Service
+          <select name="service"><option>Bath and brush</option><option>Full groom</option><option>Puppy first groom</option><option>Cat groom</option><option>Nail trim</option><option>Teeth brushing</option><option>De shedding treatment</option></select></label>
+        <label>Preferred day<input name="day" placeholder="Tuesday morning"></label>
+        <label class="full">Notes<textarea name="notes" placeholder="Breed, coat condition, matting, anything we should know"></textarea></label>
+        <div class="form-foot">
+          <button class="btn btn-light" type="submit">Text my request <span class="ar">&rarr;</span></button>
+          <a class="btn btn-dghost" href="tel:+16625397007">Call (662) 539-7007</a>
+        </div>
+      </form>
+      <p class="note">The button opens a text message to the salon with your details. Nothing is sent until you press send.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow" data-rv="fade">In their words</p>
+      <h2 data-split="lines">What pet parents <span class="acc">say.</span></h2>
+    </div>
+    <div class="rating" data-rv="fade"><b>4.9</b><span>on Google from 82 reviews</span><span>100% recommend on Facebook, 39 reviews</span></div>
+    <div class="tgrid">
+      <figure data-rv="up" style="--d:0ms">
+        <blockquote>&ldquo;Best groomers in town. They are super nice and Scruffy always has a great visit. They work a miracle on him because when he goes he sometimes has played in the mud. Flawless will always be #1 pet salon for me.&rdquo;</blockquote>
+        <figcaption><p>Mary atkinson</p><p>Google review, 5 stars</p></figcaption>
+      </figure>
+      <figure data-rv="up" style="--d:110ms">
+        <blockquote>&ldquo;They groom cats too! They trimmed up my ragdoll to give her some weight lifted off for the summer time and she looks and feels great! Highly recommend!&rdquo;</blockquote>
+        <figcaption><p>Lindsay Lewis</p><p>Google review, 5 stars</p></figcaption>
+      </figure>
+      <figure data-rv="up" style="--d:220ms">
+        <blockquote>&ldquo;I have a pyr that was badly matted. They had to shave her, but when I got there to pick her up, it wasnt what I expected. She was beautifully groomed. Very short hair, fluffy tail and ears, and looked cleaner than shes ever been.&rdquo;</blockquote>
+        <figcaption><p>Clint Baukman</p><p>Google review, 5 stars</p></figcaption>
+      </figure>
+    </div>
+    <div class="snips">
+      <div data-rv="up"><blockquote>&ldquo;Great service good with my dog and fast at getting her hair cut.&rdquo;</blockquote><p>Review highlight on Google</p></div>
+      <div data-rv="up" style="--d:80ms"><blockquote>&ldquo;I highly recommend this place to anyone that has a fur baby.&rdquo;</blockquote><p>Review highlight on Google</p></div>
+      <div data-rv="up" style="--d:160ms"><blockquote>&ldquo;Thank you. We love our customers and always look forward to the next visit.&rdquo;</blockquote><p>Reply from the salon</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BREEDS -->
+<section class="sec grey breeds">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow" data-rv="fade">All dogs welcome</p>
+      <h2 data-split="lines">Every coat, every <span class="acc">size.</span></h2>
+      <p class="note" data-rv="fade">Reviews mention Shih Tzus, Aussies, a Great Pyrenees and a Ragdoll.</p>
+    </div>
+    <ul class="vlist">
+      <li data-rv="up" style="--d:0ms"><span class="ix">01</span><span class="nm">Shih Tzus</span></li>
+      <li data-rv="up" style="--d:80ms"><span class="ix">02</span><span class="nm">Australian Shepherds</span></li>
+      <li data-rv="up" style="--d:160ms"><span class="ix">03</span><span class="nm">Great Pyrenees</span></li>
+      <li data-rv="up" style="--d:0ms"><span class="ix">04</span><span class="nm">Ragdoll cats</span></li>
+      <li data-rv="up" style="--d:80ms"><span class="ix">05</span><span class="nm">Poodles and doodles</span></li>
+      <li data-rv="up" style="--d:160ms"><span class="ix">06</span><span class="nm">Yorkies</span></li>
+      <li data-rv="up" style="--d:0ms"><span class="ix">07</span><span class="nm">Maltese</span></li>
+      <li data-rv="up" style="--d:80ms"><span class="ix">08</span><span class="nm">Golden Retrievers</span></li>
+      <li data-rv="up" style="--d:160ms"><span class="ix">09</span><span class="nm">Long haired cats</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap g12">
+    <div class="fq-l sh">
+      <p class="eyebrow" data-rv="fade">Questions</p>
+      <h2 data-split="lines">Before your visit.</h2>
+      <p class="note" data-rv="fade">Sample answers. Call to confirm salon policies.</p>
+    </div>
+    <div class="fq-r">
+      <div class="qa" data-rv="up" style="--d:0ms"><h3><button aria-expanded="false" aria-controls="p1" id="q1"><span class="q">Do you need proof of vaccines?</span><span class="pl" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p1" role="region" aria-labelledby="q1"><p>Yes. Please bring a current rabies record, or have your vet send it over before the first visit. It keeps every pet in the salon safe.</p></div></div>
+      <div class="qa" data-rv="up" style="--d:80ms"><h3><button aria-expanded="false" aria-controls="p2" id="q2"><span class="q">How long does a groom take?</span><span class="pl" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p2" role="region" aria-labelledby="q2"><p>Most baths take about an hour and a half, and most full grooms take two to three hours depending on size and coat. We call as soon as your pet is ready.</p></div></div>
+      <div class="qa" data-rv="up" style="--d:160ms"><h3><button aria-expanded="false" aria-controls="p3" id="q3"><span class="q">What if my pet is matted?</span><span class="pl" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p3" role="region" aria-labelledby="q3"><p>Light tangles can be brushed out. When matting is tight against the skin, the kindest option is often a short clip so the coat can grow back healthy. We talk it through with you before we start, and a de shedding or demat fee may apply.</p></div></div>
+      <div class="qa" data-rv="up" style="--d:240ms"><h3><button aria-expanded="false" aria-controls="p4" id="q4"><span class="q">Do you really groom cats?</span><span class="pl" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p4" role="region" aria-labelledby="q4"><p>We do. Cat grooms are quiet and unhurried: brush outs, sanitary trims, nail trims and lion cuts for long coated cats.</p></div></div>
+      <div class="qa" data-rv="up" style="--d:320ms"><h3><button aria-expanded="false" aria-controls="p5" id="q5"><span class="q">How often should my dog be groomed?</span><span class="pl" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p5" role="region" aria-labelledby="q5"><p>Every four to six weeks keeps most coats soft and mat free. Short coats do well with a bath and nail trim every six to eight weeks.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS + MAP -->
+<section class="sec grey" id="hours">
+  <div class="wrap g12">
+    <div class="hr-l">
+      <p class="eyebrow" data-rv="fade">Hours and location</p>
+      <h2 data-split="lines">Come see us on <span class="acc">Bankhead.</span></h2>
+      <dl class="hlist" data-rv="up">
+        <div><dt>Address</dt><dd>903 W Bankhead St<br>New Albany, MS 38652</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+16625397007">(662) 539-7007</a></dd></div>
+        <div><dt>Hours</dt><dd>Closes at 4 PM on the day we checked Google Maps. Call for full hours.</dd></div>
+        <div><dt>Find us</dt><dd><a href="https://www.google.com/maps/search/Flawless+Pet+Salon+903+W+Bankhead+St+New+Albany+MS" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><br><a href="https://www.facebook.com/p/Flawless-Pet-Salon-100067230732218/" target="_blank" rel="noopener noreferrer">Facebook page</a></dd></div>
+      </dl>
+    </div>
+    <div class="hr-r" data-rv="plate">
+      <div class="map"><iframe title="Map to Flawless Pet Salon, 903 W Bankhead St, New Albany, MS" loading="lazy" src="https://maps.google.com/maps?q=903%20W%20Bankhead%20St%2C%20New%20Albany%2C%20MS%2038652&z=13&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="g12">
+      <div class="f-brand" data-rv="up">
+        <a class="logo" href="#top"><span class="dia" aria-hidden="true"></span><span class="wm">flawless<small>pet salon</small></span></a>
+        <p class="f-tag">Cuddles and love are free.</p>
+        <a class="f-mail" href="mailto:Porscheroose89@yahoo.com">Porscheroose89@yahoo.com</a>
+      </div>
+      <div class="f-c1"><p class="f-t">Explore</p><ul class="f-l"><li><a href="#menu">Grooming menu</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#visit">Your visit</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
+      <div class="f-c2"><p class="f-t">Salon</p><ul class="f-l"><li><a href="#book">Book</a></li><li><a href="tel:+16625397007">Call</a></li><li><a href="#hours">Hours</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div class="f-c3"><p class="f-t">Follow</p><ul class="f-l"><li><a href="https://www.facebook.com/p/Flawless-Pet-Salon-100067230732218/" target="_blank" rel="noreferrer noopener">Facebook</a></li><li><a href="https://www.google.com/maps/search/Flawless+Pet+Salon+903+W+Bankhead+St+New+Albany+MS" target="_blank" rel="noreferrer noopener">Google Maps</a></li><li><span style="color:var(--on-dark-faint)">903 W Bankhead St, New Albany, MS</span></li></ul></div>
+    </div>
+    <div class="giant" aria-hidden="true" data-rv="up">Flawless</div>
+    <div class="legal">
+      <p>&copy; 2026 Flawless Pet Salon, New Albany, Mississippi.</p>
+      <p>Preview built by Diland for Flawless Pet Salon. Some details are sample content.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mm" id="mm" aria-hidden="true">
+  <div class="bg"></div>
+  <div class="ct">
+    <div class="top"><span>Menu</span><button class="close" id="closeMenu">Close &times;</button></div>
+    <nav aria-label="Menu">
+      <a href="#menu" style="--i:0"><span class="ix">01</span><span class="lb">Grooming menu</span></a>
+      <a href="#gallery" style="--i:1"><span class="ix">02</span><span class="lb">Gallery</span></a>
+      <a href="#visit" style="--i:2"><span class="ix">03</span><span class="lb">Your visit</span></a>
+      <a href="#reviews" style="--i:3"><span class="ix">04</span><span class="lb">Reviews</span></a>
+      <a href="#book" style="--i:4"><span class="ix">05</span><span class="lb">Book</span></a>
+    </nav>
+    <div class="bot"><a href="tel:+16625397007">(662) 539-7007</a><span>903 W Bankhead St, New Albany, MS</span></div>
+  </div>
+</div>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Flawless Pet Salon. Some details are sample content.</span>
+  <button id="pillX" aria-label="Close preview note">&times;</button>
+</div>
+
+<script type="module">
+const html = document.documentElement;
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) html.classList.add('rm');
+
+// split text into lines (word clips) or words
+function splitInto(el, cls) {
+  const out = [];
+  const walk = (node) => {
+    [...node.childNodes].forEach((ch) => {
+      if (ch.nodeType === 3) {
+        const parts = ch.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+        parts.forEach((p) => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+          if (cls === 'li') {
+            const o = document.createElement('span'); o.className = 'ln';
+            const i = document.createElement('span'); i.className = 'li'; i.textContent = p;
+            o.appendChild(i); frag.appendChild(o); out.push(i);
+          } else {
+            const w = document.createElement('span'); w.className = 'wd'; w.textContent = p;
+            frag.appendChild(w); out.push(w);
+          }
+        });
+        ch.replaceWith(frag);
+      } else if (ch.nodeType === 1) {
+        walk(ch);
+      }
+    });
+  };
+  walk(el);
+  return out;
+}
+
+document.querySelectorAll('[data-split]').forEach((el) => {
+  const mode = el.dataset.split;
+  const items = splitInto(el, mode === 'lines' ? 'li' : 'wd');
+  const base = Number(el.dataset.stagger || (mode === 'lines' ? 45 : 14));
+  const cap = mode === 'lines' ? 380 : 320;
+  const step = Math.min(base, cap / Math.max(items.length, 1));
+  const start = Number(el.dataset.delay || 0);
+  items.forEach((s, i) => s.style.setProperty('--d', Math.round(start + i * step) + 'ms'));
+});
+
+// reveal observer
+const targets = document.querySelectorAll('[data-rv],[data-split]');
+if (reduce || !('IntersectionObserver' in window)) {
+  targets.forEach((t) => t.classList.add('in'));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+  targets.forEach((t) => io.observe(t));
+}
+
+// header
+const hdr = document.getElementById('hdr');
+const onScroll = () => hdr.classList.toggle('solid', window.scrollY > 30);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
+
+// smooth scroll (optional, fails gracefully)
+let lenis = null;
+try {
+  if (!reduce) {
+    const mod = await import('https://cdn.jsdelivr.net/npm/lenis@1.3.19/+esm');
+    const Lenis = mod.default || mod.Lenis;
+    lenis = new Lenis({ smoothWheel: true });
+    lenis.on('scroll', onScroll);
+  }
+} catch (err) { lenis = null; }
+
+// parallax on gallery plates (desktop only)
+const pars = [...document.querySelectorAll('.plate.par img')];
+const desk = window.matchMedia('(min-width:1025px)');
+function parallax() {
+  if (reduce || !desk.matches) { pars.forEach((im) => { im.style.transform = ''; }); return; }
+  const vh = window.innerHeight;
+  pars.forEach((im) => {
+    const r = im.parentElement.getBoundingClientRect();
+    if (r.bottom < -100 || r.top > vh + 100) return;
+    const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+    const y = 40 - p * 80;
+    im.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`;
+  });
+}
+function raf(t) {
+  if (lenis) lenis.raf(t);
+  parallax();
+  requestAnimationFrame(raf);
+}
+requestAnimationFrame(raf);
+
+// anchor links
+const mm = document.getElementById('mm');
+const openBtn = document.getElementById('openMenu');
+function setMenu(open) {
+  mm.classList.toggle('open', open);
+  mm.setAttribute('aria-hidden', open ? 'false' : 'true');
+  openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  html.classList.toggle('lock', open);
+  if (lenis) { open ? lenis.stop() : lenis.start(); }
+}
+openBtn.addEventListener('click', () => setMenu(true));
+document.getElementById('closeMenu').addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+document.querySelectorAll('a[href^="#"]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    if (id.length < 2 && id !== '#') return;
+    const el = id === '#' || id === '#top' ? document.body : document.querySelector(id);
+    if (!el) return;
+    e.preventDefault();
+    const wasOpen = mm.classList.contains('open');
+    if (wasOpen) setMenu(false);
+    const go = () => {
+      if (lenis) lenis.scrollTo(el, { offset: id === '#top' ? 0 : -70 });
+      else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    };
+    wasOpen ? setTimeout(go, 50) : go();
+  });
+});
+
+// FAQ accordion
+document.querySelectorAll('.qa').forEach((row) => {
+  const btn = row.querySelector('button');
+  const panel = row.querySelector('.panel');
+  btn.addEventListener('click', () => {
+    const open = !row.classList.contains('open');
+    row.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    panel.style.height = open ? panel.scrollHeight + 'px' : '0px';
+  });
+});
+if ('ResizeObserver' in window) {
+  const ro = new ResizeObserver(() => {
+    document.querySelectorAll('.qa.open .panel').forEach((p) => { p.style.height = 'auto'; p.style.height = p.scrollHeight + 'px'; });
+  });
+  ro.observe(document.body);
+}
+
+// booking form opens SMS
+const form = document.getElementById('bookForm');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const d = new FormData(form);
+  const name = (d.get('name') || '').toString().trim();
+  const phone = (d.get('phone') || '').toString().trim();
+  if (!name || !phone) {
+    (!name ? form.name : form.phone).focus();
+    return;
+  }
+  const lines = [
+    'Hi Flawless Pet Salon, I would like to book a groom.',
+    'Name: ' + name,
+    'Phone: ' + phone,
+    d.get('pet') ? 'Pet: ' + d.get('pet') : '',
+    'Pet type: ' + d.get('kind'),
+    'Service: ' + d.get('service'),
+    d.get('day') ? 'Preferred day: ' + d.get('day') : '',
+    d.get('notes') ? 'Notes: ' + d.get('notes') : ''
+  ].filter(Boolean);
+  const body = encodeURIComponent(lines.join('\n'));
+  window.location.href = `sms:+16625397007?&body=${body}`;
+});
+
+// preview pill
+const pill = document.getElementById('pill');
+document.getElementById('pillX').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+</script>
+</body>
+</html>

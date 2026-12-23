@@ -75,11 +75,11 @@ body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-s
 /* nav */
 .nav{position:fixed;inset:0 0 auto;z-index:50;pointer-events:none}
 .nav nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem var(--gutter);transition:background .35s,padding .35s,box-shadow .35s}
-.nav.solid nav{background:rgba(12,12,11,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-top:1rem;padding-bottom:1rem;box-shadow:0 1px 0 var(--line)}
+.nav.solid nav{background:#0c0c0b;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:1rem;padding-bottom:1rem;box-shadow:0 1px 0 #2a2a27}
 .logo{display:flex;align-items:center;gap:.75rem;min-width:0}
 .mono{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--accent);color:var(--ink);font-weight:600;font-size:.85rem;letter-spacing:-.01em;flex:none}
-.logo .nm{display:none;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--fg);white-space:nowrap}
-@media (min-width:640px){.logo .nm{display:block}}
+.logo .nm{display:block;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media (max-width:639px){.logo{gap:.55rem}.logo .mono{width:2.2rem;height:2.2rem;font-size:.72rem}.logo .nm{font-size:.68rem;letter-spacing:.08em;font-weight:600}}
 .links{display:none;gap:2.25rem;align-items:center}
 @media (min-width:900px){.links{display:flex}}
 .links a{position:relative;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
@@ -161,14 +161,12 @@ section.pad{padding:var(--section) var(--gutter)}
 @media (min-width:1024px){.story{grid-template-columns:1fr 1fr;gap:var(--gutter)}}
 .story h2{margin-top:1.5rem;max-width:15ch}
 .story .lead{margin-top:2rem;max-width:46ch}
-.truck{margin-top:3rem;width:100%;max-width:36rem;height:auto;color:var(--accent);overflow:visible}
-.truck .s{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-.truck .s2{fill:var(--bg);stroke:var(--fg);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.truck .rd{stroke:var(--line2);stroke-width:2}
-.truck .dash{stroke:var(--accent);stroke-width:4;stroke-dasharray:28 22;animation:road 1.4s linear infinite}
-.truck .lamp{fill:var(--accent);animation:lamp 1.2s steps(2) infinite}
-@keyframes road{to{stroke-dashoffset:-50}}
-@keyframes lamp{50%{opacity:.25}}
+.facts{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line2);max-width:36rem}
+.facts>div{padding:1.5rem 1rem 0 0;min-width:0;--d:calc(var(--i)*60ms)}
+.facts>div+div{border-left:1px solid var(--line);padding-left:1.25rem}
+.facts b{display:block;font-family:var(--display);font-weight:400;font-size:4.2rem;line-height:1;color:var(--accent);white-space:nowrap}
+.facts span{display:block;margin-top:.6rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);line-height:1.35}
+@media (max-width:640px){.facts b{font-size:2.6rem}.facts>div+div{padding-left:.75rem}.facts span{font-size:.68rem;letter-spacing:.08em}}
 .rules li{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0;--d:calc(var(--i)*50ms)}
 .rules li:last-child{border-bottom:1px solid var(--line)}
 .rules .n{font-size:1.75rem;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.15}
@@ -401,11 +399,11 @@ section.pad{padding:var(--section) var(--gutter)}
     <h2 class="disp roles" data-split="lines" data-gate data-lines="Towing|Flatbed|Roadside|24 Hours">Towing Flatbed Roadside 24 Hours</h2>
     <div class="desc" data-rv data-gate style="--y:14px;--d:250ms">
       <p>Fast and friendly towing and roadside help out of <b>Marksville</b>, serving <b>Avoyelles and Rapides parishes</b>. Cars, trucks, trailers and RVs. Open 24 hours.</p>
-      <p class="rate"><i>★★★★★</i> 4.7 on Google, 52 reviews</p>
+      <p class="rate"><i>★</i> 4.7 on Google, 52 reviews</p>
       <div class="cta"><a class="btn yel" href="tel:+13185978883">Call (318) 597-8883 <span class="ar">→</span></a><button class="btn ghost" data-open="book">Request a tow</button></div>
     </div>
   </div>
-  <div class="portrait" aria-hidden="true"><div class="liquid" data-liquid="26" data-f="liq0"><img src="https://images.unsplash.com/photo-1764200458388-65c4b0c19a95?auto=format&fit=crop&w=1200&q=80" alt=""></div></div>
+  <div class="portrait" aria-hidden="true"><div class="liquid" data-liquid="26" data-f="liq0"><img src="https://images.unsplash.com/photo-1564668836804-05a2de350bb6?auto=format&fit=crop&w=1200&q=80" alt=""></div></div>
   <h1 class="disp name" aria-label="Pop's Towing"><span class="l1" data-split="letters" data-gate>Pop’s</span><span class="l2" data-split="letters" data-gate>Towing</span></h1>
   <div class="base"></div>
   <div class="cue" data-rv data-gate style="--y:0px;--d:600ms">Scroll for services</div>
@@ -424,22 +422,11 @@ section.pad{padding:var(--section) var(--gutter)}
       <p class="eyebrow">About Pop's</p>
       <h2 class="disp h2" data-split="lines" data-lines="Fast and|friendly, day|or night.">Fast and friendly, day or night.</h2>
       <p class="lead" data-rv>Pop's Towing is an automotive emergency service based on Little California Road in Marksville, covering the greater Avoyelles and Rapides Parish areas. When the car quits, the truck slides off the road or the keys end up locked inside, one call gets help rolling.</p>
-      <svg class="truck" viewBox="0 0 640 240" role="img" aria-label="Line drawing of a flatbed tow truck carrying a car" data-rv>
-        <line class="rd" x1="0" y1="210" x2="640" y2="210"/>
-        <line class="dash" x1="0" y1="228" x2="640" y2="228"/>
-        <path class="s2" d="M76 138V122Q76 114 86 112L128 106L158 84Q164 80 172 80H252Q262 80 270 86L302 106L348 112Q360 114 360 124V138"/>
-        <path class="s2" d="M170 88H214V106H146Z M224 88H258L284 106H224Z"/>
-        <circle class="s2" cx="126" cy="138" r="15"/><circle class="s2" cx="306" cy="138" r="15"/>
-        <path class="s" d="M28 138H404V152H28Z"/>
-        <path class="s" d="M40 152V170H560"/>
-        <path class="s" d="M412 170V104Q412 94 422 94H482L522 130H562Q574 130 574 142V170"/>
-        <path class="s" d="M426 106H476L502 130H426Z"/>
-        <rect class="lamp" x="438" y="84" width="34" height="7" rx="2"/>
-        <path class="s" d="M84 186A26 26 0 0 1 136 186 M150 186A26 26 0 0 1 202 186 M472 186A26 26 0 0 1 524 186"/>
-        <circle class="s" cx="110" cy="190" r="19"/><circle class="s" cx="176" cy="190" r="19"/><circle class="s" cx="498" cy="190" r="19"/>
-        <circle class="s" cx="110" cy="190" r="6"/><circle class="s" cx="176" cy="190" r="6"/><circle class="s" cx="498" cy="190" r="6"/>
-        <path class="s" d="M574 156H586"/>
-      </svg>
+      <div class="facts">
+        <div data-rv style="--i:0"><b>24/7</b><span>Phone answered day and night</span></div>
+        <div data-rv style="--i:1"><b>40 ft</b><span>RVs towed with care</span></div>
+        <div data-rv style="--i:2"><b>4.7</b><span>Rating from 52 Google reviews</span></div>
+      </div>
     </div>
     <ul class="rules">
       <li data-rv style="--i:0"><span class="n">01</span><div><h3>Open 24 hours</h3><p>Breakdowns don't keep business hours, so neither does the phone. Call at noon or at 3am.</p></div></li>
@@ -483,7 +470,7 @@ section.pad{padding:var(--section) var(--gutter)}
     <p class="small">05 / Simple steps</p>
   </div>
   <div class="waitgrid">
-    <figure class="ph" data-rv><div class="liquid" data-liquid="20" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1708449474154-e76585464b5e?auto=format&fit=crop&w=1000&q=80" alt="Mechanic working under a jacked up pickup truck"></div><figcaption><b>Roadside help</b> for jump starts, flats, lockouts, fuel and winch outs.</figcaption></figure>
+    <figure class="ph" data-rv><div class="liquid" data-liquid="20" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1597766321604-9de3ff9e93e2?auto=format&fit=crop&w=1000&q=80" alt="Hand holding red and black jumper cable clamps"></div><figcaption><b>Roadside help</b> for jump starts, flats, lockouts, fuel and winch outs.</figcaption></figure>
     <ul class="steps">
       <li data-rv style="--i:0"><span class="n">01</span><div><h3>Get out of the lane</h3><p>If the vehicle still rolls, ease it onto the shoulder or into a parking lot, as far from traffic as you can. Turn on your hazard lights.</p></div></li>
       <li data-rv style="--i:1"><span class="n">02</span><div><h3>Stay buckled on busy roads</h3><p>On a highway, staying in your seat with the belt on is usually safest. If you smell fuel or see smoke, get out on the side away from traffic and move well back.</p></div></li>
@@ -530,7 +517,7 @@ section.pad{padding:var(--section) var(--gutter)}
       <p data-split="words">“We had to have our 40 ft RV towed and could not have asked for a more kind &amp; considerate person to show up. Clint was professional, courteous and very kind during our stressful time. We followed behind to the shop and he took great care while towing our rig. If you need a tow I highly recommend Pop’s.”</p>
       <footer data-rv style="--d:200ms">Tracy Stafford, Google review. <a href="https://www.google.com/maps/search/Pop's+Towing+Marksville+LA" target="_blank" rel="noopener">Read all 52 on Google ↗</a></footer>
     </blockquote>
-    <div class="ph" data-rv><div class="liquid" data-liquid="20" data-f="liq2" style="height:100%"><img loading="lazy" src="https://images.unsplash.com/photo-1764200458388-65c4b0c19a95?auto=format&fit=crop&w=900&h=1125&q=80&crop=bottom" alt="Beige flatbed tow truck carrying a vintage sedan"></div></div>
+    <div class="ph" data-rv><div class="liquid" data-liquid="20" data-f="liq2" style="height:100%"><img loading="lazy" src="https://images.unsplash.com/photo-1543618208-03ccf87da0ef?auto=format&fit=crop&w=900&h=1125&q=80" alt="Hands changing a car tire at the roadside"></div></div>
   </div>
   <div class="more">
     <figure data-rv><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“I had to get a tow from Bunkie, LA to Lake Charles, LA after my truck broke down. The driver was prompt, knowledgeable, and extremely courteous. I couldn't ask for better service.”</blockquote><figcaption>Chance Pennington, Google review</figcaption><blockquote class="reply">Reply from Pop's Towing: “Thank you for the review Chance, it was our pleasure to help you!”</blockquote></figure>

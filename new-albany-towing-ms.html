@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Albany Towing &amp; Recovery | 24 Hour Towing and Roadside Help in New Albany, MS</title>
+<meta name="description" content="New Albany Towing &amp; Recovery: 24 hour light and medium duty towing, flatbed, lockouts, jump starts, tire changes, fuel delivery, winch outs and accident recovery in New Albany and Union County, Mississippi. Call (662) 534-0006.">
+<meta name="theme-color" content="#0a0a0b">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap');
+
+:root{
+  --bg:#0a0a0b;
+  --asphalt:#121214;
+  --asphalt-2:#19191c;
+  --paper:#f2eee5;
+  --ink:#141414;
+  --text:#f5f2ea;
+  --muted:#a8a49a;
+  --line:rgba(255,255,255,0.14);
+  --amber:#FFB000;
+  --amber-deep:#e89a00;
+  --amber-soft:rgba(255,176,0,0.45);
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --reveal:cubic-bezier(0.05,0.9,0.1,1);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Outfit',system-ui,-apple-system,sans-serif;
+  --gs:'General Sans',-apple-system,system-ui,sans-serif;
+  --pad:clamp(20px,4vw,48px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1rem;line-height:1.6;min-height:100vh;position:relative}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.wrap > *, .grid > *{min-width:0}
+h1,h2,h3{overflow-wrap:break-word}
+.eyebrow{font-family:var(--gs);font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:1rem}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.08;letter-spacing:-0.015em;padding-bottom:.08em}
+.h2 em{font-style:italic;color:var(--amber)}
+.lede{color:var(--muted);font-size:clamp(1rem,1.3vw,1.12rem);max-width:56ch;margin-top:1rem}
+.sample{display:inline-block;font-family:var(--gs);font-size:.74rem;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;margin-top:1.2rem}
+section{position:relative}
+.sec{padding:clamp(64px,8.5vw,108px) 0}
+
+/* ---------- header ---------- */
+.site-head{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background-color .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.site-head.solid{background-color:#0c0c0d;border-bottom-color:#232326}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.brand{font-family:var(--gs);font-weight:600;font-size:1.02rem;letter-spacing:-0.01em;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:.6rem}
+.brand .amp{color:var(--amber)}
+.brand .short{display:none}
+.brand-dot{width:9px;height:9px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber-soft);flex:none}
+.nav{display:flex;align-items:center;gap:1.9rem}
+.nav a{font-size:.93rem;text-decoration:none;color:rgba(255,255,255,.82);letter-spacing:.02em;transition:color .25s ease}
+.nav a:hover{color:#fff}
+.head-call{font-family:var(--sans);font-weight:500;font-size:.92rem;text-decoration:none;background:var(--amber);color:#111;border-radius:999px;padding:.62rem 1.15rem;white-space:nowrap;transition:transform .25s var(--ease),background-color .25s ease}
+.head-call:hover{background:#fff;transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:#000;overflow:hidden;isolation:isolate;padding-top:72px}
+.video-container{position:absolute;bottom:0;left:0;width:100%;height:90%;overflow:hidden;z-index:-2}
+.hero-fallback{position:absolute;inset:0;background:#07070a url('https://images.unsplash.com/photo-1633121945200-05b2a267caee?auto=format&fit=crop&w=1800&q=80') center 60%/cover no-repeat}
+.hero-fallback::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(10,10,11,.55)),radial-gradient(60% 50% at 70% 70%,rgba(255,176,0,.16),transparent 70%)}
+#road{position:absolute;inset:0;width:100%;height:110%;display:block;opacity:0;transition:opacity 1.2s ease}
+#road.on{opacity:1}
+#top-gradient{position:absolute;top:-30vh;left:0;width:100%;height:95vh;z-index:-1;pointer-events:none;background:radial-gradient(75% 68% at 50% 18%,#000 0%,#000 46%,rgba(0,0,0,.78) 62%,rgba(0,0,0,0) 84%)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:34%;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.72))}
+
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:5vh;width:95%;max-width:1100px;margin:0 auto}
+.hero-kicker{font-family:var(--gs);font-size:.8rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:1.3rem}
+.hero-kicker b{color:var(--amber);font-weight:500}
+.hero-title{font-family:var(--serif);font-size:clamp(2.15rem,4.4vw,3.7rem);font-weight:400;color:#fff;line-height:1.13;margin-bottom:2rem;letter-spacing:-0.015em;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero-title em{font-style:italic;color:var(--amber)}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.16em;margin-bottom:-.16em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(20px);animation:word-reveal-mask .8s var(--reveal) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(20px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;align-items:center}
+.hero-btn{font-family:var(--sans);font-size:1.08rem;font-weight:500;letter-spacing:.02em;color:#fff;background-color:#000;border:1px solid rgba(255,255,255,.22);padding:1.2rem 2.3rem;border-radius:9999px;display:inline-flex;align-items:center;gap:.9rem;cursor:pointer;transition:all .3s var(--ease);box-shadow:0 4px 25px rgba(0,0,0,.4);text-decoration:none;white-space:nowrap}
+.hero-btn:hover{background-color:#fff;color:#000;border-color:#fff;transform:translateY(-2px);box-shadow:0 6px 30px rgba(0,0,0,.3)}
+.hero-btn:active{transform:translateY(0)}
+.hero-alt{font-family:var(--sans);font-size:1rem;font-weight:500;color:#fff;text-decoration:none;padding:1.15rem 1.6rem;border-radius:999px;border:1px solid transparent;transition:border-color .3s ease,color .3s ease}
+.hero-alt:hover{border-color:rgba(255,255,255,.3)}
+.hero-alt span{color:var(--amber)}
+.blinking-dot{width:10px;height:10px;background-color:var(--amber);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.blinking-dot::after{content:'';position:absolute;top:-5px;left:-5px;right:-5px;bottom:-5px;background-color:var(--amber-soft);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.5;transform:scale(.85);box-shadow:0 0 4px rgba(255,176,0,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(255,176,0,.9)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+.hero-band{position:relative;z-index:3;width:calc(100% - 40px);margin:3.2rem 20px 0;display:flex;flex-direction:column}
+.band-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding:0 5px}
+.band-title{font-family:var(--gs);font-size:1.4rem;font-weight:400;color:#fff;letter-spacing:-0.015em}
+.band-title.quote{color:rgba(255,255,255,.88)}
+.band-divider{border:none;height:1px;background-color:rgba(255,255,255,.22);margin:1.4rem 0;width:100%}
+.band-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 5px}
+.band-rating{flex:1;display:flex;align-items:center;gap:.7rem;font-size:.95rem;color:rgba(255,255,255,.78);text-decoration:none}
+.band-rating strong{font-family:var(--gs);font-weight:500;color:#fff;font-size:1.05rem}
+.stars{position:relative;display:inline-block;font-size:.95rem;letter-spacing:.12em;line-height:1;color:rgba(255,255,255,.22);white-space:nowrap}
+.stars::before{content:'\2605\2605\2605\2605\2605'}
+.stars i{position:absolute;left:0;top:0;overflow:hidden;color:var(--amber);white-space:nowrap}
+.stars i::before{content:'\2605\2605\2605\2605\2605'}
+.band-links{display:flex;gap:2.4rem;justify-content:center;align-items:center;flex:2}
+.band-links a{font-size:.95rem;color:#fff;text-decoration:none;letter-spacing:.03em;transition:opacity .3s ease,transform .3s ease;display:inline-block}
+.band-links a:hover{opacity:.75;transform:translateY(-1px)}
+.band-addr{flex:1;text-align:right;font-size:.95rem;color:rgba(255,255,255,.55);letter-spacing:.02em}
+
+.logo-wrap{position:relative;z-index:3;width:100%;padding:0 20px;margin:2rem 0 20px;display:flex;justify-content:center;align-items:center}
+.logo-text{font-family:var(--gs);font-size:16.4vw;font-weight:400;color:#fff;letter-spacing:-0.035em;line-height:.8;text-align:center;width:100%;pointer-events:none;opacity:.95;white-space:nowrap;padding-bottom:.06em}
+.logo-text .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.86;padding-bottom:.06em}
+.logo-text .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(20px);animation:letter-reveal-mask .9s var(--reveal) forwards}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(20px)}25%{opacity:1}100%{opacity:.95;transform:translateX(0);filter:blur(0)}}
+.logo-text .amberize .letter-inner{color:var(--amber)}
+
+/* ---------- facts strip ---------- */
+.facts{background:var(--asphalt);border-top:1px solid #222225;border-bottom:1px solid #222225}
+.facts .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:2.1rem 1.4rem;border-left:1px solid #222225}
+.fact:first-child{border-left:none}
+.fact-num{font-family:var(--serif);font-size:clamp(2.1rem,3.6vw,3rem);line-height:1;color:#fff}
+.fact-num small{font-family:var(--gs);font-size:.95rem;color:var(--amber);margin-left:.35rem;letter-spacing:.02em}
+.fact-lbl{color:var(--muted);font-size:.92rem;margin-top:.55rem}
+
+/* ---------- intro ---------- */
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,88px);align-items:end}
+.intro-quote{font-family:var(--serif);font-size:clamp(1.2rem,1.8vw,1.5rem);line-height:1.45;color:rgba(255,255,255,.9);border-left:2px solid var(--amber);padding-left:1.4rem}
+.intro-quote cite{display:block;font-family:var(--gs);font-style:normal;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:1rem}
+
+/* ---------- services ---------- */
+.services{background:var(--bg)}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.svc-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(28px,4vw,56px);align-items:start}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:1.2rem;align-items:baseline;padding:1.35rem 0;border-bottom:1px solid var(--line);transition:background-color .3s ease}
+.svc:hover{background:linear-gradient(90deg,rgba(255,176,0,.06),transparent 70%)}
+.svc-n{font-family:var(--gs);font-size:.85rem;color:var(--amber);letter-spacing:.06em}
+.svc h3{font-family:var(--gs);font-weight:500;font-size:clamp(1.15rem,1.7vw,1.4rem);letter-spacing:-0.01em;line-height:1.25}
+.svc p{color:var(--muted);font-size:.95rem;margin-top:.3rem;max-width:52ch}
+.svc-price{font-family:var(--serif);font-size:clamp(1.25rem,1.9vw,1.6rem);color:#fff;white-space:nowrap;text-align:right}
+.svc-price small{display:block;font-family:var(--sans);font-size:.75rem;color:var(--muted);letter-spacing:.04em}
+.svc-photos{display:grid;gap:1.2rem}
+.ph{position:relative;border-radius:18px;overflow:hidden;background:#1a1a1d}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:.8rem;color:#fff;background:#0c0c0d;border-radius:999px;padding:.4rem .85rem;width:max-content;max-width:calc(100% - 24px)}
+.svc-photos .ph{aspect-ratio:4/3.4}
+
+/* ---------- 24 hour band ---------- */
+.night{min-height:min(78vh,680px);display:flex;align-items:flex-end;overflow:hidden;background:#000}
+.night-img{position:absolute;inset:-10% 0;background:#000 url('https://images.unsplash.com/photo-1760555960753-df6dca823f7d?auto=format&fit=crop&w=1800&q=80') center 45%/cover no-repeat;will-change:transform}
+.night::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.88) 100%),linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,0) 65%)}
+.night .wrap{position:relative;z-index:2;padding-top:5rem;padding-bottom:clamp(48px,7vw,88px)}
+.night .h2{max-width:16ch}
+.clock{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.clock span{font-family:var(--gs);font-size:.88rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.45rem 1rem;background:#0c0c0d}
+.clock span b{color:var(--amber);font-weight:500}
+
+/* ---------- how it works ---------- */
+.how .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.how .ph{aspect-ratio:4/5}
+.steps{list-style:none;margin-top:2.2rem;border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.step-n{font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--amber)}
+.step h3{font-family:var(--gs);font-weight:500;font-size:1.25rem;line-height:1.3}
+.step p{color:var(--muted);margin-top:.35rem;font-size:.97rem}
+
+/* ---------- area ---------- */
+.area{background:var(--asphalt)}
+.area .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.8rem}
+.towns span{font-size:.93rem;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;color:rgba(255,255,255,.88)}
+.towns span.home{background:var(--amber);border-color:var(--amber);color:#111;font-weight:500}
+.area-facts{margin-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.area-facts div{border-top:1px solid var(--line);padding-top:1rem}
+.area-facts b{display:block;font-family:var(--gs);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:.35rem}
+.area-facts a{text-decoration:none}
+.area-facts a:hover{text-decoration:underline}
+.map{border-radius:20px;overflow:hidden;border:1px solid #2a2a2e;background:#1a1a1d;aspect-ratio:5/4}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) contrast(1.05)}
+.map-link{display:inline-flex;margin-top:1rem;color:var(--amber);font-weight:500;text-decoration:none}
+.map-link:hover{text-decoration:underline}
+
+/* ---------- reviews (light) ---------- */
+.reviews{background:var(--paper);color:var(--ink)}
+.reviews .eyebrow{color:#a86a00}
+.reviews .lede{color:#5c5850}
+.rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}
+.rev-score{display:flex;align-items:center;gap:1rem}
+.rev-score .big{font-family:var(--serif);font-size:3.6rem;line-height:1}
+.rev-score .stars{font-size:1.15rem;color:rgba(0,0,0,.18)}
+.rev-score .stars i{color:#d48c00}
+.rev-score p{font-size:.92rem;color:#5c5850}
+.rev-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:1.4rem;margin-top:2.8rem}
+.rev{background:#fff;border-radius:20px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:1.4rem;border:1px solid #e4ded1}
+.rev.lead{grid-row:span 2;background:#141414;color:#f5f2ea;border-color:#141414}
+.rev blockquote{font-family:var(--serif);font-size:clamp(1.12rem,1.6vw,1.35rem);line-height:1.45}
+.rev.lead blockquote{font-size:clamp(1.4rem,2.3vw,1.95rem);line-height:1.35}
+.rev-who{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.9rem}
+.rev-who b{font-family:var(--gs);font-weight:500}
+.rev-who span{color:#7a756b}
+.rev.lead .rev-who span{color:#a8a49a}
+.rev-stars{color:#d48c00;letter-spacing:.1em;font-size:.9rem;white-space:nowrap}
+.rev.lead .rev-stars{color:var(--amber)}
+.rev-note{margin-top:1.6rem;font-size:.88rem;color:#5c5850}
+.rev-note a{color:#141414}
+
+/* ---------- faq ---------- */
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:start}
+.faq .ph{aspect-ratio:4/3;margin-top:2rem}
+.faq-list{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.35rem 0;font-family:var(--gs);font-weight:500;font-size:clamp(1.05rem,1.5vw,1.22rem)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-family:var(--sans);font-weight:300;font-size:1.7rem;line-height:1;color:var(--amber);transition:transform .3s var(--ease);flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 0 1.4rem;max-width:60ch}
+
+/* ---------- request ---------- */
+.request{background:var(--asphalt)}
+.request .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.req-side .ph{aspect-ratio:16/11;margin-top:2rem}
+.big-call{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:2rem;padding:1.3rem 1.5rem;border-radius:18px;background:#000;border:1px solid #2a2a2e;text-decoration:none;transition:border-color .3s ease,transform .3s var(--ease)}
+.big-call:hover{border-color:var(--amber);transform:translateY(-2px)}
+.big-call small{display:block;color:var(--muted);font-size:.82rem}
+.big-call strong{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.4vw,1.9rem)}
+form.req{background:#0c0c0d;border:1px solid #26262a;border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.f{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.f.full{grid-column:1/-1}
+.f label{font-family:var(--gs);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.f input,.f select,.f textarea{font:inherit;font-size:1rem;color:#fff;background:#151517;border:1px solid #2c2c31;border-radius:12px;padding:.85rem 1rem;width:100%;min-height:50px;transition:border-color .25s ease}
+.f textarea{min-height:104px;resize:vertical}
+.f select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#FFB000 50%),linear-gradient(135deg,#FFB000 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:2.4rem}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--amber)}
+.req-submit{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:.4rem}
+.req-submit button{font:inherit;font-weight:500;font-size:1.02rem;background:var(--amber);color:#111;border:none;border-radius:999px;padding:1.05rem 1.9rem;cursor:pointer;display:inline-flex;align-items:center;gap:.8rem;transition:background-color .25s ease,transform .25s var(--ease);min-height:52px}
+.req-submit button:hover{background:#fff;transform:translateY(-2px)}
+.req-submit p{font-size:.86rem;color:var(--muted);flex:1;min-width:200px}
+
+/* ---------- footer ---------- */
+.site-foot{background:#000;padding-top:clamp(56px,7vw,96px);overflow:hidden}
+.foot-block{display:flex;flex-direction:column}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding:0 5px}
+.foot-title{font-family:var(--gs);font-size:1.4rem;font-weight:400;letter-spacing:-0.015em}
+.foot-divider{border:none;height:1px;background:rgba(255,255,255,.2);margin:1.6rem 0;width:100%}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:1.4rem;padding:0 5px}
+.foot-contact{flex:1;display:flex;flex-direction:column;gap:.25rem;font-size:.95rem}
+.foot-contact a{text-decoration:none;color:rgba(255,255,255,.78);transition:color .25s ease;overflow-wrap:anywhere}
+.foot-contact a:hover{color:#fff}
+.foot-links{display:flex;flex-wrap:wrap;gap:2.2rem;justify-content:center;flex:2}
+.foot-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em;transition:opacity .3s ease}
+.foot-links a:hover{opacity:.7}
+.foot-copy{flex:1;text-align:right;font-size:.92rem;color:rgba(255,255,255,.45);letter-spacing:.02em}
+.foot-note{text-align:center;font-size:.82rem;color:rgba(255,255,255,.45);margin-top:2.2rem}
+.site-foot .logo-wrap{margin:1.6rem 0 18px}
+
+/* ---------- preview pill ---------- */
+.preview-pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:.55rem;max-width:min(330px,calc(100vw - 28px));background:#111113;color:#ece8df;border:1px solid #2c2c31;border-radius:999px;padding:.45rem .5rem .45rem .95rem;font-size:.72rem;line-height:1.35;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:opacity .6s ease,transform .6s var(--ease)}
+.preview-pill.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+.preview-pill button{flex:none;width:26px;height:26px;border-radius:50%;border:none;background:#26262a;color:#fff;cursor:pointer;font-size:.95rem;line-height:1}
+.preview-pill button:hover{background:#3a3a40}
+
+/* ---------- custom cursor (desktop) ---------- */
+.glass-cursor-card{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(18,18,20,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.15);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease)}
+.glass-cursor-card.active{opacity:1}
+.cursor-card-text{font-family:var(--gs);font-size:.82rem;font-weight:500;letter-spacing:.06em;color:var(--amber);text-transform:uppercase;white-space:nowrap;text-shadow:0 0 8px rgba(255,176,0,.45)}
+.cursor-card-text .text-white{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.cursor-ring-outline{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(255,255,255,.45);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),border-color .4s ease}
+.cursor-ring-outline.active{opacity:1}
+.cursor-ring-outline.expanded{border-color:rgba(255,176,0,.55)}
+
+/* ---------- scroll reveals (fast) ---------- */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .6s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .nav{gap:1.3rem}
+  .nav .opt{display:none}
+}
+@media (max-width:900px){
+  .nav a:not(.head-call){display:none}
+  .facts .grid{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:none}
+  .fact:nth-child(n+3){border-top:1px solid #222225}
+  .intro .grid,.svc-grid,.how .grid,.area .grid,.faq .grid,.request .grid{grid-template-columns:1fr}
+  .svc-photos{grid-template-columns:1fr 1fr}
+  .how .ph{aspect-ratio:16/11}
+  .rev-grid{grid-template-columns:1fr}
+  .rev.lead{grid-row:auto}
+  .band-links{display:none}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .foot-links{justify-content:flex-start}
+  .foot-copy{text-align:left}
+}
+@media (max-width:640px){
+  .brand .full{display:none}
+  .brand .short{display:inline}
+  .head-in{height:64px}
+  .hero{padding-top:64px}
+  html{scroll-padding-top:74px}
+  .hero-btn{padding:1.05rem 1.6rem;font-size:1rem}
+  .hero-alt{padding:.8rem 1rem}
+  .band-top{flex-direction:column;align-items:center;text-align:center;gap:.3rem}
+  .band-title{font-size:1.15rem}
+  .band-bottom{flex-direction:column;gap:.5rem}
+  .band-addr{text-align:center}
+  .hero-band{margin-top:2.4rem}
+  .svc{grid-template-columns:2.2rem minmax(0,1fr);gap:.4rem .8rem}
+  .svc-price{grid-column:2;text-align:left}
+  .svc-price small{display:inline;margin-left:.4rem}
+  .svc-photos{grid-template-columns:1fr}
+  .step{grid-template-columns:3rem minmax(0,1fr)}
+  .step-n{font-size:2rem}
+  .area-facts{grid-template-columns:1fr}
+  form.req{grid-template-columns:1fr}
+  .foot-top{flex-direction:column;align-items:flex-start;gap:.3rem}
+  .foot-title{font-size:1.15rem}
+  .preview-pill{font-size:.68rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-title .word-inner,.logo-text .letter-inner{animation:none;opacity:1;transform:none;filter:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .blinking-dot,.blinking-dot::after{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head" id="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="New Albany Towing and Recovery, back to top"><span class="brand-dot"></span><span class="full">New Albany Towing <span class="amp">&amp;</span> Recovery</span><span class="short">NA Towing</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#area" class="opt">Area</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq" class="opt">FAQ</a>
+      <a href="#request">Request help</a>
+      <a class="head-call" href="tel:+16625340006">Call 24/7</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top" aria-label="New Albany Towing and Recovery">
+  <div class="video-container" aria-hidden="true">
+    <div class="hero-fallback"></div>
+    <canvas id="road"></canvas>
+  </div>
+  <div id="top-gradient" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="hero-kicker"><b>Open 24 hours</b> &nbsp;Towing and roadside help in New Albany, MS</p>
+    <h1 class="hero-title">Stuck on the roadside? <br> One call gets you moving.</h1>
+    <div class="hero-ctas">
+      <a class="hero-btn" href="tel:+16625340006"><span class="btn-text">Call now (662) 534-0006</span><span class="blinking-dot" aria-hidden="true"></span></a>
+      <a class="hero-alt" href="#request">Request help by text <span>&rarr;</span></a>
+    </div>
+  </div>
+
+  <div class="hero-band">
+    <div class="band-top">
+      <h2 class="band-title">Light and medium duty towing</h2>
+      <h2 class="band-title quote">Hook. Haul. Home.</h2>
+    </div>
+    <hr class="band-divider">
+    <div class="band-bottom">
+      <a class="band-rating" href="https://www.google.com/maps/search/New+Albany+Towing+%26+Recovery+603+Carter+Ave+New+Albany+MS" target="_blank" rel="noopener"><strong>4.6</strong><span class="stars" aria-label="4.6 out of 5 stars"><i style="width:90%"></i></span><span>55 Google reviews</span></a>
+      <nav class="band-links" aria-label="Hero">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#area">Area</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="band-addr">603 Carter Ave, New Albany</div>
+    </div>
+  </div>
+
+  <div class="logo-wrap" aria-hidden="true">
+    <div class="logo-text" data-split>New Albany</div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Quick facts">
+  <div class="wrap grid">
+    <div class="fact"><div class="fact-num">4.6<small>on Google</small></div><div class="fact-lbl">Average rating on Google</div></div>
+    <div class="fact"><div class="fact-num">55</div><div class="fact-lbl">Google reviews so far</div></div>
+    <div class="fact"><div class="fact-num">24<small>hours</small></div><div class="fact-lbl">Open every hour of every day</div></div>
+    <div class="fact"><div class="fact-num">2<small>duty classes</small></div><div class="fact-lbl">Light and medium duty towing</div></div>
+  </div>
+</section>
+
+<section class="intro sec" aria-label="About">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow">Towing and roadside, Union County</span>
+      <h2 class="h2">Broken down, locked out or <em>off the road</em>. We come to you.</h2>
+      <p class="lede">New Albany Towing &amp; Recovery runs light and medium duty towing and roadside help around the clock from Carter Ave in New Albany. Stranded with a car that will not start, or need equipment moved? Our team picks up the phone, gives you a straight answer and gets rolling.</p>
+    </div>
+    <blockquote class="intro-quote rv">"Definitely would recommend for their speedy service and friendly staff."<cite>Review highlight on Google Maps</cite></blockquote>
+  </div>
+</section>
+
+<section class="services sec" id="services" aria-label="Services">
+  <div class="wrap">
+    <div class="svc-head rv">
+      <div>
+        <span class="eyebrow">Services and sample prices</span>
+        <h2 class="h2">Eight ways we get you <em>back on the road</em>.</h2>
+      </div>
+      <span class="sample">Example prices for this preview. Call for your exact quote.</span>
+    </div>
+    <div class="svc-grid">
+      <ol class="svc-list rv">
+        <li class="svc"><span class="svc-n">01</span><div><h3>Light duty towing</h3><p>Cars, SUVs and pickups towed to your home, your shop or a lot you choose.</p></div><div class="svc-price">$95<small>local hook up</small></div></li>
+        <li class="svc"><span class="svc-n">02</span><div><h3>Flatbed towing</h3><p>All four wheels off the ground for AWD, low cars, classics and non runners.</p></div><div class="svc-price">$125<small>local hook up</small></div></li>
+        <li class="svc"><span class="svc-n">03</span><div><h3>Lockouts</h3><p>Keys locked in the car at the store, at work or in your own driveway.</p></div><div class="svc-price">$65<small>flat rate</small></div></li>
+        <li class="svc"><span class="svc-n">04</span><div><h3>Jump starts</h3><p>Dead battery in the cold or after the lights stayed on overnight.</p></div><div class="svc-price">$55<small>flat rate</small></div></li>
+        <li class="svc"><span class="svc-n">05</span><div><h3>Tire changes</h3><p>Flat swapped for your spare on the shoulder, safely and quickly.</p></div><div class="svc-price">$60<small>with your spare</small></div></li>
+        <li class="svc"><span class="svc-n">06</span><div><h3>Fuel delivery</h3><p>Ran dry between towns? We bring enough gas to reach the next pump.</p></div><div class="svc-price">$55<small>plus fuel</small></div></li>
+        <li class="svc"><span class="svc-n">07</span><div><h3>Winch outs</h3><p>Pulled back out of a ditch, a muddy field or a soft shoulder.</p></div><div class="svc-price">$110<small>starting at</small></div></li>
+        <li class="svc"><span class="svc-n">08</span><div><h3>Accident recovery</h3><p>Wreck cleared, vehicle secured and towed where you or your insurer need it.</p></div><div class="svc-price">$175<small>starting at</small></div></li>
+      </ol>
+      <div class="svc-photos">
+        <figure class="ph rv"><img src="https://images.unsplash.com/photo-1795575634501-007e66e1347c?auto=format&fit=crop&w=900&q=80" alt="Gloved hands tightening a wheel nut with a wrench during a tire change" loading="lazy" width="900" height="765"><figcaption>Tire changes on the shoulder</figcaption></figure>
+        <figure class="ph rv"><img src="https://images.unsplash.com/photo-1597766380552-36f5c673637a?auto=format&fit=crop&w=900&q=80" alt="Red and black jumper cables ready for a jump start" loading="lazy" width="900" height="765"><figcaption>Jump starts, any hour</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="night" aria-label="Open 24 hours">
+  <div class="night-img" id="nightImg" role="img" aria-label="Driver checking a car engine on a dark street at night"></div>
+  <div class="wrap rv">
+    <span class="eyebrow">Open 24 hours, every day</span>
+    <h2 class="h2">2 AM on a back road? <em>Same number.</em> Same team.</h2>
+    <p class="lede" style="color:rgba(255,255,255,.78)">Our Google listing says Open 24 hours and our Facebook page says Always open. Weekends, holidays and storms included.</p>
+    <div class="clock"><span><b>Mon to Sun</b> &nbsp;open 24 hours</span><span><b>Call</b> &nbsp;(662) 534-0006</span><span><b>Base</b> &nbsp;603 Carter Ave</span></div>
+  </div>
+</section>
+
+<section class="how sec" id="how" aria-label="How it works">
+  <div class="wrap grid">
+    <figure class="ph rv"><img src="https://images.unsplash.com/photo-1646798415079-535838e69049?auto=format&fit=crop&w=1000&q=80" alt="Driver sitting in a car talking on a cell phone" loading="lazy" width="1000" height="1250"><figcaption>Step one: call or text us</figcaption></figure>
+    <div class="rv">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2">From the first ring to <em>your driveway</em>.</h2>
+      <ol class="steps">
+        <li class="step"><span class="step-n">01</span><div><h3>Call or text</h3><p>Tell us where you are, what you drive and what happened. A street name, a mile marker or a dropped pin all work.</p></div></li>
+        <li class="step"><span class="step-n">02</span><div><h3>Get a price and an arrival time</h3><p>We quote the job up front and tell you when the truck should arrive. No surprises when we pull up.</p></div></li>
+        <li class="step"><span class="step-n">03</span><div><h3>We fix it or we haul it</h3><p>Jump, tire, fuel or lockout handled on the spot. If it has to move, we hook up and take it where you want it.</p></div></li>
+        <li class="step"><span class="step-n">04</span><div><h3>Home, shop or lot</h3><p>Your vehicle is dropped off where you asked, and you get back to your day.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="area sec" id="area" aria-label="Area served">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow">Area served</span>
+      <h2 class="h2">New Albany, Union County and the towns <em>around it</em>.</h2>
+      <p class="lede">Based on Carter Ave in New Albany, we cover Union County and run tows to nearby towns like Tupelo. Not sure we reach you? Call and ask.</p>
+      <div class="towns" aria-label="Towns served">
+        <span class="home">New Albany</span><span>Union County</span><span>Tupelo</span><span>Myrtle</span><span>Blue Springs</span><span>Ingomar</span><span>Ecru</span><span>Hickory Flat</span><span>Sherman</span><span>Pontotoc</span>
+      </div>
+      <p class="sample">Town list is a sample. Call to confirm your location.</p>
+      <div class="area-facts">
+        <div><b>Address</b>603 Carter Ave<br>New Albany, MS 38652</div>
+        <div><b>Phone</b><a href="tel:+16625340006">(662) 534-0006</a><br><a href="mailto:newalbanytowing@gmail.com">newalbanytowing@gmail.com</a></div>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="map"><iframe title="Map of New Albany Towing and Recovery, 603 Carter Ave, New Albany, MS" src="https://maps.google.com/maps?q=603%20Carter%20Ave%2C%20New%20Albany%2C%20MS%2038652&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <a class="map-link" href="https://www.google.com/maps/search/New+Albany+Towing+%26+Recovery+603+Carter+Ave+New+Albany+MS" target="_blank" rel="noopener">Open our Google Maps listing &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews sec" id="reviews" aria-label="Reviews">
+  <div class="wrap">
+    <div class="rev-head rv">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2 class="h2">What drivers say after the tow.</h2>
+      </div>
+      <div class="rev-score">
+        <span class="big">4.6</span>
+        <div><span class="stars" aria-label="4.6 out of 5 stars"><i style="width:90%"></i></span><p>55 reviews on Google</p></div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev lead rv">
+        <blockquote>"These guys are fantastic! Quick to answer and very welcoming on the phone. They went out of their way to help me!! Stand up people, highly recommend them."</blockquote>
+        <div class="rev-who"><div><b>Ryan Boyles</b><br><span>Google review</span></div><span class="rev-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      </article>
+      <article class="rev rv">
+        <blockquote>"Absolutely best experience I’ve ever had with any business.. lovely people an excellent customer service. Bradley, Bob, Dylan, and Anthony were amazing. They completely went above and beyond for me."</blockquote>
+        <div class="rev-who"><div><b>asha wademan</b><br><span>Google review, Local Guide</span></div><span class="rev-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      </article>
+      <article class="rev rv">
+        <blockquote>"They gave me a great price to tow ne from New Albany to tupelo to my house. Good reasonable people"</blockquote>
+        <div class="rev-who"><div><b>Corey Campbell</b><br><span>Google review</span></div><span class="rev-stars" aria-label="4 stars">&#9733;&#9733;&#9733;&#9733;</span></div>
+      </article>
+    </div>
+    <p class="rev-note rv">Quotes copied word for word from Google reviews. <a href="https://www.google.com/maps/search/New+Albany+Towing+%26+Recovery+603+Carter+Ave+New+Albany+MS" target="_blank" rel="noopener">Read all 55 on Google</a>.</p>
+  </div>
+</section>
+
+<section class="faq sec" id="faq" aria-label="Questions">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow">Questions</span>
+      <h2 class="h2">Good to know <em>before you call</em>.</h2>
+      <p class="lede">Answers below are sample wording for this preview.</p>
+      <figure class="ph"><img src="https://images.unsplash.com/photo-1790042085657-868002acc5e0?auto=format&fit=crop&w=1000&q=80" alt="Amber warning light glowing in the dark" loading="lazy" width="1000" height="750"><figcaption>Stay visible while you wait</figcaption></figure>
+    </div>
+    <div class="faq-list rv">
+      <details open><summary>Are you really open 24 hours?</summary><p>Yes. Our Google listing shows Open 24 hours and our Facebook page shows Always open. Call (662) 534-0006 day or night, weekends and holidays too.</p></details>
+      <details><summary>How soon can a truck reach me?</summary><p>It depends on where you are and what else is on the road that hour. We give you an honest arrival time on the phone before we head out.</p></details>
+      <details><summary>Can you tow from New Albany to Tupelo?</summary><p>Yes. We tow across Union County and to nearby towns like Tupelo. Tell us the pickup and drop off and we will quote the trip.</p></details>
+      <details><summary>Do you handle bigger vehicles and equipment?</summary><p>We do light and medium duty towing and can help transport equipment. Describe the load when you call so we send the right truck.</p></details>
+      <details><summary>What should I do while I wait?</summary><p>Pull as far off the road as you safely can, turn on your hazard lights and stay buckled in the car if traffic is close. If you can step away from the road safely, do that.</p></details>
+      <details><summary>What do you need from me when I call?</summary><p>Your location, the vehicle year, make and color, what went wrong, and where you want it taken if it needs a tow. A callback number helps too.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="request sec" id="request" aria-label="Request help">
+  <div class="wrap grid">
+    <div class="req-side rv">
+      <span class="eyebrow">Request help</span>
+      <h2 class="h2">Text us the details. <em>We call you back.</em></h2>
+      <p class="lede">Fill this in and your phone opens a text to our team with everything we need. Nothing is sent until you press send. In a hurry? Just call.</p>
+      <a class="big-call" href="tel:+16625340006"><div><small>Fastest way, any hour</small><strong>(662) 534-0006</strong></div><span class="blinking-dot" aria-hidden="true"></span></a>
+    </div>
+    <form class="req rv" id="reqForm" novalidate>
+      <div class="f"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" placeholder="First and last name"></div>
+      <div class="f"><label for="fPhone">Callback number</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="(662) 555 0123"></div>
+      <div class="f full"><label for="fWhere">Where are you?</label><input id="fWhere" name="where" placeholder="Street, mile marker or nearest landmark"></div>
+      <div class="f"><label for="fCar">Vehicle</label><input id="fCar" name="car" placeholder="Year, make, color"></div>
+      <div class="f"><label for="fSvc">What do you need?</label>
+        <select id="fSvc" name="service">
+          <option>Light duty tow</option><option>Flatbed tow</option><option>Lockout</option><option>Jump start</option><option>Tire change</option><option>Fuel delivery</option><option>Winch out</option><option>Accident recovery</option><option>Medium duty or equipment</option><option>Not sure</option>
+        </select>
+      </div>
+      <div class="f full"><label for="fNotes">Anything else?</label><textarea id="fNotes" name="notes" placeholder="Where should we take it? Is anyone hurt? Are you in a safe spot?"></textarea></div>
+      <div class="req-submit">
+        <button type="submit">Open text to send <span class="blinking-dot" aria-hidden="true" style="background:#111"></span></button>
+        <p>Opens your text app addressed to (662) 534-0006.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap foot-block">
+    <div class="foot-top">
+      <h2 class="foot-title">Call any hour</h2>
+      <h2 class="foot-title">Hook. Haul. Home.</h2>
+    </div>
+    <hr class="foot-divider">
+    <div class="foot-bottom">
+      <div class="foot-contact">
+        <a href="tel:+16625340006">(662) 534-0006</a>
+        <a href="mailto:newalbanytowing@gmail.com">newalbanytowing@gmail.com</a>
+        <a href="https://www.google.com/maps/search/New+Albany+Towing+%26+Recovery+603+Carter+Ave+New+Albany+MS" target="_blank" rel="noopener">603 Carter Ave, New Albany, MS 38652</a>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#area">Area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#request">Request help</a>
+        <a href="https://www.facebook.com/p/New-Albany-Towing-Recovery-61571841538015/" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+      <div class="foot-copy">&copy; <span id="yr">2026</span> New Albany Towing &amp; Recovery</div>
+    </div>
+    <p class="foot-note">Preview built by Diland for New Albany Towing &amp; Recovery. Some details are sample content.</p>
+  </div>
+  <div class="logo-wrap" aria-hidden="true">
+    <div class="logo-text" data-split data-scroll>Recovery</div>
+  </div>
+</footer>
+
+<div class="preview-pill" id="pill" role="note">
+  <span>Preview built by Diland for New Albany Towing &amp; Recovery. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note" id="pillClose">&times;</button>
+</div>
+
+<script type="module">
+document.documentElement.classList.add('js');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- hero title: word by word reveal ---- */
+const heroTitle = document.querySelector('.hero-title');
+if (heroTitle && !reduce) {
+  const parts = heroTitle.innerHTML.split(/(\s+|<br\s*\/?>)/i);
+  heroTitle.innerHTML = '';
+  let wordIndex = 0;
+  parts.forEach(part => {
+    if (part.trim() === '') {
+      if (part.length) heroTitle.appendChild(document.createTextNode(' '));
+    } else if (part.toLowerCase().startsWith('<br')) {
+      heroTitle.appendChild(document.createElement('br'));
+    } else {
+      const wrapper = document.createElement('span');
+      wrapper.className = 'word-wrapper';
+      const inner = document.createElement('span');
+      inner.className = 'word-inner';
+      inner.textContent = part;
+      inner.style.animationDelay = `${0.15 + wordIndex * 0.06}s`;
+      wordIndex++;
+      wrapper.appendChild(inner);
+      heroTitle.appendChild(wrapper);
+    }
+  });
+  const last = heroTitle.querySelectorAll('.word-inner');
+  if (last.length >= 2) { last[last.length - 1].style.fontStyle = 'italic'; last[last.length - 1].style.color = '#FFB000'; last[last.length - 2].style.fontStyle = 'italic'; last[last.length - 2].style.color = '#FFB000'; }
+}
+
+/* ---- giant wordmarks: letter by letter reveal ---- */
+function splitLetters(el, delay = 0) {
+  const text = el.textContent.trim();
+  el.innerHTML = '';
+  [...text].forEach((char, index) => {
+    const wrapper = document.createElement('span');
+    wrapper.className = 'letter-wrapper';
+    const inner = document.createElement('span');
+    inner.textContent = char === ' ' ? '\u00A0' : char;
+    inner.className = 'letter-inner';
+    inner.style.animationDelay = `${delay + index * 0.05}s`;
+    wrapper.appendChild(inner);
+    el.appendChild(wrapper);
+  });
+}
+document.querySelectorAll('[data-split]').forEach(el => {
+  if (reduce) return;
+  if (el.hasAttribute('data-scroll')) {
+    el.style.visibility = 'hidden';
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => { if (e.isIntersecting) { el.style.visibility = ''; splitLetters(el); io.disconnect(); } });
+    }, { threshold: 0.2 });
+    io.observe(el);
+    setTimeout(() => { if (el.style.visibility === 'hidden') { el.style.visibility = ''; } }, 6000);
+  } else {
+    splitLetters(el, 0.35);
+  }
+});
+
+/* ---- header: solid once scrolled ---- */
+const head = document.getElementById('head');
+const onScroll = () => head.classList.toggle('solid', window.scrollY > 8);
+onScroll();
+addEventListener('scroll', onScroll, { passive: true });
+
+/* ---- scroll reveals (fast, with hard fallback) ---- */
+const rvEls = [...document.querySelectorAll('.rv')];
+if ('IntersectionObserver' in window && !reduce) {
+  const rio = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  rvEls.forEach(el => rio.observe(el));
+  setTimeout(() => rvEls.forEach(el => el.classList.add('in')), 6000);
+} else {
+  rvEls.forEach(el => el.classList.add('in'));
+}
+
+/* ---- night band parallax ---- */
+const nightImg = document.getElementById('nightImg');
+if (nightImg && !reduce) {
+  const sec = nightImg.parentElement;
+  const par = () => {
+    const r = sec.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > innerHeight) return;
+    const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+    nightImg.style.transform = `translate3d(0, ${(k * -40).toFixed(1)}px, 0)`;
+  };
+  addEventListener('scroll', par, { passive: true });
+  par();
+}
+
+/* ---- preview pill: auto hide after 6s ---- */
+const pill = document.getElementById('pill');
+document.getElementById('pillClose').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+
+/* ---- year ---- */
+document.getElementById('yr').textContent = String(new Date().getFullYear());
+
+/* ---- request form: opens sms to the business ---- */
+document.getElementById('reqForm').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const f = ev.currentTarget;
+  const v = n => (f.elements[n].value || '').trim();
+  const lines = [
+    'Help request from the website',
+    v('name') && `Name: ${v('name')}`,
+    v('phone') && `Callback: ${v('phone')}`,
+    v('where') && `Location: ${v('where')}`,
+    v('car') && `Vehicle: ${v('car')}`,
+    `Need: ${v('service')}`,
+    v('notes') && `Notes: ${v('notes')}`
+  ].filter(Boolean);
+  window.location.href = 'sms:+16625340006?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---- custom cursor: ring + lagging glass pill (desktop only) ---- */
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce) {
+  const glassCard = document.createElement('div');
+  glassCard.id = 'glass-card';
+  glassCard.className = 'glass-cursor-card';
+  glassCard.setAttribute('aria-hidden', 'true');
+  glassCard.innerHTML = '<span class="cursor-card-text"><span class="text-white">Call</span> 24/7</span>';
+  const cursorRing = document.createElement('div');
+  cursorRing.id = 'cursor-ring';
+  cursorRing.className = 'cursor-ring-outline';
+  cursorRing.setAttribute('aria-hidden', 'true');
+  document.body.append(cursorRing, glassCard);
+
+  let mouseX = innerWidth / 2, mouseY = innerHeight / 2;
+  let cardX = mouseX, cardY = mouseY, ringX = mouseX, ringY = mouseY;
+  let isFirstMove = true, scale = 0, targetScale = 0, isHoveringBtn = false;
+
+  document.addEventListener('mousemove', e => {
+    mouseX = e.clientX; mouseY = e.clientY;
+    if (isFirstMove) {
+      cardX = ringX = mouseX; cardY = ringY = mouseY;
+      isFirstMove = false;
+      glassCard.classList.add('active');
+      cursorRing.classList.add('active');
+    }
+    if (!isHoveringBtn) targetScale = 1;
+  });
+  document.addEventListener('mouseleave', () => { targetScale = 0; });
+  document.addEventListener('mouseenter', () => { if (!isHoveringBtn) targetScale = 1; });
+
+  document.querySelectorAll('a, button, input, select, textarea, summary, iframe').forEach(btn => {
+    btn.addEventListener('mouseenter', () => { isHoveringBtn = true; targetScale = 0; cursorRing.classList.add('expanded'); });
+    btn.addEventListener('mouseleave', () => { isHoveringBtn = false; targetScale = 1; cursorRing.classList.remove('expanded'); });
+  });
+
+  const updatePhysics = () => {
+    cardX += (mouseX - cardX) * 0.08;
+    cardY += (mouseY - cardY) * 0.08;
+    ringX = mouseX; ringY = mouseY;
+    scale += (targetScale - scale) * 0.15;
+    const ringScale = isHoveringBtn ? 1.6 : scale;
+    glassCard.style.transform = `translate3d(${cardX}px, ${cardY}px, 0) translate(-50%, -50%) scale(${scale})`;
+    cursorRing.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%) scale(${ringScale})`;
+    requestAnimationFrame(updatePhysics);
+  };
+  updatePhysics();
+}
+
+/* ---- hero: procedural night road loop (stands in for the looping video) ---- */
+(() => {
+  const canvas = document.getElementById('road');
+  if (!canvas) return;
+  let gl = null;
+  try { gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' }); } catch (e) { gl = null; }
+  if (!gl) { canvas.remove(); return; }
+
+  const vs = `attribute vec2 a; void main(){ gl_Position = vec4(a, 0.0, 1.0); }`;
+  const fs = `
+precision highp float;
+uniform vec2 uR;
+uniform float uT;
+float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float sq(float x){ return x * x; }
+float ln(float d, float w, float px){ return 1.0 - smoothstep(w, w + px * 1.6, d); }
+void main(){
+  vec2 p = (gl_FragCoord.xy - 0.5 * uR) / uR.y;
+  float aspect = uR.x / uR.y;
+  float zoom = aspect < 1.0 ? 1.0 / max(aspect, 0.45) * 0.55 : 1.0;
+  p.x *= zoom;
+  float hz = 0.16;
+  vec3 amber = vec3(1.0, 0.62, 0.05);
+  vec3 col;
+  float dy = hz - p.y;
+  float blink = smoothstep(0.0, 0.06, fract(uT * 0.85)) * (1.0 - smoothstep(0.42, 0.5, fract(uT * 0.85)));
+  float blinkB = smoothstep(0.5, 0.56, fract(uT * 0.85)) * (1.0 - smoothstep(0.92, 1.0, fract(uT * 0.85)));
+  if (dy <= 0.0) {
+    float sky = smoothstep(hz, hz + 0.45, p.y);
+    col = mix(vec3(0.11, 0.065, 0.02), vec3(0.008, 0.008, 0.012), sky);
+    float s = h(floor(gl_FragCoord.xy / 2.0));
+    col += step(0.9982, s) * 0.55 * smoothstep(hz + 0.05, hz + 0.3, p.y);
+    float tree = hz + 0.02 + 0.012 * sin(p.x * 21.0) + 0.009 * sin(p.x * 53.0 + 1.3) + 0.006 * sin(p.x * 131.0 + 2.0) + 0.004 * sin(p.x * 277.0);
+    if (p.y < tree) col = vec3(0.006, 0.006, 0.008) + vec3(0.03, 0.018, 0.0) * (1.0 - smoothstep(hz, tree, p.y));
+  } else {
+    float z = 1.6 / dy;
+    float wx = (p.x + 0.06) * z;
+    float px = z / uR.y * zoom;
+    float fog = exp(-z * 0.035);
+    float g = h(floor(vec2(wx * 30.0, z * 30.0))) * 0.03 + h(gl_FragCoord.xy + floor(uT * 24.0)) * 0.018;
+    vec3 road = vec3(0.04, 0.04, 0.046) + g;
+    float onRoad = 1.0 - smoothstep(4.0, 4.0 + px * 2.0, abs(wx));
+    col = mix(vec3(0.018, 0.02, 0.014) + g * 0.5, road, onRoad);
+    col += amber * 0.42 * ln(abs(abs(wx) - 0.13), 0.05, px) * fog;
+    col += vec3(0.85) * 0.32 * ln(abs(abs(wx) - 3.85), 0.07, px) * fog;
+    float segW = fract(z * 0.045 + uT * 0.38);
+    float segR = fract(z * 0.05 - uT * 0.26 + 0.3);
+    float pulseW = 0.35 + 0.65 * smoothstep(0.0, 0.2, segW) * (1.0 - smoothstep(0.55, 0.8, segW));
+    float pulseR = 0.35 + 0.65 * smoothstep(0.0, 0.2, segR) * (1.0 - smoothstep(0.55, 0.8, segR));
+    float wl = exp(-sq((wx + 2.45) / 0.09)) + exp(-sq((wx + 1.35) / 0.09));
+    float rl = exp(-sq((wx - 1.35) / 0.08)) + exp(-sq((wx - 2.45) / 0.08));
+    float wGlow = exp(-sq((wx + 1.9) / 0.9));
+    float rGlow = exp(-sq((wx - 1.9) / 0.9));
+    col += vec3(1.0, 0.95, 0.85) * (wl * 1.1 + wGlow * 0.12) * pulseW * fog;
+    col += vec3(1.0, 0.12, 0.06) * (rl * 0.95 + rGlow * 0.1) * pulseR * fog;
+    float hzZ = 13.0;
+    float d1 = length(vec2(wx - 4.6, (z - hzZ) * 0.5));
+    float d2 = length(vec2(wx - 5.5, (z - hzZ) * 0.5));
+    col += amber * (blink * exp(-d1 * d1 * 0.5) + blinkB * exp(-d2 * d2 * 0.5)) * 0.9 * fog;
+  }
+  vec2 hp1 = vec2(4.6 / 13.0 - 0.06, hz - 1.6 / 13.0 + 0.02);
+  vec2 hp2 = vec2(5.5 / 13.0 - 0.06, hz - 1.6 / 13.0 + 0.02);
+  float b1 = 0.0035 / (dot(p - hp1, p - hp1) + 0.0004);
+  float b2 = 0.0035 / (dot(p - hp2, p - hp2) + 0.0004);
+  col += amber * (b1 * blink + b2 * blinkB) * 0.12;
+  vec2 q = gl_FragCoord.xy / uR;
+  col *= 0.55 + 0.45 * pow(16.0 * q.x * q.y * (1.0 - q.x) * (1.0 - q.y), 0.25);
+  col = 1.0 - exp(-col * 1.7);
+  col = pow(col, vec3(0.92));
+  gl_FragColor = vec4(col, 1.0);
+}`;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { throw new Error(gl.getShaderInfoLog(s) || 'shader'); } return s; };
+  let prog;
+  try {
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, vs));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error('link');
+  } catch (e) { canvas.remove(); return; }
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(prog, 'a');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const uR = gl.getUniformLocation(prog, 'uR');
+  const uT = gl.getUniformLocation(prog, 'uT');
+
+  const resize = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const w = Math.max(2, Math.floor(canvas.clientWidth * dpr));
+    const hgt = Math.max(2, Math.floor(canvas.clientHeight * dpr));
+    if (canvas.width !== w || canvas.height !== hgt) { canvas.width = w; canvas.height = hgt; gl.viewport(0, 0, w, hgt); }
+  };
+  let visible = true;
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(canvas);
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); canvas.remove(); });
+  const t0 = performance.now();
+  let first = true;
+  const frame = now => {
+    if (visible && canvas.isConnected) {
+      resize();
+      gl.uniform2f(uR, canvas.width, canvas.height);
+      gl.uniform1f(uT, reduce ? 4.0 : (now - t0) / 1000);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      if (first) { first = false; canvas.classList.add('on'); }
+    }
+    if (!reduce && canvas.isConnected) requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

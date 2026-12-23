@@ -48,7 +48,7 @@ a{color:inherit}
 /* ---------- Header ---------- */
 .hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s ease, box-shadow .35s ease, backdrop-filter .35s ease}
 .hdr .in-hdr{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
-.hdr.solid{background:rgba(11,23,38,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(247,238,220,.08)}
+.hdr.solid{background:#0B1726;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 1px 0 #26344a}
 .logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;white-space:nowrap}
 .logo b{font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:-0.02em;color:var(--cream)}
 .logo span{font-size:.82rem;color:rgba(247,238,220,.62);letter-spacing:.04em}
@@ -63,7 +63,7 @@ a{color:inherit}
   .nav{order:3;width:100%;gap:1.3rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
   .nav::-webkit-scrollbar{display:none}
   .nav a{font-size:.88rem;white-space:nowrap}
-  .hdr{background:rgba(11,23,38,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .hdr{background:#0B1726;backdrop-filter:none;-webkit-backdrop-filter:none}
   html{scroll-padding-top:110px}
   .hero-content{padding-top:calc(116px + 4vh)!important}
 }
@@ -105,7 +105,7 @@ a{color:inherit}
 .hero-rating{margin-top:1.4rem;display:inline-flex;align-items:center;gap:.7rem;font-size:.92rem;color:rgba(247,238,220,.88);background:rgba(11,23,38,.7);border:1px solid rgba(247,238,220,.14);padding:.5rem 1rem;border-radius:999px}
 .stars{display:inline-flex;gap:2px;color:var(--corn)}
 .stars svg{width:14px;height:14px}
-.hero-logo-wrap{margin-top:auto;width:100%;padding:28px 20px 20px;overflow:hidden;position:relative;z-index:2}
+.hero-logo-wrap{margin-top:auto;width:100%;padding:24px 20px 64px;overflow:hidden;position:relative;z-index:2}
 .big-word{font-family:var(--display);font-size:17vw;font-weight:400;color:var(--cream);letter-spacing:-0.03em;line-height:.8;text-align:center;white-space:nowrap;opacity:.95;pointer-events:none;margin:0}
 .big-word .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.8;padding:.06em 0 .1em;margin:-.06em 0 -.1em}
 .big-word.done .letter-wrapper{overflow:visible}
@@ -328,6 +328,8 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
 /* ---------- Preview pill ---------- */
 .preview-pill{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:.5rem;max-width:min(330px, calc(100vw - 24px));background:rgba(11,23,38,.92);color:rgba(247,238,220,.9);border:1px solid rgba(247,238,220,.16);font-size:.72rem;line-height:1.35;padding:.4rem .45rem .4rem .8rem;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:opacity .6s ease, transform .6s ease}
 .preview-pill.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+/* phones: pill docks under the header so it never sits on the rating, buttons or wordmark */
+@media (max-width:600px){.preview-pill{top:var(--pill-top,108px);bottom:auto}.preview-pill.hide{transform:translateY(-8px)}.hero-content{padding-top:calc(var(--pill-top,108px) + 64px + 2vh)!important}}
 .preview-pill button{flex:none;width:24px;height:24px;border-radius:50%;border:0;background:rgba(247,238,220,.14);color:var(--cream);cursor:pointer;font-size:.9rem;line-height:1}
 .preview-pill button:hover{background:var(--cayenne)}
 
@@ -415,7 +417,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
         <a class="pill-btn ghost hover-target" href="https://www.facebook.com/zzskitchen0717/" target="_blank" rel="noopener">Today’s plates on Facebook</a>
       </div>
       <div class="hero-rating">
-        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg></span>
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path opacity=".3" d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/><path style="clip-path:inset(0 50% 0 0)" d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg></span>
         4.6 on Google from 52 reviews
       </div>
     </div>
@@ -454,8 +456,8 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
         </div>
       </div>
       <figure class="about-photo rv">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1633504581786-316c8002b1b9?auto=format&fit=crop&w=1100&q=80" alt="Frying pan filled with cooked shrimp">
-        <figcaption>Plates come with two sides and a roll.</figcaption>
+        <img loading="lazy" src="https://images.unsplash.com/photo-1703803968792-35753ef18b21?auto=format&fit=crop&w=1100&q=80" alt="Plate lunch of chicken with green beans, mashed potatoes and gravy">
+        <figcaption>A meat, two sides and plenty of gravy.</figcaption>
       </figure>
     </div>
   </section>
@@ -475,7 +477,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       </div>
       <div class="grid">
         <figure class="week-photo rv">
-          <img loading="lazy" src="https://images.unsplash.com/photo-1579887829114-282b4fa31072?auto=format&fit=crop&w=1000&q=80" alt="Fried chicken on a white plate">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1742936401708-dd1b132f06db?auto=format&fit=crop&w=1000&q=80" alt="Golden fried chicken piled on a plate">
           <figcaption class="note">Plates run out. Follow <a href="https://www.facebook.com/zzskitchen0717/" target="_blank" rel="noopener">ZZ’s Kitchen on Facebook</a> for today’s plate and spot, then call ahead to hold yours.</figcaption>
         </figure>
         <ol class="days">
@@ -534,7 +536,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
         </article>
 
         <article class="mcard rv">
-          <div class="mimg"><img loading="lazy" src="https://images.unsplash.com/photo-1587157987149-57586c595a6b?auto=format&fit=crop&w=1000&q=80" alt="Dish in a black cooking pot"></div>
+          <div class="mimg"><img loading="lazy" src="https://images.unsplash.com/photo-1708790303870-452d9f872d1f?auto=format&fit=crop&w=1000&q=80" alt="Bowl of dark, hearty gumbo style soup with a spoon"></div>
           <div class="mbody">
             <h3>Gumbo and etouffee</h3>
             <p class="mnote">Dark roux, served over rice</p>
@@ -598,9 +600,9 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       </div>
       <div class="rev-grid">
         <div class="score rv">
-          <img loading="lazy" src="https://images.unsplash.com/photo-1634324534668-373566c57a0b?auto=format&fit=crop&w=900&q=80" alt="Blue plate of fried shrimp with lemon wedges">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1757715375767-35ddb5ca9118?auto=format&fit=crop&w=900&q=80" alt="Creamy potato salad with herbs">
           <strong>4.6</strong>
-          <span class="stars" aria-label="4.6 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg></span>
+          <span class="stars" aria-label="4.6 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path opacity=".3" d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/><path style="clip-path:inset(0 50% 0 0)" d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg></span>
           <p>From 52 Google reviews, 41 of them five star.</p>
           <p><a href="https://www.google.com/maps/place/ZZ's+Kitchen+mobile+food+trailer/@29.9725516,-92.1144796,17z/data=!3m1!4b1!4m6!3m5!1s0x862366318b9abf4d:0xd759e50d622a3dfd!8m2!3d29.9725516!4d-92.1144796!16s%2Fg%2F11f040by_m" target="_blank" rel="noopener">Read them on Google Maps</a></p>
         </div>
@@ -781,6 +783,8 @@ const PHONE = '+13378584386';
 const pill = document.getElementById('previewPill');
 document.getElementById('pillClose').addEventListener('click', () => pill.classList.add('hide'));
 setTimeout(() => pill.classList.add('hide'), 6000);
+const pillTop = () => document.documentElement.style.setProperty('--pill-top', (document.getElementById('hdr').getBoundingClientRect().height + 8) + 'px');
+pillTop(); addEventListener('resize', pillTop);
 
 /* ---------- Header solid once scrolled ---------- */
 const hdr = document.getElementById('hdr');
@@ -863,7 +867,8 @@ function fitWords() {
     el.style.display = 'inline-block';
     const w = el.getBoundingClientRect().width || 1;
     el.style.display = '';
-    const size = Math.max(36, Math.min(avail * 100 / w, window.innerHeight * 0.26));
+    const cap = el.classList.contains('end-word') ? window.innerHeight * 0.26 : Math.min(window.innerHeight * 0.15, 170);
+    const size = Math.max(36, Math.min(avail * 100 / w, cap));
     el.style.fontSize = size.toFixed(1) + 'px';
   });
 }

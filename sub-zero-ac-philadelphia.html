@@ -69,8 +69,8 @@ h1,h2,h3{padding-bottom:.06em}
 .ico{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 
 /* header */
-.site-header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s ease,box-shadow .25s ease,border-color .25s ease;border-bottom:1px solid transparent}
-.site-header.solid{background:rgba(6,14,28,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line);box-shadow:0 10px 30px -18px rgba(0,0,0,.8)}
+.site-header{position:fixed;top:0;left:0;right:0;margin:0;transform:none;translate:none;z-index:50;transition:background .25s ease,box-shadow .25s ease,border-color .25s ease;border-bottom:1px solid transparent}
+.site-header.solid{background:#060e1c;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:var(--line);box-shadow:0 10px 30px -18px rgba(0,0,0,.8)}
 .nav{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:inline-flex;align-items:center;gap:10px;min-width:0}
 .brand-mark{width:30px;height:30px;flex:none;color:var(--accent)}
@@ -80,7 +80,7 @@ h1,h2,h3{padding-bottom:.06em}
 .nav-links{display:flex;gap:28px;font-size:14.5px;color:var(--muted)}
 .nav-links a:hover{color:var(--ink)}
 .nav-right{display:flex;align-items:center;gap:10px}
-.menu-btn{display:none;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.menu-btn{display:none;align-items:center;justify-content:center;line-height:1;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
 .mobile-menu{display:none}
 
 /* hero */
@@ -289,12 +289,12 @@ h1,h2,h3{padding-bottom:.06em}
   .js [data-reveal]{opacity:1;transform:none;transition:none}
 }
 
-/* fixes: drawn unit, tighter section rhythm, no lone MS */
+/* fixes: tighter section rhythm, no lone MS */
 .nw{white-space:nowrap}
-.svc-draw{display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 30% 20%,#1d4f7a 0%,#0f2c4c 55%,#0a1d35 100%)}
-.svc-draw .ac-draw{width:78%;height:auto;max-height:86%;transition:transform .6s ease}
-.svc:hover .svc-draw .ac-draw{transform:scale(1.04)}
-#why{padding-bottom:clamp(28px,3.5vw,44px)}
+#services{padding-bottom:clamp(24px,3vw,40px)}
+#why{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(28px,3.5vw,44px)}
+#faq{padding-bottom:clamp(24px,3vw,40px)}
+#request{padding-top:clamp(24px,3vw,40px)}
 #reviews{padding-top:clamp(28px,3.5vw,44px);padding-bottom:clamp(28px,3.5vw,44px)}
 #area{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(24px,3vw,36px)}
 #faq{padding-top:clamp(40px,5vw,64px)}
@@ -326,7 +326,7 @@ h1,h2,h3{padding-bottom:.06em}
 <div class="page" id="top">
 
   <header class="hero">
-    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1787094497609-5efe6029b950?auto=format&fit=crop&w=1800&q=80" alt="Two story white house with black shutters and a porch" fetchpriority="high"></div>
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1783114481815-f3b64b1aa2c0?auto=format&fit=crop&w=1800&q=80" alt="Brick ranch farmhouse with a front porch and green lawn" fetchpriority="high"></div>
     <div class="hero-inner">
       <p class="hero-eyebrow" data-reveal style="--rd:0ms">HVAC and appliance specialists, <span class="nw">Philadelphia MS</span></p>
       <h1 class="hero-title" data-reveal style="--rd:60ms">Stay cool, stay warm, call <em>Sub Zero.</em></h1>
@@ -355,23 +355,23 @@ h1,h2,h3{padding-bottom:.06em}
     </div>
     <div class="svc-grid">
       <article class="svc" data-reveal style="--rd:0ms">
-        <div class="svc-media svc-draw"><svg class="ac-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of an outdoor air conditioning condenser unit" fill="none" stroke="#cfe9ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="30" width="180" height="140" rx="10"/><path d="M78 46h28M78 58h28M78 70h28M78 82h28M78 94h28M78 106h28M78 118h28M78 130h28M78 142h28M78 154h28" opacity=".55"/><circle cx="182" cy="100" r="54"/><circle cx="182" cy="100" r="42" opacity=".7"/><circle cx="182" cy="100" r="30" opacity=".55"/><circle cx="182" cy="100" r="18" opacity=".45"/><circle cx="182" cy="100" r="6"/><path d="M182 46v108M128 100h108M144 62l76 76M220 62l-76 76" opacity=".4"/><path d="M90 170v10M230 170v10M80 180h160"/><path d="M250 70h22v20M272 90c0 14-8 18-8 30" opacity=".6"/></svg></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1660330589693-99889d60181e?auto=format&fit=crop&w=800&q=80" alt="Technician using a screwdriver on an electrical panel"></div>
         <div class="svc-body"><span class="svc-num">01</span><h3>AC repair</h3><p>Warm air, short cycling, iced lines or a unit that will not start. Capacitors, motors, refrigerant and controls diagnosed and fixed.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
       </article>
       <article class="svc warm" data-reveal style="--rd:60ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=800&q=80" alt="Grey house with a stone chimney and porch"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1696814543693-31fcf942ccb7?auto=format&fit=crop&w=800&q=80" alt="Living room with a fireplace and comfortable seating"></div>
         <div class="svc-body"><span class="svc-num">02</span><h3>Heating repair</h3><p>Heat pumps and furnaces that blow cold, trip breakers or run nonstop, brought back before the cold nights settle in.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:120ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1780080013093-4a4d8acc3c3a?auto=format&fit=crop&w=800&q=80" alt="White house with a garage and lawn"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1787094535228-b4861050479a?auto=format&fit=crop&w=800&q=80" alt="Single story red brick ranch house with white shutters"></div>
         <div class="svc-body"><span class="svc-num">03</span><h3>System replacement</h3><p>New units sized for the house, including heat pumps and ductless wall units, with clear options laid out before anything is ordered.</p><div class="svc-price"><span>New units</span><b>From $4,200</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:0ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Technician in a hard hat working at a wall box"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1765518440022-10242cc86895?auto=format&fit=crop&w=800&q=80" alt="Tool belt filled with hand tools"></div>
         <div class="svc-body"><span class="svc-num">04</span><h3>Maintenance plans</h3><p>Two tune ups a year, spring for cooling and fall for heating, with coils, drains, filters and electrical checked every time.</p><div class="svc-price"><span>Yearly plan</span><b>$149 / year</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:60ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1615309662243-70f6df917b59?auto=format&fit=crop&w=800&q=80" alt="Metal ductwork pipe"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1770816306659-adcf99a11aeb?auto=format&fit=crop&w=800&q=80" alt="Round metal vent with attached ductwork"></div>
         <div class="svc-body"><span class="svc-num">05</span><h3>Duct cleaning and vents</h3><p>Duct and vent cleaning for better airflow and fresher air, plus new duct and vent installation when the old runs are done.</p><div class="svc-price"><span>Whole house</span><b>From $299</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:120ms">
@@ -388,13 +388,13 @@ h1,h2,h3{padding-bottom:.06em}
         <h2 data-reveal style="--rd:60ms">Clear answers before any work starts</h2>
         <p data-reveal style="--rd:120ms">Google reviewers bring up new units, duct cleaning, informative staff and AC problems solved. A visit starts with a full system check and a plain explanation of what is wrong and what the fix takes.</p>
         <div class="post" data-reveal style="--rd:180ms">
-          <blockquote>These old Fedders units were actually pretty good units! This dinosaur made it almost 26 years before finally giving up!</blockquote>
-          <cite>From the Sub Zero Facebook page, September 2026</cite>
+          <blockquote>Call 601-389-8552 today to schedule a repair! HVAC and Appliance Specialists!</blockquote>
+          <cite>From the Sub Zero Facebook page intro</cite>
         </div>
         <a class="btn btn-primary" href="#request" data-reveal style="--rd:240ms">Request service<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
       <div class="visit" data-reveal style="--rd:120ms">
-        <div class="visit-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1100&q=80" alt="Gloved technician testing an electrical panel with a meter"></div>
+        <div class="visit-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1615774925655-a0e97fc85c14?auto=format&fit=crop&w=1100&q=80" alt="Technician in a hard hat and face shield testing an electrical panel"></div>
         <div class="check">
           <div class="check-top"><span>Visit checklist</span><small>Sample</small></div>
           <ul>
@@ -483,7 +483,7 @@ h1,h2,h3{padding-bottom:.06em}
   <section class="section cta" id="request">
     <div class="cta-card" data-reveal>
       <div class="cta-photo">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80" alt="Gray wooden house">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1773427663260-8418a314f0ee?auto=format&fit=crop&w=1000&q=80" alt="Suburban brick house with a well kept lawn">
         <p class="cap"><b>Open 24 hours</b>Heating, air and appliance repair in Philadelphia, MS.</p>
       </div>
       <div class="cta-copy">
