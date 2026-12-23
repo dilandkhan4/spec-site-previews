@@ -151,6 +151,8 @@ html:not(.js) #preloader,html.rm #preloader{display:none}
 .scroll-cue{position:absolute;bottom:2rem;left:var(--gutter);z-index:30;display:flex;align-items:center;gap:0.75rem;font-size:0.8125rem;text-transform:uppercase;letter-spacing:0.22em;color:var(--muted)}
 .scroll-cue::before{content:"";width:2.5rem;height:1px;background:var(--accent)}
 .hero-caption{position:absolute;right:var(--gutter);bottom:2rem;z-index:30;font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted)}
+.scroll-cue,.hero-caption{display:none}
+.hero-name{transform:none;padding-bottom:0.04em}
 
 /* hero entrance (JS on) */
 html.js .roles .r span{transform:translateY(110%);opacity:0;transition:transform .76s var(--ease-expo),opacity .76s var(--ease-expo)}
@@ -234,7 +236,7 @@ section.sec{padding:var(--section) var(--gutter)}
 .principles .n{font-size:1.75rem;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent)}
 .principles h3{font-size:1.75rem;line-height:1.15;font-weight:600;letter-spacing:-0.01em}
 .principles p{margin-top:0.6rem;max-width:44ch;color:var(--muted)}
-@media (max-width:1024px){.story-l,.story-r{grid-column:1 / -1}.story{gap:2.5rem}}
+@media (max-width:1024px){.story-l,.story-r{grid-column:1 / -1}.story{row-gap:2.5rem}}
 @media (max-width:640px){.principles h3,.principles .n{font-size:1.35rem}}
 
 /* Services */
@@ -383,6 +385,7 @@ html.js .v-quote p.play .qw{animation:qword .52s var(--ease-quart) both;animatio
 .copy{font-size:0.8125rem;text-transform:uppercase;letter-spacing:0.18em;color:var(--muted)}
 .copy+.copy{margin-top:0.9rem;text-transform:none;letter-spacing:0.02em}
 @media (max-width:1024px){.contact-l,.contact-r{grid-column:1 / -1}.fb-l{grid-column:1 / -1}.fb-m,.fb-r{grid-column:span 6}.fb-r{text-align:left}}
+@media (max-width:640px){.foot-bar{column-gap:var(--gutter)}}
 @media (max-width:640px){
   .contact-l .sec-title{font-size:3.6rem}
   .big-link{font-size:2.1rem}
@@ -555,7 +558,7 @@ html.js .v-quote p.play .qw{animation:qword .52s var(--ease-quart) both;animatio
       </li>
       <li data-rv style="--rv-y:60px;--d:120ms">
         <article class="svc">
-          <figure class="liquid" data-liquid="28" role="img" aria-label="Empty parking lot in front of a large brick building"><img loading="lazy" src="https://images.unsplash.com/photo-1736920274602-001152a19e61?auto=format&fit=crop&w=1100&q=80" alt="Empty parking lot in front of a large brick building"></figure>
+          <figure class="liquid" data-liquid="28" role="img" aria-label="Brick office building with a parking lot and trimmed shrubs"><img loading="lazy" src="https://images.unsplash.com/photo-1781578406148-b3c3cd2126e9?auto=format&fit=crop&w=1100&q=80" alt="Brick office building with a parking lot and trimmed shrubs"></figure>
           <div class="svc-row"><div><h3>Commercial</h3><p>Storefronts, offices, churches, sidewalks and dumpster pads. Early morning or after hours scheduling so customers never notice.</p></div><div class="svc-price"><span class="from">From</span><span class="amt">$199</span></div></div>
           <p class="svc-cat">Businesses and commercial properties</p>
         </article>
@@ -620,7 +623,7 @@ html.js .v-quote p.play .qw{animation:qword .52s var(--ease-quart) both;animatio
           <footer id="vWho">Summer Kemp, Google review</footer>
         </blockquote>
         <figure class="v-photo" data-rv style="--rv-y:0px">
-          <div class="liquid" data-liquid="22" role="img" aria-label="Large brick house with a stone facade" id="vFig"><img id="vImg" loading="lazy" src="https://images.unsplash.com/photo-1773427646596-01b53d5b6196?auto=format&fit=crop&w=700&q=80" alt="Large brick house with a stone facade"></div>
+          <div class="liquid" data-liquid="22" role="img" aria-label="Brick and stone ranch house with a metal roof and a green lawn" id="vFig"><img id="vImg" loading="lazy" src="https://images.unsplash.com/photo-1783628092605-6fc6fb2a3b8c?auto=format&fit=crop&w=700&q=80" alt="Brick and stone ranch house with a metal roof and a green lawn"></div>
           <figcaption id="vCap">Illustrative photo, brick home</figcaption>
         </figure>
       </div>
@@ -960,13 +963,13 @@ document.querySelectorAll('[data-liquid]').forEach(fig => {
 /* ---------- reviews selector ---------- */
 const VOICES = [
   { q: 'Chris did a fantastic job cleaning the outside windows on our house.', who: 'Summer Kemp, Google review',
-    img: 'photo-1773427646596-01b53d5b6196', alt: 'Large brick house with a stone facade', cap: 'Illustrative photo, brick home' },
+    img: 'photo-1783628092605-6fc6fb2a3b8c', alt: 'Brick and stone ranch house with a metal roof and a green lawn', cap: 'Illustrative photo, brick home' },
   { q: 'Chris does excellent work and I appreciate his honesty and always doing what he tells you he will do. Very fair pricing as well.', who: 'Lisha Hart, Google review',
     img: 'photo-1720706439286-a642d2cd0db2', alt: 'Two chairs and a table on a porch', cap: 'Illustrative photo, front porch' },
   { q: 'Our home always looks fantastic after, we are definitely repeat customers!', who: 'Review highlight shown on Google Maps',
     img: 'photo-1787094468864-c12ea3b491a6', alt: 'White farmhouse with a covered porch on a green lawn under a blue sky', cap: 'Illustrative photo, farmhouse' },
   { q: 'He washed a lot of homes for my family and did a wonderful job.', who: 'Review highlight shown on Google Maps',
-    img: 'photo-1613225948418-75203137b5db', alt: 'White and brown wooden house', cap: 'Illustrative photo, wooden house' }
+    img: 'photo-1612451850869-87c3c039c72e', alt: 'Beige vinyl siding and white gutters on a two story home', cap: 'Illustrative photo, vinyl siding' }
 ];
 const qEl = document.getElementById('vQuote'), whoEl = document.getElementById('vWho');
 const vImg = document.getElementById('vImg'), vCap = document.getElementById('vCap'), vFig = document.getElementById('vFig');
