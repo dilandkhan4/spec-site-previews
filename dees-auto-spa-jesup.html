@@ -112,9 +112,9 @@ html:not(.js) .hero-kicker,html:not(.js) .hero-btns{opacity:1;animation:none}
 .hm-rate strong{color:var(--ivory);font-weight:500}
 .hm-rate svg{vertical-align:-2px;color:var(--gold)}
 
-.wordmark-wrap{position:relative;z-index:3;padding:2.2vh 20px 18px;display:flex;justify-content:center}
+.wordmark-wrap{position:relative;z-index:3;padding:2.2vh 20px 30px;display:flex;justify-content:center}
 .wordmark{font-family:var(--grot);font-size:12.4vw;font-weight:400;letter-spacing:-.03em;line-height:.8;white-space:nowrap;opacity:.96;text-align:center;pointer-events:none;color:var(--ivory)}
-.wordmark .lw{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.8;padding:0 .02em .2em;margin:0 -.02em -.2em}
+.wordmark .lw{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.8;padding:.1em .04em .3em;margin:-.1em -.04em -.12em}
 .wordmark .li{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(20px);animation:letter-reveal .8s var(--ease) forwards}
 .wordmark .li.g{color:var(--gold)}
 @keyframes letter-reveal{0%{opacity:0;transform:translateX(-105%);filter:blur(20px)}25%{opacity:1}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
@@ -171,8 +171,8 @@ html:not(.js) .hero-kicker,html:not(.js) .hero-btns{opacity:1;animation:none}
 .pk-row .pr small{display:block;font-family:var(--grot);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
 .pk-row.on,.pk-row:hover{padding-left:.6rem}
 .pk-row.on h3{color:var(--gold-d)}
-.pk-photo{position:sticky;top:100px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#2a2622}
-.pk-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 1.4s var(--ease2)}
+.pk-photo{position:sticky;top:100px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#1e1b18;isolation:isolate;clip-path:inset(0 round 22px)}
+.pk-photo img{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);max-width:none;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 1.4s var(--ease2)}
 .pk-photo img.on{opacity:1;transform:scale(1)}
 .pk-photo .cap{position:absolute;left:18px;bottom:18px;right:18px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1.1rem;border-radius:999px;background:rgba(30,27,24,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ivory);font-size:.9rem}
 .pk-photo .cap b{font-weight:500;color:var(--gold)}
@@ -226,14 +226,17 @@ html:not(.js) .hero-kicker,html:not(.js) .hero-btns{opacity:1;animation:none}
 .shade small{color:var(--muted-d);font-size:.86rem}
 .shade .vlt{font-family:var(--serif);font-size:1.5rem}
 .window{position:relative;aspect-ratio:16/11;border-radius:26px;background:#1e1b18;padding:clamp(18px,3vw,34px);box-shadow:0 30px 60px rgba(30,27,24,.25)}
-.glass{position:relative;width:100%;height:100%;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%,0 34%);border-radius:6px;overflow:hidden}
+.glass{position:relative;width:100%;height:100%;border-radius:14px;overflow:hidden;background:#191613}
+.glass svg.car{display:block;width:100%;height:100%}
+#film{transition:opacity .6s var(--ease2)}
 .glass img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .glass .film{position:absolute;inset:0;background:#0b0908;opacity:.65;transition:opacity .6s var(--ease2)}
 .glass .glare{position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 62%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 78%)}
-.window .read{position:absolute;right:clamp(28px,4vw,48px);bottom:clamp(28px,4vw,48px);z-index:3;text-align:right;color:var(--ivory)}
+.window .read{position:absolute;right:clamp(28px,4vw,48px);top:clamp(28px,4vw,48px);z-index:3;text-align:right;color:var(--ivory)}
 .window .read .big{font-family:var(--serif);font-size:clamp(2.6rem,5vw,4.2rem);line-height:1}
 .window .read small{display:block;font-size:.9rem;color:var(--muted);max-width:16rem;margin-left:auto}
-.tint-prices{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.4rem}
+.tint .wrap.tp-wrap{display:block}
+.tint-prices{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3.4rem}
 .tint-prices div{border-top:1px solid rgba(30,27,24,.2);padding-top:1rem}
 .tint-prices b{display:block;font-weight:500}
 .tint-prices span{font-family:var(--serif);font-size:1.6rem}
@@ -252,7 +255,7 @@ html:not(.js) .hero-kicker,html:not(.js) .hero-btns{opacity:1;animation:none}
 .rate-card{position:sticky;top:100px;border:1px solid rgba(30,27,24,.16);border-radius:24px;padding:2.2rem;background:#fff}
 .rate-card .big{font-family:var(--serif);font-size:5rem;line-height:1}
 .stars{display:flex;gap:4px;color:var(--gold-d);margin:.6rem 0 .4rem}
-.rate-card p{color:var(--muted-d);font-size:.95rem}
+.rate-card p{color:var(--muted-d);font-size:.95rem;margin-bottom:1.4rem}
 .rate-card .bars{margin:1.4rem 0;display:grid;gap:.45rem;font-size:.85rem;color:var(--muted-d)}
 .rate-card .bar{display:grid;grid-template-columns:3.6rem 1fr 1.6rem;gap:.7rem;align-items:center}
 .rate-card .bar i{display:block;height:6px;border-radius:6px;background:rgba(30,27,24,.08);overflow:hidden}
@@ -402,7 +405,7 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
 <!-- HERO: Loopstack footer hero, re-themed -->
 <section class="hero" aria-label="Dee's Auto Spa">
   <div class="hero-media">
-    <img src="https://images.unsplash.com/photo-1758985057225-cb689fb5175e?auto=format&fit=crop&w=2000&q=80" alt="Close up of a sleek black sports car headlight" fetchpriority="high">
+    <img src="https://images.unsplash.com/photo-1780558852669-1bd1ae615506?auto=format&fit=crop&w=2000&q=80" alt="Gloved hand wiping a dark blue classic car with a microfiber cloth" fetchpriority="high">
   </div>
   <div class="top-gradient" aria-hidden="true"></div>
 
@@ -427,18 +430,12 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
         <a href="https://www.google.com/maps/place/Dee%27s+Auto+Spa/data=!4m7!3m6!1s0x88fab88ea60bc855:0x3e47f8273f99a5e5!8m2!3d31.608011!4d-81.882884!16s%2Fg%2F1ptv_pky3!19sChIJVcgLpo64-ogR5aWZPyf4Rz4" target="_blank" rel="noopener" aria-label="Open Dee's Auto Spa on Google Maps"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
         <a href="mailto:deesautospa@gmail.com" aria-label="Email Dee's Auto Spa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg></a>
       </div>
-      <nav class="hm-links" aria-label="Sections">
-        <a href="#packages">Packages</a>
-        <a href="#ceramic">Ceramic</a>
-        <a href="#tint">Tint</a>
-        <a href="#book">Book</a>
-      </nav>
       <div class="hm-rate"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg> <strong>4.7</strong> on Google, 35 reviews</div>
     </div>
   </div>
 
   <div class="wordmark-wrap">
-    <div class="wordmark" id="wordmark" aria-hidden="true">Dee's Auto Spa</div>
+    <div class="wordmark" id="wordmark" aria-hidden="true">Dee’s Auto Spa</div>
   </div>
 </section>
 
@@ -506,10 +503,10 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
         </div>
       </div>
       <div class="pk-photo rv" id="pkPhoto">
-        <img class="on" src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=1100&q=80" alt="Grey car covered in soap suds during a car wash" loading="lazy">
+        <img class="on" src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=1100&q=80" alt="Man washing a car with a sponge" loading="lazy">
         <img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=1100&q=80" alt="Detailer cleaning the dashboard of a classic car" loading="lazy">
         <img src="https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&w=1100&q=80" alt="Man waxing a car in a garage" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&w=1100&q=80" alt="Man working on a car in a garage" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1795165316507-5d11da34bb7e?auto=format&fit=crop&w=1100&q=80" alt="Hand running a rotary polisher on a black car door" loading="lazy">
         <div class="cap"><span id="pkCap">Exterior wash and wax</span><b id="pkPr">from $79</b></div>
       </div>
     </div>
@@ -557,7 +554,7 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
 <section class="tiers">
   <div class="wrap">
     <div class="tier-banner rv">
-      <img id="parImg" src="https://images.unsplash.com/photo-1714434087918-4b9abedef3c6?auto=format&fit=crop&w=1800&q=80" alt="Close up of the front of a black car" loading="lazy">
+      <img id="parImg" src="https://images.unsplash.com/photo-1647844834624-f1d3b14d0c2a?auto=format&fit=crop&w=1800&q=80" alt="Wash mitt scrubbing a heavily foamed car roof" loading="lazy">
       <div class="txt">
         <span class="eyebrow">Ceramic coating packages</span>
         <h3>Gloss you can see from across the parking lot</h3>
@@ -617,16 +614,43 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
       </div>
       <p class="disc">Preview is visual only. Georgia limits how dark some windows can be, so our team will walk you through the legal shades for your vehicle before any film goes on.</p>
     </div>
-    <div class="window rv" aria-hidden="true">
+    <div class="window rv">
       <div class="glass">
-        <img src="https://images.unsplash.com/photo-1711512302274-8aafe96481bb?auto=format&fit=crop&w=1400&q=80" alt="Black truck parked inside a garage" loading="lazy">
-        <div class="film" id="film"></div>
-        <div class="glare"></div>
+        <svg class="car" viewBox="0 0 640 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustration of a car side with tinted windows">
+          <defs>
+            <linearGradient id="tWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2723"/><stop offset="1" stop-color="#191613"/></linearGradient>
+            <linearGradient id="tFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2521"/><stop offset="1" stop-color="#14110f"/></linearGradient>
+            <radialGradient id="tGlow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#e3c79a" stop-opacity=".16"/><stop offset="1" stop-color="#e3c79a" stop-opacity="0"/></radialGradient>
+            <linearGradient id="tBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5148"/><stop offset=".35" stop-color="#3a342e"/><stop offset="1" stop-color="#191613"/></linearGradient>
+            <linearGradient id="tSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4efe6"/><stop offset=".6" stop-color="#d9cdb9"/><stop offset="1" stop-color="#b3a68f"/></linearGradient>
+            <clipPath id="tGlass"><path d="M196 254Q222 222 252 212Q290 204 322 203L322 254Z"/><path d="M338 203Q368 203 392 206Q420 214 452 250L452 254L338 254Z"/></clipPath>
+          </defs>
+          <rect width="640" height="440" fill="url(#tWall)"/>
+          <rect y="382" width="640" height="58" fill="url(#tFloor)"/>
+          <rect width="640" height="440" fill="url(#tGlow)"/>
+          <ellipse cx="322" cy="384" rx="290" ry="13" fill="#000" opacity=".45"/>
+          <path d="M58 338L52 300Q54 270 80 262L175 252Q205 214 245 202Q320 190 395 198Q430 206 472 246L560 258Q590 266 594 292L592 334Q590 340 582 340L532 340A52 52 0 0 0 428 340L212 340A52 52 0 0 0 108 340L66 340Q59 340 58 338Z" fill="url(#tBody)"/>
+          <path d="M70 286Q300 276 586 286" fill="none" stroke="#e3c79a" stroke-opacity=".28" stroke-width="1.2"/>
+          <path d="M330 206L330 330M452 254L458 330" fill="none" stroke="#0e0c0a" stroke-opacity=".55" stroke-width="1.4"/>
+          <rect x="286" y="268" width="22" height="4" rx="2" fill="#0e0c0a" opacity=".6"/><rect x="404" y="268" width="22" height="4" rx="2" fill="#0e0c0a" opacity=".6"/>
+          <path d="M452 246Q462 236 474 242L476 254L456 256Z" fill="#26211d"/>
+          <path d="M572 270Q586 274 590 286L576 284Z" fill="#f4efe6" opacity=".7"/>
+          <path d="M56 294L66 292L66 306L55 306Z" fill="#a8854f" opacity=".7"/>
+          <g clip-path="url(#tGlass)">
+            <rect x="180" y="190" width="290" height="70" fill="url(#tSky)"/>
+            <path d="M180 246Q240 236 300 242T470 238L470 260L180 260Z" fill="#8d8270" opacity=".55"/>
+            <g id="film"><rect x="180" y="190" width="290" height="70" fill="#0b0908"/></g>
+            <path d="M250 190L290 190L230 260L190 260ZM372 190L392 190L332 260L312 260Z" fill="#fff" opacity=".16"/>
+          </g>
+          <path d="M196 254Q222 222 252 212Q290 204 322 203L322 254ZM338 203Q368 203 392 206Q420 214 452 250L452 254L338 254Z" fill="none" stroke="#0e0c0a" stroke-width="3" stroke-linejoin="round"/>
+          <g><circle cx="160" cy="340" r="42" fill="#0d0b09"/><circle cx="160" cy="340" r="27" fill="#2e2924" stroke="#6b6156" stroke-width="2"/><circle cx="160" cy="340" r="7" fill="#a8854f"/></g>
+          <g><circle cx="480" cy="340" r="42" fill="#0d0b09"/><circle cx="480" cy="340" r="27" fill="#2e2924" stroke="#6b6156" stroke-width="2"/><circle cx="480" cy="340" r="7" fill="#a8854f"/></g>
+        </svg>
       </div>
       <div class="read"><div class="big" id="vltBig">35%</div><small id="vltTxt">Classic: the most popular everyday shade</small></div>
     </div>
   </div>
-  <div class="wrap">
+  <div class="wrap tp-wrap">
     <div class="tint-prices rv">
       <div><b>Front two windows</b><span>$129</span><small>Sample price</small></div>
       <div><b>Full sedan</b><span>$279</span><small>Sample price</small></div>
@@ -666,11 +690,6 @@ form.bk .fine{grid-column:1/-1;font-size:.84rem;color:var(--muted);text-align:ce
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg>
         </div>
         <p>Based on 35 Google reviews</p>
-        <div class="bars">
-          <div class="bar"><span>5 star</span><i style="--w:88.6%"></i><span>31</span></div>
-          <div class="bar"><span>4 star</span><i style="--w:5.7%"></i><span>2</span></div>
-          <div class="bar"><span>1 star</span><i style="--w:5.7%"></i><span>2</span></div>
-        </div>
         <a class="btn ghost" href="https://www.google.com/maps/place/Dee%27s+Auto+Spa/data=!4m7!3m6!1s0x88fab88ea60bc855:0x3e47f8273f99a5e5!8m2!3d31.608011!4d-81.882884!16s%2Fg%2F1ptv_pky3!19sChIJVcgLpo64-ogR5aWZPyf4Rz4" target="_blank" rel="noopener">Read all on Google</a>
       </div>
       <div class="quotes">
@@ -825,13 +844,14 @@ const wm = $('#wordmark');
 if (wm) {
   const text = wm.textContent.trim();
   wm.innerHTML = '';
-  [...text].forEach((ch, idx) => {
+  text.split(/\s+/).forEach((word, idx, all) => {
     const w = document.createElement('span'); w.className = 'lw';
     const inner = document.createElement('span'); inner.className = 'li';
-    if (idx >= 10) inner.classList.add('g'); // "Spa" in champagne
-    inner.textContent = ch === ' ' ? '\u00A0' : ch;
-    inner.style.animationDelay = `${0.2 + idx * 0.04}s`;
+    if (idx === all.length - 1) inner.classList.add('g'); // "Spa" in champagne
+    inner.textContent = word;
+    inner.style.animationDelay = `${0.2 + idx * 0.12}s`;
     w.appendChild(inner); wm.appendChild(w);
+    if (idx < all.length - 1) wm.appendChild(document.createTextNode('\u00A0'));
   });
   const fit = () => {
     const wrap = wm.parentElement;

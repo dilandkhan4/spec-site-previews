@@ -149,12 +149,9 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 .sig::before{content:"";width:2.5rem;height:1px;background:var(--red)}
 
 /* Works / services zigzag */
-.works-grid{display:grid;grid-template-columns:1fr;gap:4rem;margin-top:4rem}
-@media (min-width:1024px){.works-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;row-gap:0;margin-top:6rem}
-  .works-grid article{grid-column:1/span 7}
-  .works-grid article:nth-child(even){grid-column:6/span 7;margin-top:6rem}
-  .works-grid article:nth-child(odd):not(:first-child){margin-top:2rem}
-}
+.works-grid{display:grid;grid-template-columns:1fr;gap:3rem;margin-top:3rem}
+@media (min-width:768px){.works-grid{grid-template-columns:1fr 1fr;column-gap:2rem;row-gap:3.5rem;margin-top:4rem}}
+.svc-plate{aspect-ratio:4/3;max-height:70vh;width:100%}
 .cap{border-top:1px dashed var(--line);margin-top:1.5rem;padding-top:1.25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem}
 .cap h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500;letter-spacing:-.01em}
 .cap p{font-size:.9rem;color:var(--ink-muted);margin-top:.3rem;max-width:44ch}
@@ -195,21 +192,24 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 .about-r p+p{margin-top:1.5rem}
 .ba{margin-top:4rem;position:relative;aspect-ratio:16/9;overflow:hidden;user-select:none;touch-action:pan-y;background:#2b333c}
 @media (max-width:640px){.ba{aspect-ratio:4/3}}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.35);transform-origin:50% 55%}
 .ba .before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
-.ba .before img{filter:saturate(.55) brightness(.78) contrast(.88) sepia(.12)}
-.ba .before .haze{position:absolute;inset:0;background:
-  repeating-radial-gradient(circle at 38% 46%,rgba(255,255,255,0) 0 9px,rgba(255,255,255,.10) 10px,rgba(255,255,255,0) 11px 19px),
-  repeating-radial-gradient(circle at 70% 60%,rgba(255,255,255,0) 0 13px,rgba(255,255,255,.08) 14px,rgba(255,255,255,0) 15px 26px),
-  linear-gradient(180deg,rgba(120,110,95,.18),rgba(60,55,50,.28));mix-blend-mode:screen}
-.ba .before svg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-.ba .after-gloss{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 45%,transparent 58%);mix-blend-mode:screen;pointer-events:none}
+.ba .before img{filter:saturate(.7) brightness(.86) contrast(.78)}
+.ba .swirl{position:absolute;inset:0;mix-blend-mode:screen;opacity:.9;background:
+  repeating-radial-gradient(circle at 22% 30%,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.07) 2.5px,rgba(255,255,255,0) 3.5px 5px),
+  repeating-radial-gradient(circle at 64% 42%,rgba(255,255,255,0) 0 3px,rgba(255,255,255,.06) 3.5px,rgba(255,255,255,0) 4.5px 6px),
+  repeating-radial-gradient(circle at 40% 78%,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.05) 2.5px,rgba(255,255,255,0) 3.5px 5.5px),
+  repeating-radial-gradient(circle at 86% 74%,rgba(255,255,255,0) 0 2.5px,rgba(255,255,255,.055) 3px,rgba(255,255,255,0) 4px 6px);
+  -webkit-mask:radial-gradient(70% 90% at 45% 45%,#000 30%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.3));mask:radial-gradient(70% 90% at 45% 45%,#000 30%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.3))}
+.ba .film{position:absolute;inset:0;background:radial-gradient(60% 70% at 40% 40%,rgba(210,212,216,.16),rgba(170,172,176,.1) 60%,rgba(120,120,124,.14)),linear-gradient(180deg,rgba(190,190,195,.08),rgba(90,88,86,.12))}
+.ba .after-gloss{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.16) 45%,transparent 58%);mix-blend-mode:screen;pointer-events:none}
 .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
 .ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:3rem;height:3rem;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 6px 24px rgba(0,0,0,.25)}
 .ba .knob{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);z-index:3;pointer-events:none;color:var(--ink);font-size:1rem;letter-spacing:.2em}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
 .ba .lbl{position:absolute;top:1rem;z-index:2;background:rgba(24,33,43,.8);color:#fff;font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;padding:.45rem .75rem}
 .ba .lbl.l{left:1rem}.ba .lbl.r{right:1rem;background:var(--red)}
+.ba .lbl.s{top:auto;bottom:1rem;left:1rem;background:rgba(255,255,255,.9);color:var(--ink)}
 .ba-cap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);margin-top:1.25rem;padding-top:1rem;font-size:.85rem;color:var(--ink-muted)}
 .ledger{margin-top:4rem;border-top:1px dashed var(--line);padding-top:2.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2rem}
 @media (min-width:640px){.ledger{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -251,27 +251,30 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 .pk-head{display:flex;flex-direction:column;gap:2.5rem}
 @media (min-width:1024px){.pk-head{flex-direction:row;align-items:flex-end;justify-content:space-between}}
 .pk-head > p{max-width:42ch;line-height:1.625;color:var(--ink-muted)}
-.pk-grid{display:grid;grid-template-columns:1fr;gap:3rem 2.5rem;margin-top:4rem}
+.pk-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;margin-top:3.5rem}
 @media (min-width:640px){.pk-grid{grid-template-columns:1fr 1fr}}
 @media (min-width:1200px){.pk-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.pk{display:block;transition:transform .6s var(--ease)}
-@media (hover:hover) and (min-width:769px){.pk:hover{transform:translateY(-.75rem)}}
-.pk-face{position:relative;aspect-ratio:3/2;overflow:hidden;background:linear-gradient(135deg,#f6f7f9,#e3e8ee);display:flex;align-items:flex-end;padding:1.5rem}
-.pk-face::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 85% 10%,rgba(224,31,45,.16),transparent 55%)}
-.pk-face .n{position:absolute;top:1rem;right:1.25rem;font-family:"Playfair Display",serif;font-size:5rem;line-height:1;color:rgba(24,33,43,.08)}
-.pk-face .incl{position:relative;list-style:none;font-size:.85rem;color:var(--ink);display:grid;gap:.4rem}
-.pk-face .incl li{display:flex;gap:.6rem;align-items:center}
-.pk-face .incl svg{width:.9rem;height:.9rem;color:var(--red);flex:none}
-.pk.feat .pk-face{background:linear-gradient(135deg,#1f2a36,#121920)}
-.pk.feat .pk-face .incl{color:#fff}
-.pk.feat .pk-face .n{color:rgba(255,255,255,.08)}
-.pk.feat .pk-face .incl svg{color:#ff5a63}
-.pk-info{border-top:1px dashed var(--line);margin-top:1.5rem;padding-top:1.25rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem}
-.pk-info h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500}
+.pk{display:flex;flex-direction:column;height:100%;border:1px dashed var(--line-strong);padding:2rem 1.75rem 1.75rem;background:#fff;transition:transform .6s var(--ease),border-color .3s}
+@media (hover:hover) and (min-width:769px){.pk:hover{transform:translateY(-.4rem);border-color:var(--ink)}}
+.pk-n{font-family:"Playfair Display",serif;font-size:1.5rem;line-height:1;color:var(--red)}
+.pk-info{margin-top:1.25rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem}
+.pk-info h3{font-family:"Satoshi",sans-serif;font-size:1.35rem;font-weight:500}
 .pk-info .m{font-size:.875rem;color:var(--ink-muted);margin-top:.5rem}
 .pk-info .ed{font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-faint);margin-top:.3rem}
-.pk-info .price{font-family:"Playfair Display",serif;font-size:1.5rem;white-space:nowrap}
-.pk-note{margin-top:4rem;display:flex;flex-direction:column;align-items:center;gap:1.25rem;text-align:center}
+.pk-info .price{font-family:"Playfair Display",serif;font-size:1.6rem;white-space:nowrap}
+.pk .incl{list-style:none;margin-top:1.5rem;border-top:1px dashed var(--line);font-size:.95rem;display:grid}
+.pk .incl li{display:flex;gap:.7rem;align-items:center;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+.pk .incl svg{width:.95rem;height:.95rem;color:var(--red);flex:none}
+.pk-go{margin-top:auto;padding-top:1.5rem;display:inline-flex;gap:.6rem;align-items:center;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500}
+.pk.feat{background:var(--surface-dark);color:#fff;border:1px solid var(--surface-dark)}
+.pk.feat .pk-n{color:#ff5a63}
+.pk.feat .pk-info .m{color:var(--on-dark-muted)}
+.pk.feat .pk-info .ed{color:var(--on-dark-faint)}
+.pk.feat .incl,.pk.feat .incl li{border-color:var(--line-on-dark)}
+.pk.feat .incl svg{color:#ff5a63}
+.pk-grid > article{display:flex}
+.pk-grid > article > .pk{flex:1}
+.pk-note{margin-top:3rem;display:flex;flex-direction:column;align-items:center;gap:1.25rem;text-align:center}
 .pk-note p{font-size:.85rem;color:var(--ink-muted)}
 
 /* Booking (pinned 2) */
@@ -348,9 +351,9 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 @media (min-width:1024px){.ftr{padding:6rem 3rem 3rem}}
 .ftr .g12{gap:4rem}
 @media (min-width:1024px){.ftr .g12{gap:3rem}}
-.f-brand{grid-column:1/-1}
-@media (min-width:1024px){.f-brand{grid-column:span 5}.f-col{grid-column:span 2}.f-col.w3{grid-column:span 3}}
-.f-col{grid-column:1/-1}
+.f-brand,.f-col{grid-column:1/-1}
+@media (min-width:640px) and (max-width:1023px){.ftr .g12{grid-template-columns:1fr 1fr;gap:3rem 2rem}.f-brand{grid-column:1/-1}.f-col{grid-column:auto}}
+@media (min-width:1024px){.ftr .g12{grid-template-columns:5fr 2fr 2fr 3fr;gap:3rem}.f-brand,.f-col,.f-col.w3{grid-column:auto}}
 .ftr .logo{justify-self:start}
 .f-tag{margin-top:1.5rem;max-width:28ch;font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--on-dark-muted)}
 .f-mail{display:inline-block;margin-top:2rem;font-size:.95rem;word-break:break-all;border-bottom:1px solid var(--line-on-dark)}
@@ -392,9 +395,9 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 .rv [data-lines]:not(.split){visibility:hidden}
 .rv.all-in [data-lines]{visibility:visible}
 .rv .line-mask{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
-.rv .line-mask > span{display:block;transform:translateY(110%);opacity:0;transition:transform .62s var(--ease),opacity .62s var(--ease)}
+.rv .line-mask > span{display:block;transform:translateY(110%);opacity:0;transition:transform .5s var(--ease),opacity .5s var(--ease)}
 .rv .in .line-mask > span,.rv .line-mask.in > span{transform:none;opacity:1}
-.rv .w{display:inline-block;transform:translateY(.6rem);opacity:0;transition:transform .45s var(--ease-quart),opacity .45s var(--ease-quart)}
+.rv .w{display:inline-block;transform:translateY(.6rem);opacity:0;transition:transform .4s var(--ease-quart),opacity .4s var(--ease-quart)}
 .rv .in .w{transform:none;opacity:1}
 .rv [data-a="fadeUp"]{opacity:0;transform:translateY(1.75rem);transition:opacity .55s var(--ease),transform .55s var(--ease)}
 .rv [data-a="fade"]{opacity:0;transition:opacity .5s var(--ease)}
@@ -436,21 +439,21 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
   <div class="container g12">
     <div class="hero-copy">
       <span class="eyebrow" data-a="fade">Auto detailing in Grenada, MS</span>
-      <h1 data-lines data-stagger="110">Scratches out. <span class="accent">Gloss</span> back in.</h1>
-      <p class="lead" data-words data-delay="350" data-stagger="12">A1 Auto Detailing LLC specializes in polishing and scratch removal for cars, trucks, SUVs, boats, RVs and ATVs. We come to you, or you bring it to our spot in Grenada.</p>
-      <div class="cta-row" data-a="fadeUp" data-delay="500">
+      <h1 data-lines data-stagger="70">Scratches out. <span class="accent">Gloss</span> back in.</h1>
+      <p class="lead" data-words data-delay="150" data-stagger="12">A1 Auto Detailing LLC specializes in polishing and scratch removal for cars, trucks, SUVs, boats, RVs and ATVs. We come to you, or you bring it to our spot in Grenada.</p>
+      <div class="cta-row" data-a="fadeUp" data-delay="250">
         <a class="btn btn-solid" href="#book">Book a detail <span class="arr">→</span></a>
         <a class="btn btn-ghost" href="tel:+16624173126">Call (662) 417-3126 <span class="arr">→</span></a>
       </div>
-      <dl class="facts" data-a="fade" data-delay="600">
+      <dl class="facts" data-a="fade" data-delay="300">
         <div><dt>Google rating</dt><dd><strong>5.0</strong><span class="stars" aria-hidden="true">★★★★★</span></dd></div>
         <div><dt>Reviews</dt><dd><strong>69</strong>all five star</dd></div>
         <div><dt>Service</dt><dd><strong>2 ways</strong>mobile or on site</dd></div>
       </dl>
-      <div class="scroll-cue" data-a="fade" data-delay="700">Scroll to see the work</div>
+      <div class="scroll-cue" data-a="fade" data-delay="350">Scroll to see the work</div>
     </div>
     <div class="plate hero-plate sheen" data-a="plate" data-delay="120" data-par>
-      <img src="https://images.unsplash.com/photo-1711513503808-53380d724182?auto=format&fit=crop&w=1400&q=80" alt="Red sports car parked in a garage" fetchpriority="high">
+      <img src="https://images.unsplash.com/photo-1780558852669-1bd1ae615506?auto=format&fit=crop&w=1200&q=80" alt="Gloved hand wiping a dark blue classic car with a microfiber cloth" fetchpriority="high">
       <div class="hero-tag"><b>5.0</b><span>69 Google reviews · scratch removal is the most mentioned topic</span></div>
     </div>
   </div>
@@ -473,34 +476,34 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
       <h2 data-lines>Every panel, brought back to <span class="accent">gloss,</span> one pass at a time.</h2>
     </div>
     <div class="works-grid">
-      <article>
+      <article data-a="fadeUp" data-delay="0">
         <figure>
-          <div class="plate sheen" style="aspect-ratio:3/2" data-a="plate" data-par>
-            <img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=1400&q=80" alt="Person polishing a blue car's hood with an orbital buffer" loading="lazy">
+          <div class="plate sheen svc-plate" data-par>
+            <img src="https://images.unsplash.com/photo-1795165317202-1ea9e569bf42?auto=format&fit=crop&w=1100&q=80" alt="Yellow orbital sander on a car bumper" loading="lazy">
           </div>
           <figcaption class="cap"><div><h3>Polishing and scratch removal</h3><p>Our specialty. Swirls, haze and light scratches machine polished out of the clear coat.</p></div><span class="yr">From $250</span></figcaption>
         </figure>
       </article>
-      <article>
+      <article data-a="fadeUp" data-delay="80">
         <figure>
-          <div class="plate sheen" style="aspect-ratio:3/2" data-a="plate" data-par>
-            <img src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=1400&q=80" alt="Black car covered in soap suds during a wash" loading="lazy">
+          <div class="plate sheen svc-plate" data-par>
+            <img src="https://images.unsplash.com/photo-1694678505387-c930ba97750b?auto=format&fit=crop&w=1100&q=80" alt="Hand soaping a grey hatchback headlight" loading="lazy">
           </div>
           <figcaption class="cap"><div><h3>Hand wash and vac</h3><p>A safe foam hand wash, wheels, glass and a full vacuum. The simple one, done right.</p></div><span class="yr">From $40</span></figcaption>
         </figure>
       </article>
-      <article>
+      <article data-a="fadeUp" data-delay="0">
         <figure>
-          <div class="plate sheen" style="aspect-ratio:3/4" data-a="plate" data-par>
-            <img src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1100&q=80" alt="Black and gray car interior" loading="lazy">
+          <div class="plate sheen svc-plate" data-par>
+            <img src="https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&w=1100&q=80" alt="Man cleaning a car dashboard with a brush" loading="lazy">
           </div>
           <figcaption class="cap"><div><h3>Interior deep clean</h3><p>Seats, carpets, trunk and every crease. Minor upholstery repair is available too.</p></div><span class="yr">From $120</span></figcaption>
         </figure>
       </article>
-      <article>
+      <article data-a="fadeUp" data-delay="80">
         <figure>
-          <div class="plate sheen" style="aspect-ratio:3/2" data-a="plate" data-par>
-            <img src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=1400&q=80" alt="Gloved person cleaning a car tire with a brush" loading="lazy">
+          <div class="plate sheen svc-plate" data-par>
+            <img src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=1100&q=80" alt="Gloved person cleaning a car tire with a brush" loading="lazy">
           </div>
           <figcaption class="cap"><div><h3>Wheels, tires and the details</h3><p>Brushed wheels and dressed tires, part of every full detail. Headlight restoration as an add on.</p></div><span class="yr">From $60</span></figcaption>
         </figure>
@@ -558,24 +561,20 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
     </div>
 
     <div class="ba" id="ba" data-a="plate" style="--pos:50%">
-      <img src="https://images.unsplash.com/photo-1530675706010-bc677ce30ab6?auto=format&fit=crop&w=1800&q=80" alt="Red sports car on a concrete floor" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1795165316507-5d11da34bb7e?auto=format&fit=crop&w=1800&q=80" alt="Hand running a rotary polisher on a black car door" loading="lazy">
       <div class="after-gloss" aria-hidden="true"></div>
       <div class="before" aria-hidden="true">
-        <img src="https://images.unsplash.com/photo-1530675706010-bc677ce30ab6?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
-        <div class="haze"></div>
-        <svg viewBox="0 0 800 450" preserveAspectRatio="none" aria-hidden="true">
-          <g stroke="#fff" stroke-width="0.8" fill="none" opacity=".6">
-            <path d="M80 120 L230 95"/><path d="M140 300 L330 260"/><path d="M420 140 L600 118"/><path d="M260 210 L390 196"/><path d="M500 300 L700 270"/><path d="M60 380 L210 350"/><path d="M610 200 L760 188"/><path d="M320 360 L470 340"/>
-            <path d="M180 170 L250 160"/><path d="M540 230 L620 220"/><path d="M380 90 L470 82"/>
-          </g>
-        </svg>
+        <img src="https://images.unsplash.com/photo-1795165316507-5d11da34bb7e?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
+        <div class="swirl"></div>
+        <div class="film"></div>
       </div>
       <div class="handle" aria-hidden="true"></div>
       <span class="knob" aria-hidden="true">‹ ›</span>
       <span class="lbl l">Before polish</span><span class="lbl r">After polish</span>
+      <span class="lbl s">Sample illustration</span>
       <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after polish">
     </div>
-    <div class="ba-cap"><span>Drag to compare. Swirls and haze on the left, a one step polish on the right.</span><span>Sample illustration built from one photo, not an A1 job.</span></div>
+    <div class="ba-cap"><span>Drag to compare. Swirl haze on the left, a one step polish on the right.</span><span>Sample illustration built from one stock photo, not an A1 job.</span></div>
 
     <dl class="ledger" data-a="fadeUp">
       <div><dt>Based in</dt><dd><strong>Grenada</strong>Mississippi</dd></div>
@@ -648,28 +647,40 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
     </div>
     <div class="pk-grid">
       <article data-a="fadeUp" data-delay="0"><a class="pk" href="#book" data-svc="Hand wash and vac" aria-label="Book Hand wash and vac">
-        <div class="pk-face"><span class="n">01</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Foam hand wash and dry</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wheels and tire shine</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Full vacuum and glass</li></ul></div>
+        <span class="pk-n">01</span>
         <div class="pk-info"><div><h3>Hand wash and vac</h3><p class="m">About 1 hour</p><p class="ed">Sample price</p></div><span class="price">$40</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Foam hand wash and dry</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wheels and tire shine</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Full vacuum and glass</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
       <article data-a="fadeUp" data-delay="80"><a class="pk" href="#book" data-svc="Interior deep clean" aria-label="Book Interior deep clean">
-        <div class="pk-face"><span class="n">02</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Seats and carpet shampoo</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Trunk and door jambs</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Dash, vents and trim</li></ul></div>
+        <span class="pk-n">02</span>
         <div class="pk-info"><div><h3>Interior deep clean</h3><p class="m">About 3 hours</p><p class="ed">Sample price</p></div><span class="price">$120</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Seats and carpet shampoo</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Trunk and door jambs</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Dash, vents and trim</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
       <article data-a="fadeUp" data-delay="160"><a class="pk feat" href="#book" data-svc="Full detail" aria-label="Book Full detail">
-        <div class="pk-face"><span class="n">03</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Interior deep clean</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Clay bar decontamination</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Hand wax or sealant</li></ul></div>
+        <span class="pk-n">03</span>
         <div class="pk-info"><div><h3>Full detail</h3><p class="m">Inside and out, most popular</p><p class="ed">Sample price</p></div><span class="price">$180</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Interior deep clean</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Clay bar decontamination</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Hand wax or sealant</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
       <article data-a="fadeUp" data-delay="0"><a class="pk" href="#book" data-svc="One step polish" aria-label="Book One step polish">
-        <div class="pk-face"><span class="n">04</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wash and clay prep</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Single machine polish pass</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Removes light swirls and haze</li></ul></div>
+        <span class="pk-n">04</span>
         <div class="pk-info"><div><h3>One step polish</h3><p class="m">Gloss boost for good paint</p><p class="ed">Sample price</p></div><span class="price">$250</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wash and clay prep</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Single machine polish pass</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Removes light swirls and haze</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
       <article data-a="fadeUp" data-delay="80"><a class="pk feat" href="#book" data-svc="Scratch and swirl removal" aria-label="Book Scratch and swirl removal">
-        <div class="pk-face"><span class="n">05</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Paint check before quoting</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Compound and polish passes</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Sealant or ceramic to finish</li></ul></div>
+        <span class="pk-n">05</span>
         <div class="pk-info"><div><h3>Scratch and swirl removal</h3><p class="m">Our specialty, multi step correction</p><p class="ed">Sample price</p></div><span class="price">From $350</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Paint check before quoting</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Compound and polish passes</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Sealant or ceramic to finish</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
       <article data-a="fadeUp" data-delay="160"><a class="pk" href="#book" data-svc="Headlight restoration" aria-label="Book Headlight restoration">
-        <div class="pk-face"><span class="n">06</span><ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wet sand the yellowing</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Polish to clear</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>UV protective coat</li></ul></div>
+        <span class="pk-n">06</span>
         <div class="pk-info"><div><h3>Headlight restoration</h3><p class="m">Pair of headlights</p><p class="ed">Sample price</p></div><span class="price">$60</span></div>
+        <ul class="incl"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Wet sand the yellowing</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>Polish to clear</li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5l3 3 7-7"/></svg>UV protective coat</li></ul>
+        <span class="pk-go">Book this <span class="arr">→</span></span>
       </a></article>
     </div>
     <div class="pk-note" data-a="fadeUp">
@@ -871,19 +882,19 @@ function splitLines(el){
 async function setupReveal(){
   if (reduce) return;
   root.classList.add('rv');
-  try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]); } catch (e) {}
+  try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 600))]); } catch (e) {}
   document.querySelectorAll('[data-lines]').forEach(el => {
     el.dataset.src = el.innerHTML;
     splitLines(el);
     el.classList.add('split');
-    const st = +el.dataset.stagger || 70;
+    const st = Math.min(+el.dataset.stagger || 70, 70);
     el.querySelectorAll('.line-mask > span').forEach((s,i) => s.style.transitionDelay = (i*st) + 'ms');
   });
   document.querySelectorAll('[data-words]').forEach(el => {
     const ws = splitWords(el);
     const base = +el.dataset.delay || 0;
     let st = +el.dataset.stagger || 12;
-    st = Math.min(st, 320 / Math.max(ws.length,1));
+    st = Math.min(st, 220 / Math.max(ws.length,1));
     ws.forEach((w,i) => w.style.transitionDelay = (base + i*st) + 'ms');
   });
   document.querySelectorAll('[data-a]').forEach(el => {

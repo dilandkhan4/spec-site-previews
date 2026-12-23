@@ -365,6 +365,63 @@ html{scroll-padding-top:4.5rem}
 .pv-note{font-size:10.5px;padding:4px 4px 4px 10px;gap:6px;opacity:.92;transition:opacity .6s ease,transform .6s ease}
 .pv-note button{width:18px;height:18px;line-height:18px;font-size:10px}
 .pv-note.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+/* ===== QA round 8 ===== */
+html,body{overflow-x:clip}
+/* hero: actions on the first screen */
+.meta{margin-top:2rem}
+.hcta{margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;pointer-events:auto}
+.hcta .cta{flex:none}
+.callb{display:inline-flex;align-items:center;gap:.6rem;height:3.125rem;padding:0 1.25rem;border:1px solid var(--ink);background:rgb(243 245 247/.7);font-size:1rem;font-weight:700;white-space:nowrap;transition:background .2s,color .2s}
+.callb svg{width:1.05rem;height:1.05rem;flex:none}
+.callb:hover{background:var(--ink);color:#fff}
+@media (max-width:639px){.hcta{flex-direction:column;align-items:stretch}.hcta .cta{width:100%}.callb{justify-content:center;height:3.5rem}}
+.acts{display:flex;justify-content:space-between;align-items:end}
+@media (max-width:639px){.acts{display:none}}
+/* one nav at a time: hide the hero nav once the sticky header shows */
+.mast{transition:opacity .25s var(--ee),visibility 0s linear .25s}
+.bar-on .mast{opacity:0;visibility:hidden;pointer-events:none}
+/* sticky header: compact on phones */
+.bar .callm{display:none}
+@media (max-width:599px){
+  .bar{padding:.6rem 1.1rem}
+  .bar .go a.tel,.bar .go button{display:none}
+  .bar .callm{display:inline-flex;align-items:center;height:2.1rem;padding:0 1rem;background:var(--ink9);color:#fff;font-size:.8rem;font-weight:700;white-space:nowrap}
+}
+/* tighter top on services */
+.work{padding-top:8rem}
+.work>.seam{height:7rem}
+@media (max-width:639px){.work{padding-top:6rem}.work>.seam{height:5rem}}
+/* process: photo on one side, copy on the other, line in the middle gutter */
+.tl{padding:12rem 0 8rem}
+.rail{top:12rem;bottom:8rem}
+.rows{display:grid;gap:4.5rem;padding:0 2rem}
+.row,.row.side{height:auto;display:grid;grid-template-columns:1fr 7rem 1fr;align-items:center}
+.row .plate{position:relative;grid-column:1;grid-row:1;top:auto;bottom:auto;left:auto;right:auto;width:100%;transform:none;aspect-ratio:16/10}
+.row .cp{position:relative;grid-column:3;grid-row:1;left:auto;right:auto;top:auto;transform:none;width:auto;min-width:0;max-width:26rem;pointer-events:auto}
+.row.r .plate{grid-column:3}
+.row.r .cp{grid-column:1;justify-self:end;text-align:right}
+.row .cp b{font-size:1.6rem;font-family:var(--display);font-weight:700;line-height:1;margin-bottom:.7rem}
+.yr{position:static;transform:none;display:inline-block;margin-bottom:1.1rem;padding:.5rem .8rem .4rem;background:var(--accent);color:var(--ink9);font-size:1.5rem;line-height:1;pointer-events:none}
+.plate.type .fill{display:flex;flex-direction:column;justify-content:flex-end;padding:2.2rem 2.4rem;background:linear-gradient(150deg,#1d2228 0%,#111418 55%,#0b0d10 100%)}
+.plate.type .fill::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 85% 15%,rgb(91 149 204/.28),rgb(91 149 204/0) 70%)}
+.plate.type .big{position:relative;font-size:4.6rem;color:#fff;line-height:.92}
+.plate.type .sm{position:relative;margin-top:1rem;font-size:.85rem;color:var(--accent)}
+.plate.type:hover .fill{inset:0}
+@media (max-width:639px){
+  .tl{padding:9rem 0 5rem}
+  .rows{gap:2.75rem;padding:0 1.5rem}
+  .row,.row.side{display:flex;flex-direction:column;align-items:stretch;gap:1rem;padding:0}
+  .row .plate,.row.side .plate{width:100%;aspect-ratio:16/10}
+  .row.r .cp{text-align:left;justify-self:auto}
+  .row .cp,.row.side .cp{max-width:none}
+  .yr{font-size:1.2rem}
+  .plate.type .big{font-size:3.2rem}
+  .plate.type .fill{padding:1.4rem 1.5rem}
+}
+/* footer: full copyright row always visible */
+.foot{padding-bottom:1rem}
+.foot .in{padding-bottom:3.5rem}
+.foot .lg{margin-top:3.5rem}
 </style>
 </head>
 <body>
@@ -379,7 +436,7 @@ html{scroll-padding-top:4.5rem}
 <header class="bar" id="bar" aria-label="Site header">
   <a class="logo" href="#top"><i></i>S&amp;D Legacy</a>
   <nav aria-label="Quick links"><a href="#work">Services</a><a href="#fleet">Fleet</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
-  <div class="go"><a class="tel" href="tel:+13342220660">(334) 222-0660</a><button data-open="est">Request service</button></div>
+  <div class="go"><a class="tel" href="tel:+13342220660">(334) 222-0660</a><button data-open="est">Request service</button><a class="callm" href="tel:+13342220660">Call</a></div>
 </header>
 
 <main>
@@ -387,7 +444,7 @@ html{scroll-padding-top:4.5rem}
   <div class="layer l0"><div class="inner">
   <section class="hero" id="top">
     <canvas class="ct" id="ct1" aria-hidden="true"></canvas>
-    <div class="ph" id="ph"><img id="heroimg" src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1800&q=80" alt="Mechanic in a grey uniform checking an engine" fetchpriority="high"><span class="cap">810 River Falls St · Andalusia</span></div>
+    <div class="ph" id="ph"><img id="heroimg" src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?auto=format&fit=crop&w=1800&q=80" alt="Mechanic using a wrench on an engine" fetchpriority="high"><span class="cap">810 River Falls St · Andalusia</span></div>
     <div class="ramp"></div>
     <div class="col">
       <header class="mast">
@@ -398,13 +455,17 @@ html{scroll-padding-top:4.5rem}
       </header>
       <div class="mid">
         <div class="id">
-          <p class="tag" data-rv data-gate style="--y:0px;--d:60ms">auto_repair_shop</p>
+          <p class="tag" data-rv data-gate style="--y:0px;--d:60ms">Auto repair shop, Andalusia</p>
           <h1 class="D" data-split="words" data-gate style="--d:60ms">S&amp;D Legacy</h1>
           <ul class="meta">
             <li data-rv data-gate style="--d:120ms"><svg class="sq"><use href="#spark"/></svg>Andalusia, Alabama</li>
             <li data-rv data-gate style="--d:170ms"><svg class="sq"><use href="#spark"/></svg>Light &amp; medium duty</li>
             <li data-rv data-gate style="--d:220ms"><svg class="sq"><use href="#spark"/></svg>Private and fleet vehicles</li>
           </ul>
+          <div class="hcta" data-rv data-gate style="--d:260ms">
+            <button class="cta" data-open="est"><svg class="f" viewBox="0 0 220 50" preserveAspectRatio="none"><path d="M220 42L212.932 50H0V0H220V42Z" fill="#111418"/><path class="fl" d="M220 42L212.932 50H0V0H220V42Z" fill="var(--accent)"/><path d="M220 42L212.932 50H0V0H220V42Z" fill="none" stroke="var(--accent)" stroke-opacity=".25"/><path d="M205 49.5H213L219.5 42V36M212 .5H219.5V7M8 .5H.5V7M7.5 49.5H.5V42.5" fill="none" stroke="var(--accent)"/></svg><span>Request service</span><svg class="ar"><use href="#arw"/></svg></button>
+            <a class="callb" href="tel:+13342220660"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Call (334) 222-0660</a>
+          </div>
         </div>
         <div class="pans" data-rv data-gate>
           <div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
@@ -417,7 +478,6 @@ html{scroll-padding-top:4.5rem}
       </div>
       <div class="acts" data-rv data-gate>
         <a class="trl" href="#process"><span class="pl">▶</span><span><b>How a repair runs</b><span>05 steps</span></span></a>
-        <button class="cta" data-open="est"><svg class="f" viewBox="0 0 220 50" preserveAspectRatio="none"><path d="M220 42L212.932 50H0V0H220V42Z" fill="#111418"/><path class="fl" d="M220 42L212.932 50H0V0H220V42Z" fill="var(--accent)"/><path d="M220 42L212.932 50H0V0H220V42Z" fill="none" stroke="var(--accent)" stroke-opacity=".25"/><path d="M205 49.5H213L219.5 42V36M212 .5H219.5V7M8 .5H.5V7M7.5 49.5H.5V42.5" fill="none" stroke="var(--accent)"/></svg><span>Request service</span><svg class="ar"><use href="#arw"/></svg></button>
         <div class="soc"><a href="tel:+13342220660">Call</a><a href="https://www.google.com/maps/place/S%26D+Legacy+Automotive/@31.3144116,-86.494167,17z/data=!3m1!4b1!4m6!3m5!1s0x8891efd6ed42761d:0x7990aed58f3b48cf!8m2!3d31.3144116!4d-86.494167!16s%2Fg%2F11h8fbbp_v" target="_blank" rel="noopener">Google</a><a href="#reviews">Reviews</a></div>
       </div>
     </div>
@@ -466,11 +526,11 @@ html{scroll-padding-top:4.5rem}
     <h2 class="D"><span data-split="words">From the bay</span><span data-split="words" style="--d:80ms">to the road.</span></h2>
     <div class="rail" id="rail"><svg id="railsvg"><line x1="8" y1="0" x2="8" y2="100%" stroke="rgb(255 255 255/.2)" stroke-dasharray="6 6"/><rect id="thread" x="7.5" y="0" width="1" height="0" fill="#fff"/><rect id="mark" x="-4.5" y="-4.5" width="9" height="9" fill="#fff"/></svg></div>
     <div class="rows" id="rows">
-      <div class="row ctr"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=1400&h=900&q=80" alt="Mechanic inspecting an engine with the hood open"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><p class="D yr" data-split="letters">Step 01</p><p class="cp" data-rv><b>Drop off.</b><span>Call ahead for a slot, then bring it to River Falls St. Tell us what it's doing and when it started.</span></p></div>
-      <div class="row side l"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&h=700&q=80" alt="Mechanic working on a car engine"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><p class="D yr" data-split="letters">Step 02</p><p class="cp" data-rv><b>Diagnose.</b><span>Our technicians test and scan to find the real cause, not just the symptom.</span></p></div>
-      <div class="row ctr"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1637640125496-31852f042a60?auto=format&fit=crop&w=1400&h=900&q=80" alt="Box of wrenches and tools"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><p class="D yr" data-split="letters">Step 03</p><p class="cp" data-rv><b>Approve.</b><span>We call with what we found, what it costs and what can wait. Nothing starts until you say go.</span></p></div>
-      <div class="row side r"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6?auto=format&fit=crop&w=900&h=700&q=80" alt="Close up of a brake rotor and caliper"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><p class="D yr" data-split="letters">Step 04</p><p class="cp" data-rv><b>Repair.</b><span>Quality parts, careful work and a road test before it leaves the bay.</span></p></div>
-      <div class="row ctr"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?auto=format&fit=crop&w=1400&h=900&q=80" alt="Mechanic using a wrench on an engine"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><p class="D yr" data-split="letters">Step 05</p><p class="cp" data-rv><b>Pick up.</b><span>We walk you through what was done, hand over the keys and get you back on the road.</span></p></div>
+      <div class="row l"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1643701079732-3b1c7a797e3d?auto=format&fit=crop&w=1200&h=750&q=80" alt="Mechanic working under a car on a lift"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><p class="D yr">Step 01</p><b>Drop off.</b><span>Call ahead for a slot, then bring it to River Falls St. Tell us what it's doing and when it started.</span></div></div>
+      <div class="row r"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1429772011165-0c2e054367b8?auto=format&fit=crop&w=1200&h=750&q=80" alt="Close up of an engine timing chain and camshafts"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><p class="D yr">Step 02</p><b>Diagnose.</b><span>Our technicians test and scan to find the real cause, not just the symptom.</span></div></div>
+      <div class="row l"><div class="plate type"><div class="fill"><p class="D big">You<br>approve.</p><p class="sm">Found, priced and explained first</p></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><p class="D yr">Step 03</p><b>Approve.</b><span>We call with what we found, what it costs and what can wait. Nothing starts until you say go.</span></div></div>
+      <div class="row r"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6?auto=format&fit=crop&w=1200&h=750&q=80" alt="Close up of a brake rotor and caliper"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><p class="D yr">Step 04</p><b>Repair.</b><span>Quality parts, careful work and a road test before it leaves the bay.</span></div></div>
+      <div class="row l"><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&h=750&q=80" alt="Greasy hands holding a wrench"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#4e5862" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><p class="D yr">Step 05</p><b>Pick up.</b><span>We walk you through what was done, hand over the keys and get you back on the road.</span></div></div>
     </div>
   </section>
 </div>
@@ -486,7 +546,7 @@ html{scroll-padding-top:4.5rem}
       <ul class="notes" data-rv><li>4.5 rating from 17 Google reviews</li><li>15 five star reviews</li><li>Appointments recommended, the bays stay full</li></ul>
       <a class="cham" href="https://www.google.com/maps/place/S%26D+Legacy+Automotive/@31.3144116,-86.494167,17z/data=!3m1!4b1!4m6!3m5!1s0x8891efd6ed42761d:0x7990aed58f3b48cf!8m2!3d31.3144116!4d-86.494167!16s%2Fg%2F11h8fbbp_v" target="_blank" rel="noopener">Read the 17 Google reviews <svg style="width:.8rem;height:.6rem"><use href="#arw"/></svg></a>
     </div>
-    <div class="portrait" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1400&q=80" alt="Greasy hands holding a wrench"></div>
+    <div class="portrait" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1708449474154-e76585464b5e?auto=format&fit=crop&w=1400&q=80" alt="Mechanic under a jacked up pickup truck"></div>
   </div>
 
   <div class="trav" id="travelers" data-rv>
@@ -821,12 +881,11 @@ const rail = $('#rail'), thread = $('#thread'), mark = $('#mark'), rowsEl = $('#
 const railLoop = () => { const r = rail.getBoundingClientRect(); if (r.height) { const vh = innerHeight; const pp = clamp01((vh / 2 - r.top) / (r.height - vh / 2)); const rest = r.height - 60; const run = pp * rest; thread.setAttribute('height', run); mark.setAttribute('transform', `translate(8 ${run}) rotate(${run / rest * 1800})`); } requestAnimationFrame(railLoop); };
 requestAnimationFrame(railLoop);
 document.querySelectorAll('.row').forEach((row) => {
-  const yr = row.querySelector('.yr'), img = row.querySelector('.fill img');
-  if (row.classList.contains('ctr')) yr.addEventListener('reveal', () => setTimeout(() => yr.classList.add('settle'), 1400));
+  const img = row.querySelector('.fill img');
   const plate = row.querySelector('.plate');
   if (!touch) { plate.addEventListener('pointerenter', () => { rowsEl.classList.add('dim'); row.classList.add('hov'); }); plate.addEventListener('pointerleave', () => { rowsEl.classList.remove('dim'); row.classList.remove('hov'); }); }
   const par = () => { const r = row.getBoundingClientRect(); const p = clamp01((innerHeight - r.top) / (innerHeight + r.height)); img.style.top = `${-10 + p * 10}%`; requestAnimationFrame(par); };
-  if (!reduce) requestAnimationFrame(par);
+  if (!reduce && img) requestAnimationFrame(par);
 });
 
 /* ---------- this-week strip ---------- */
@@ -850,11 +909,17 @@ if (!reduce) { const drift = () => { const y = Math.min(scrollY, innerHeight); p
 
 /* ---------- slim solid header once past the hero top ---------- */
 const bar = $('#bar');
-const barCheck = () => bar.classList.toggle('on', scrollY > innerHeight * .55);
+const barCheck = () => { const on = scrollY > innerHeight * .55; bar.classList.toggle('on', on); document.documentElement.classList.toggle('bar-on', on); };
 addEventListener('scroll', barCheck, { passive: true }); barCheck();
 
 /* ---------- request form: preselect from the button that opened it ---------- */
 document.addEventListener('click', (e) => { const p = e.target.closest('[data-pick]'); if (p) setTimeout(() => { $('#svcpick').value = p.dataset.pick; }, 0); });
+
+/* ---------- keep the scroll length in step with late content (fonts, lazy photos) ---------- */
+const resyncScroll = () => { if (lenis && typeof lenis.resize === 'function') lenis.resize(); };
+addEventListener('load', () => { resyncScroll(); setTimeout(resyncScroll, 600); });
+new ResizeObserver(resyncScroll).observe(document.body);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(resyncScroll);
 
 /* ---------- preview note: small, fades out after a few seconds ---------- */
 const pv = $('.pv-note'); if (pv) setTimeout(() => pv.classList.add('hide'), 6000);

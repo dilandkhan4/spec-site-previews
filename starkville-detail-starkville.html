@@ -73,9 +73,10 @@ html.lenis,html.lenis body{height:auto}
 .nav-call{display:none}
 
 h1,h2,h3{padding-bottom:.06em}
-.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(72px,10vw,132px) 24px}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(48px,5.5vw,80px) 24px}
+.hero + .section{padding-top:clamp(56px,6vw,96px)}
 .eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-hi);margin-bottom:18px}
-.section-head{max-width:700px;margin:0 auto clamp(44px,5.5vw,72px);text-align:center}
+.section-head{max-width:700px;margin:0 auto clamp(32px,4vw,52px);text-align:center}
 .section-head h2,.showcase-copy h2,.cta-card h2,.split-head h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.06;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
 .section-head p,.split-head p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap}
@@ -114,8 +115,15 @@ h1,h2,h3{padding-bottom:.06em}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 0% 0%,rgba(234,108,130,.1),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
 .card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
 .card:hover::before{opacity:1}
-.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:var(--accent-hi);background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.22);margin-bottom:22px}
+.svc-split{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:start}
+.svc-photo{position:sticky;top:110px;margin:0;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;box-shadow:var(--shadow)}
+.svc-photo img{width:100%;height:100%;object-fit:cover}
+.svc-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 20px;font-size:14.5px;line-height:1.5;color:#f1e9ea;background:linear-gradient(180deg,transparent,rgba(10,7,8,.88))}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc-list li{display:grid;grid-template-columns:clamp(64px,7vw,96px) 1fr;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc-n{font-size:clamp(36px,4.4vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(234,108,130,.7);padding-bottom:.06em}
+.svc-list h3{font-size:clamp(20px,2.2vw,26px);font-weight:700;letter-spacing:-.015em}
+.svc-list p{margin-top:6px;font-size:15.5px;line-height:1.55;color:var(--muted)}
 .card h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
 .card p{margin-top:10px;font-size:15px;line-height:1.6;color:var(--muted)}
 .tag-soon{display:inline-block;margin-left:8px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-hi);vertical-align:middle}
@@ -124,28 +132,23 @@ h1,h2,h3{padding-bottom:.06em}
 .showcase-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:center}
 .showcase-copy p{margin-top:18px;color:var(--muted);font-size:17px;line-height:1.7}
 .showcase-copy .btn{margin-top:30px}
-.dashboard{position:relative;padding:24px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.dashboard::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(234,108,130,.45),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
-.dash-top strong{font-size:15px;font-weight:700}
-.dash-top small{display:block;font-size:12px;color:var(--muted-2);font-weight:500;margin-top:3px}
-.dash-live{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--accent-hi);padding:6px 11px;border-radius:999px;background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.25)}
-.dash-live i{width:7px;height:7px;border-radius:50%;background:var(--accent-hi);box-shadow:0 0 0 0 rgba(234,108,130,.6);animation:pulse 1.8s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(234,108,130,0)}100%{box-shadow:0 0 0 0 rgba(234,108,130,0)}}
-.dash-bars{display:flex;align-items:flex-end;gap:10px;height:150px;padding:16px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px}
-.dash-bar{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--accent-hi),rgba(168,36,62,.25));transform-origin:bottom;transform:scaleY(0)}
-.in .dash-bar{animation:grow .7s cubic-bezier(.22,.7,.2,1) forwards;animation-delay:calc(var(--i) * 70ms)}
-@keyframes grow{to{transform:scaleY(1)}}
-.dash-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted-2);margin:8px 4px 18px}
-.dash-rows{display:grid;gap:12px}
-.dash-row{display:grid;grid-template-columns:150px 1fr 38px;gap:14px;align-items:center;font-size:13.5px;color:var(--muted)}
-.dash-row b{font-weight:600;color:var(--ink);font-size:12.5px;text-align:right}
-.dash-track{height:8px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
-.dash-fill{height:100%;width:var(--w);border-radius:inherit;background:linear-gradient(90deg,var(--accent-2),var(--accent-hi));transform-origin:left;transform:scaleX(0)}
-.in .dash-fill{animation:fill .8s .25s cubic-bezier(.22,.7,.2,1) forwards}
-@keyframes fill{to{transform:scaleX(1)}}
-.dash-note{margin-top:16px;font-size:11.5px;color:var(--muted-2)}
-.stats{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.checklist{position:relative;padding:26px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.ck-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ck-top strong{font-size:16px;font-weight:700}
+.ck-top small{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+.ck-cols{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:18px}
+.ck-col{padding-right:20px}
+.ck-after-col{padding:0 0 0 20px;border-left:1px solid var(--line)}
+.ck-head{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:12px}
+.ck-after-col .ck-head{color:var(--accent-hi)}
+.ck-before li,.ck-after li{position:relative;padding:9px 0 9px 24px;font-size:14.5px;line-height:1.45;border-bottom:1px dashed var(--line)}
+.ck-before li:last-child,.ck-after li:last-child{border-bottom:0}
+.ck-before li{color:var(--muted-2);text-decoration:line-through;text-decoration-color:rgba(234,108,130,.45)}
+.ck-before li::before{content:"";position:absolute;left:4px;top:16px;width:9px;height:2px;background:var(--muted-2);border-radius:2px}
+.ck-after li{color:var(--ink)}
+.ck-after li::before{content:"";position:absolute;left:3px;top:14px;width:10px;height:5px;border-left:2px solid var(--accent-hi);border-bottom:2px solid var(--accent-hi);transform:rotate(-45deg)}
+.ck-note{margin-top:16px;font-size:12px;color:var(--muted-2)}
+.stats{margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .stat{text-align:center;padding:30px 18px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .stat-value{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.1;padding-bottom:.08em;background:linear-gradient(180deg,#fff 20%,var(--accent-hi));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat-label{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.45}
@@ -157,7 +160,7 @@ h1,h2,h3{padding-bottom:.06em}
 .step img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.7,.2,1)}
 .step:hover img{transform:scale(1.05)}
 .step figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,7,8,.75))}
-.step-num{position:absolute;left:16px;bottom:14px;z-index:1;font-size:12px;font-weight:700;letter-spacing:.18em;color:#fff}
+.step-num{position:absolute;left:14px;bottom:14px;z-index:1;font-size:12px;font-weight:700;letter-spacing:.18em;color:#fff;background:rgba(10,7,8,.88);border:1px solid var(--line-strong);padding:6px 10px;border-radius:999px}
 .step-body{padding:20px 20px 24px}
 .step h3{font-size:18px;font-weight:700}
 .step p{margin-top:8px;font-size:14.5px;line-height:1.6;color:var(--muted)}
@@ -165,7 +168,7 @@ h1,h2,h3{padding-bottom:.06em}
 /* PACKAGES */
 .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
 .pkg{display:flex;flex-direction:column}
-.pkg-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.pkg-top{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .price{font-size:34px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .price small{font-size:12px;font-weight:600;color:var(--muted-2);letter-spacing:.08em;text-transform:uppercase;margin-right:4px}
 .pkg .meta{margin-top:6px;font-size:13px;color:var(--muted-2)}
@@ -174,21 +177,27 @@ h1,h2,h3{padding-bottom:.06em}
 .ticks li::before{content:"";position:absolute;left:3px;top:5px;width:10px;height:6px;border-left:2px solid var(--accent-hi);border-bottom:2px solid var(--accent-hi);transform:rotate(-45deg)}
 .pkg .btn{margin-top:auto;align-self:flex-start}
 .pkg.featured{background:radial-gradient(120% 90% at 50% 0%,rgba(168,36,62,.22),transparent 60%),var(--glass-2);border-color:rgba(234,108,130,.35)}
-.pkg-flag{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--accent);padding:5px 10px;border-radius:999px}
-.pkg.featured .pkg-top{padding-right:96px;flex-direction:column;gap:6px}
+.pkg-kicker{height:24px;display:flex;align-items:center;margin-bottom:12px;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.pkg-flag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--accent);padding:5px 10px;border-radius:999px;line-height:1.2}
 .pkg-row2{margin-top:18px;display:grid;grid-template-columns:1fr 1.15fr;gap:18px}
 .photo-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:300px;border:1px solid var(--line)}
 .photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .photo-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,7,8,.85))}
 .photo-card figcaption{position:absolute;left:22px;right:22px;bottom:20px;z-index:1;font-size:15px;line-height:1.5;color:#f1e9ea}
 .photo-card figcaption b{display:block;font-size:19px;color:#fff;margin-bottom:4px}
+.type-panel{position:relative;border-radius:var(--radius);overflow:hidden;min-height:300px;border:1px solid var(--line-strong);padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;justify-content:flex-end;
+  background:radial-gradient(90% 80% at 100% 0%,rgba(234,108,130,.22),transparent 60%),radial-gradient(70% 70% at 0% 100%,rgba(111,18,38,.55),transparent 70%),linear-gradient(160deg,#1c1013,#0e090a)}
+.tp-num{position:absolute;top:14px;right:22px;font-size:clamp(90px,11vw,150px);font-weight:900;line-height:1;letter-spacing:-.05em;color:rgba(255,255,255,.05)}
+.tp-big{position:relative;font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.08;letter-spacing:-.025em;max-width:14ch;padding-bottom:.06em}
+.tp-big em{font-style:normal;color:var(--accent-hi)}
+.tp-sub{position:relative;margin-top:14px;max-width:44ch;font-size:15px;line-height:1.6;color:var(--muted)}
 .addons{display:grid;gap:12px;align-content:stretch}
 .addon{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;padding:22px 24px}
 .addon h3{font-size:17px}
 .addon p{margin-top:0;grid-column:1;font-size:14px}
 .addon .price{font-size:24px;grid-row:1 / span 2;grid-column:2}
 .addon .soon{font-size:13px;font-weight:600;color:var(--accent-hi);letter-spacing:.1em;text-transform:uppercase;grid-row:1 / span 2;grid-column:2}
-.fine{margin-top:22px;text-align:center;font-size:13.5px;color:var(--muted-2)}
+.fine{margin-top:18px;text-align:center;font-size:13.5px;color:var(--muted-2)}
 
 /* SUPPLIES */
 .shelf-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,4vw,48px);align-items:stretch}
@@ -202,14 +211,14 @@ h1,h2,h3{padding-bottom:.06em}
 .shelf em{font-style:normal;font-weight:700;font-size:17px;grid-column:2;grid-row:1 / span 2;align-self:center}
 
 /* REVIEWS */
-.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:960px;margin:0 auto}
 .review{display:flex;flex-direction:column;margin:0}
 .review .stars{display:flex;gap:3px;color:var(--accent-hi);margin-bottom:18px}
 .review .stars svg{width:16px;height:16px;fill:currentColor}
 .review blockquote{font-size:16px;line-height:1.7;color:#ece4e5;flex:1}
 .review figcaption{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
 .review figcaption span{display:block;font-weight:500;color:var(--muted-2);font-size:12.5px;margin-top:3px}
-.reviews-link{display:flex;justify-content:center;margin-top:30px}
+.reviews-link{display:flex;justify-content:center;margin-top:26px}
 
 /* FAQ */
 .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:start}
@@ -240,8 +249,6 @@ h1,h2,h3{padding-bottom:.06em}
 /* CTA + FORM */
 .cta-card{position:relative;max-width:860px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(24px,5vw,60px);border-radius:var(--radius-lg);overflow:hidden;
   background:radial-gradient(120% 140% at 50% 0%,rgba(168,36,62,.2),transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.cta-bg{position:absolute;inset:0;z-index:-1;opacity:.16}
-.cta-bg img{width:100%;height:100%;object-fit:cover}
 .cta-head{text-align:center;max-width:620px;margin:0 auto}
 .cta-head p{margin-top:16px;color:var(--muted);font-size:17px;line-height:1.65}
 .form{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -258,7 +265,7 @@ h1,h2,h3{padding-bottom:.06em}
 .form-ok{display:none;grid-column:1 / -1;text-align:center;padding:16px;border-radius:12px;background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.3);font-size:15px}
 .sent .form-ok{display:block}
 
-.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(64px,9vw,110px);padding-top:48px;border-top:1px solid var(--line)}
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(48px,6vw,80px);padding-top:48px;border-top:1px solid var(--line)}
 .footer-brand p{margin-top:14px;color:var(--muted);font-size:14.5px;max-width:300px;line-height:1.6}
 .footer-cols{display:flex;gap:clamp(32px,6vw,72px);flex-wrap:wrap}
 .footer-cols h4{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
@@ -272,10 +279,12 @@ h1,h2,h3{padding-bottom:.06em}
 .pv-note.hide{opacity:0;transform:translateY(10px);pointer-events:none}
 
 @media (max-width:980px){
-  .feature-grid,.pkg-grid,.review-grid{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-split{grid-template-columns:1fr}
+  .svc-photo{position:relative;top:0;aspect-ratio:16/10;max-width:720px}
   .showcase-grid{grid-template-columns:1fr;text-align:center}
   .showcase-copy{max-width:640px;margin:0 auto}
-  .dashboard{text-align:left}
+  .checklist{text-align:left}
   .stats{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .pkg-row2,.shelf-grid,.faq-grid,.visit-grid{grid-template-columns:1fr}
@@ -293,9 +302,12 @@ h1,h2,h3{padding-bottom:.06em}
   .hero-inner{transform:translateY(-4vh);padding-top:110px}
 }
 @media (max-width:560px){
-  .feature-grid,.pkg-grid,.review-grid,.steps{grid-template-columns:1fr}
+  .pkg-grid,.review-grid,.steps{grid-template-columns:1fr}
+  .ck-cols{grid-template-columns:1fr}
+  .ck-col{padding-right:0}
+  .ck-after-col{padding:16px 0 0;margin-top:14px;border-left:0;border-top:1px solid var(--line)}
+  .svc-list li{grid-template-columns:56px 1fr;gap:12px;padding:18px 0}
   .step figure{aspect-ratio:16/11}
-  .dash-row{grid-template-columns:104px 1fr 34px;font-size:12.5px}
   .hero-actions{width:100%}
   .hero-actions .btn{flex:1}
   .cta-card{padding:40px 20px}
@@ -304,7 +316,6 @@ h1,h2,h3{padding-bottom:.06em}
   .area{grid-template-columns:1fr 1fr}
   .shelf{padding:4px 18px}
   .nav-right .btn-ghost{padding:8px 14px;font-size:13px}
-  .pkg.featured .pkg-top{padding-right:0;padding-top:30px}
 }
 @media (max-width:420px){
   .nav-call{display:none}
@@ -317,8 +328,7 @@ h1,h2,h3{padding-bottom:.06em}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .js [data-reveal]{opacity:1;transform:none;transition:none}
-  .dash-bar,.dash-fill{animation:none!important;transform:none}
-  .scroll-cue i,.dash-live i{animation:none}
+  .scroll-cue i{animation:none}
 }
 </style>
 </head>
@@ -371,37 +381,19 @@ h1,h2,h3{padding-bottom:.06em}
       <h2 data-reveal style="--rd:80ms">One stop for a cleaner car, inside and out</h2>
       <p data-reveal style="--rd:160ms">From a quick hand wash before the weekend to a full reset after a muddy season, our team treats every vehicle like it is headed for the showroom floor.</p>
     </div>
-    <div class="feature-grid">
-      <article class="card" data-reveal style="--rd:0ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3s6 6.4 6 10.6A6 6 0 0 1 6 13.6C6 9.4 12 3 12 3Z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"/></svg></div>
-        <h3>Hand washes</h3>
-        <p>Foam pre soak, careful hand wash with clean mitts, wheels and tires, then a towel dry that leaves no swirl marks behind.</p>
-      </article>
-      <article class="card" data-reveal style="--rd:90ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M7 21h10"/><path d="M8 17h8l1.5 4"/><path d="M6.5 21 8 17"/><path d="M8 17V6a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v11"/><path d="M10 9h4"/></svg></div>
-        <h3>Interior detail</h3>
-        <p>Deep vacuum, seats and carpets cleaned, dash, vents and console wiped down, and glass streak free from the inside.</p>
-      </article>
-      <article class="card" data-reveal style="--rd:180ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7Z"/><path d="M19 16.5c.2 1.4.9 2.1 2.3 2.3-1.4.2-2.1.9-2.3 2.3-.2-1.4-.9-2.1-2.3-2.3 1.4-.2 2.1-.9 2.3-2.3Z"/></svg></div>
-        <h3>Full details</h3>
-        <p>The whole package. Exterior and interior together, finished with a slick layer of protection so the shine lasts.</p>
-      </article>
-      <article class="card" data-reveal style="--rd:270ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M2 16V8a1 1 0 0 1 1-1h10v9"/><path d="M13 10h4.5l3.5 3.5V16"/><circle cx="6.5" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M8.5 17H15"/></svg></div>
-        <h3>SUVs and trucks</h3>
-        <p>Third rows, cargo areas, truck beds and the red clay that comes with them. Bigger vehicles get the same attention.</p>
-      </article>
-      <article class="card" data-reveal style="--rd:360ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>Paint protection</h3>
-        <p>Ceramic style sealant that makes water bead and roll off, keeps road film from sticking and makes the next wash easier.</p>
-      </article>
-      <article class="card" data-reveal style="--rd:450ms">
-        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v3l-3 3v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9l-3-3V3"/><path d="M7 13h10"/></svg></div>
-        <h3>Supplies shop <span class="tag-soon">and tint soon</span></h3>
-        <p>Grab the same cleaners, towels and dressings we use, right off our shelf. Auto tinting is coming soon.</p>
-      </article>
+    <div class="svc-split">
+      <figure class="svc-photo" data-reveal>
+        <img src="https://images.unsplash.com/photo-1694678505384-5c28eb08dc60?auto=format&fit=crop&w=900&q=80" alt="soapy hands and sponge on a silver side mirror" loading="lazy" width="900" height="1100">
+        <figcaption>Every mirror, seam and badge gap gets a hand.</figcaption>
+      </figure>
+      <ol class="svc-list">
+        <li data-reveal style="--rd:0ms"><span class="svc-n">01</span><div><h3>Hand washes</h3><p>Foam pre soak, clean mitts, wheels and tires, then a soft towel dry.</p></div></li>
+        <li data-reveal style="--rd:50ms"><span class="svc-n">02</span><div><h3>Interior detail</h3><p>Deep vacuum, seats and carpets cleaned, dash and vents wiped, glass streak free.</p></div></li>
+        <li data-reveal style="--rd:100ms"><span class="svc-n">03</span><div><h3>Full details</h3><p>Inside and out together, finished with a layer of protection so the shine lasts.</p></div></li>
+        <li data-reveal style="--rd:150ms"><span class="svc-n">04</span><div><h3>SUVs and trucks</h3><p>Third rows, cargo areas, truck beds and the red clay that comes with them.</p></div></li>
+        <li data-reveal style="--rd:200ms"><span class="svc-n">05</span><div><h3>Paint protection</h3><p>Ceramic style sealant that beads water and keeps road film from sticking.</p></div></li>
+        <li data-reveal style="--rd:250ms"><span class="svc-n">06</span><div><h3>Supplies shop <span class="tag-soon">tint soon</span></h3><p>The same cleaners, towels and dressings we use, right off our shelf.</p></div></li>
+      </ol>
     </div>
   </section>
 
@@ -413,22 +405,31 @@ h1,h2,h3{padding-bottom:.06em}
         <p data-reveal style="--rd:180ms">Road film, red dirt, brake dust and pollen come off in stages, never in a rush. Every vehicle goes through the same checklist, so the last panel gets the same care as the first.</p>
         <a class="btn btn-primary" href="#packages" data-reveal style="--rd:270ms">See the packages <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
-      <div class="dashboard" data-reveal style="--rd:160ms">
-        <div class="dash-top">
-          <div><strong>Bay 1 · Full detail</strong><small>Sample job card</small></div>
-          <span class="dash-live"><i></i>In progress</span>
+      <div class="checklist" data-reveal style="--rd:120ms">
+        <div class="ck-top"><strong>Full detail, in and out</strong><small>Sample checklist</small></div>
+        <div class="ck-cols">
+          <div class="ck-col">
+            <p class="ck-head">When it pulls in</p>
+            <ul class="ck-before">
+              <li>Red clay along the rockers</li>
+              <li>Brake dust baked on the wheels</li>
+              <li>Pollen film on the glass</li>
+              <li>Crumbs in every seat seam</li>
+              <li>Dull, hazy paint</li>
+            </ul>
+          </div>
+          <div class="ck-col ck-after-col">
+            <p class="ck-head">When you pick it up</p>
+            <ul class="ck-after">
+              <li>Clean, dressed lower panels</li>
+              <li>Bright wheels, black tires</li>
+              <li>Streak free glass, inside and out</li>
+              <li>Vacuumed, wiped down cabin</li>
+              <li>Sealed, slick gloss</li>
+            </ul>
+          </div>
         </div>
-        <div class="dash-bars" aria-hidden="true">
-          <div class="dash-bar" style="--i:0;height:18%"></div><div class="dash-bar" style="--i:1;height:30%"></div><div class="dash-bar" style="--i:2;height:44%"></div><div class="dash-bar" style="--i:3;height:57%"></div><div class="dash-bar" style="--i:4;height:71%"></div><div class="dash-bar" style="--i:5;height:86%"></div><div class="dash-bar" style="--i:6;height:98%"></div>
-        </div>
-        <div class="dash-axis" aria-hidden="true"><span>Drop off</span><span>Shine level</span><span>Pick up</span></div>
-        <div class="dash-rows">
-          <div class="dash-row"><span>Exterior hand wash</span><div class="dash-track"><div class="dash-fill" style="--w:100%"></div></div><b>100%</b></div>
-          <div class="dash-row"><span>Wheels and tires</span><div class="dash-track"><div class="dash-fill" style="--w:90%"></div></div><b>90%</b></div>
-          <div class="dash-row"><span>Interior reset</span><div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div><b>72%</b></div>
-          <div class="dash-row"><span>Sealant and glass</span><div class="dash-track"><div class="dash-fill" style="--w:48%"></div></div><b>48%</b></div>
-        </div>
-        <p class="dash-note">Illustration of how a full detail moves through the bay.</p>
+        <p class="ck-note">A typical full detail, shown as an example.</p>
       </div>
     </div>
     <div class="stats">
@@ -447,7 +448,7 @@ h1,h2,h3{padding-bottom:.06em}
     </div>
     <div class="steps">
       <article class="step" data-reveal style="--rd:0ms">
-        <figure><img src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=700&q=80" alt="grey car covered in soap suds during a car wash" loading="lazy" width="700" height="875"><span class="step-num">01</span></figure>
+        <figure><img src="https://images.unsplash.com/photo-1647844834624-f1d3b14d0c2a?auto=format&fit=crop&w=700&q=80" alt="wash mitt scrubbing a heavily foamed car roof" loading="lazy" width="700" height="875"><span class="step-num">01</span></figure>
         <div class="step-body"><h3>Foam pre soak</h3><p>Thick foam loosens dirt and grit so it rinses away instead of scratching the paint.</p></div>
       </article>
       <article class="step" data-reveal style="--rd:90ms">
@@ -459,7 +460,7 @@ h1,h2,h3{padding-bottom:.06em}
         <div class="step-body"><h3>Interior reset</h3><p>Vacuum, wipe down and condition every surface you touch, down to the vents and cup holders.</p></div>
       </article>
       <article class="step" data-reveal style="--rd:270ms">
-        <figure><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=700&q=80" alt="person polishing a blue car's hood with an orbital buffer" loading="lazy" width="700" height="875"><span class="step-num">04</span></figure>
+        <figure><img src="https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&w=700&q=80" alt="man waxing a car in a garage" loading="lazy" width="700" height="875"><span class="step-num">04</span></figure>
         <div class="step-body"><h3>Polish and protect</h3><p>Gloss brought back up and sealed in, so the shine holds up through the next few washes.</p></div>
       </article>
     </div>
@@ -473,19 +474,21 @@ h1,h2,h3{padding-bottom:.06em}
     </div>
     <div class="pkg-grid">
       <article class="card pkg" data-reveal style="--rd:0ms">
+        <p class="pkg-kicker">Quick refresh</p>
         <div class="pkg-top"><h3>Hand Wash</h3><span class="price"><small>from</small>$35</span></div>
         <p class="meta">About 45 minutes · sample price</p>
         <ul class="ticks"><li>Foam pre soak and rinse</li><li>Two bucket hand wash</li><li>Wheels, tires and tire shine</li><li>Towel dry and exterior glass</li></ul>
         <a class="btn btn-outline" href="#book" data-pkg="Hand Wash">Book this</a>
       </article>
       <article class="card pkg" data-reveal style="--rd:90ms">
+        <p class="pkg-kicker">Inside reset</p>
         <div class="pkg-top"><h3>Interior Detail</h3><span class="price"><small>from</small>$129</span></div>
         <p class="meta">About 2 to 3 hours · sample price</p>
         <ul class="ticks"><li>Full vacuum, seats, carpets and mats</li><li>Seat and carpet shampoo or leather clean</li><li>Dash, vents, console and door panels</li><li>Door jambs and inside glass</li></ul>
         <a class="btn btn-outline" href="#book" data-pkg="Interior Detail">Book this</a>
       </article>
       <article class="card pkg featured" data-reveal style="--rd:180ms">
-        <span class="pkg-flag">Most booked</span>
+        <p class="pkg-kicker"><span class="pkg-flag">Most booked</span></p>
         <div class="pkg-top"><h3>Full Detail</h3><span class="price"><small>from</small>$219</span></div>
         <p class="meta">Most of the day · sample price</p>
         <ul class="ticks"><li>Everything in Hand Wash and Interior Detail</li><li>Clay bar decontamination</li><li>Spray sealant for gloss and beading</li><li>Trim dressing and final inspection</li></ul>
@@ -493,10 +496,11 @@ h1,h2,h3{padding-bottom:.06em}
       </article>
     </div>
     <div class="pkg-row2">
-      <figure class="photo-card" data-reveal>
-        <img src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1100&q=80" alt="black and gray car interior" loading="lazy" width="1100" height="800">
-        <figcaption><b>Interiors that feel new again</b>Seats, carpets and every seam vacuumed and wiped, so the cabin looks and smells like the day you bought it.</figcaption>
-      </figure>
+      <div class="type-panel" data-reveal>
+        <span class="tp-num">02</span>
+        <p class="tp-big">Interiors that feel <em>new again</em></p>
+        <p class="tp-sub">Seats, carpets and every seam vacuumed and wiped, so the cabin looks and smells like the day you bought it.</p>
+      </div>
       <div class="addons">
         <article class="card addon" data-reveal style="--rd:80ms"><h3>SUV and Truck Add On</h3><p>Third rows, cargo areas and truck beds.</p><span class="price">+$30</span></article>
         <article class="card addon" data-reveal style="--rd:160ms"><h3>Ceramic Style Sealant</h3><p>Months of slick, water beading protection.</p><span class="price">$149</span></article>
@@ -544,11 +548,6 @@ h1,h2,h3{padding-bottom:.06em}
         <figcaption>teresa jeffries<span>Local Guide · Google review</span></figcaption>
       </figure>
       <figure class="card review" data-reveal style="--rd:90ms">
-        <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
-        <blockquote>I seldom write reviews, but Starkville Detail's outstanding service motivated me to do so. Last week, I took a family member's automobile for a car wash and interior detail.</blockquote>
-        <figcaption>Paul Binford<span>Google review</span></figcaption>
-      </figure>
-      <figure class="card review" data-reveal style="--rd:180ms">
         <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
         <blockquote>Shawn and his team do a superb job inside and out! I have used several detail places in West Point and Starkville and Starkville Detailing is by far the best. Very reasonable priced and Shawn and team are very personal. I won’t take my vehicle anywhere else!</blockquote>
         <figcaption>Lauri Hayes<span>Local Guide · Google review</span></figcaption>
@@ -599,7 +598,6 @@ h1,h2,h3{padding-bottom:.06em}
 
   <section class="section cta" id="book">
     <div class="cta-card" data-reveal>
-      <div class="cta-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=1400&q=80" alt="parked black car" loading="lazy" width="1400" height="900"></div>
       <div class="cta-head">
         <span class="eyebrow">Ready when you are</span>
         <h2>Put your ride back in showroom shape</h2>

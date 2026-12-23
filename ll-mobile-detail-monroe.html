@@ -99,22 +99,25 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* ---------- shared type ---------- */
 .lbl{font:500 11px var(--f-mono);letter-spacing:.25em;text-transform:uppercase;color:var(--acc2);opacity:.9}
-.h2{font:500 clamp(2.5rem,6.4vw,80px)/.98 var(--f-disp);letter-spacing:-.035em;margin:24px 0 0;color:#f3f7f9;padding-bottom:.06em}
+.h2{font:500 clamp(2.5rem,6.4vw,80px)/1 var(--f-disp);letter-spacing:-.035em;margin:20px 0 0;color:#f3f7f9;padding-bottom:.1em}
 .p{font:500 clamp(16px,1.35vw,19px)/1.55 var(--f-disp);color:#b9c8c9;margin:28px 0 0;max-width:34rem}
 .muted{color:var(--mut)}
 
 /* ---------- reveal (fast) ---------- */
-.rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .7s var(--ease),transform .7s var(--ease),filter .7s var(--ease);transition-delay:var(--d,0s)}
+.rv{opacity:0;transform:translateY(22px);filter:blur(4px);transition:opacity .5s var(--ease),transform .5s var(--ease),filter .5s var(--ease);transition-delay:var(--d,0s)}
 .rv.in,.force .rv{opacity:1;transform:none;filter:none}
 
 /* ---------- 4 scene sections ---------- */
-.stage{position:relative;z-index:10;min-height:100vh;min-height:100svh}
+.stage{position:relative;z-index:10}
+#hero,.gl-on .stage{min-height:100vh;min-height:100svh}
+.gl-only{display:none!important}
+.gl-on .gl-only{display:inline-flex!important}
 #hero{display:flex;align-items:flex-end;padding:0 24px 88px}
 .hero-fallback{display:none;position:absolute;inset:0;z-index:-1;overflow:hidden}
 .hero-fallback img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
 .hero-fallback::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,13,12,.55) 0%,rgba(6,13,12,.35) 40%,rgba(6,13,12,.92) 100%),radial-gradient(circle at 70% 30%,rgba(46,155,255,.18),transparent 60%)}
 .no-gl .hero-fallback{display:block}
-.no-gl #glwrap,.no-gl #fxbtn{display:none}
+.no-gl #glwrap{display:none}
 .hero-row{width:100%;display:flex;flex-direction:column;gap:32px;justify-content:space-between}
 .hero-l{display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex:1;min-width:0}
 .h-eye{font:500 12px var(--f-disp);letter-spacing:.05em;text-transform:uppercase;color:var(--acc2);margin-bottom:16px}
@@ -140,30 +143,50 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media(min-width:1024px){.h1{font-size:clamp(4.4rem,6.6vw,92px);line-height:1}}
 @media(min-width:1700px){.h1{white-space:nowrap}}
 
-#drop{display:flex;align-items:center;padding:140px 24px 140px}
+#drop,#form,#release{padding:88px 24px;max-width:1440px;margin:0 auto}
+@media(min-width:768px){#drop,#form,#release{padding:104px 48px}}
+.gl-on #drop,.gl-on #form,.gl-on #release{display:flex;align-items:center;padding-top:150px;padding-bottom:150px}
 .grid12{display:grid;grid-template-columns:1fr;gap:40px;width:100%;align-items:start}
 .stats{display:flex;flex-direction:column;gap:14px}
 .gcard{position:relative;border-radius:1.4rem;padding:1px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 45%,rgba(255,255,255,.03));box-shadow:0 14px 40px -12px rgba(0,0,0,.55);transition:transform .35s var(--ease)}
 .gcard:hover{transform:translateY(-2px)}
-.gin{position:relative;border-radius:1.35rem;background:rgba(10,22,24,.55);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:20px 24px;overflow:hidden}
+.gin{position:relative;border-radius:1.35rem;background:rgba(10,22,24,.62);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:20px 24px;overflow:hidden}
 .gin::before{content:"";position:absolute;left:10%;right:10%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent)}
 .sc-h{display:flex;align-items:center;gap:12px;font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
 .sc-h .dot{margin-left:auto}
 .dot{width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8fd0ff,#1e86ff);box-shadow:0 0 8px rgba(46,155,255,.7);flex:none}
 .sc-v{font:600 19px var(--f-disp);margin-top:10px;color:#f2f6f8}
 .sc-d{font-size:13px;color:var(--mut);margin-top:4px}
-@media(min-width:768px){#drop{padding:160px 48px 160px}}
+.st-ph{aspect-ratio:16/10;margin-top:36px}
+.mini{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.mini li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.mini .n{font:500 11px var(--f-mono);letter-spacing:.16em;color:var(--acc2);padding-top:3px}
+.mini b{display:block;font:600 16px var(--f-disp);color:#eef4f6}
+.mini span{font-size:14px;color:var(--mut)}
 @media(min-width:1024px){.grid12{grid-template-columns:7fr 5fr;gap:64px}.stats{padding-top:12px}}
 
-#form{display:flex;flex-direction:column;justify-content:space-between;padding:140px 24px;gap:48px}
-#form .bot{align-self:flex-end;max-width:24rem}
+/* form: polish */
+.polish{display:grid;gap:36px;width:100%;align-items:center}
+.polish .ph{aspect-ratio:4/3}
+.polish .ph img{object-position:50% 55%}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
-  font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#cfdade;margin-top:28px}
-@media(min-width:768px){#form{padding:176px 48px}#form .bot{text-align:right}#form .bot .p{margin-left:auto}}
+  font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#cfdade;margin-top:24px}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.pt{padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);font:500 14px var(--f-disp);color:#e3ebee}
+@media(min-width:1024px){.polish{grid-template-columns:5fr 7fr;gap:64px}}
 
-#release{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:140px 24px}
-#release .p{margin-left:auto;margin-right:auto;max-width:28rem}
-@media(min-width:768px){#release{padding:176px 48px}}
+/* release: the finish */
+.fin{width:100%}
+.fin-h{display:flex;flex-direction:column;gap:18px}
+.fin-h .p{margin-top:0}
+.fin .ph{aspect-ratio:4/3;margin-top:36px}
+.fin .ph img{object-position:50% 50%}
+.fin-row{display:grid;gap:0;margin-top:8px;border-top:1px solid var(--line)}
+.fin-row div{padding:22px 0;border-bottom:1px solid var(--line)}
+.fin-row .n{display:block;font:500 11px var(--f-mono);letter-spacing:.16em;color:var(--acc2)}
+.fin-row b{display:block;font:500 clamp(20px,2vw,26px)/1.2 var(--f-disp);letter-spacing:-.01em;color:#f2f6f8;margin-top:10px}
+.fin-row span{display:block;font-size:14px;color:var(--mut);margin-top:6px;max-width:22rem}
+@media(min-width:768px){.fin-h{flex-direction:row;align-items:flex-end;justify-content:space-between}.fin-h .p{max-width:26rem}.fin .ph{aspect-ratio:21/9}.fin-row{grid-template-columns:repeat(3,1fr);gap:32px;border-top:0}.fin-row div{border-top:1px solid var(--line);border-bottom:0}}
 
 /* ---------- content sections ---------- */
 .sec{position:relative;z-index:10;padding:96px 24px;max-width:1440px;margin:0 auto}
@@ -291,7 +314,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 .mq-t i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2e9bff;box-shadow:0 0 12px rgba(46,155,255,.7)}
 .mq-t span b{font-weight:500;padding:0 32px}
 @keyframes mq{to{transform:translateX(-50%)}}
-.fbody{position:relative;padding:64px 24px 40px;display:grid;gap:48px}
+.fbody{position:relative;padding:64px 24px 64px;display:grid;gap:48px}
 .fcta h2{font:500 clamp(2.3rem,5vw,4rem)/.98 var(--f-disp);letter-spacing:-.03em;margin:18px 0 28px;padding-bottom:.06em}
 .lbl.w{color:rgba(255,255,255,.45)}
 .pillink{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 26px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);font:500 17px var(--f-disp);transition:background .25s}
@@ -312,35 +335,16 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 .soc{display:flex;gap:10px}
 .soc a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;color:rgba(255,255,255,.7);transition:color .25s,border-color .25s}
 .soc a:hover{color:#fff;border-color:rgba(255,255,255,.4)}
-.fr{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.fr{opacity:0;transform:translateY(20px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:var(--d,0s)}
 .fr.in,.force .fr{opacity:1;transform:none}
 @media(min-width:640px){.fcols{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:768px){footer{border-radius:4rem 4rem 0 0}.fbody{padding:96px 48px 40px}.fbar{flex-direction:row;align-items:center}}
+@media(min-width:768px){footer{border-radius:4rem 4rem 0 0}.fbody{padding:96px 48px 56px}.fbar{flex-direction:row;align-items:center}}
 @media(min-width:1024px){.fbody{grid-template-columns:5fr 7fr}}
 
-/* ---------- drawer ---------- */
-.scrim{position:fixed;inset:0;z-index:40;background:rgba(2,6,6,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .4s}
-.scrim.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;bottom:0;z-index:50;width:100%;max-width:420px;background:rgba(8,17,17,.96);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-left:1px solid rgba(255,255,255,.08);
-  padding:32px;transform:translateX(100%);transition:transform .6s cubic-bezier(.22,1.2,.36,1);display:flex;flex-direction:column;gap:22px;overflow-y:auto}
-.drawer.on{transform:none}
-.dr-h{display:flex;align-items:center;justify-content:space-between}
-.dr-h b{display:flex;align-items:center;gap:10px;font:700 14px var(--f-word);letter-spacing:.2em;text-transform:uppercase}
-.dr-note{font:italic 400 12px/1.6 var(--f-mono);color:var(--dim);margin:0}
-.dr-t{display:flex;align-items:center;gap:8px;font:700 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#cfdade}
-.themes{display:grid;gap:10px}
-.theme{text-align:left;border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.03);cursor:pointer;transition:transform .3s var(--ease),background .25s}
-.theme.on{background:#eef4f6;color:#08120f;transform:scale(1.02);border-color:#eef4f6}
-.theme .t1{display:flex;justify-content:space-between;align-items:center;font:700 12px var(--f-disp)}
-.theme .sw{width:12px;height:12px;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
-.theme .t2{font-size:11px;margin-top:6px;opacity:.7}
-.dr-f{margin-top:auto;display:grid;gap:8px;font:500 9px var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
-.dr-f div{display:flex;justify-content:space-between}
-.reset{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;font:600 12px var(--f-disp);color:#dfe8ea}
-
 /* ---------- preview pill ---------- */
-#pv{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);padding:5px 5px 5px 12px;border-radius:99px;
-  background:rgba(6,14,13,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);font:500 11px/1.3 var(--f-sans);color:#cfdade;transition:opacity .6s,transform .6s}
+#pv{position:fixed;left:10px;bottom:10px;z-index:60;display:flex;align-items:center;gap:6px;max-width:min(330px,calc(100vw - 20px));padding:4px 4px 4px 10px;animation:pvout .6s 14s forwards;border-radius:99px;
+  background:rgba(6,14,13,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);font:500 10px/1.3 var(--f-sans);color:#cfdade;transition:opacity .6s,transform .6s}
+@keyframes pvout{to{opacity:0;transform:translateY(8px);visibility:hidden}}
 #pv.hide{opacity:0;transform:translateY(8px);pointer-events:none}
 #pv button{width:22px;height:22px;border-radius:50%;border:0;background:rgba(255,255,255,.1);display:grid;place-items:center;cursor:pointer;flex:none;color:#fff}
 #pv button .ic{width:12px;height:12px}
@@ -354,7 +358,6 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
   <symbol id="i-upr" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
@@ -370,7 +373,6 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-  <symbol id="i-rot" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M6.3 17.7l2.1-2.1M15.6 8.4l2.1-2.1"/></symbol>
   <symbol id="i-seat" viewBox="0 0 24 24"><path d="M7 3h6a2 2 0 0 1 2 2v8H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M5 13h12a2 2 0 0 1 2 2v2H5zM7 17v4M17 17v4"/></symbol>
   <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
@@ -394,7 +396,6 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
     <a href="#packages">Packages</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
   </nav>
   <div class="hdr-r">
-    <button class="glassbtn" id="fxbtn" type="button" aria-label="Open finish controls"><svg class="ic"><use href="#i-sliders"/></svg></button>
     <a href="#book" class="cta"><span class="long">Book a detail</span><span class="short">Book</span><span class="orb"><svg class="ic"><use href="#i-chev"/></svg></span></a>
   </div>
 </header>
@@ -402,10 +403,10 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <main>
 <!-- 01 HERO -->
 <section class="stage" id="hero">
-  <div class="hero-fallback"><img data-src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1800&q=80" alt="grayscale photo of a black car"></div>
+  <div class="hero-fallback"><img data-src="https://images.unsplash.com/photo-1647844834624-f1d3b14d0c2a?auto=format&fit=crop&w=1800&q=80" alt="wash mitt scrubbing a heavily foamed car roof"></div>
   <div class="hero-row">
     <div class="hero-l">
-      <div class="h-eye hin" style="--d:.15s;--y:14px">[ Mobile detailing · Monroe, LA ]</div>
+      <div class="h-eye hin" style="--d:.15s;--y:14px">Mobile detailing in Monroe, LA</div>
       <h1 class="h1 hin" style="--d:.28s;--y:22px">Less grime. <em>More shine.</em></h1>
       <div class="hero-act hin" style="--d:.4s">
         <a class="btn btn-p" href="#book">Book a detail <svg class="ic"><use href="#i-chev"/></svg></a>
@@ -414,47 +415,67 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
     </div>
     <div class="hero-r hin" style="--d:.45s">
       <p>Interior and exterior detailing that comes to you. We roll up to your driveway or office in Monroe and nearby towns and leave your car looking sharp.</p>
-      <div class="rate"><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>4.9 on Google · 63 reviews</div>
-      <div class="credit">© 2026 · L&amp;L Mobile Detail</div>
-      <div class="cue"><svg class="ic sm"><use href="#i-down"/></svg>Scroll</div>
+      <div class="rate"><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>4.9 on Google from 63 reviews</div>
+      <div class="credit">© 2026 L&amp;L Mobile Detail</div>
+      <div class="cue gl-only"><svg class="ic sm"><use href="#i-down"/></svg>Scroll</div>
     </div>
   </div>
 </section>
 
-<!-- 02 DROP -->
+<!-- 02 RINSE -->
 <section class="stage" id="drop">
   <div class="grid12">
     <div>
-      <div class="lbl rv">[ 02 · Rinse ]</div>
-      <h2 class="h2 rv" style="--d:.06s">When the grime<br>lets go.</h2>
-      <p class="p rv" style="--d:.12s">Keep scrolling and the suds let go. Road film, bugs and pollen rinse off and fall away, the way water should run off a clean, cared for finish.</p>
+      <div class="lbl rv">The hand wash</div>
+      <h2 class="h2 rv" style="--d:.04s">When the grime<br>lets go.</h2>
+      <p class="p rv" style="--d:.08s">A foam pre soak loosens road film, bugs and pollen first, so the hand wash lifts them off instead of grinding grit into your paint.</p>
+      <div class="ph st-ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1694678505384-5c28eb08dc60?auto=format&fit=crop&w=1400&q=80" alt="soapy hands and sponge on a silver side mirror"><span class="ph-tag"><svg class="ic sm"><use href="#i-drop"/></svg>Foam first, then a careful hand wash</span></div>
     </div>
-    <div class="stats rv" style="--d:.16s">
-      <div class="gcard"><div class="gin"><div class="sc-h"><span>01</span><span>Google rating</span><span class="dot"></span></div><div class="sc-v">4.9 stars</div><div class="sc-d">From 63 Google reviews</div></div></div>
-      <div class="gcard"><div class="gin"><div class="sc-h"><span>02</span><span>Hours</span><span class="dot"></span></div><div class="sc-v">Opens 9 AM, by appointment</div><div class="sc-d">Text or call to set your time</div></div></div>
-      <div class="gcard"><div class="gin"><div class="sc-h"><span>03</span><span>Service</span><span class="dot"></span></div><div class="sc-v">Mobile, inside and out</div><div class="sc-d">At your driveway or office lot</div></div></div>
+    <div class="rv" style="--d:.12s">
+      <div class="stats">
+        <div class="gcard"><div class="gin"><div class="sc-h"><span>01</span><span>Google rating</span><span class="dot"></span></div><div class="sc-v">4.9 stars</div><div class="sc-d">From 63 Google reviews</div></div></div>
+        <div class="gcard"><div class="gin"><div class="sc-h"><span>02</span><span>Hours</span><span class="dot"></span></div><div class="sc-v">Opens 9 AM, by appointment</div><div class="sc-d">Text or call to set your time</div></div></div>
+        <div class="gcard"><div class="gin"><div class="sc-h"><span>03</span><span>Service</span><span class="dot"></span></div><div class="sc-v">Mobile, inside and out</div><div class="sc-d">At your driveway or office lot</div></div></div>
+      </div>
+      <ul class="mini" style="margin-top:28px">
+        <li><span class="n">01</span><div><b>Foam pre soak</b><span>Softens bugs and road film before anything touches the paint.</span></div></li>
+        <li><span class="n">02</span><div><b>Hand wash, panel by panel</b><span>Mirrors, handles and trim get the same attention as the doors.</span></div></li>
+        <li><span class="n">03</span><div><b>Wheels and a spot free dry</b><span>Brake dust off the rims, no water spots left on the glass.</span></div></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- 03 FORM -->
+<!-- 03 POLISH -->
 <section class="stage" id="form">
-  <div>
-    <div class="lbl rv">[ 03 · Form ]</div>
-    <h2 class="h2 rv" style="--d:.06s;max-width:44rem">Suds, then shine.</h2>
-  </div>
-  <div class="bot">
-    <p class="p rv" style="--d:.1s">Out of the foam, the shape of your car comes back, every panel finding its place. Move your cursor through it and watch it scatter and settle again.</p>
-    <span class="chip rv" style="--d:.16s"><svg class="ic sm"><use href="#i-mouse"/></svg>Swipe through it</span>
+  <div class="polish">
+    <div>
+      <div class="lbl rv">Paint and shine</div>
+      <h2 class="h2 rv" style="--d:.04s">Suds, then shine.</h2>
+      <p class="p rv" style="--d:.08s">Once the car is clean, the gloss comes back. A full detail adds hand applied wax, plus extra time on paint that has gone dull from the Louisiana sun.</p>
+      <div class="pts rv" style="--d:.1s"><span class="pt">Hand applied wax</span><span class="pt">Deeper gloss</span><span class="pt">Water beads off</span></div>
+      <span class="chip gl-only rv" style="--d:.14s"><svg class="ic sm"><use href="#i-mouse"/></svg>Move or swipe through the foam</span>
+    </div>
+    <div class="ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1795165316507-5d11da34bb7e?auto=format&fit=crop&w=1400&q=80" alt="hand running a rotary polisher on a black car door"><span class="ph-tag"><svg class="ic sm"><use href="#i-spark"/></svg>Polish and wax on the Full Detail</span></div>
   </div>
 </section>
 
-<!-- 04 RELEASE -->
+<!-- 04 FINISH -->
 <section class="stage" id="release">
-  <div style="max-width:48rem">
-    <div class="lbl rv">[ 04 · Release ]</div>
-    <h2 class="h2 rv" style="--d:.08s;font-size:clamp(2.8rem,7vw,88px)">And then,<br>spotless.</h2>
-    <p class="p rv" style="--d:.14s">The last of the foam lifts off and rushes past you, until nothing is left but a clean car parked right where you left it. Less grime.</p>
+  <div class="fin">
+    <div class="fin-h">
+      <div>
+        <div class="lbl rv">The finish</div>
+        <h2 class="h2 rv" style="--d:.04s">And then,<br>spotless.</h2>
+      </div>
+      <p class="p rv" style="--d:.08s">Clean glass, dressed tires and a fresh cabin, with the car parked right where you left it.</p>
+    </div>
+    <div class="ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1780558852669-1bd1ae615506?auto=format&fit=crop&w=1800&q=80" alt="gloved hand wiping a dark blue classic car with a microfiber cloth"></div>
+    <div class="fin-row rv" style="--d:.12s">
+      <div><span class="n">01</span><b>Streak free glass</b><span>Windows cleaned inside and out so the view is clear.</span></div>
+      <div><span class="n">02</span><b>Tires dressed</b><span>A clean, even shine on the rubber to finish the look.</span></div>
+      <div><span class="n">03</span><b>Walk around together</b><span>You check the car with us before we pack up.</span></div>
+    </div>
   </div>
 </section>
 
@@ -463,7 +484,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
   <div class="come">
     <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=1400&q=80" alt="man washing a car with a sponge"><span class="ph-tag"><svg class="ic sm"><use href="#i-pin"/></svg>At your driveway or office</span></div>
     <div>
-      <div class="lbl rv">[ 05 · We come to you ]</div>
+      <div class="lbl rv">We come to you</div>
       <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Your driveway. Your office lot. Our detail.</h2>
       <p class="p rv" style="--d:.1s">Skip the drive across town and the waiting room. Book a time, keep your day going, and come back to a car that looks and smells clean.</p>
       <div class="rows rv" style="--d:.14s">
@@ -479,7 +500,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="packages">
   <div class="sec-h">
     <div>
-      <div class="lbl rv">[ 06 · Packages ]</div>
+      <div class="lbl rv">Packages</div>
       <h2 class="h2 rv" style="--d:.06s">Pick your detail.</h2>
     </div>
     <div class="rv" style="--d:.1s">
@@ -492,9 +513,9 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
   </div>
   <div class="pk-grid">
     <article class="pk rv">
-      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=900&q=80" alt="black car covered in soap suds during a wash"></div>
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1694678505387-c930ba97750b?auto=format&fit=crop&w=900&q=80" alt="hand soaping a grey hatchback headlight"></div>
       <div class="pk-b">
-        <div class="pk-k"><span>01 · Outside</span><span class="tag">About 1 hr</span></div>
+        <div class="pk-k"><span>Outside</span><span class="tag">About 1 hr</span></div>
         <h3>Exterior Wash</h3>
         <p>A careful hand wash that takes off the film from Louisiana roads.</p>
         <ul>
@@ -508,7 +529,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
     <article class="pk rv" style="--d:.06s">
       <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&w=900&q=80" alt="man cleaning a car dashboard with a brush"></div>
       <div class="pk-b">
-        <div class="pk-k"><span>02 · Inside</span><span class="tag">About 1.5 hr</span></div>
+        <div class="pk-k"><span>Inside</span><span class="tag">About 1.5 hr</span></div>
         <h3>Interior Refresh</h3>
         <p>Crumbs, dust and everyday spills gone from every seat and corner.</p>
         <ul>
@@ -520,9 +541,9 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
       </div>
     </article>
     <article class="pk feat rv" style="--d:.12s">
-      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=900&q=80" alt="person polishing a blue car's hood with an orbital buffer"></div>
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&w=900&q=80" alt="man waxing a car in a garage"></div>
       <div class="pk-b">
-        <div class="pk-k"><span>03 · Inside and out</span><span class="tag">About 3 hr</span></div>
+        <div class="pk-k"><span>Inside and out</span><span class="tag">About 3 hr</span></div>
         <h3>Full Detail</h3>
         <p>Everything in both packages plus the extra time that makes it feel new.</p>
         <ul>
@@ -546,7 +567,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="how">
   <div class="how">
     <div>
-      <div class="lbl rv">[ 07 · How mobile detailing works ]</div>
+      <div class="lbl rv">How mobile detailing works</div>
       <h2 class="h2 rv" style="--d:.06s">Four steps. Zero driving.</h2>
       <ol class="steps rv" style="--d:.1s;margin-top:40px">
         <li><span class="n">01</span><div><h3>Book</h3><p>Text or call (318) 582-0562, or send the form below. Tell us the vehicle, the package and where to meet you.</p></div></li>
@@ -565,27 +586,27 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="reviews">
   <div class="rev">
     <div class="rev-l">
-      <div class="lbl rv">[ 08 · Reviews ]</div>
+      <div class="lbl rv">Reviews</div>
       <div class="rv" style="--d:.06s;margin-top:24px">
         <div class="big">4.9</div>
         <div class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></div>
         <p class="muted" style="margin:6px 0 0">Average from 63 Google reviews</p>
         <a class="lnk" href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener">Read all reviews on Google <svg class="ic sm"><use href="#i-upr"/></svg></a>
       </div>
-      <div class="ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1000&q=80" alt="black and gray car interior"></div>
+      <div class="ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=1000&q=80" alt="detailer cleaning the dashboard of a classic car"></div>
     </div>
     <div class="quotes">
       <figure class="gcard q rv" style="margin:0"><div class="gin">
         <blockquote>"Mr Leon did a fantastic job on my Mercedes Benz inside and out, got the grease from eating off my seats and even condition the seats for me."</blockquote>
-        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Shabba Shabba · Google</figcaption>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Shabba Shabba on Google</figcaption>
       </div></figure>
       <figure class="gcard q rv" style="margin:0;--d:.06s"><div class="gin">
         <blockquote>"Visiting Monroe from New Mexico and yes, I like my ride to be sharp! Leondell and L&amp;L were in and out in an hour but did an amazing job on my F250. Road grime and bugs are all gone and they provided professional, focused service to my vehicle."</blockquote>
-        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>V HD Horne · Google</figcaption>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>V HD Horne on Google</figcaption>
       </div></figure>
       <figure class="gcard q rv" style="margin:0;--d:.12s"><div class="gin">
         <blockquote>"Leon did an excellent job! He showed up on time and was VERY thorough in his work. Will absolutely use him again and recommend for service to anyone!"</blockquote>
-        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Jacob Knight (Tarthibaim) · Google</figcaption>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Jacob Knight (Tarthibaim) on Google</figcaption>
       </div></figure>
     </div>
   </div>
@@ -595,7 +616,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="area">
   <div class="area">
     <div>
-      <div class="lbl rv">[ 09 · Service area ]</div>
+      <div class="lbl rv">Service area</div>
       <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Based in Monroe. Out to you.</h2>
       <p class="p rv" style="--d:.1s">We work out of Monroe and drive to homes and offices across the area. Not sure if you are in range? Send a text and ask.</p>
       <div class="towns rv" style="--d:.12s">
@@ -604,7 +625,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
       <div class="facts rv" style="--d:.14s">
         <div class="fact"><svg class="ic lg"><use href="#i-clock"/></svg><div><b>Opens 9 AM, by appointment</b><span>Text or call to book your time</span></div></div>
         <a class="fact" href="tel:+13185820562"><svg class="ic lg"><use href="#i-phone"/></svg><div><b>(318) 582-0562</b><span>Tap to call</span></div></a>
-        <a class="fact" href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener"><svg class="ic lg"><use href="#i-pin"/></svg><div><b>Monroe, LA</b><span>Mobile service area · View on Google Maps</span></div></a>
+        <a class="fact" href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener"><svg class="ic lg"><use href="#i-pin"/></svg><div><b>Monroe, LA</b><span>Tap to view on Google Maps</span></div></a>
       </div>
     </div>
     <div class="map rv" style="--d:.1s"><iframe title="Map of Monroe, LA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Monroe%2C%20LA&amp;z=13&amp;output=embed"></iframe></div>
@@ -615,13 +636,13 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="faq">
   <div class="sec-h">
     <div>
-      <div class="lbl rv">[ 10 · FAQ ]</div>
+      <div class="lbl rv">Questions</div>
       <h2 class="h2 rv" style="--d:.06s">Good questions.</h2>
     </div>
     <p class="p rv" style="--d:.1s">Sample answers for this preview. Text us for anything specific to your car.</p>
   </div>
   <div class="faq rv" style="--d:.1s">
-    <details open><summary>Do you need my water or power?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Sample answer: we bring what we need for most jobs, so all you need is a spot where we can park next to the car. If anything is different for your location, we will let you know when you book.</p></details>
+    <details open><summary>Do you need my water or power?<svg class="ic"><use href="#i-plus"/></svg></summary><p>We bring what we need for most jobs, so all you need is a spot where we can park next to the car. If anything is different for your location, we will let you know when you book.</p></details>
     <details><summary>Can you detail my car at work?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Yes. Many customers book at the office. Leave the keys with us or meet us at the car, and it will be ready before you clock out.</p></details>
     <details><summary>How long does a detail take?<svg class="ic"><use href="#i-plus"/></svg></summary><p>An exterior wash takes about an hour. A full detail takes longer, depending on vehicle size and how much attention the interior needs.</p></details>
     <details><summary>Do you work on trucks and SUVs?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Absolutely, from compact SUVs to full size pickups. Larger vehicles use the Truck or SUV prices shown in the packages.</p></details>
@@ -634,7 +655,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
 <section class="sec" id="book">
   <div class="book">
     <div class="book-l">
-      <div class="lbl rv">[ 11 · Book ]</div>
+      <div class="lbl rv">Book a detail</div>
       <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Tell us where to meet you.</h2>
       <p class="p rv" style="--d:.1s">Fill this out and your phone opens a text to L&amp;L Mobile Detail with everything filled in. Nothing is sent until you press send.</p>
       <div class="btns rv" style="--d:.14s">
@@ -678,7 +699,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
   </div></div>
   <div class="fbody">
     <div class="fcta fr">
-      <div class="lbl w">[ Ready when you are ]</div>
+      <div class="lbl w">Ready when you are</div>
       <h2>Want your car<br>looking sharp again?</h2>
       <a class="pillink" href="tel:+13185820562">(318) 582-0562<span class="orb"><svg class="ic"><use href="#i-upr"/></svg></span></a>
     </div>
@@ -703,7 +724,7 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
       </ul></div>
     </div>
     <div class="fbar fr">
-      <div class="l"><b>L&amp;L</b><span class="dot"></span><small>© 2026 L&amp;L Mobile Detail · Monroe, LA</small></div>
+      <div class="l"><b>L&amp;L</b><span class="dot"></span><small>© 2026 L&amp;L Mobile Detail, Monroe, LA</small></div>
       <div class="soc">
         <a href="tel:+13185820562" aria-label="Call L&amp;L Mobile Detail"><svg class="ic"><use href="#i-phone"/></svg></a>
         <a href="https://www.facebook.com/LLmobiledetail1/" target="_blank" rel="noopener" aria-label="L&amp;L Mobile Detail on Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
@@ -712,25 +733,6 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
     </div>
   </div>
 </footer>
-
-<!-- finish controls drawer (palette switcher from the spec) -->
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Finish controls" aria-hidden="true">
-  <div class="dr-h"><b><svg class="ic"><use href="#i-sliders"/></svg>Finish Controls</b><button class="glassbtn" id="drClose" type="button" aria-label="Close finish controls"><svg class="ic"><use href="#i-x"/></svg></button></div>
-  <p class="dr-note">Pick the foam color for the hero. As you scroll, the field turns rinse blue, then chrome as the car takes shape.</p>
-  <div class="dr-t"><svg class="ic sm"><use href="#i-spark"/></svg>Hero foam finish</div>
-  <div class="themes" id="themes">
-    <button type="button" class="theme on" data-theme="silver"><div class="t1">Chrome Silver<span class="sw" style="background:#c5ced6"></span></div><div class="t2">Pearl silver suds floating over a midnight green night.</div></button>
-    <button type="button" class="theme" data-theme="blue"><div class="t1">Electric Blue<span class="sw" style="background:#1f8fff"></span></div><div class="t2">Bright rinse blue, cold and clean.</div></button>
-    <button type="button" class="theme" data-theme="green"><div class="t1">Midnight Green<span class="sw" style="background:#2f8a74"></span></div><div class="t2">Deep green beads, like a fresh coat of wax.</div></button>
-    <button type="button" class="theme" data-theme="graphite"><div class="t1">Graphite<span class="sw" style="background:#2d3439"></span></div><div class="t2">Smoked charcoal beads with chrome glints.</div></button>
-  </div>
-  <div class="dr-f">
-    <div><span>Render engine</span><span>Three.js WebGL</span></div>
-    <div><span>Dynamics solver</span><span>3D collision Verlet</span></div>
-    <button type="button" class="reset" id="reset"><svg class="ic sm"><use href="#i-rot"/></svg>Reset defaults</button>
-  </div>
-</aside>
 
 <div id="pv" role="note"><span>Preview built by Diland for L&amp;L Mobile Detail. Some details are sample content.</span><button type="button" id="pvx" aria-label="Close preview note"><svg class="ic"><use href="#i-x"/></svg></button></div>
 
@@ -746,7 +748,6 @@ scrollTo(0, 0);
 /* shared state */
 const control = { progress: 0, started: false };
 const mousePos = { x: 99, y: 99, isDown: false };
-let sceneApi = null;
 let ready = false;
 
 /* ---------- loader ---------- */
@@ -785,12 +786,11 @@ window.__llOK = true;
 $('#pvx').addEventListener('click', () => $('#pv').remove());
 
 /* ---------- smooth scroll (lerp 0.09) ---------- */
-let sTarget = scrollY, sCur = scrollY, sAnim = false, locked = false;
+let sTarget = scrollY, sCur = scrollY, sAnim = false;
 const maxScroll = () => document.documentElement.scrollHeight - innerHeight;
 if (!reduce && finePointer) {
   addEventListener('wheel', (e) => {
-    if (e.ctrlKey || locked) return;
-    if (e.target.closest && e.target.closest('.drawer')) return;
+    if (e.ctrlKey) return;
     e.preventDefault();
     const d = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerHeight : 1);
     if (!sAnim) { sTarget = scrollY; sCur = scrollY; }
@@ -906,29 +906,11 @@ $('#bookForm').addEventListener('submit', (e) => {
   location.href = 'sms:3185820562?&body=' + encodeURIComponent(lines.join('\n'));
 });
 
-/* ---------- drawer ---------- */
-const drawer = $('#drawer'), scrim = $('#scrim');
-let currentTheme = 'silver';
-function openDrawer(on) {
-  drawer.classList.toggle('on', on); scrim.classList.toggle('on', on);
-  drawer.setAttribute('aria-hidden', on ? 'false' : 'true');
-  locked = on; document.body.style.overflow = on ? 'hidden' : '';
-}
-$('#fxbtn').addEventListener('click', () => openDrawer(true));
-$('#drClose').addEventListener('click', () => openDrawer(false));
-scrim.addEventListener('click', () => openDrawer(false));
-addEventListener('keydown', (e) => { if (e.key === 'Escape') openDrawer(false); });
-function setTheme(id) {
-  currentTheme = id;
-  $$('.theme').forEach((t) => t.classList.toggle('on', t.dataset.theme === id));
-  if (sceneApi) sceneApi.setHero(id);
-}
-$$('.theme').forEach((t) => t.addEventListener('click', () => setTheme(t.dataset.theme)));
-$('#reset').addEventListener('click', () => setTheme('silver'));
-
 /* ---------- WebGL foam field ---------- */
 function noGL() {
+  root.classList.remove('gl-on');
   root.classList.add('no-gl');
+  measure(); onScroll();
   const img = $('.hero-fallback img'); if (img && !img.src) img.src = img.dataset.src;
   ready = true;
 }
@@ -954,6 +936,9 @@ async function buildScene(THREE) {
   renderer.toneMappingExposure = 1.15;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  /* WebGL is running: give the story sections full screen height and show the interaction hints */
+  root.classList.add('gl-on');
+  measure(); onScroll();
 
   /* soft studio reflections so the beads read as chrome and glass on a dark night */
   try {
@@ -971,7 +956,7 @@ async function buildScene(THREE) {
   };
   const mkPal = (o) => ({ pastel: new THREE.Color(o.pastel), light: new THREE.Color(o.light), medium: new THREE.Color(o.medium), deep: new THREE.Color(o.deep), glass: new THREE.Color(o.glass) });
   const ROLES = ['pastel', 'light', 'medium', 'deep', 'glass'];
-  const palHero = mkPal(PRESETS[currentTheme] || PRESETS.silver);
+  const palHero = mkPal(PRESETS.silver);
   const palRinse = mkPal(PRESETS.blue);
   const palChrome = mkPal(PRESETS.chrome);
   const palette = palHero;
@@ -1265,14 +1250,6 @@ async function buildScene(THREE) {
   };
   new ResizeObserver(handleResize).observe(container);
 
-  sceneApi = {
-    setHero(id) {
-      const p = PRESETS[id] || PRESETS.silver;
-      for (const role of ROLES) palHero[role].set(p[role]);
-      /* re-key the field like the spec: fly back in with the new finish */
-      if (control.progress < 0.6) { entranceStart = clock.getElapsedTime(); scatterFar(true); }
-    },
-  };
 }
 initScene();
 </script>
