@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Random Solutions LLC | Handyman and Carpentry in Lake Charles, LA</title>
+<meta name="description" content="Random Solutions LLC in Lake Charles, LA. Handyman and carpentry: repairs, trim, doors, decks and porches, tile and flooring, siding, pressure washing and honey do lists. 5.0 on Google. Call (337) 419-8853.">
+<meta name="theme-color" content="#141210">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var h=document.documentElement;h.classList.add('js');setTimeout(function(){if(h.classList.contains('ready'))return;h.classList.add('ready');document.querySelectorAll('[data-rv],[data-split]').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.gw').forEach(function(e){e.classList.add('go')});var l=document.querySelector('.loader');if(l)l.remove();h.style.overflow='';h.style.position='';h.style.height='';},6000)})();</script>
+<style>
+/* shared: adaptive rem grid, reveal primitives, overlay base, preview note */
+html{font-size:16px}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+*{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+ul,ol{list-style:none}
+input,textarea{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:root{--eo:cubic-bezier(.16,1,.3,1);--eq:cubic-bezier(.165,.84,.44,1);--ec:cubic-bezier(.215,.61,.355,1);--es:cubic-bezier(.2,.8,.2,1)}
+/* split text */
+[data-split]{display:block}
+.ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.wd{display:inline-block;white-space:nowrap}
+[data-split="words"] .wd,[data-split="letters"] .lt{overflow:hidden;display:inline-block;padding-bottom:.12em;margin-bottom:-.12em;vertical-align:top}
+.js [data-split] .li,.js [data-split] .wi{display:inline-block;transform:translateY(var(--from,110%));opacity:0;transition:transform var(--dur,.9s) var(--ease,var(--eo)),opacity var(--dur,.9s) var(--ease,var(--eo));transition-delay:calc(var(--d,0ms) + var(--i,0) * var(--st,90ms))}
+.js [data-split].in .li,.js [data-split].in .wi{transform:none;opacity:1}
+/* block reveal */
+.js [data-rv]{opacity:0;transform:translate3d(var(--x,0),var(--y,28px),0) scale(var(--s,1));transition:opacity var(--dur,.8s) var(--ease,var(--eo)),transform var(--dur,.8s) var(--ease,var(--eo));transition-delay:var(--d,0ms)}
+.js [data-rv].in{opacity:1;transform:none}
+/* overlays */
+.ov{position:fixed;inset:0;pointer-events:none;visibility:hidden;transition:visibility 0s linear .6s}
+.ov.open{pointer-events:auto;visibility:visible;transition-delay:0s}
+.ov .ok{display:none}.ov.sent .ok{display:block}.ov.sent form{display:none}
+/* preview note */
+.pv-note{position:fixed;left:12px;bottom:12px;z-index:400;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:8px 8px 8px 14px;border-radius:999px;background:rgba(10,10,10,.82);color:#fff;font:500 12px/1.3 system-ui,sans-serif;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.pv-note button{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--bg:#141210;--fg:#f3ede3;--surface:#1c1915;--surface2:#25211c;--muted:#a3998c;--line:rgba(243,237,227,.1);--line2:rgba(243,237,227,.22);--accent:#c9a24e;--accent2:#e3c47e;--walnut:#4b3020;--ink:#17130e;--gutter:2.5rem;--section:6.5rem;--display:"Anton",Impact,sans-serif;--sans:"Onest",system-ui,sans-serif}
+@media (max-width:640px){:root{--gutter:16px;--section:4.5rem}}
+html{background:var(--bg);scroll-padding-top:6rem}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;font-size:1.0625rem;line-height:1.6}
+::selection{background:var(--accent);color:var(--ink)}
+.disp{font-family:var(--display);text-transform:uppercase;letter-spacing:-.01em;font-weight:400}
+.eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);line-height:1.2}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.h2{font-size:3.25rem;line-height:1.05}
+@media (min-width:640px){.h2{font-size:5rem;line-height:1.04}}
+.lead{font-size:1.375rem;line-height:1.45;color:var(--muted)}
+@media (max-width:640px){.lead{font-size:1.15rem}}
+
+/* split text masks never clip descenders; quicker reveals */
+.ln{padding-top:.1em;padding-bottom:.24em;margin-top:-.1em;margin-bottom:-.24em}
+[data-split="words"] .wd,[data-split="letters"] .lt{padding-bottom:.22em;margin-bottom:-.22em}
+[data-rv]{--dur:.5s}
+[data-split]{--dur:.55s;--st:45ms}
+
+/* preloader */
+.loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:var(--gutter);background:var(--bg);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.loader.out{transform:translateY(-100%)}
+.loader .lb{font-family:var(--display);font-size:1.75rem;text-transform:uppercase;line-height:1;transition:opacity .25s}
+.loader .ct{font-family:var(--display);font-size:7.5rem;line-height:1;font-variant-numeric:tabular-nums;transition:opacity .25s}
+.loader .ct b{color:var(--accent);font-weight:400}
+.loader.dim .lb,.loader.dim .ct{opacity:0}
+@media (min-width:640px){.loader{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem}}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;pointer-events:none}
+.nav nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem var(--gutter);transition:background .35s,padding .35s,box-shadow .35s}
+.nav.solid nav{background:#141210;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:1rem;padding-bottom:1rem;box-shadow:0 1px 0 #2e2923}
+.logo{display:flex;align-items:center;gap:.75rem;min-width:0}
+.mono{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--accent);color:var(--ink);font-weight:600;font-size:.85rem;letter-spacing:-.01em;flex:none}
+.logo .nm{display:block;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media (max-width:639px){.logo{gap:.55rem}.logo .mono{width:2.2rem;height:2.2rem;font-size:.72rem}.logo .nm{font-size:.68rem;letter-spacing:.08em;font-weight:600}}
+.links{display:none;gap:2.25rem;align-items:center}
+@media (min-width:900px){.links{display:flex}}
+.links a{position:relative;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.links a::after{content:"";position:absolute;left:0;bottom:-.25rem;height:1px;width:0;background:var(--accent);transition:width .35s var(--es)}
+.links a:hover{color:var(--fg)}.links a:hover::after{width:100%}
+.links .call{color:var(--ink);background:var(--accent);border-radius:999px;padding:.6rem 1.1rem;letter-spacing:.14em;font-weight:600}
+.links .call::after{display:none}.links .call:hover{background:var(--fg);color:var(--ink)}
+.mob{display:flex;align-items:center;gap:.5rem}
+@media (min-width:900px){.mob{display:none}}
+.mcall{display:inline-flex;align-items:center;gap:.45rem;background:var(--accent);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;white-space:nowrap}
+.mcall svg{width:.95rem;height:.95rem}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:.375rem;width:2.5rem;height:2.5rem;align-items:flex-end}
+.burger i{display:block;height:2px;width:1.5rem;background:var(--fg)}
+#menu{z-index:60;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 var(--gutter);opacity:0;transition:opacity .35s ease-out,visibility 0s linear .35s}
+#menu.open{opacity:1;transition:opacity .35s ease-out}
+#menu .x{position:absolute;top:1.25rem;right:var(--gutter);width:2.5rem;height:2.5rem;font-size:1.5rem}
+#menu li a{display:block;font-family:var(--display);font-size:2.6rem;text-transform:uppercase;line-height:1.1;transform:translateY(32px);opacity:0;transition:transform .35s ease-out,opacity .35s ease-out;transition-delay:calc(80ms + var(--i)*45ms)}
+#menu.open li a{transform:none;opacity:1}
+#menu .meta{margin-top:2rem;color:var(--muted);font-size:.95rem}
+#menu .meta a{color:var(--accent)}
+
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse 70% 60% at 50% 75%,rgba(201,162,78,.1),transparent 70%),var(--bg)}
+@media (min-width:641px){.hero{min-height:max(100svh,calc(31rem + min(34vw,40rem)))}}
+.hero .top{position:relative;z-index:30;display:flex;flex-direction:column;gap:2rem;padding:7rem var(--gutter) 0}
+@media (min-width:640px){.hero .top{flex-direction:row;align-items:flex-start;justify-content:space-between;padding-top:8rem}}
+.roles{font-size:1.75rem;line-height:1.05;--st:50ms;--dur:.5s;--d:80ms}
+@media (min-width:640px){.roles{font-size:3.25rem}}
+.roles .li{color:var(--fg)}
+.hero .desc{max-width:27rem;color:#cfcbc2}
+.hero .desc b{color:var(--fg);font-weight:500}
+@media (min-width:640px){.hero .desc{text-align:right}}
+.hero .desc .rate{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;color:var(--fg);font-size:.95rem}
+.hero .desc .rate i{color:var(--accent);font-style:normal;letter-spacing:.1em}
+.cta{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
+@media (min-width:640px){.cta{justify-content:flex-end}}
+.portrait{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:88vh;width:80vw;z-index:5;pointer-events:none}
+@media (min-width:640px){.portrait{width:46vw}}@media (min-width:1024px){.portrait{width:34vw}}
+.liquid{position:relative;overflow:hidden;width:100%;height:100%}
+.liquid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait .liquid{pointer-events:auto;-webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 30%,rgba(0,0,0,.55) 56%,transparent 80%);mask-image:radial-gradient(ellipse 60% 62% at 50% 50%,#000 30%,rgba(0,0,0,.55) 56%,transparent 80%)}
+.portrait img{object-position:50% 55%;filter:url(#liq0) brightness(.92) contrast(1.04)}
+.js .portrait{opacity:0;transform:translateX(-50%) translateY(3%) scale(1.02);transition:opacity .9s var(--eo),transform 1s var(--eo)}
+.ready .portrait{opacity:1;transform:translateX(-50%)}
+.hero .base{position:absolute;inset:auto 0 0;z-index:6;height:min(46vh,36vw);background:linear-gradient(to bottom,rgba(20,18,16,0) 0%,rgba(20,18,16,.45) 40%,rgba(20,18,16,.8) 75%,var(--bg) 100%)}
+.name{position:absolute;inset:auto 0 0;bottom:2.25rem;z-index:10;display:flex;flex-direction:column;align-items:center;color:var(--accent);font-size:min(17vw,20rem);line-height:1;pointer-events:none}
+.name>span{position:relative;z-index:1}
+.name>span{display:block;white-space:nowrap}
+.name .lt{padding-top:.04em;margin-top:-.04em}
+.name{--st:28ms;--dur:.55s;--from:100%}
+.name .l2{--d:120ms}
+.cue{position:absolute;z-index:30;bottom:2rem;left:var(--gutter);display:flex;align-items:center;gap:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.cue::before{content:"";width:2.5rem;height:1px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:.75rem;border-radius:999px;padding:.95rem 1.6rem;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;white-space:nowrap;transition:background .3s,color .3s,transform .3s var(--es),border-color .3s}
+.btn.yel{background:var(--accent);color:var(--ink)}.btn.yel:hover{background:var(--fg);transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line2);background:rgba(20,18,16,.5)}.btn.ghost:hover{border-color:var(--fg)}
+.btn .ar{transition:transform .3s var(--es)}.btn:hover .ar{transform:translateX(4px)}
+@media (max-width:640px){
+  .hero .top{padding-top:6.5rem;gap:1.25rem}
+  .hero::after{content:"";position:absolute;inset:0;z-index:7;pointer-events:none;background:linear-gradient(to bottom,var(--bg) 0%,rgba(20,18,16,.82) 34%,rgba(20,18,16,.2) 58%,rgba(20,18,16,.15) 72%,rgba(20,18,16,.7) 100%)}
+  .portrait{height:52svh;width:100vw}
+  .cue{display:none}
+  .name{position:relative;inset:auto;bottom:auto;margin-top:auto;padding:2.5rem 0 1.5rem}
+  .btn{padding:.85rem 1.25rem;letter-spacing:.12em}
+}
+
+/* marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.75rem 0;background:var(--bg)}
+.track{display:flex;width:max-content;animation:mq 26s linear infinite}
+.track span{display:flex;align-items:center;font-size:3.25rem;line-height:1.1;white-space:nowrap}
+@media (max-width:640px){.track span{font-size:2.2rem}}
+.track span::after{content:"";width:2.25rem;height:.35rem;background:var(--accent);margin:0 2rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section.pad{padding:var(--section) var(--gutter)}
+/* about */
+.story{display:grid;gap:3rem}
+.story>*{min-width:0}
+@media (min-width:1024px){.story{grid-template-columns:1fr 1fr;gap:var(--gutter)}}
+.story h2{margin-top:1.5rem;max-width:15ch}
+.story .lead{margin-top:2rem;max-width:46ch}
+.facts{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line2);max-width:36rem}
+.facts>div{padding:1.5rem 1rem 0 0;min-width:0;--d:calc(var(--i)*60ms)}
+.facts>div+div{border-left:1px solid var(--line);padding-left:1.25rem}
+.facts b{display:block;font-family:var(--display);font-weight:400;font-size:4.2rem;line-height:1;color:var(--accent);white-space:nowrap}
+.facts span{display:block;margin-top:.6rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);line-height:1.35}
+@media (max-width:640px){.facts b{font-size:2.6rem}.facts>div+div{padding-left:.75rem}.facts span{font-size:.68rem;letter-spacing:.08em}}
+.rules li{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0;--d:calc(var(--i)*50ms)}
+.rules li:last-child{border-bottom:1px solid var(--line)}
+.rules .n{font-size:1.75rem;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.15}
+.rules h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.rules p{margin-top:.75rem;max-width:44ch;color:var(--muted)}
+@media (max-width:640px){.rules li{grid-template-columns:2.5rem minmax(0,1fr);column-gap:1rem;padding:1.5rem 0}.rules h3{font-size:1.4rem}.rules .n{font-size:1.4rem}}
+
+/* services list */
+.hrow{display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.hrow{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.hrow h2{margin-top:1.5rem;max-width:14ch}
+.small{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.svc{margin-top:3.5rem;border-top:1px solid var(--line2)}
+.svc li{display:grid;grid-template-columns:4.5rem minmax(0,1fr) auto;gap:0 2rem;align-items:baseline;padding:2rem 0;border-bottom:1px solid var(--line);transition:background .3s;--d:calc(var(--i)*40ms)}
+.svc li:hover{background:linear-gradient(90deg,rgba(201,162,78,.07),transparent 70%)}
+.svc .n{font-family:var(--display);font-size:2.4rem;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.svc h3{font-size:1.9rem;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.svc p{margin-top:.5rem;max-width:52ch;color:var(--muted)}
+.svc .pr{text-align:right}
+.svc .pr .t{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.svc .pr .p{margin-top:.2rem;font-family:var(--display);font-size:2.4rem;line-height:1.05;color:var(--fg);white-space:nowrap}
+@media (max-width:640px){
+  .svc li{grid-template-columns:2.75rem minmax(0,1fr);gap:0 1rem;padding:1.5rem 0}
+  .svc .n{font-size:1.7rem}.svc h3{font-size:1.4rem}
+  .svc .pr{grid-column:2;text-align:left;margin-top:.75rem;display:flex;align-items:baseline;gap:.75rem}
+  .svc .pr .p{font-size:1.7rem;margin:0}
+}
+.fine{margin-top:1.5rem;font-size:.85rem;color:var(--muted)}
+
+/* numbers */
+.stats{margin-top:3.5rem;display:grid;border-top:1px solid var(--line)}
+.stats>div{min-width:0}
+@media (min-width:640px){.stats{grid-template-columns:1fr 1fr}.stats>div:nth-child(even){border-left:1px solid var(--line);padding-left:2rem}}
+@media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}.stats>div:not(:first-child){border-left:1px solid var(--line);padding-left:2rem}}
+.stats>div{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:2.25rem 0;--d:calc(var(--i)*60ms)}
+.stats dd{font-family:var(--display);font-size:7rem;line-height:1;letter-spacing:-.01em;transition:color .3s;white-space:nowrap}
+@media (max-width:640px){.stats dd{font-size:4.6rem}.stats>div{padding:1.75rem 0}}
+.stats>div:hover dd{color:var(--accent)}
+.stats dt{max-width:22ch;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.stats dd small{font-size:.45em;color:var(--accent);margin-left:.1em}
+
+/* area */
+.area{display:grid;gap:3rem;margin-top:3.5rem}
+.area>*{min-width:0}
+@media (min-width:1024px){.area{grid-template-columns:6fr 6fr;gap:var(--gutter);align-items:start}}
+.towns li{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:1rem 0}
+.towns li:last-child{border-bottom:1px solid var(--line)}
+.towns .t{font-family:var(--display);text-transform:uppercase;font-size:2.6rem;line-height:1.05}
+@media (max-width:640px){.towns .t{font-size:1.9rem}}
+.towns li:hover .t{color:var(--accent)}
+.towns .k{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);text-align:right}
+.towns .home .k{color:var(--accent)}
+.mapbox{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--surface)}
+.mapbox iframe{display:block;width:100%;height:24rem;border:0;filter:grayscale(.6) contrast(1.05)}
+@media (max-width:640px){.mapbox iframe{height:18rem}}
+.mapbox .cap{padding:1.25rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.mapbox .cap p{font-size:1rem}
+.mapbox .cap a{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;border-bottom:1px solid var(--accent)}
+.area .note{margin-top:1.5rem;color:var(--muted);max-width:48ch}
+
+/* faq */
+.faq{margin-top:3.5rem;max-width:62rem;border-top:1px solid var(--line2)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.6rem 0;font-size:1.45rem;font-weight:600;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;position:relative;width:1.1rem;height:1.1rem}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:0;top:50%;width:100%;height:2px;background:var(--accent);transition:transform .3s var(--es)}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq details p{padding:0 0 1.6rem;max-width:58ch;color:var(--muted)}
+@media (max-width:640px){.faq summary{font-size:1.15rem;padding:1.25rem 0}}
+
+/* contact footer */
+.contact{padding:var(--section) var(--gutter) 0;border-top:1px solid var(--line)}
+.contact h2{margin-top:1.5rem;max-width:16ch;font-size:4rem;line-height:1.04}
+@media (min-width:640px){.contact h2{font-size:7rem;line-height:1.02}}
+.contact .lead{margin-top:2rem;max-width:44ch}
+.tel{margin-top:2.5rem;display:inline-flex;align-items:baseline;gap:1rem;font-size:2rem;font-weight:600;letter-spacing:-.01em;transition:transform .3s var(--es),color .3s}
+@media (min-width:640px){.tel{font-size:5rem}}
+.tel:hover{transform:translateX(12px);color:var(--accent)}.tel em{font-style:normal;color:var(--accent)}
+.visit{margin-top:3.5rem;display:grid;gap:1.5rem}
+.visit>*{min-width:0}
+@media (min-width:768px){.visit{grid-template-columns:repeat(4,1fr)}}
+.visit div{border-top:1px solid var(--line);padding-top:1.25rem}
+.visit h4{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);font-weight:500}
+.visit p,.visit a{margin-top:.6rem;display:block;font-size:1.1rem;overflow-wrap:anywhere}
+.visit a{border-bottom:1px solid transparent;width:fit-content;max-width:100%;transition:border-color .3s}.visit a:hover{border-color:var(--accent)}
+.bar{margin-top:5rem;border-top:1px solid var(--line);padding:3rem 0 4.5rem;display:grid;gap:2.5rem}
+.bar>*{min-width:0}
+@media (min-width:1024px){.bar{grid-template-columns:6fr 3fr 3fr}.bar .cp{text-align:right}}
+.bar .sig{font-size:3.25rem;line-height:1.05;color:var(--accent)}
+.bar .sm{margin-top:1rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.bar ul a{display:inline-flex;align-items:center;gap:.6rem;color:var(--muted);transition:color .3s}
+.bar ul a::before{content:"";width:0;height:1px;background:var(--accent);transition:width .3s}
+.bar ul a:hover{color:var(--fg)}.bar ul a:hover::before{width:1.5rem}
+.bar ul li+li{margin-top:.5rem}
+.bar .cp{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);line-height:1.8}
+
+
+/* ---- Random Solutions: walnut, charcoal, brass ---- */
+.hero .portrait img{object-position:50% 50%;filter:url(#liq0) brightness(.9) contrast(1.05) saturate(1.05)}
+.name{font-size:min(16vw,19rem)}
+@media (max-width:640px){.name{font-size:16.5vw}}
+.hero .desc .rate i{letter-spacing:.14em}
+.walnut{background:linear-gradient(135deg,var(--walnut) 0%,#3a2516 100%)}
+
+/* featured projects (ventures grid) */
+.work{margin-top:4rem;display:grid;grid-template-columns:minmax(0,1fr);row-gap:4rem;column-gap:var(--gutter)}
+@media (min-width:768px){.work{grid-template-columns:repeat(2,minmax(0,1fr))}.work li:nth-child(even){margin-top:6rem;--d:120ms}}
+.work li{min-width:0;--y:60px;--dur:.62s}
+.card .ph{position:relative;aspect-ratio:16/11;width:100%;border-radius:2px;overflow:hidden;background:radial-gradient(130% 130% at 30% 15%,var(--surface2),var(--bg))}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .ph::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(120% 120% at 50% 120%,rgba(20,18,16,.7),transparent 60%)}
+.card .ph::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(120deg,transparent 30%,rgba(201,162,78,.35) 50%,transparent 70%);opacity:0;transform:translateX(-30%);transition:opacity .34s ease-out,transform .6s var(--eo)}
+.card .veil{position:absolute;inset:0;z-index:1;background:var(--bg);mix-blend-mode:color;opacity:.6;transition:opacity .38s ease-out;pointer-events:none}
+.card:hover .veil{opacity:0}.card:hover .ph::after{opacity:1;transform:none}
+@media (hover:none),(max-width:768px){.card .veil{opacity:0}}
+.card .row{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.card .row>div:first-child{min-width:0}
+.card h3{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;transition:color .34s ease-out}
+.card:hover h3{color:var(--accent)}
+.card .row p{margin-top:.5rem;max-width:42ch;color:var(--muted)}
+.card .meta{flex:none;text-align:right}
+.card .meta span{display:block;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);white-space:nowrap}
+.card .meta span+span{margin-top:.5rem;color:var(--accent);font-weight:500}
+.card .cat{margin-top:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+@media (max-width:640px){.card h3{font-size:1.4rem}.card .row{gap:1rem}.card .meta span{font-size:.7rem;letter-spacing:.12em}}
+
+/* how it works */
+.how{margin-top:3.5rem;display:grid;gap:3rem}
+.how>*{min-width:0}
+@media (min-width:1024px){.how{grid-template-columns:5fr 7fr;gap:var(--gutter);align-items:start}}
+.how .ph{position:relative;aspect-ratio:4/5;border-radius:3px;overflow:hidden;background:var(--surface2);margin:0}
+@media (max-width:1023px){.how .ph{aspect-ratio:4/3}}
+.how .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:url(#liq5) brightness(.96)}
+.how .ph figcaption{position:absolute;left:1rem;bottom:1rem;right:1rem;background:#141210;border-radius:3px;padding:.8rem 1rem;font-size:.9rem;color:var(--fg)}
+.how .ph figcaption b{color:var(--accent);font-weight:600}
+.steps li{display:grid;grid-template-columns:4.25rem minmax(0,1fr);column-gap:1.75rem;border-top:1px solid var(--line);padding:1.75rem 0;--d:calc(var(--i)*50ms)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps .n{font-family:var(--display);font-size:3rem;line-height:1;color:var(--accent);width:4.25rem;font-variant-numeric:tabular-nums}
+.steps h3{font-size:1.6rem;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.steps p{margin-top:.6rem;color:var(--muted);max-width:50ch}
+@media (max-width:640px){.steps li{grid-template-columns:3rem minmax(0,1fr);column-gap:1rem;padding:1.5rem 0}.steps .n{font-size:2.4rem;width:3rem}.steps h3{font-size:1.35rem}}
+.how .go{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+
+/* voices */
+.voices{margin-top:4rem;display:grid;gap:3rem}
+.voices>*{min-width:0}
+@media (min-width:1024px){.voices{grid-template-columns:5fr 7fr;gap:var(--gutter)}}
+.vl button{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid var(--line);padding:1.75rem 0;text-align:left}
+.vl li:last-child button{border-bottom:1px solid var(--line)}
+.vl .i{flex:none;width:1.75rem;font-size:.8125rem;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--muted);transition:color .3s}
+.vl .w{flex:1;min-width:0}
+.vl .nm{display:block;font-size:1.75rem;font-weight:600;letter-spacing:-.01em;line-height:1.15;color:var(--muted);transition:color .3s}
+.vl .ro{display:block;margin-top:.25rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.vl .r{align-self:center;height:1px;width:0;background:var(--accent);transition:width .34s var(--es)}
+.vl .on .i{color:var(--accent)}.vl .on .nm{color:var(--fg)}.vl .on .r{width:2.5rem}
+@media (max-width:640px){.vl .nm{font-size:1.3rem}.vl button{padding:1.25rem 0;gap:1rem}}
+.feat{display:grid;gap:2rem;align-items:start}
+@media (min-width:640px){.feat{grid-template-columns:minmax(0,1fr) 16rem}}
+.feat blockquote{order:2;min-width:0}
+.feat .vp{order:1;position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;background:var(--surface2);--s:1.06;--y:0px;--dur:.64s}
+@media (max-width:639px){.feat .vp{aspect-ratio:16/10}}
+@media (min-width:640px){.feat blockquote{order:1}.feat .vp{order:2}}
+.feat .vp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:url(#liq6) brightness(.95);transition:opacity .3s}
+.feat .vp img.x{opacity:0}
+.feat blockquote p{max-width:30ch;font-size:1.75rem;font-weight:500;line-height:1.3;letter-spacing:-.01em;--from:18px;--st:22ms;--dur:.52s;--ease:var(--eq)}
+@media (max-width:640px){.feat blockquote p{font-size:1.3rem}}
+.feat blockquote p .wi{transition-delay:calc(var(--i,0)*22ms)}
+.feat footer{margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.feat .stars{display:block;color:var(--accent);letter-spacing:.14em;margin-bottom:1.25rem;font-size:1rem}
+.hl{margin-top:3.5rem;display:grid;gap:1.5rem}
+.hl>*{min-width:0}
+@media (min-width:900px){.hl{grid-template-columns:1fr 1fr 1fr}}
+.hl figure{border:1px solid var(--line);border-radius:4px;padding:1.75rem;background:var(--surface);margin:0}
+.hl blockquote{font-size:1.2rem;line-height:1.45}
+.hl figcaption{margin-top:1.1rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.hl .more{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem;background:var(--walnut);border-color:transparent}
+.hl .more b{font-family:var(--display);font-weight:400;font-size:4rem;line-height:1;color:var(--accent2)}
+.hl .more a{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;border-bottom:1px solid var(--accent2);width:fit-content}
+
+/* estimate band */
+.estb{position:relative;padding:var(--section) var(--gutter);color:var(--fg)}
+.estgrid{display:grid;gap:3rem}
+.estgrid>*{min-width:0}
+@media (min-width:1024px){.estgrid{grid-template-columns:5fr 7fr;gap:var(--gutter);align-items:start}}
+.estb .eyebrow{color:#d9c9b4}
+.estb h2{margin-top:1.25rem;max-width:12ch}
+.estb .lead{color:#e1d3c1;margin-top:1.75rem;max-width:36ch}
+.estb .direct{margin-top:2.25rem;display:grid;gap:.75rem}
+.estb .direct a{display:inline-flex;align-items:center;gap:.75rem;font-size:1.35rem;font-weight:600;width:fit-content;max-width:100%;overflow-wrap:anywhere}
+.estb .direct a svg{width:1.1em;height:1.1em;flex:none;color:var(--accent2)}
+.estb .direct a:hover{color:var(--accent2)}
+.est{background:var(--bg);border-radius:6px;padding:2.25rem;border:1px solid rgba(243,237,227,.08)}
+@media (max-width:640px){.est{padding:1.5rem}}
+.est form{display:grid;gap:1rem}
+.est label span{display:block;margin-bottom:.45rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.est input,.est select,.est textarea{width:100%;background:var(--surface);border:1px solid var(--line2);border-radius:4px;padding:.9rem 1rem;color:var(--fg);font:inherit;font-size:1rem;outline:none;transition:border-color .3s}
+.est input:focus,.est select:focus,.est textarea:focus{border-color:var(--accent)}
+.est .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+@media (max-width:520px){.est .two{grid-template-columns:minmax(0,1fr)}}
+.est .note{font-size:.85rem;color:var(--muted)}
+.est .ok{display:none;text-align:center;padding:2rem 0}
+.est.sent .ok{display:block}.est.sent form{display:none}
+.est .ok .ck{width:3.5rem;height:3.5rem;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;margin:0 auto 1rem;font-size:1.4rem}
+.est .ok h3{font-family:var(--display);text-transform:uppercase;font-size:2.4rem;font-weight:400}
+.est .ok p{margin:.75rem auto 1.5rem;max-width:32ch;color:var(--muted)}
+.est .btn{justify-content:center}
+@media (max-width:640px){.h2{font-size:2.75rem;line-height:1.06}}
+.h2,.contact h2,.estb h2{overflow-wrap:break-word}
+.pvline{margin-top:1rem;font-size:.8rem;color:var(--muted)}
+
+.card .ph{height:auto}
+/* preview note: small, hides itself */
+.pv-note{left:10px;bottom:10px;gap:8px;padding:5px 5px 5px 11px;font-size:11px;max-width:min(24rem,calc(100vw - 20px));transition:opacity .6s,transform .6s}
+.pv-note button{width:20px;height:20px;line-height:20px;font-size:11px}
+.pv-note.hide,html:has(.ov.open) .pv-note{opacity:0;transform:translateY(10px);pointer-events:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="liq0"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq1"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq2"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq3"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq4"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq5"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <filter id="liq6"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="ml" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+</svg>
+
+<div class="loader" aria-hidden="true"><div class="lb">Random Solutions</div><div class="ct"><span id="ct">0</span><b>%</b></div></div>
+
+<header class="nav" id="nav"><nav aria-label="Main">
+  <a href="#top" class="logo" aria-label="Random Solutions LLC, back to top"><span class="mono">RS</span><span class="nm">Random Solutions</span></a>
+  <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#area">Area</a><a href="#faq">FAQ</a><a class="call" href="tel:+13374198853">(337) 419-8853</a></div>
+  <div class="mob"><a class="mcall" href="tel:+13374198853" aria-label="Call Random Solutions LLC"><svg aria-hidden="true"><use href="#ph"/></svg>Call</a><button class="burger" data-open="menu" aria-label="Open menu"><i></i><i></i><i></i></button></div>
+</nav></header>
+
+<div class="ov" id="menu" aria-hidden="true" role="dialog" aria-label="Menu">
+  <button class="x" data-close aria-label="Close menu">✕</button>
+  <ul><li><a href="#services" style="--i:0">Services</a></li><li><a href="#work" style="--i:1">Featured work</a></li><li><a href="#how" style="--i:2">How it works</a></li><li><a href="#reviews" style="--i:3">Reviews</a></li><li><a href="#area" style="--i:4">Service area</a></li><li><a href="#faq" style="--i:5">FAQ</a></li><li><a href="#estimate" style="--i:6">Free estimate</a></li></ul>
+  <p class="meta">715 Park Hill Dr, Lake Charles, LA<br>Call or text: <a href="tel:+13374198853">(337) 419-8853</a></p>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="top">
+    <h2 class="disp roles" data-split="lines" data-gate data-lines="Repairs|Carpentry|Trim|Decks">Repairs Carpentry Trim Decks</h2>
+    <div class="desc" data-rv data-gate style="--y:14px;--d:250ms">
+      <p>Handyman and carpentry work in <b>Lake Charles</b>. Repairs, trim, doors, decks, tile and flooring, siding, pressure washing and the <b>honey do list</b> that keeps getting longer.</p>
+      <p class="rate"><i aria-hidden="true">★★★★★</i> 5.0 on Google, 19 reviews</p>
+      <div class="cta"><a class="btn yel" href="#estimate">Free estimate <span class="ar">→</span></a><a class="btn ghost" href="tel:+13374198853">Call (337) 419-8853</a></div>
+    </div>
+  </div>
+  <div class="portrait" aria-hidden="true"><div class="liquid" data-liquid="30" data-f="liq0"><img src="https://images.unsplash.com/photo-1779031242469-ef2e794987b0?auto=format&fit=crop&w=1200&q=80" alt=""></div></div>
+  <h1 class="disp name" aria-label="Random Solutions LLC"><span class="l1" data-split="letters" data-gate>Random</span><span class="l2" data-split="letters" data-gate>Solutions</span></h1>
+  <div class="base"></div>
+  <div class="cue" data-rv data-gate style="--y:0px;--d:600ms">Scroll to see the work</div>
+</section>
+
+<section class="marquee" aria-label="What we do">
+  <div class="track disp" aria-hidden="true">
+    <span>Carpentry</span><span>Repairs</span><span>Trim and Doors</span><span>Decks and Porches</span><span>Tile and Flooring</span><span>Pressure Washing</span><span>Honey Do Lists</span>
+    <span>Carpentry</span><span>Repairs</span><span>Trim and Doors</span><span>Decks and Porches</span><span>Tile and Flooring</span><span>Pressure Washing</span><span>Honey Do Lists</span>
+  </div>
+</section>
+
+<section class="pad" id="about">
+  <div class="story">
+    <div>
+      <p class="eyebrow">The Story</p>
+      <h2 class="disp h2" data-split="lines" data-lines="One call for|the whole list.">One call for the whole list.</h2>
+      <p class="lead" data-rv>Random Solutions LLC is a Lake Charles handyman and carpentry company. Our team takes on carpentry, repairs, tile removal and installation, flooring, siding, pressure washing, landscaping and equipment assembly, so the small fixes and the bigger projects go to one crew.</p>
+      <div class="facts">
+        <div data-rv style="--i:0"><b>5.0</b><span>Google rating</span></div>
+        <div data-rv style="--i:1"><b>19</b><span>Five star Google reviews</span></div>
+        <div data-rv style="--i:2"><b>270</b><span>Facebook followers</span></div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li data-rv style="--i:0"><span class="n">01</span><div><h3>Honest and hardworking</h3><p>Customers keep describing the crew as professional, polite and hardworking. That is the standard on every job, big or small.</p></div></li>
+      <li data-rv style="--i:1"><span class="n">02</span><div><h3>Carpentry that lasts</h3><p>Square cuts, tight joints and trim that stays put. Wood work done the careful way, from a single door to a full porch.</p></div></li>
+      <li data-rv style="--i:2"><span class="n">03</span><div><h3>Inside and out</h3><p>Floors and tile inside, siding, decks, pressure washing and yard work outside. One crew that knows the whole house.</p></div></li>
+      <li data-rv style="--i:3"><span class="n">04</span><div><h3>A fair price, up front</h3><p>You hear the price before the work starts. Reviewers call the pricing fair, and we plan to keep it that way.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pad" id="services" style="padding-top:0">
+  <div class="hrow">
+    <div><p class="eyebrow">Services</p><h2 class="disp h2" data-split="lines" data-lines="Fix it.|Build it.|Finish it.">Fix it. Build it. Finish it.</h2></div>
+    <p class="small">09 / Services</p>
+  </div>
+  <ul class="svc">
+    <li data-rv style="--i:0"><span class="n">01</span><div><h3>Small repairs</h3><p>Sticking doors, loose railings, squeaky boards, broken latches and the little things that never make it to the weekend.</p></div><div class="pr"><p class="t">First hour</p><p class="p">$85</p></div></li>
+    <li data-rv style="--i:1"><span class="n">02</span><div><h3>Carpentry and trim</h3><p>Baseboards, crown, casing, wainscoting and shelving, cut clean and finished ready for paint.</p></div><div class="pr"><p class="t">Per linear ft</p><p class="p">$6</p></div></li>
+    <li data-rv style="--i:2"><span class="n">03</span><div><h3>Doors and windows</h3><p>Interior and exterior doors hung and adjusted, new hardware, window trim and weatherstripping.</p></div><div class="pr"><p class="t">Door hang from</p><p class="p">$185</p></div></li>
+    <li data-rv style="--i:3"><span class="n">04</span><div><h3>Decks and porches</h3><p>Board and step replacement, railings, porch repairs and new builds for backyard evenings.</p></div><div class="pr"><p class="t">Repairs from</p><p class="p">$350</p></div></li>
+    <li data-rv style="--i:4"><span class="n">05</span><div><h3>Drywall patch</h3><p>Holes, cracks and water spots patched, taped, textured and sanded smooth so it disappears under paint.</p></div><div class="pr"><p class="t">Patch from</p><p class="p">$125</p></div></li>
+    <li data-rv style="--i:5"><span class="n">06</span><div><h3>Fixture installs and assembly</h3><p>Lights, fans, shelves, TV mounts, home gym rigs, heavy bags and flat pack furniture, put together right.</p></div><div class="pr"><p class="t">Starting at</p><p class="p">$75</p></div></li>
+    <li data-rv style="--i:6"><span class="n">07</span><div><h3>Honey do lists</h3><p>Send the list, we bring the tools. A block of time to knock out a stack of small jobs in one visit.</p></div><div class="pr"><p class="t">Half day</p><p class="p">$295</p></div></li>
+    <li data-rv style="--i:7"><span class="n">08</span><div><h3>Tile and flooring</h3><p>Old tile pulled up, new tile set, and floors laid that look fantastic for years.</p></div><div class="pr"><p class="t">Per sq ft from</p><p class="p">$4.50</p></div></li>
+    <li data-rv style="--i:8"><span class="n">09</span><div><h3>Siding and pressure washing</h3><p>Siding repairs, plus washing for driveways, walks, decks and the outside of the house.</p></div><div class="pr"><p class="t">Wash from</p><p class="p">$150</p></div></li>
+  </ul>
+  <p class="fine">Prices shown are sample examples for this preview. Random Solutions LLC gives your exact price after looking at the job.</p>
+</section>
+
+<section class="pad" id="work" style="padding-top:0">
+  <div class="hrow">
+    <div><p class="eyebrow">Featured Work</p><h2 class="disp h2" data-split="lines" data-lines="Finished work,|built to last.">Finished work, built to last.</h2></div>
+    <p class="small">04 / Sample projects</p>
+  </div>
+  <ul class="work">
+    <li data-rv><article class="card"><div class="ph liquid" data-liquid="28" data-f="liq1"><img loading="lazy" style="filter:url(#liq1)" src="https://images.unsplash.com/photo-1778731525561-7ff97698d242?auto=format&fit=crop&w=1100&q=80" alt="Narrow hallway with white wainscoting panels and framed art"><span class="veil"></span></div>
+      <div class="row"><div><h3>Hallway wainscoting</h3><p>Raised panel wainscoting and fresh trim to turn a plain hallway into the nicest wall in the house.</p></div><div class="meta"><span>Interior</span><span>2 days</span></div></div>
+      <p class="cat">Carpentry and trim</p></article></li>
+    <li data-rv><article class="card"><div class="ph liquid" data-liquid="28" data-f="liq2"><img loading="lazy" style="filter:url(#liq2)" src="https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1100&q=80" alt="Blue front porch with a black door, white wicker furniture and a hanging swing"><span class="veil"></span></div>
+      <div class="row"><div><h3>Front porch refresh</h3><p>Boards checked and replaced, posts tightened and a porch swing hung strong enough to enjoy every evening.</p></div><div class="meta"><span>Exterior</span><span>3 days</span></div></div>
+      <p class="cat">Decks and porches</p></article></li>
+    <li data-rv><article class="card"><div class="ph liquid" data-liquid="28" data-f="liq3"><img loading="lazy" style="filter:url(#liq3)" src="https://images.unsplash.com/photo-1792630862829-90f519d52d88?auto=format&fit=crop&w=1100&q=80" alt="Grey wooden deck overlooking a grassy backyard with a white fence and large trees"><span class="veil"></span></div>
+      <div class="row"><div><h3>Backyard deck</h3><p>New decking and solid railings stepping down to the yard, built square and finished to handle Louisiana summers.</p></div><div class="meta"><span>Exterior</span><span>1 week</span></div></div>
+      <p class="cat">Decks and porches</p></article></li>
+    <li data-rv><article class="card"><div class="ph liquid" data-liquid="28" data-f="liq4"><img loading="lazy" style="filter:url(#liq4)" src="https://images.unsplash.com/photo-1776482128072-5fd43852163b?auto=format&fit=crop&w=1100&q=80" alt="Hallway with a built in cabinet beside a wooden staircase railing"><span class="veil"></span></div>
+      <div class="row"><div><h3>Built in and stair rail</h3><p>A built in cabinet fitted under the stairs and a wooden railing tightened and refinished to match.</p></div><div class="meta"><span>Interior</span><span>4 days</span></div></div>
+      <p class="cat">Carpentry and trim</p></article></li>
+  </ul>
+  <p class="fine">Stock photos stand in for this preview. Real Random Solutions project photos can go here.</p>
+</section>
+
+<section class="pad" id="how" style="padding-top:0">
+  <div class="hrow">
+    <div><p class="eyebrow">How It Works</p><h2 class="disp h2" data-split="lines" data-lines="First call|to finished.">First call to finished.</h2></div>
+    <p class="small">04 / Simple steps</p>
+  </div>
+  <div class="how">
+    <figure class="ph" data-rv><div class="liquid" data-liquid="20" data-f="liq5" style="position:absolute;inset:0"><img loading="lazy" src="https://images.unsplash.com/photo-1499744349893-0c6de53516e6?auto=format&fit=crop&w=1000&q=80" alt="Assorted hand tools lined up on a wooden shelf"></div><figcaption><b>Right tool, right job.</b> Carpentry, repairs and installs done with care.</figcaption></figure>
+    <div>
+      <ul class="steps">
+        <li data-rv style="--i:0"><span class="n">01</span><div><h3>Call, text or send the form</h3><p>Tell us what needs doing. A photo of the problem or the whole honey do list helps us plan.</p></div></li>
+        <li data-rv style="--i:1"><span class="n">02</span><div><h3>Free estimate</h3><p>We look at the job, measure, and give you a clear price and a start date before anything begins.</p></div></li>
+        <li data-rv style="--i:2"><span class="n">03</span><div><h3>The work gets done</h3><p>The crew shows up on time, protects floors and furniture, and works fast without cutting corners.</p></div></li>
+        <li data-rv style="--i:3"><span class="n">04</span><div><h3>Walkthrough and clean up</h3><p>We walk the finished job with you, sweep up and haul off the scraps. You only see the result.</p></div></li>
+      </ul>
+      <div class="go" data-rv><a class="btn yel" href="#estimate">Start with a free estimate <span class="ar">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="numbers" style="padding-top:0">
+  <div class="hrow"><div><p class="eyebrow">By The Numbers</p><h2 class="disp h2" data-split="lines" data-lines="Every review,|five stars.">Every review, five stars.</h2></div></div>
+  <dl class="stats">
+    <div data-rv style="--i:0"><dd>5.0</dd><dt>Star rating on Google</dt></div>
+    <div data-rv style="--i:1"><dd>19</dd><dt>Google reviews</dt></div>
+    <div data-rv style="--i:2"><dd>19</dd><dt>Of them five star</dt></div>
+    <div data-rv style="--i:3"><dd>270</dd><dt>Followers on Facebook</dt></div>
+  </dl>
+</section>
+
+<section class="pad" id="reviews" style="padding-top:0">
+  <div class="hrow"><div><p class="eyebrow">Voices</p><h2 class="disp h2" data-split="lines" data-lines="What they say.">What they say.</h2></div><p class="small">From Google reviews</p></div>
+  <div class="voices">
+    <ul class="vl" role="tablist" aria-label="Reviews">
+      <li><button role="tab" data-k="0"><span class="i">01</span><span class="w"><span class="nm">Samantha Bludsworth</span><span class="ro">Equipment assembly</span></span><span class="r"></span></button></li>
+      <li><button role="tab" data-k="1"><span class="i">02</span><span class="w"><span class="nm">Shannon McSwain</span><span class="ro">New floors</span></span><span class="r"></span></button></li>
+      <li><button role="tab" data-k="2"><span class="i">03</span><span class="w"><span class="nm">Randy Montie</span><span class="ro">Lawn equipment care</span></span><span class="r"></span></button></li>
+    </ul>
+    <div class="feat">
+      <blockquote>
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <p id="vq" data-split="words" data-lines="“I can’t say enough great things about Random Solutions LLC! They came in and assembled our entire boxing rig and heavy bags, and the experience was outstanding from start to finish.”">“I can’t say enough great things about Random Solutions LLC! They came in and assembled our entire boxing rig and heavy bags, and the experience was outstanding from start to finish.”</p>
+        <footer id="vf">Samantha Bludsworth, Google review</footer>
+      </blockquote>
+      <div class="vp" data-rv><div class="liquid" data-liquid="22" data-f="liq6" style="position:absolute;inset:0"><img id="vimg" loading="lazy" src="https://images.unsplash.com/photo-1772338537689-056082f100a9?auto=format&fit=crop&w=700&h=875&q=80" alt="Hands using a screwdriver to attach a metal bracket to a white surface"></div></div>
+    </div>
+  </div>
+  <div class="hl">
+    <figure data-rv style="--i:0"><blockquote>“HONEST, hardworking, local, does great work and just all-around good people.”</blockquote><figcaption>Review highlight on Google Maps</figcaption></figure>
+    <figure data-rv style="--d:60ms"><blockquote>“They did good work and their price was fair.”</blockquote><figcaption>Review highlight on Google Maps</figcaption></figure>
+    <figure class="more" data-rv style="--d:120ms"><b>5.0</b><a href="https://www.google.com/maps/search/Random+Solutions+LLC+715+Park+Hill+Dr+Lake+Charles+LA" target="_blank" rel="noopener">Read all 19 reviews on Google ↗</a></figure>
+  </div>
+</section>
+
+<section class="pad" id="area" style="padding-top:0">
+  <div class="hrow"><div><p class="eyebrow">Service Area</p><h2 class="disp h2" data-split="lines" data-lines="Home base,|Lake Charles.">Home base, Lake Charles.</h2></div><p class="small">Calcasieu Parish and nearby</p></div>
+  <div class="area">
+    <div>
+      <ul class="towns" data-rv>
+        <li class="home"><span class="t">Lake Charles</span><span class="k">Home base</span></li>
+        <li><span class="t">Sulphur</span><span class="k">Calcasieu</span></li>
+        <li><span class="t">Moss Bluff</span><span class="k">Calcasieu</span></li>
+        <li><span class="t">Westlake</span><span class="k">Calcasieu</span></li>
+        <li><span class="t">Carlyss</span><span class="k">Calcasieu</span></li>
+        <li><span class="t">Iowa</span><span class="k">Calcasieu</span></li>
+      </ul>
+      <p class="note" data-rv>Lake Charles is the home base on Google. The nearby towns are a sample service area for this preview, so call to confirm your address.</p>
+    </div>
+    <div class="mapbox" data-rv>
+      <iframe title="Map of Random Solutions LLC, 715 Park Hill Dr, Lake Charles, LA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=715%20Park%20Hill%20Dr%2C%20Lake%20Charles%2C%20LA%2070605&amp;z=13&amp;output=embed"></iframe>
+      <div class="cap"><p>715 Park Hill Dr, Lake Charles, LA 70605</p><a href="https://www.google.com/maps/search/Random+Solutions+LLC+715+Park+Hill+Dr+Lake+Charles+LA" target="_blank" rel="noopener">Google profile ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="faq" style="padding-top:0">
+  <div class="hrow"><div><p class="eyebrow">FAQ</p><h2 class="disp h2" data-split="lines" data-lines="Good to|know.">Good to know.</h2></div><p class="small">Sample answers for this preview</p></div>
+  <div class="faq" data-rv>
+    <details open><summary>Is the estimate really free?<i></i></summary><p>Yes. Call or send the form, and we look at the job and give you a price before any work starts. No charge for the visit.</p></details>
+    <details><summary>Is my job too small?<i></i></summary><p>Probably not. A loose hinge, one cabinet door or a single drywall hole is fine. Small jobs are easy to group into a honey do visit.</p></details>
+    <details><summary>Do you do tile and flooring?<i></i></summary><p>Yes. Tile removal and installation and new floors are part of the regular work, along with the trim to finish the edges.</p></details>
+    <details><summary>Can you assemble gym equipment and furniture?<i></i></summary><p>Yes. Boxing rigs, heavy bags, home gym gear, shelving and flat pack furniture are all on the list. Tell us what you bought and where it goes.</p></details>
+    <details><summary>Do you work outside too?<i></i></summary><p>Yes. Decks, porches, siding, pressure washing and landscaping are all covered, so the outside can look as good as the inside.</p></details>
+    <details><summary>What are your hours?<i></i></summary><p>Google lists Random Solutions as closing at 6 PM. Call (337) 419-8853 for the full hours and the next open day.</p></details>
+  </div>
+</section>
+
+<section class="estb walnut" id="estimate">
+  <div class="estgrid">
+    <div>
+      <p class="eyebrow">Free Estimate</p>
+      <h2 class="disp h2" data-split="lines" data-lines="Tell us|what needs|fixing.">Tell us what needs fixing.</h2>
+      <p class="lead" data-rv>Fill in the form and it opens a text to Random Solutions with your details, ready to send. Prefer to talk? Call any time during business hours.</p>
+      <div class="direct" data-rv>
+        <a href="tel:+13374198853"><svg aria-hidden="true"><use href="#ph"/></svg>(337) 419-8853</a>
+        <a href="mailto:underthetree33@gmail.com"><svg aria-hidden="true"><use href="#ml"/></svg>underthetree33@gmail.com</a>
+      </div>
+    </div>
+    <div class="est" data-rv>
+      <form data-sms="+13374198853" novalidate>
+        <div class="two">
+          <label><span>Your name</span><input name="name" required placeholder="Jordan Smith" autocomplete="name"></label>
+          <label><span>Phone</span><input name="phone" type="tel" placeholder="(337) 555 0142" autocomplete="tel"></label>
+        </div>
+        <div class="two">
+          <label><span>Job type</span><select name="job"><option>Small repairs</option><option>Carpentry and trim</option><option>Doors and windows</option><option>Decks and porches</option><option>Drywall patch</option><option>Fixture install or assembly</option><option>Honey do list</option><option>Tile and flooring</option><option>Siding or pressure washing</option><option>Something else</option></select></label>
+          <label><span>Best time</span><select name="time"><option>Weekday morning</option><option>Weekday afternoon</option><option>Saturday</option><option>Any time</option></select></label>
+        </div>
+        <label><span>Address or area</span><input name="area" placeholder="Moss Bluff, near Sam Houston Jones Pkwy"></label>
+        <label><span>What needs doing?</span><textarea name="details" rows="3" placeholder="Back porch step is soft, two doors stick, need a ceiling fan hung"></textarea></label>
+        <p class="note">This opens your text app with a message to (337) 419-8853. You can edit it before sending.</p>
+        <button class="btn yel" type="submit"><span class="lbl">Send estimate request</span> <span class="ar">→</span></button>
+      </form>
+      <div class="ok"><div class="ck">✓</div><h3>Almost done</h3><p>Thanks, <span data-first>there</span>. Your text app is open with the request. Hit send and Random Solutions will get back to you.</p><button class="btn ghost" type="button" data-reset>Send another</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <p class="eyebrow">Let's Get It Done</p>
+  <h2 class="disp" data-split="lines" data-lines="Got a list|that keeps|growing?">Got a list that keeps growing?</h2>
+  <p class="lead" data-rv>That is usually where we start. Call, text or send the estimate form and one crew handles all of it.</p>
+  <a class="tel" href="tel:+13374198853" data-rv>(337) 419-8853 <em>↗</em></a>
+  <div class="visit" data-rv>
+    <div><h4>Address</h4><p>715 Park Hill Dr<br>Lake Charles, LA 70605</p></div>
+    <div><h4>Hours</h4><p>Closes 6 PM (Google)<br>Call for full hours.</p></div>
+    <div><h4>Email</h4><a href="mailto:underthetree33@gmail.com">underthetree33@gmail.com</a></div>
+    <div><h4>Facebook</h4><a href="https://www.facebook.com/2Randomsolutions" target="_blank" rel="noopener">Random Solutions LLC ↗</a></div>
+  </div>
+  <div class="bar">
+    <div><p class="disp sig">Random Solutions</p><p class="sm">Handyman and carpentry. Lake Charles, LA.</p><p class="pvline">Preview built by Diland for Random Solutions LLC. Some details are sample content.</p></div>
+    <ul><li><a href="#services">Services</a></li><li><a href="#work">Featured work</a></li><li><a href="#estimate">Free estimate</a></li><li><a href="https://www.google.com/maps/search/Random+Solutions+LLC+715+Park+Hill+Dr+Lake+Charles+LA" target="_blank" rel="noopener">Google reviews</a></li></ul>
+    <p class="cp">© <span data-year>2026</span> Random Solutions LLC.<br>Lake Charles, Louisiana.</p>
+  </div>
+</footer>
+
+<div class="pv-note" role="note"><span>Preview built by Diland for Random Solutions LLC. Some details are sample content.</span><button aria-label="Hide note">✕</button></div>
+
+<script type="module">
+/* ---------- shared preview kit: adaptive grid, Lenis, reveals, modal, menu ---------- */
+const html = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch = matchMedia('(hover: none), (max-width: 768px)').matches;
+function applyAdaptiveGrid() {
+  const FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+  const red = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+  const size = FONT_BASE - (FONT_BASE * red) / 100;
+  if (size > FONT_BASE) html.style.fontSize = size + 'px'; else html.style.removeProperty('font-size');
+}
+applyAdaptiveGrid(); addEventListener('resize', applyAdaptiveGrid);
+try { history.scrollRestoration = 'manual'; } catch (e) {}
+scrollTo(0, 0);
+
+let lenis = null;
+if (!reduce) {
+  try {
+    const m = await import('https://cdn.jsdelivr.net/npm/lenis@1.1.18/+esm');
+    lenis = new m.default({ smoothWheel: true });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  } catch (e) { lenis = null; }
+}
+let locks = 0;
+function lock() { locks++; lenis && lenis.stop(); Object.assign(html.style, { position: 'relative', overflow: 'hidden', height: '100%' }); }
+function unlock() { locks = Math.max(0, locks - 1); if (locks) return; lenis && lenis.start(); html.style.removeProperty('position'); html.style.removeProperty('overflow'); html.style.removeProperty('height'); }
+function goTo(sel) {
+  const el = typeof sel === 'string' ? document.querySelector(sel) : sel; if (!el) return;
+  if (lenis) lenis.scrollTo(el, { offset: 0, duration: 1.4 }); else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  const t = document.querySelector(id); if (!t) return;
+  e.preventDefault(); closeAll(); goTo(t);
+});
+
+/* text splitting: data-split="lines|words|letters"; lines separated by | in data-lines (or text) */
+function split(el) {
+  const mode = el.dataset.split;
+  const src = el.dataset.lines || el.textContent.trim();
+  el.setAttribute('aria-label', src.replace(/\|/g, ' '));
+  let i = 0; const out = [];
+  const lines = src.split('|');
+  for (const line of lines) {
+    if (mode === 'lines') { out.push(`<span class="ln" aria-hidden="true"><span class="li" style="--i:${i++}">${line.trim()}</span></span>`); continue; }
+    const words = line.trim().split(/\s+/);
+    const ws = words.map((w) => {
+      if (mode === 'words') return `<span class="wd"><span class="wi" style="--i:${i++}">${w}</span></span>`;
+      return `<span class="wd">${[...w].map((c) => `<span class="lt"><span class="wi" style="--i:${i++}">${c}</span></span>`).join('')}</span>`;
+    }).join(' ');
+    out.push(lines.length > 1 ? `<span class="ln" aria-hidden="true">${ws}</span>` : `<span aria-hidden="true">${ws}</span>`);
+  }
+  el.innerHTML = out.join('');
+}
+document.querySelectorAll('[data-split]').forEach(split);
+
+/* reveals: [data-rv] get .in once visible; [data-gate] wait for intro ready */
+let ready = false; const gated = []; const readyCbs = [];
+const io = new IntersectionObserver((es) => {
+  for (const e of es) if (e.isIntersecting) {
+    const el = e.target; io.unobserve(el);
+    if (el.hasAttribute('data-gate') && !ready) { gated.push(el); continue; }
+    el.classList.add('in'); el.dispatchEvent(new CustomEvent('reveal'));
+  }
+}, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('[data-rv],[data-split]').forEach((el) => io.observe(el));
+function setReady() {
+  if (ready) return; ready = true; html.classList.add('ready');
+  gated.splice(0).forEach((el) => { el.classList.add('in'); el.dispatchEvent(new CustomEvent('reveal')); });
+  readyCbs.splice(0).forEach((f) => f());
+}
+function onReady(f) { ready ? f() : readyCbs.push(f); }
+
+/* count-up on reveal: data-count="150" data-suffix="+" data-dec="1" */
+function countUp(el, dur = 1600) {
+  const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || '', pre = el.dataset.prefix || '';
+  if (reduce) { el.textContent = pre + to.toFixed(dec) + suf; return; }
+  let t0 = null;
+  const step = (t) => { if (t0 === null) t0 = t; const k = Math.min(1, Math.max(0, (t - t0) / dur)); const e = k >= 1 ? 1 : 1 - Math.pow(1 - k, 3); el.textContent = pre + (to * Math.min(1, Math.max(0, e))).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+document.querySelectorAll('[data-count]').forEach((el) => {
+  el.textContent = (el.dataset.prefix || '') + (0).toFixed(+(el.dataset.dec || 0)) + (el.dataset.suffix || '');
+  const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { o.disconnect(); countUp(el); } }, { threshold: 0.3 });
+  o.observe(el);
+});
+
+/* scroll-progress helper: progress 0 when el top hits viewport bottom, 1 when el bottom hits top */
+function progressOf(el) { const r = el.getBoundingClientRect(); const vh = innerHeight; return Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height))); }
+
+/* overlays: [data-open="id"] opens #id (.open); [data-close] closes; Esc closes */
+const openStack = [];
+function openOv(id) {
+  const ov = document.getElementById(id); if (!ov || ov.classList.contains('open')) return;
+  ov.classList.add('open'); ov.setAttribute('aria-hidden', 'false'); openStack.push(ov); lock();
+  const f = ov.querySelector('[data-autofocus]') || ov.querySelector('input,button'); setTimeout(() => f && f.focus({ preventScroll: true }), 140);
+}
+function closeOv(ov) {
+  if (!ov || !ov.classList.contains('open')) return;
+  ov.classList.remove('open'); ov.setAttribute('aria-hidden', 'true');
+  const i = openStack.indexOf(ov); if (i > -1) openStack.splice(i, 1); unlock();
+  const form = ov.querySelector('form'); if (form) setTimeout(() => { form.reset(); ov.classList.remove('sent'); const b = form.querySelector('[type=submit]'); if (b) { b.disabled = false; b.querySelector('.lbl') && (b.querySelector('.lbl').textContent = b.dataset.label || 'Send'); } }, 350);
+}
+function closeAll() { openStack.slice().forEach(closeOv); }
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); const cur = openStack[openStack.length - 1]; if (cur && cur.id !== o.dataset.open) closeOv(cur); openOv(o.dataset.open); return; }
+  const c = e.target.closest('[data-close]'); if (c) { e.preventDefault(); closeOv(c.closest('.ov')); }
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape' && openStack.length) closeOv(openStack[openStack.length - 1]); });
+
+/* request forms: compose a text message to the business with the details */
+document.querySelectorAll('form[data-sms]').forEach((form) => {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form); const name = (fd.get('name') || '').toString().trim();
+    const lines = [...fd.entries()].filter(([, v]) => v.toString().trim()).map(([k, v]) => `${k[0].toUpperCase() + k.slice(1)}: ${v}`);
+    const body = encodeURIComponent(`Hi, this is a request from your website.\n${lines.join('\n')}`);
+    const b = form.querySelector('[type=submit]'); const lbl = b && b.querySelector('.lbl');
+    if (b) { b.dataset.label = b.dataset.label || (lbl ? lbl.textContent : 'Send'); b.disabled = true; lbl && (lbl.textContent = 'Sending…'); }
+    const ov = form.closest('.ov') || form.parentElement;
+    const first = ov.querySelector('[data-first]'); if (first) first.textContent = name.split(' ')[0] || 'there';
+    setTimeout(() => { ov.classList.add('sent'); location.href = `sms:${form.dataset.sms}?&body=${body}`; }, 650);
+  });
+});
+
+/* preview note */
+const note = document.querySelector('.pv-note button'); if (note) note.addEventListener('click', () => note.parentElement.remove());
+
+/* live year */
+document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+const KIT = { lenis, lock, unlock, goTo, ready: () => ready, setReady, onReady, reduce, touch, progressOf, openOv, closeOv, countUp, split };
+window.KIT = KIT;
+
+/* ---- page ---- */
+const nav = document.getElementById('nav');
+const navSolid = () => nav.classList.toggle('solid', scrollY > 0);
+addEventListener('scroll', navSolid, { passive: true }); navSolid();
+
+/* anchor links land below the sticky header */
+addEventListener('click', (e) => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  const t = document.querySelector(id); if (!t) return;
+  e.preventDefault(); e.stopPropagation();
+  document.querySelectorAll('.ov.open').forEach((o) => closeOv(o));
+  const off = id === '#top' ? 0 : -nav.offsetHeight + 8;
+  if (lenis) lenis.scrollTo(t, { offset: off, duration: 1.2, force: true });
+  else scrollTo({ top: t.getBoundingClientRect().top + scrollY + off, behavior: reduce ? 'auto' : 'smooth' });
+}, true);
+
+/* preview note hides itself after about 6 seconds */
+const pv = document.querySelector('.pv-note');
+if (pv) setTimeout(() => { pv.classList.add('hide'); setTimeout(() => pv.remove(), 700); }, 6000);
+
+/* preloader 0 -> 100, short */
+const loader = document.querySelector('.loader'), ct = document.getElementById('ct');
+lock();
+const t0 = performance.now(), DUR = reduce ? 150 : 1200;
+(function tick(t) {
+  const k = Math.min(1, Math.max(0, (t - t0) / DUR)); ct.textContent = Math.round(k * 100);
+  if (k < 1) return requestAnimationFrame(tick);
+  loader.classList.add('dim');
+  setTimeout(() => { loader.classList.add('out'); setReady(); setTimeout(() => { unlock(); loader.remove(); }, 600); }, reduce ? 0 : 250);
+})(t0);
+
+/* liquid hover distortion (spring on filter attributes) */
+document.querySelectorAll('[data-liquid]').forEach((wrap) => {
+  if (touch) return;
+  const f = document.getElementById(wrap.dataset.f); if (!f) return;
+  const turb = f.querySelector('feTurbulence'), disp = f.querySelector('feDisplacementMap');
+  const max = +wrap.dataset.liquid; let x = 0, v = 0, target = 0, run = false;
+  const host = wrap.closest('figure') || wrap;
+  const step = () => {
+    const a = 140 * (target - x) - 13 * v; v += a / 60; x += v / 60;
+    disp.setAttribute('scale', Math.max(0, 1 + x * (max - 1)).toFixed(2));
+    turb.setAttribute('baseFrequency', Math.max(0.001, 0.009 + x * 0.013).toFixed(4));
+    if (Math.abs(target - x) > 0.001 || Math.abs(v) > 0.001) requestAnimationFrame(step); else run = false;
+  };
+  const go = (t) => { target = t; if (!run) { run = true; requestAnimationFrame(step); } };
+  host.addEventListener('pointerenter', () => go(1)); host.addEventListener('pointerleave', () => go(0));
+});
+
+/* voices: selector replays the word reveal and swaps the photo */
+const V = [
+  { q: '“I can’t say enough great things about Random Solutions LLC! They came in and assembled our entire boxing rig and heavy bags, and the experience was outstanding from start to finish.”', n: 'Samantha Bludsworth, Google review', img: 'photo-1772338537689-056082f100a9', alt: 'Hands using a screwdriver to attach a metal bracket to a white surface' },
+  { q: '“Excellent Service! The crew was professional, fast, and did a beautiful job. Our new floors look fantastic. Highly recommend this team!”', n: 'Shannon McSwain, Google review', img: 'photo-1783125127010-04a506ad3c12', alt: 'Empty modern room with new wood floors and a sputnik chandelier' },
+  { q: '“Excellent work on every job. And thank you for keeping all my lawn equipment maintained. I appreciate you and highly recommend you!”', n: 'Randy Montie, Google review', img: 'photo-1681853108586-f29b4ef5c0fb', alt: 'Neat grassy yard with a fence and a house in the background' }
+];
+V.forEach((v) => { const im = new Image(); im.src = `https://images.unsplash.com/${v.img}?auto=format&fit=crop&w=700&h=875&q=80`; });
+const vbtns = [...document.querySelectorAll('.vl button')];
+const vq = document.getElementById('vq'), vf = document.getElementById('vf'), vimg = document.getElementById('vimg');
+let vcur = 0;
+function pickV(k, anim) {
+  vbtns.forEach((b) => { const on = +b.dataset.k === k; b.parentElement.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+  if (!anim || k === vcur) { vcur = k; return; }
+  vcur = k;
+  const v = V[k];
+  vq.dataset.lines = v.q; split(vq); vq.classList.remove('in'); void vq.offsetWidth;
+  requestAnimationFrame(() => vq.classList.add('in'));
+  vf.textContent = v.n;
+  vimg.classList.add('x');
+  setTimeout(() => { vimg.src = `https://images.unsplash.com/${v.img}?auto=format&fit=crop&w=700&h=875&q=80`; vimg.alt = v.alt; vimg.classList.remove('x'); }, 220);
+}
+vbtns.forEach((b) => { const k = +b.dataset.k; b.addEventListener('click', () => pickV(k, true)); b.addEventListener('focus', () => pickV(k, true)); if (!touch) b.addEventListener('pointerenter', () => pickV(k, true)); });
+pickV(0, false);
+
+/* estimate form: send another */
+document.querySelectorAll('[data-reset]').forEach((b) => b.addEventListener('click', () => {
+  const box = b.closest('.est'); const form = box.querySelector('form');
+  form.reset(); box.classList.remove('sent');
+  const s = form.querySelector('[type=submit]'); s.disabled = false; const l = s.querySelector('.lbl'); if (l) l.textContent = s.dataset.label || 'Send estimate request';
+}));
+</script>
+</body>
+</html>
