@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smith’s Home Services | Painting, Repairs and Pressure Washing in Abingdon, VA</title>
+<meta name="description" content="Smith’s Home Services paints, stains, pressure washes and handles small home repairs across Abingdon and the Tri-Cities. 5.0 from 38 Google reviews. Free estimates: (276) 698-5610.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* ---------- tokens: Blue Ridge Highlands ---------- */
+:root{
+  --canvas:#faf7f1;          /* warm white */
+  --surface-sage:#e6eadf;    /* sage wash sections */
+  --surface-dark:#26333f;    /* deep slate */
+  --ink:#22303b;
+  --ink-muted:rgba(34,48,59,.66);
+  --ink-faint:rgba(34,48,59,.42);
+  --on-dark:#faf7f1;
+  --on-dark-muted:rgba(250,247,241,.7);
+  --on-dark-faint:rgba(250,247,241,.45);
+  --line:rgba(34,48,59,.22);
+  --line-strong:rgba(34,48,59,.42);
+  --line-on-dark:rgba(250,247,241,.24);
+  --slate:#4f6b82;
+  --sage:#7f9172;
+  --barn:#9b3b2e;
+  --barn-deep:#82301f;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --quart:cubic-bezier(.165,.84,.44,1);
+}
+/* ---------- reset + adaptive rem grid ---------- */
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{font-size:16px;scroll-behavior:auto}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+@media (min-width:1921px){html{font-size:16px}}
+html,body{overflow-x:clip}
+body{background:var(--canvas);color:var(--ink);font-family:"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.12;overflow-wrap:break-word}
+::selection{background:var(--ink);color:var(--canvas)}
+.wrap{max-width:120rem;margin-inline:auto;width:100%}
+.sec{border-top:1px dashed var(--line);padding:6rem 1.5rem;scroll-margin-top:5rem;position:relative}
+@media (min-width:1024px){.sec{padding:8rem 3rem}}
+.sec.sage{background:var(--surface-sage)}
+.sec.light{background:var(--canvas)}
+.accent{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;color:var(--barn)}
+.dark .accent{color:#e7b7a8}
+.grid12{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem}
+.grid12>*{min-width:0}
+@media (min-width:1024px){.grid12{grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
+
+/* ---------- primitives ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--ink-muted);font-weight:500}
+.eyebrow::before{content:"";width:2rem;height:1px;background:currentColor;flex:none}
+.dark .eyebrow{color:var(--on-dark-muted)}
+.sh{max-width:18ch;font-size:2.25rem;color:var(--ink)}
+@media (min-width:640px){.sh{font-size:3rem}}
+@media (min-width:1024px){.sh{font-size:4.5rem}}
+.sh-wrap .eyebrow{margin-bottom:1.5rem}
+.cta{display:inline-flex;align-items:center;gap:.75rem;padding:1rem 2rem;min-height:3rem;font-size:.875rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500;transition:background .3s,color .3s,opacity .3s,border-color .3s;white-space:nowrap}
+.cta .arr{display:inline-block;transition:transform .4s var(--ease)}
+.cta.solid{background:var(--barn);color:#fff}
+.cta.solid:hover{background:var(--barn-deep)}
+.cta.ink{background:var(--ink);color:var(--canvas)}
+.cta.ink:hover{opacity:.9}
+.cta.ghost{border:1px dashed var(--line-strong);color:var(--ink)}
+.cta.ghost:hover{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
+.dark .cta.solid{background:var(--canvas);color:var(--ink)}
+.dark .cta.solid:hover{background:#fff}
+.dark .cta.ghost{border-color:var(--line-on-dark);color:var(--on-dark)}
+.dark .cta.ghost:hover{background:var(--canvas);color:var(--ink)}
+@media (hover:hover) and (min-width:769px){.cta:hover .arr{transform:translateX(.4rem)}}
+.note{font-size:.8125rem;color:var(--ink-faint);letter-spacing:.02em}
+.dark .note{color:var(--on-dark-faint)}
+
+/* ---------- motion (JS gated) ---------- */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.16em;margin-bottom:-.16em;padding-right:.02em}
+.wi{display:inline-block}
+.js [data-lines] .wi{transform:translateY(112%);opacity:0;transition:transform .72s var(--ease),opacity .72s var(--ease);transition-delay:var(--d,0ms)}
+.js [data-lines].in .wi{transform:none;opacity:1}
+.ww{display:inline-block}
+.js [data-words] .ww{transform:translateY(.8rem);opacity:0;transition:transform .62s var(--quart),opacity .62s var(--quart);transition-delay:var(--d,0ms)}
+.js [data-words].in .ww{transform:none;opacity:1}
+.js [data-fade]{opacity:0;transition:opacity .6s var(--ease);transition-delay:var(--d,0ms)}
+.js [data-up]{opacity:0;transform:translateY(2.5rem);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.js [data-fade].in,.js [data-up].in{opacity:1;transform:none}
+
+/* ---------- signature: plates that start desaturated and take color like fresh paint ---------- */
+.plate{position:relative;overflow:hidden;background:#d9dcd3}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plate .bw{filter:grayscale(1) contrast(1.04) brightness(1.02)}
+.plate .clr{clip-path:inset(0 0 0 0)}
+.plate::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;pointer-events:none;opacity:0;
+  background:linear-gradient(to top,rgba(250,247,241,0) 0%,rgba(250,247,241,.28) 50%,rgba(250,247,241,0) 100%)}
+.js .plate{opacity:0;transform:translateY(3.5rem) scale(1.04);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.js .plate.in{opacity:1;transform:none}
+.js .plate .clr{clip-path:inset(100% 0 0 0);transition:clip-path 1.35s cubic-bezier(.65,.05,.25,1)}
+.js .plate.painted .clr{clip-path:inset(0 0 0 0)}
+.js .plate.painted::after{animation:wetedge 1.35s cubic-bezier(.65,.05,.25,1) forwards}
+@keyframes wetedge{0%{transform:translateY(50%);opacity:.95}85%{opacity:.7}100%{transform:translateY(-625%);opacity:0}}
+.zoom .plate img{transition:transform .7s var(--ease),clip-path 1.35s cubic-bezier(.65,.05,.25,1)}
+@media (hover:hover) and (min-width:769px){.zoom:hover .plate img{transform:scale(1.06)}}
+.js .zoom .plate .clr{transition:clip-path 1.35s cubic-bezier(.65,.05,.25,1),transform .7s var(--ease)}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset-inline:0;top:0;z-index:50;color:var(--ink);transition:background .35s,box-shadow .35s,padding .35s}
+.hdr.scrolled{background:#faf7f1;box-shadow:0 1px 0 var(--line)}
+.hdr-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1rem;padding:1rem 1.5rem;max-width:120rem;margin-inline:auto}
+@media (min-width:1024px){.hdr-in{grid-template-columns:1fr auto 1fr;padding:1.25rem 3rem}}
+.hdr-left{display:none}
+@media (min-width:1024px){.hdr-left{display:block}}
+.hdr-left p:first-child{font-size:.875rem;letter-spacing:-.01em}
+.hdr-left p:last-child{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-muted)}
+.logo{display:inline-flex;align-items:center;gap:.75rem;justify-self:start;min-width:0}
+@media (min-width:1024px){.logo{justify-self:center}}
+.logo .dia{width:.625rem;height:.625rem;border:1px solid var(--barn);transform:rotate(45deg);flex:none;background:var(--barn)}
+.logo span{font-family:"Playfair Display",serif;font-style:italic;text-transform:lowercase;font-size:1.25rem;letter-spacing:.03em;white-space:nowrap}
+.logo .long{display:inline}.logo .short{display:none}
+@media (max-width:640px){.logo .long{display:none}.logo .short{display:inline}.menu-btn>span:first-child{display:none}}
+.hdr-right{display:flex;align-items:center;gap:1.5rem;justify-self:end}
+.nav{display:none;gap:2rem}
+@media (min-width:1024px){.nav{display:flex}}
+.nav a{display:inline-flex;align-items:center;gap:.5rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500}
+.nav a::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--barn);opacity:0;transition:opacity .3s}
+.nav a:hover::before{opacity:1}
+.hdr-call{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700;padding:.7rem 1rem;min-height:2.75rem;background:var(--barn);color:#fff}
+.hdr-call .num{display:none}
+@media (min-width:1024px){.hdr-call .num{display:inline}.hdr-call .lbl{display:none}}
+.menu-btn{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;padding:0 .25rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:500}
+.menu-btn .bars{display:flex;flex-direction:column;gap:.375rem}
+.menu-btn .bars i{display:block;height:1px;width:1.5rem;background:currentColor}
+@media (min-width:1024px){.menu-btn{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;padding:7.5rem 1.5rem 4rem;display:flex;align-items:center}
+@media (min-width:1024px){.hero{padding:8.5rem 3rem 3.5rem}}
+.hero .grid12{align-items:center}
+@media (min-width:1024px){.hero-copy{grid-column:1 / span 6}.hero-plate{grid-column:7 / span 6}}
+.hero h1{max-width:13ch;font-size:3.4rem;line-height:1.04;margin-top:1.5rem}
+@media (min-width:640px){.hero h1{font-size:4.5rem}}
+@media (min-width:1024px){.hero h1{font-size:5.6rem}}
+.hero .lead{max-width:46ch;font-size:1.125rem;line-height:1.625;color:var(--ink-muted);margin-top:2rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.25rem}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:2.75rem;border-top:1px solid var(--line);padding-top:1.75rem}
+.facts dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-faint)}
+.facts dd{font-size:.9375rem;margin-top:.3rem}
+.facts .stars{color:var(--barn);letter-spacing:.1em}
+@media (max-width:1023px){.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.facts div:last-child{grid-column:1 / -1}}
+.hero-plate .plate{aspect-ratio:4 / 5;width:100%;max-height:calc(100svh - 11rem)}
+@media (max-width:1023px){.hero-plate .plate{aspect-ratio:4 / 4.4;max-height:none}}
+.hero-tag{position:absolute;left:1rem;bottom:1rem;z-index:2;background:var(--canvas);color:var(--ink);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:.55rem .8rem}
+
+/* ---------- statement + proof ---------- */
+.statement{padding:7rem 1.5rem}
+@media (min-width:1024px){.statement{padding:9rem 3rem}}
+.statement .inner{max-width:80rem;margin-inline:auto}
+.statement .big{font-family:"Playfair Display",serif;font-size:1.875rem;line-height:1.3;margin-top:3rem;color:var(--ink)}
+@media (min-width:640px){.statement .big{font-size:2.25rem}}
+@media (min-width:1024px){.statement .big{font-size:3rem;line-height:1.25}}
+.sig{display:block;margin-top:2.5rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.25rem;color:var(--ink-muted)}
+.proof{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:4.5rem;border-top:1px dashed var(--line)}
+@media (min-width:768px){.proof{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}}
+.proof>div{padding:2rem 0;border-bottom:1px dashed var(--line);min-width:0}
+@media (min-width:768px){.proof>div{border-bottom:0}}
+.proof .n{font-family:"Playfair Display",serif;font-size:4rem;line-height:1;color:var(--ink)}
+.proof .n small{font-size:1.5rem;color:var(--barn);margin-left:.4rem;letter-spacing:.08em}
+.proof p{margin-top:.9rem;color:var(--ink-muted);max-width:30ch}
+.proof a{border-bottom:1px solid var(--line-strong)}
+
+/* ---------- painting (featured works zig-zag) ---------- */
+.works-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:4rem;margin-top:4rem}
+@media (min-width:1024px){.works-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;row-gap:3.5rem;margin-top:5rem;align-items:start}
+  .works-grid article{grid-column:1 / span 6}
+  .works-grid article:nth-child(even){grid-column:7 / span 6;margin-top:6rem}
+}
+.works-grid article{min-width:0}
+.works-grid .par{will-change:transform}
+.works-grid figcaption{border-top:1px dashed var(--line);margin-top:1.5rem;padding-top:1.25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem}
+.works-grid h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500;letter-spacing:-.01em}
+.works-grid figcaption p{font-size:.9375rem;color:var(--ink-muted);margin-top:.3rem;max-width:44ch}
+.works-grid .tag{font-family:"Playfair Display",serif;font-style:italic;font-size:1rem;white-space:nowrap;color:var(--slate)}
+.r32{aspect-ratio:3 / 2}.r34{aspect-ratio:3 / 4}
+
+
+/* ---------- pinned dark CTA ---------- */
+.dark{background:var(--surface-dark);color:var(--on-dark)}
+.pin{min-height:92svh;display:flex;align-items:center;padding:6rem 1.5rem;border-top:1px dashed var(--line)}
+@media (min-width:1024px){.pin{padding:6rem 3rem}}
+.pin .grid12{align-items:center}
+.pin-copy{max-width:34rem}
+@media (min-width:1024px){.pin-copy{grid-column:1 / span 6}.pin-img{grid-column:8 / span 5}}
+.pin h2{font-size:2.25rem;color:var(--on-dark);margin-top:1.5rem}
+@media (min-width:640px){.pin h2{font-size:3rem}}
+@media (min-width:1024px){.pin h2{font-size:3.75rem}}
+.pin .body{margin-top:2rem;font-size:1.125rem;line-height:1.625;color:var(--on-dark-muted)}
+.pin .ctas{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.5rem}
+.pin-img .plate{aspect-ratio:3 / 4;max-height:78svh;width:100%}
+
+/* ---------- repairs (principles cards) ---------- */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem 3rem;margin-top:4rem}
+@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards article{border-top:1px dashed var(--line-strong);padding-top:2rem;display:flex;flex-direction:column;min-width:0}
+.cards .idx{font-family:"Playfair Display",serif;font-size:1.5rem;color:var(--slate)}
+.cards h3{font-family:"Satoshi",sans-serif;font-weight:500;font-size:1.25rem;line-height:1.25;margin-top:1.25rem}
+.cards p{margin-top:.75rem;line-height:1.625;color:var(--ink-muted)}
+.cards .from{margin-top:1.25rem;font-family:"Playfair Display",serif;font-size:1.25rem;color:var(--ink)}
+.cards .from em{font-style:normal;font-family:"Satoshi",sans-serif;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-right:.5rem}
+.sec-foot{margin-top:3rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem 2rem}
+
+/* ---------- washing (about) ---------- */
+@media (min-width:1024px){.about-l{grid-column:1 / span 7}.about-r{grid-column:8 / span 5}}
+.about-l h2{max-width:17ch;font-size:2.25rem;line-height:1.1;margin-top:2rem}
+@media (min-width:640px){.about-l h2{font-size:3rem}}
+@media (min-width:1024px){.about-l h2{font-size:3.75rem}}
+.about-r p{max-width:52ch;line-height:1.625;color:var(--ink-muted)}
+.about-r p+p{margin-top:1.5rem}
+.photos3{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;margin-top:4rem}
+@media (min-width:640px){.photos3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.photos3{margin-top:5rem}}
+.photos3 figure{min-width:0}
+.photos3 figcaption{font-size:.875rem;color:var(--ink-muted);margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2rem;margin-top:4rem;border-top:1px dashed var(--line);padding-top:2.5rem}
+@media (min-width:640px){.ledger{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ledger>div{min-width:0}
+.ledger dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-faint)}
+.ledger dd{margin-top:.5rem;font-family:"Playfair Display",serif;font-size:1.5rem}
+
+/* ---------- process ---------- */
+@media (min-width:1024px){.proc-l{grid-column:1 / span 5}.proc-r{grid-column:6 / span 7}.proc-sticky{position:sticky;top:7rem}}
+.proc-sticky .plate{aspect-ratio:4 / 3;margin-top:3rem;max-width:34rem}
+.steps{list-style:none}
+.steps li{border-top:1px dashed var(--line);padding:2.5rem 0;display:flex;flex-direction:column;gap:1rem}
+@media (min-width:640px){.steps li{flex-direction:row;gap:3rem;padding:3rem 0}}
+.steps .num{font-family:"Playfair Display",serif;font-size:4.5rem;line-height:1;color:var(--ink-faint);flex:none;min-width:7rem}
+@media (min-width:640px){.steps .num{font-size:6rem;min-width:9rem}}
+.steps h3{font-family:"Satoshi",sans-serif;font-weight:500;font-size:1.5rem}
+@media (min-width:640px){.steps .txt{padding-top:.75rem}}
+@media (min-width:1024px){.steps h3{font-size:1.875rem}}
+.steps p{margin-top:1rem;max-width:48ch;font-size:1.125rem;line-height:1.625;color:var(--ink-muted)}
+
+/* ---------- price guide (acquire) ---------- */
+.acq-head{display:flex;flex-direction:column;gap:2rem}
+@media (min-width:1024px){.acq-head{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.acq-head .lead{max-width:42ch;line-height:1.625;color:var(--ink-muted)}
+.prices{display:grid;grid-template-columns:minmax(0,1fr);column-gap:2.5rem;margin-top:4rem}
+@media (min-width:768px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prices .row{border-top:1px dashed var(--line);padding:1.5rem 0;display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;min-width:0}
+.prices h3{font-family:"Satoshi",sans-serif;font-weight:500;font-size:1.2rem}
+.prices .row p{font-size:.875rem;color:var(--ink-muted);margin-top:.35rem}
+.prices .row .kind{font-size:.7rem;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-faint);margin-top:.35rem}
+.prices .amt{font-family:"Playfair Display",serif;font-size:1.5rem;white-space:nowrap;color:var(--ink)}
+.prices .amt small{display:block;font-family:"Satoshi",sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);text-align:right;margin-top:.2rem}
+.acq-foot{margin-top:3.5rem;display:flex;flex-direction:column;align-items:center;gap:1rem;text-align:center}
+
+/* ---------- estimate (pinned centered) ---------- */
+.est{scroll-margin-top:4rem}
+.est .inner{max-width:52rem;margin-inline:auto;width:100%}
+.est .center{text-align:center}
+.est .center .eyebrow{justify-content:center}
+.est h2{margin-top:1.5rem}
+.est .body{max-width:40rem;margin-inline:auto}
+.form{margin-top:3rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;text-align:left}
+@media (min-width:640px){.form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.form>*{min-width:0}
+.form label{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--on-dark-muted);margin-bottom:.5rem}
+.form input,.form select,.form textarea{width:100%;border:1px dashed var(--line-on-dark);background:rgba(250,247,241,.05);padding:.95rem 1rem;color:var(--on-dark);font-size:1rem;min-height:3.1rem;border-radius:0}
+.form select option{color:#22303b}
+.form textarea{min-height:7.5rem;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:1px solid var(--canvas);outline-offset:0}
+.form .full{grid-column:1 / -1}
+.form .actions{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:center;margin-top:.75rem}
+.form .note{grid-column:1 / -1;text-align:center}
+
+/* ---------- reviews ---------- */
+.revs{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;margin-top:4rem}
+@media (min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.revs figure{border-top:1px dashed var(--line-strong);padding-top:2rem;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.revs blockquote{font-family:"Playfair Display",serif;font-size:1.25rem;line-height:1.55;color:var(--ink)}
+@media (min-width:1024px){.revs blockquote{font-size:1.4rem}}
+.revs figcaption{margin-top:2.5rem}
+.revs figcaption p:first-child{font-size:1rem}
+.revs figcaption p:last-child{font-size:.875rem;color:var(--ink-muted);margin-top:.25rem}
+.revs .stars{color:var(--barn);letter-spacing:.14em;font-size:.95rem;margin-bottom:1rem}
+.rate-card{background:var(--surface-dark);color:var(--on-dark);padding:2rem;border-top:0 !important}
+.rate-card .big{font-family:"Playfair Display",serif;font-size:5rem;line-height:1}
+.rate-card p{color:var(--on-dark-muted);margin-top:1rem;line-height:1.6}
+.rate-card .stars{color:#e7b7a8}
+.rate-card a{display:inline-block;margin-top:1.75rem;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--on-dark-faint);padding-bottom:.2rem;color:var(--on-dark)}
+
+/* ---------- service area (exhibitions) ---------- */
+.area-top{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem;margin-bottom:3.5rem}
+@media (min-width:1024px){.area-top{grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem;align-items:end}.area-top .sh-wrap{grid-column:1 / span 6}.area-top .area-lead{grid-column:8 / span 5}}
+.area-lead{line-height:1.625;color:var(--ink-muted);max-width:44ch}
+.towns{list-style:none;display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.towns{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}}
+@media (min-width:1024px){.towns{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.towns li{border-top:1px dashed var(--line-strong);padding:1.5rem 0;display:flex;align-items:baseline;gap:1.25rem;min-width:0}
+.towns .i{font-family:"Playfair Display",serif;font-size:.875rem;color:var(--ink-muted)}
+.towns .t{font-family:"Playfair Display",serif;font-size:1.4rem}
+@media (min-width:1024px){.towns .t{font-size:1.6rem}}
+.towns .s{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-left:auto;white-space:nowrap}
+.area-media{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;margin-top:3rem}
+@media (min-width:900px){.area-media{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.area-media>*{min-width:0}
+.area-media .plate{aspect-ratio:16 / 10;height:100%}
+.map{position:relative;aspect-ratio:16 / 10;border:1px dashed var(--line-strong);background:#dfe3d8}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.75)}
+.map-link{display:inline-block;margin-top:1rem;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--line-strong);padding-bottom:.2rem}
+
+/* ---------- faq ---------- */
+@media (min-width:1024px){.faq-l{grid-column:1 / span 4}.faq-r{grid-column:5 / span 8}}
+.qa{border-top:1px dashed var(--line-strong)}
+.qa:last-child{border-bottom:1px dashed var(--line-strong)}
+.qa h3{font-family:"Satoshi",sans-serif}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:1.75rem 0;text-align:left}
+.qa .q{font-size:1.2rem;font-weight:500;color:var(--ink)}
+@media (min-width:1024px){.qa .q{font-size:1.4rem}}
+.qa .plus{font-family:"Playfair Display",serif;font-size:1.75rem;line-height:1;transition:transform .45s var(--ease);flex:none;color:var(--barn)}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .panel{height:0;opacity:0;overflow:hidden;transition:height .55s var(--ease),opacity .55s var(--ease)}
+.qa.open .panel{opacity:1}
+.qa .panel p{padding-bottom:2rem;max-width:60ch;font-size:1.0625rem;line-height:1.65;color:var(--ink-muted)}
+
+/* ---------- footer ---------- */
+.foot{background:var(--surface-dark);color:var(--on-dark);padding:6rem 1.5rem 3rem}
+@media (min-width:1024px){.foot{padding:6rem 3rem 3rem}}
+.foot .grid12{gap:3rem}
+@media (min-width:1024px){.f-brand{grid-column:1 / span 5}.f-c1{grid-column:6 / span 2}.f-c2{grid-column:8 / span 2}.f-c3{grid-column:10 / span 3}}
+.foot .logo{justify-self:start}
+.foot .logo span{font-size:1.4rem}
+.f-tag{margin-top:1.5rem;max-width:28ch;font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--on-dark-muted)}
+.f-contact{margin-top:2rem;display:flex;flex-direction:column;gap:.6rem}
+.f-contact a{font-size:.875rem;text-transform:uppercase;letter-spacing:.14em;overflow-wrap:anywhere}
+.f-contact a:hover{color:var(--on-dark-muted)}
+.foot h4{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--on-dark-faint)}
+.foot ul{list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.foot ul a,.foot ul span{color:var(--on-dark-muted);transition:color .3s}
+.foot ul a:hover{color:var(--on-dark)}
+.giant{margin-top:5rem;overflow:hidden;text-align:center;font-weight:900;text-transform:uppercase;font-size:17vw;line-height:.82;letter-spacing:-.04em;color:rgba(250,247,241,.09);padding-bottom:.04em;white-space:nowrap}
+.legal{margin-top:3rem;border-top:1px dashed var(--line-on-dark);padding-top:2rem;display:flex;flex-direction:column;gap:1rem;font-size:.875rem;color:var(--on-dark-faint)}
+@media (min-width:640px){.legal{flex-direction:row;justify-content:space-between}}
+.legal p{max-width:62ch;line-height:1.6}
+
+/* ---------- modal menu ---------- */
+.mm{position:fixed;inset:0;z-index:60;color:var(--on-dark);visibility:hidden;pointer-events:none}
+.mm.open{visibility:visible;pointer-events:auto}
+.mm .panel-bg{position:absolute;inset:0;background:var(--surface-dark);transform-origin:top;transform:scaleY(0);transition:transform .6s var(--ease)}
+.mm.open .panel-bg{transform:scaleY(1)}
+.mm .content{position:relative;height:100%;display:flex;flex-direction:column;padding:1.25rem 1.5rem 2.5rem}
+.mm .top{display:flex;justify-content:space-between;align-items:center}
+.mm .top span{font-size:.75rem;text-transform:uppercase;letter-spacing:.28em;color:var(--on-dark-faint)}
+.mm .top button{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;min-height:2.75rem}
+.mm nav{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.5rem}
+.mm nav a{display:flex;align-items:baseline;gap:1.25rem;opacity:0;transform:translateY(1.5rem);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.mm.open nav a{opacity:1;transform:none;transition-delay:calc(180ms + var(--i) * 70ms)}
+.mm nav .i{width:2rem;font-size:.875rem;color:var(--on-dark-muted)}
+.mm nav .l{font-family:"Playfair Display",serif;font-size:2.6rem;line-height:1.15}
+.mm nav a:hover .l{font-style:italic}
+.mm .bottom{border-top:1px dashed var(--line-on-dark);padding-top:1.5rem;display:flex;flex-direction:column;gap:.5rem;opacity:0;transition:opacity .4s}
+.mm.open .bottom{opacity:1;transition-delay:.55s}
+.mm .bottom a{font-size:1.125rem}
+.mm .bottom span{font-size:.875rem;color:var(--on-dark-muted)}
+html.locked{overflow:hidden;height:100%}
+
+/* ---------- preview pill ---------- */
+.pv-note{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;align-items:center;gap:8px;max-width:min(290px,calc(100vw - 24px));padding:6px 6px 6px 12px;border-radius:999px;background:#141b21;color:#f1ede2;font:500 11px/1.3 "Satoshi",system-ui,sans-serif;box-shadow:0 8px 24px -8px rgba(0,0,0,.55);transition:opacity .6s,transform .6s}
+.pv-note.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pv-note button{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:12px;line-height:22px;flex:none}
+
+@media (prefers-reduced-motion:reduce){
+  .js [data-lines] .wi,.js [data-words] .ww,.js [data-fade],.js [data-up],.js .plate{opacity:1 !important;transform:none !important;transition:none !important}
+  .js .plate .clr{clip-path:inset(0 0 0 0) !important;transition:none !important}
+  .js .plate::after{display:none}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <div class="hdr-left">
+      <p>Painting, repairs and pressure washing</p>
+      <p>Abingdon and the Tri-Cities</p>
+    </div>
+    <a class="logo" href="#top" aria-label="Smith’s Home Services, back to top"><i class="dia" aria-hidden="true"></i><span class="long">smith’s home services</span><span class="short">smith’s</span></a>
+    <div class="hdr-right">
+      <nav class="nav" aria-label="Primary">
+        <a href="#painting">Painting</a>
+        <a href="#repairs">Repairs</a>
+        <a href="#washing">Washing</a>
+      </nav>
+      <a class="hdr-call" href="tel:+12766985610"><span class="lbl">Call</span><span class="num">(276) 698-5610</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><span>Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="Smith’s Home Services">
+  <div class="wrap grid12">
+    <div class="hero-copy">
+      <span class="eyebrow" data-fade>Painting and home services, Abingdon VA</span>
+      <h1 data-lines data-stagger="110">Your home, <span class="accent">freshly</span> painted.</h1>
+      <p class="lead" data-words data-delay="380">Interior and exterior painting, cabinet refinishing, deck and fence staining, small home repairs and pressure washing, by a small local crew that treats your house like it is our own.</p>
+      <div class="ctas" data-up data-delay="560">
+        <a class="cta solid" href="#estimate">Free estimate <span class="arr">→</span></a>
+        <a class="cta ghost" href="tel:+12766985610">Call (276) 698-5610 <span class="arr">→</span></a>
+      </div>
+      <dl class="facts" data-fade data-delay="700">
+        <div><dt>Google rating</dt><dd><span class="stars" aria-hidden="true">★★★★★</span> 5.0 from 38</dd></div>
+        <div><dt>Serving</dt><dd>Abingdon and the Tri-Cities</dd></div>
+        <div><dt>Hours</dt><dd>Open 24 hours</dd></div>
+      </dl>
+    </div>
+    <div class="hero-plate">
+      <div class="plate" data-delay="150">
+        <img class="bw" src="https://images.unsplash.com/photo-1774977737078-7ccc2ac697e6?auto=format&fit=crop&w=1100&q=80" alt="" aria-hidden="true">
+        <img class="clr" src="https://images.unsplash.com/photo-1774977737078-7ccc2ac697e6?auto=format&fit=crop&w=1100&q=80" alt="Painter on a ladder rolling fresh red paint onto a building wall">
+        <span class="hero-tag">Exterior repaints</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROOF / STATEMENT ================= -->
+<section class="sec light statement" id="proof">
+  <div class="inner">
+    <span class="eyebrow" data-fade>Why neighbors call us</span>
+    <p class="big" data-words data-stagger="22">We are a small local business in the Tri-Cities, here to bring pride and passion back into caring for homes. Clean lines, honest prices, and a yard left tidier than we found it.</p>
+    <span class="sig" data-up data-delay="250">Smith’s Home Services, Abingdon</span>
+    <div class="proof">
+      <div data-up><div class="n">5.0<small aria-hidden="true">★★★★★</small></div><p>Average rating on Google. <a href="https://www.google.com/maps/place/Smith%E2%80%99s+Home+Services/data=!4m7!3m6!1s0x6640491e42aabe85:0x1cc61c0db377d8a0!8m2!3d36.558822!4d-82.0786025!16s%2Fg%2F11y3jlm8yc!19sChIJhb6qQh5JQGYRoNh3sw0cxhw" target="_blank" rel="noopener noreferrer">See the reviews</a></p></div>
+      <div data-up data-delay="90"><div class="n">38</div><p>Google reviews, and every single one is five stars.</p></div>
+      <div data-up data-delay="180"><div class="n">24h</div><p>Listed open 24 hours on Google. Call or text whenever it suits you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAINTING ================= -->
+<section class="sec light" id="painting">
+  <div class="wrap">
+    <div class="sh-wrap">
+      <span class="eyebrow" data-fade>Painting and staining</span>
+      <h2 class="sh" data-lines>Painting, <span class="accent">inside</span> and out.</h2>
+    </div>
+    <div class="works-grid">
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1779119507174-377fd3d44785?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1779119507174-377fd3d44785?auto=format&fit=crop&w=1300&q=80" alt="Freshly painted room with light green walls, a window and a wood floor"></div>
+        <figcaption><div><h3>Interior rooms</h3><p>Walls, ceilings, trim and doors. Furniture moved, floors covered, crisp cut lines.</p></div><span class="tag">Interior</span></figcaption>
+      </figure></div></article>
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1759406066673-f76869a4e6db?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1759406066673-f76869a4e6db?auto=format&fit=crop&w=1300&q=80" alt="Painter working along the side of a brick house"></div>
+        <figcaption><div><h3>Exterior painting</h3><p>Siding, trim, shutters, porches and brick. Washed, scraped and primed first.</p></div><span class="tag">Exterior</span></figcaption>
+      </figure></div></article>
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1682888818589-404faaa4dbc9?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1682888818589-404faaa4dbc9?auto=format&fit=crop&w=1300&q=80" alt="Kitchen with smooth white painted cabinets and gold handles"></div>
+        <figcaption><div><h3>Kitchen cabinets</h3><p>Cleaned, sanded and sprayed for a smooth, hard wearing finish without a full remodel.</p></div><span class="tag">Cabinets</span></figcaption>
+      </figure></div></article>
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1613544723412-b331bda01e87?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1613544723412-b331bda01e87?auto=format&fit=crop&w=1300&q=80" alt="Stained wooden deck with a table and chairs"></div>
+        <figcaption><div><h3>Deck staining</h3><p>Washed, brightened and stained to bring the grain back and keep the weather out.</p></div><span class="tag">Decks</span></figcaption>
+      </figure></div></article>
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1792630861987-89cf881cb371?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1792630861987-89cf881cb371?auto=format&fit=crop&w=1300&q=80" alt="Room painted blue with white closet doors and dark hardwood floor"></div>
+        <figcaption><div><h3>Color changes</h3><p>Bold blues, soft sages, accent walls. Two coats, clean edges, no ghosting.</p></div><span class="tag">Color</span></figcaption>
+      </figure></div></article>
+      <article><div class="par"><figure>
+        <div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1773005527904-318c3d890b69?auto=format&fit=crop&w=1300&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1773005527904-318c3d890b69?auto=format&fit=crop&w=1300&q=80" alt="Dark stained wooden fence running across a rural field with trees"></div>
+        <figcaption><div><h3>Fence staining</h3><p>Board fences and farm fences stained and sealed so they stay handsome for years.</p></div><span class="tag">Fences</span></figcaption>
+      </figure></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PINNED CTA 1 ================= -->
+<section class="pin dark" aria-label="Free estimates">
+  <div class="wrap grid12">
+    <div class="pin-copy">
+      <span class="eyebrow" data-fade>Free estimates</span>
+      <h2 data-lines>Most estimates take one short visit.</h2>
+      <p class="body" data-words data-stagger="14">Tell us about the rooms, the deck or the trim. We come out, measure, and hand you a clear written price, usually within the same week.</p>
+      <div class="ctas" data-up data-delay="250">
+        <a class="cta solid" href="#estimate">Get a free estimate <span class="arr">→</span></a>
+        <a class="cta ghost" href="tel:+12766985610">Call now <span class="arr">→</span></a>
+      </div>
+    </div>
+    <div class="pin-img">
+      <div class="plate"><img class="bw" src="https://images.unsplash.com/photo-1693985120993-e9b203ce7631?auto=format&fit=crop&w=1000&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1693985120993-e9b203ce7631?auto=format&fit=crop&w=1000&q=80" alt="Person rolling fresh paint onto an interior wall"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REPAIRS ================= -->
+<section class="sec sage" id="repairs">
+  <div class="wrap">
+    <div class="sh-wrap">
+      <span class="eyebrow" data-fade>Small home repairs</span>
+      <h2 class="sh" data-lines>The small jobs, done <span class="accent">properly.</span></h2>
+    </div>
+    <div class="cards">
+      <article data-up><span class="idx">01</span><h3>Tile and grout</h3><p>Shower floors, niches and backsplashes retiled and sealed the right way, so the water stays where it belongs.</p><span class="from"><em>From</em>$350</span></article>
+      <article data-up data-delay="80"><span class="idx">02</span><h3>Plumbing fixes</h3><p>Dripping faucets, running toilets, slow drains and kitchen sink repairs, often fixed in one visit.</p><span class="from"><em>From</em>$95</span></article>
+      <article data-up data-delay="160"><span class="idx">03</span><h3>Gutters and guards</h3><p>Gutter cleaning, leaky seams resealed, downspouts cleared and gutter guards installed.</p><span class="from"><em>From</em>$110</span></article>
+      <article data-up><span class="idx">04</span><h3>Chimney repair</h3><p>Cracked crowns, loose mortar and tired flashing repaired before the next hard winter.</p><span class="from"><em>From</em>$250</span></article>
+      <article data-up data-delay="80"><span class="idx">05</span><h3>Keyless entry installs</h3><p>Keypad deadbolts and smart locks fitted, aligned and set up so the door closes clean.</p><span class="from"><em>From</em>$120</span></article>
+      <article data-up data-delay="160"><span class="idx">06</span><h3>Caulk, trim and touch ups</h3><p>Fresh caulk around tubs and windows, loose trim reset and small drywall patches blended in.</p><span class="from"><em>From</em>$85</span></article>
+    </div>
+    <div class="sec-foot" data-up>
+      <p class="note">Sample starting prices for this preview. Every job gets a free written estimate.</p>
+      <a class="cta ink" href="#estimate">Ask about a repair <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRESSURE WASHING ================= -->
+<section class="sec light" id="washing">
+  <div class="wrap">
+    <div class="grid12">
+      <div class="about-l">
+        <span class="eyebrow" data-fade>Pressure washing</span>
+        <h2 data-lines>Washing that brings the <span class="accent">color</span> back.</h2>
+      </div>
+      <div class="about-r">
+        <p data-words data-stagger="8">Pressure washing is what our customers mention most. Siding goes back to its true color, green film comes off the north side, and walks stop being slick after a wet Blue Ridge spring.</p>
+        <p data-words data-stagger="8">We use a soft wash on vinyl and painted siding, and real pressure only where it belongs: concrete, brick and stone. Plants get rinsed and covered first.</p>
+        <p data-words data-stagger="8">Planning to paint or stain? A proper wash is the first step of every exterior job we do, so the finish bonds and lasts.</p>
+      </div>
+    </div>
+    <div class="photos3">
+      <figure class="zoom" data-up><div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1775686175797-06883edc6a24?auto=format&fit=crop&w=900&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1775686175797-06883edc6a24?auto=format&fit=crop&w=900&q=80" alt="White farmhouse with a blue roof and a front porch"></div><figcaption>Soft house washes for siding and trim</figcaption></figure>
+      <figure class="zoom" data-up data-delay="100"><div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1788295892453-983e90267808?auto=format&fit=crop&w=900&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1788295892453-983e90267808?auto=format&fit=crop&w=900&q=80" alt="Light grey house with a wide front porch and two dormer windows"></div><figcaption>Porches, steps and railings</figcaption></figure>
+      <figure class="zoom" data-up data-delay="200"><div class="plate r32"><img class="bw" src="https://images.unsplash.com/photo-1777370504595-16547cddf00a?auto=format&fit=crop&w=900&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1777370504595-16547cddf00a?auto=format&fit=crop&w=900&q=80" alt="Freshly rinsed stone patio with a puddle and chair legs"></div><figcaption>Patios, walks and driveways</figcaption></figure>
+    </div>
+    <dl class="ledger" data-up>
+      <div><dt>House wash</dt><dd>from $250</dd></div>
+      <div><dt>Driveway and walks</dt><dd>from $120</dd></div>
+      <div><dt>Deck or fence wash</dt><dd>from $150</dd></div>
+      <div><dt>Gutter cleaning</dt><dd>from $110</dd></div>
+    </dl>
+    <p class="note" style="margin-top:1.25rem" data-fade>Sample prices. Final price depends on size and condition.</p>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="sec light" id="process">
+  <div class="wrap grid12">
+    <div class="proc-l">
+      <div class="proc-sticky">
+        <div class="sh-wrap">
+          <span class="eyebrow" data-fade>How it works</span>
+          <h2 class="sh" data-lines>From first call to <span class="accent">final</span> walkthrough.</h2>
+        </div>
+        <div class="plate"><img class="bw" src="https://images.unsplash.com/photo-1511822148790-e7b58ba14c72?auto=format&fit=crop&w=900&q=80" alt="" aria-hidden="true"><img class="clr" src="https://images.unsplash.com/photo-1511822148790-e7b58ba14c72?auto=format&fit=crop&w=900&q=80" alt="Two people painting an interior wall together"></div>
+      </div>
+    </div>
+    <div class="proc-r">
+      <ol class="steps">
+        <li data-up><span class="num">01</span><div class="txt"><h3>Call or text</h3><p>Call (276) 698-5610 or send the estimate form. Tell us what needs doing and where the house is.</p></div></li>
+        <li data-up><span class="num">02</span><div class="txt"><h3>Free estimate</h3><p>We come out, look at the job with you, and give you a clear written price. No pressure and no surprise add ons.</p></div></li>
+        <li data-up><span class="num">03</span><div class="txt"><h3>Prep and protect</h3><p>Floors covered, furniture moved, surfaces washed, scraped and taped before a single can is opened.</p></div></li>
+        <li data-up><span class="num">04</span><div class="txt"><h3>Finish and walkthrough</h3><p>We walk the job together, touch up anything you spot, and leave the place cleaner than we found it.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICE GUIDE ================= -->
+<section class="sec light" id="prices">
+  <div class="wrap">
+    <div class="acq-head">
+      <div class="sh-wrap">
+        <span class="eyebrow" data-fade>Painting price guide</span>
+        <h2 class="sh" data-lines>Honest numbers, <span class="accent">before</span> we start.</h2>
+      </div>
+      <p class="lead" data-fade>Typical prices around Abingdon and the Tri-Cities, so you have a feel for the budget. These are sample figures for this preview; your free estimate is the real number.</p>
+    </div>
+    <div class="prices">
+      <div class="row" data-up><div><h3>Bedroom, walls only</h3><p>About 12 by 12 ft, two coats</p><p class="kind">Interior</p></div><div class="amt">$350</div></div>
+      <div class="row" data-up data-delay="90"><div><h3>Living room with ceiling</h3><p>Walls, ceiling and baseboards</p><p class="kind">Interior</p></div><div class="amt">$650</div></div>
+      <div class="row" data-up><div><h3>Interior doors and trim</h3><p>Both sides, sanded and enameled</p><p class="kind">Interior</p></div><div class="amt">$45<small>per door</small></div></div>
+      <div class="row" data-up data-delay="90"><div><h3>Kitchen cabinets</h3><p>About 20 doors and drawer fronts</p><p class="kind">Cabinets</p></div><div class="amt">$1,900</div></div>
+      <div class="row" data-up><div><h3>Exterior repaint</h3><p>About 1,800 sq ft home, body and trim</p><p class="kind">Exterior</p></div><div class="amt">$3,400</div></div>
+      <div class="row" data-up data-delay="90"><div><h3>Deck wash and stain</h3><p>About 300 sq ft with railings</p><p class="kind">Staining</p></div><div class="amt">$450</div></div>
+      <div class="row" data-up><div><h3>Fence stain and seal</h3><p>About 150 linear ft of board fence</p><p class="kind">Staining</p></div><div class="amt">$480</div></div>
+      <div class="row" data-up data-delay="90"><div><h3>Porch floor and steps</h3><p>Scraped, primed and painted</p><p class="kind">Exterior</p></div><div class="amt">$300</div></div>
+    </div>
+    <div class="acq-foot" data-up>
+      <a class="cta ink" href="#estimate">Get your free estimate <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ESTIMATE (PINNED CENTERED) ================= -->
+<section class="pin dark est" id="estimate">
+  <div class="inner">
+    <div class="center">
+      <span class="eyebrow" data-fade>Free estimate</span>
+      <h2 data-lines>Start with one quick message.</h2>
+      <p class="body" data-words data-stagger="14">Painting, staining, a repair or a wash. Fill this in and it opens a text to us with the details, or call any time.</p>
+    </div>
+    <form class="form" id="estForm" data-sms="+12766985610" data-up data-delay="200" novalidate>
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Your name"></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(276) 555 0123"></div>
+      <div><label for="f-svc">Service</label>
+        <select id="f-svc" name="service">
+          <option>Interior painting</option>
+          <option>Exterior painting</option>
+          <option>Cabinet painting</option>
+          <option>Deck or fence staining</option>
+          <option>Pressure washing</option>
+          <option>Gutters</option>
+          <option>Small home repair</option>
+          <option>Something else</option>
+        </select></div>
+      <div><label for="f-town">Town</label><input id="f-town" name="town" placeholder="Abingdon, Bristol, Kingsport..."></div>
+      <div class="full"><label for="f-msg">What needs doing?</label><textarea id="f-msg" name="details" placeholder="Rooms, square footage, colors, or a quick description of the repair"></textarea></div>
+      <div class="actions">
+        <button class="cta solid" type="submit">Text my request <span class="arr">→</span></button>
+        <a class="cta ghost" href="tel:+12766985610">Call (276) 698-5610 <span class="arr">→</span></a>
+      </div>
+      <p class="note">Opens your phone’s messages app with your details filled in. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="sec light" id="reviews">
+  <div class="wrap">
+    <div class="sh-wrap">
+      <span class="eyebrow" data-fade>Google reviews</span>
+      <h2 class="sh" data-lines>What our neighbors <span class="accent">say.</span></h2>
+    </div>
+    <div class="revs">
+      <figure data-up>
+        <div><div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>“Our experience with Smith Home Services was wonderful! They were professional, very responsive, quick and efficient, competitively priced, and knowledgeable about a variety of issues we had at our old home. We will definitely be hiring them again!”</blockquote></div>
+        <figcaption><p>Danielle Elkins Wolfe</p><p>Google review</p></figcaption>
+      </figure>
+      <figure data-up data-delay="110">
+        <div><div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>“Just had my shower floor and niche retiled by Smiths home service. Apparently it was not sealed properly when tiled the first time. They did a superb job. Finished all work in timely manner. Picked my tile and they installed it.”</blockquote></div>
+        <figcaption><p>Susan Worley</p><p>Google review</p></figcaption>
+      </figure>
+      <figure class="rate-card" data-up data-delay="220">
+        <div><div class="big">5.0</div><div class="stars" style="margin-top:1rem" aria-label="5 stars">★★★★★</div>
+        <p>From 38 Google reviews, all five star. Customers mention pressure washing, gutter cleaning, a friendly crew and quick quotes most often.</p></div>
+        <a href="https://www.google.com/maps/place/Smith%E2%80%99s+Home+Services/data=!4m7!3m6!1s0x6640491e42aabe85:0x1cc61c0db377d8a0!8m2!3d36.558822!4d-82.0786025!16s%2Fg%2F11y3jlm8yc!19sChIJhb6qQh5JQGYRoNh3sw0cxhw" target="_blank" rel="noopener noreferrer">Read all reviews on Google →</a>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE AREA ================= -->
+<section class="sec sage" id="area">
+  <div class="wrap">
+    <div class="area-top">
+      <div class="sh-wrap">
+        <span class="eyebrow" data-fade>Service area</span>
+        <h2 class="sh" data-lines>Across the <span class="accent">Highlands</span> and the Tri-Cities.</h2>
+      </div>
+      <p class="area-lead" data-fade>Based in Abingdon and working both sides of the state line. Towns marked sample are examples for this preview; call to confirm we cover your road.</p>
+    </div>
+    <ul class="towns">
+      <li data-up><span class="i">01</span><span class="t">Abingdon, VA</span><span class="s">Home base</span></li>
+      <li data-up data-delay="80"><span class="i">02</span><span class="t">Bristol, VA and TN</span></li>
+      <li data-up data-delay="160"><span class="i">03</span><span class="t">Glade Spring, VA</span><span class="s">Sample</span></li>
+      <li data-up><span class="i">04</span><span class="t">Damascus, VA</span><span class="s">Sample</span></li>
+      <li data-up data-delay="80"><span class="i">05</span><span class="t">Marion, VA</span><span class="s">Sample</span></li>
+      <li data-up data-delay="160"><span class="i">06</span><span class="t">Kingsport, TN</span><span class="s">Sample</span></li>
+    </ul>
+    <div class="area-media">
+      <div class="plate"><img class="bw" src="https://images.unsplash.com/photo-1757539606986-4e53d8f320f7?auto=format&fit=crop&w=1200&q=80" alt="" aria-hidden="true" loading="lazy"><img class="clr" src="https://images.unsplash.com/photo-1757539606986-4e53d8f320f7?auto=format&fit=crop&w=1200&q=80" alt="Rolling blue mountain ridges under a cloudy sky" loading="lazy"></div>
+      <div data-up>
+        <div class="map"><iframe title="Map of Abingdon, Virginia" src="https://maps.google.com/maps?q=Abingdon%2C%20VA%2024210&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        <a class="map-link" href="https://www.google.com/maps/place/Smith%E2%80%99s+Home+Services/data=!4m7!3m6!1s0x6640491e42aabe85:0x1cc61c0db377d8a0!8m2!3d36.558822!4d-82.0786025!16s%2Fg%2F11y3jlm8yc!19sChIJhb6qQh5JQGYRoNh3sw0cxhw" target="_blank" rel="noopener noreferrer">Open Smith’s Home Services on Google Maps →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec light" id="faq">
+  <div class="wrap grid12">
+    <div class="faq-l">
+      <div class="sh-wrap">
+        <span class="eyebrow" data-fade>Questions</span>
+        <h2 class="sh" data-lines>Before we <span class="accent">start.</span></h2>
+      </div>
+    </div>
+    <div class="faq-r" id="faqList">
+      <div class="qa" data-up><h3><button aria-expanded="false" aria-controls="p1" id="q1"><span class="q">Are estimates really free?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p1" role="region" aria-labelledby="q1"><p>Yes. We come out, look at the job and give you a written price at no cost and with no obligation. Simple jobs can often be quoted from a few photos by text.</p></div></div>
+      <div class="qa" data-up data-delay="80"><h3><button aria-expanded="false" aria-controls="p2" id="q2"><span class="q">Do you take small jobs?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p2" role="region" aria-labelledby="q2"><p>We do. One bedroom, one leaky faucet, one shower floor or a set of gutters. Small jobs are a big part of what we do, and we treat them with the same care.</p></div></div>
+      <div class="qa" data-up data-delay="160"><h3><button aria-expanded="false" aria-controls="p3" id="q3"><span class="q">Do I need to move furniture before you paint?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p3" role="region" aria-labelledby="q3"><p>No. Clear off small breakables and we handle the rest: moving furniture to the middle of the room, covering floors and putting everything back when we finish.</p></div></div>
+      <div class="qa" data-up data-delay="240"><h3><button aria-expanded="false" aria-controls="p4" id="q4"><span class="q">Do you wash before painting or staining outside?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p4" role="region" aria-labelledby="q4"><p>Always. Every exterior paint or stain job starts with a wash and a dry day or two, so the finish bonds properly and lasts longer.</p></div></div>
+      <div class="qa" data-up data-delay="320"><h3><button aria-expanded="false" aria-controls="p5" id="q5"><span class="q">How soon can you start?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p5" role="region" aria-labelledby="q5"><p>Most jobs start within one to two weeks of the estimate, depending on weather for outside work. Call or text and we will give you the next open date.</p></div></div>
+      <div class="qa" data-up data-delay="400"><h3><button aria-expanded="false" aria-controls="p6" id="q6"><span class="q">Which areas do you serve?</span><span class="plus" aria-hidden="true">+</span></button></h3><div class="panel" id="p6" role="region" aria-labelledby="q6"><p>Abingdon, Bristol and the wider Tri-Cities area on both sides of the Virginia and Tennessee line. If you are a little farther out, just ask.</p></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="grid12">
+      <div class="f-brand" data-up>
+        <a class="logo" href="#top"><i class="dia" aria-hidden="true"></i><span>smith’s home services</span></a>
+        <p class="f-tag">Your home, freshly painted.</p>
+        <div class="f-contact">
+          <a href="tel:+12766985610">(276) 698-5610</a>
+          <a href="mailto:Smithhomeservices.corp@gmail.com">Smithhomeservices.corp@gmail.com</a>
+        </div>
+      </div>
+      <div class="f-c1"><h4>Services</h4><ul><li><a href="#painting">Painting</a></li><li><a href="#painting">Staining</a></li><li><a href="#repairs">Repairs</a></li><li><a href="#washing">Pressure washing</a></li></ul></div>
+      <div class="f-c2"><h4>Company</h4><ul><li><a href="#process">How it works</a></li><li><a href="#prices">Price guide</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#estimate">Free estimate</a></li></ul></div>
+      <div class="f-c3"><h4>Find us</h4><ul><li><span>Abingdon, VA 24210</span></li><li><span>Open 24 hours</span></li><li><a href="https://www.facebook.com/SmithHomeServices276/" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="https://www.google.com/maps/place/Smith%E2%80%99s+Home+Services/data=!4m7!3m6!1s0x6640491e42aabe85:0x1cc61c0db377d8a0!8m2!3d36.558822!4d-82.0786025!16s%2Fg%2F11y3jlm8yc!19sChIJhb6qQh5JQGYRoNh3sw0cxhw" target="_blank" rel="noopener noreferrer">Google Maps</a></li></ul></div>
+    </div>
+    <div class="giant" aria-hidden="true">Smith’s</div>
+    <div class="legal">
+      <p>© <span data-year>2026</span> Smith’s Home Services, Abingdon, Virginia. Preview built by Diland for Smith’s Home Services. Some details are sample content.</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL MENU ================= -->
+<div class="mm" id="mm" aria-hidden="true">
+  <div class="panel-bg"></div>
+  <div class="content">
+    <div class="top"><span>Menu</span><button id="menuClose">Close ✕</button></div>
+    <nav aria-label="Menu">
+      <a href="#painting" style="--i:0"><span class="i">01</span><span class="l">Painting</span></a>
+      <a href="#repairs" style="--i:1"><span class="i">02</span><span class="l">Repairs</span></a>
+      <a href="#washing" style="--i:2"><span class="i">03</span><span class="l">Washing</span></a>
+      <a href="#process" style="--i:3"><span class="i">04</span><span class="l">How it works</span></a>
+      <a href="#reviews" style="--i:4"><span class="i">05</span><span class="l">Reviews</span></a>
+      <a href="#estimate" style="--i:5"><span class="i">06</span><span class="l">Free estimate</span></a>
+    </nav>
+    <div class="bottom"><a href="tel:+12766985610">(276) 698-5610</a><span>Abingdon and the Tri-Cities</span></div>
+  </div>
+</div>
+
+<div class="pv-note" id="pvNote" role="note"><span>Preview built by Diland for Smith’s Home Services. Some details are sample content.</span><button aria-label="Hide note">✕</button></div>
+
+<script type="module">
+const root = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- split headings and paragraphs ---------- */
+function splitInto(el, wrapCls, innerCls){
+  const out = [];
+  const nodes = [...el.childNodes];
+  el.textContent = '';
+  const addWords = (text, wrapEl) => {
+    text.split(/(\s+)/).forEach(part => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) { el.appendChild(document.createTextNode(' ')); return; }
+      const w = document.createElement('span'); w.className = wrapCls;
+      const wi = document.createElement('span'); wi.className = innerCls;
+      if (wrapEl) { const c = wrapEl.cloneNode(false); c.textContent = part; wi.appendChild(c); }
+      else wi.textContent = part;
+      if (innerCls === wrapCls) { el.appendChild(wi); out.push(wi); }
+      else { w.appendChild(wi); el.appendChild(w); out.push(wi); }
+    });
+  };
+  nodes.forEach(n => {
+    if (n.nodeType === 3) addWords(n.textContent, null);
+    else if (n.nodeType === 1) addWords(n.textContent, n);
+  });
+  return out;
+}
+document.querySelectorAll('[data-lines]').forEach(el => {
+  const words = splitInto(el, 'w', 'wi');
+  const st = Math.min(+(el.dataset.stagger || 55), 420 / Math.max(words.length, 1));
+  const base = +(el.dataset.delay || 0);
+  words.forEach((w, i) => w.style.setProperty('--d', (base + i * st) + 'ms'));
+});
+document.querySelectorAll('[data-words]').forEach(el => {
+  const words = splitInto(el, 'ww', 'ww');
+  const st = Math.min(+(el.dataset.stagger || 16), 380 / Math.max(words.length, 1));
+  const base = +(el.dataset.delay || 0);
+  words.forEach((w, i) => w.style.setProperty('--d', (base + i * st) + 'ms'));
+});
+document.querySelectorAll('[data-fade],[data-up],.plate').forEach(el => {
+  if (el.dataset.delay && !el.matches('[data-lines],[data-words]')) el.style.setProperty('--d', el.dataset.delay + 'ms');
+});
+
+/* ---------- reveal on view (fresh paint plates) ---------- */
+const targets = document.querySelectorAll('[data-lines],[data-words],[data-fade],[data-up],.plate');
+const paint = el => {
+  if (el.classList.contains('painted')) return;
+  const d = (+(el.dataset.delay || 0)) + 260;
+  setTimeout(() => el.classList.add('painted'), reduce ? 0 : d);
+};
+const show = el => {
+  el.classList.add('in');
+  if (el.classList.contains('plate')) paint(el);
+  el.querySelectorAll && el.querySelectorAll('.plate').forEach(p => { p.classList.add('in'); paint(p); });
+};
+if ('IntersectionObserver' in window && !reduce) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+  }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
+  targets.forEach(t => io.observe(t));
+} else {
+  targets.forEach(show);
+}
+/* hard failsafe: everything visible after 6 s no matter what */
+setTimeout(() => targets.forEach(show), 6000);
+
+/* ---------- header ---------- */
+const hdr = document.getElementById('hdr');
+const onScroll = () => hdr.classList.toggle('scrolled', scrollY > 30);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ---------- parallax on painting plates (desktop pointer only) ---------- */
+const pars = [...document.querySelectorAll('.works-grid .par')];
+const parOK = () => innerWidth >= 1024 && matchMedia('(pointer:fine)').matches && !reduce;
+const remPx = () => parseFloat(getComputedStyle(root).fontSize);
+function parallax(){
+  if (!parOK()) { pars.forEach(p => p.style.transform = ''); return; }
+  const vh = innerHeight, amp = 2.5 * remPx();
+  pars.forEach(p => {
+    const r = p.getBoundingClientRect();
+    if (r.bottom < -50 || r.top > vh + 50) return;
+    const prog = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+    p.style.transform = `translate3d(0,${(amp - prog * 2 * amp).toFixed(1)}px,0)`;
+  });
+}
+
+/* ---------- smooth scroll (optional, never blocks the page) ---------- */
+let lenis = null;
+if (!reduce) {
+  import('https://cdn.jsdelivr.net/npm/lenis@1.3.19/+esm').then(mod => {
+    const Lenis = mod.default || mod.Lenis;
+    if (Lenis && !root.classList.contains('locked')) lenis = new Lenis({ smoothWheel: true });
+  }).catch(() => { lenis = null; });
+}
+function raf(t){ if (lenis) lenis.raf(t); parallax(); requestAnimationFrame(raf); }
+requestAnimationFrame(raf);
+
+/* anchor links */
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href');
+  const t = id === '#top' ? document.body : document.querySelector(id);
+  if (!t) return;
+  e.preventDefault();
+  closeMenu();
+  if (lenis) lenis.scrollTo(t, { offset: id === '#top' ? 0 : -70 });
+  else window.scrollTo({ top: id === '#top' ? 0 : t.getBoundingClientRect().top + scrollY - 70, behavior: reduce ? 'auto' : 'smooth' });
+}));
+
+/* ---------- modal menu ---------- */
+const mm = document.getElementById('mm'), menuBtn = document.getElementById('menuBtn');
+function openMenu(){ mm.classList.add('open'); mm.setAttribute('aria-hidden','false'); menuBtn.setAttribute('aria-expanded','true'); root.classList.add('locked'); lenis && lenis.stop(); }
+function closeMenu(){ if (!mm.classList.contains('open')) return; mm.classList.remove('open'); mm.setAttribute('aria-hidden','true'); menuBtn.setAttribute('aria-expanded','false'); root.classList.remove('locked'); lenis && lenis.start(); }
+menuBtn.addEventListener('click', openMenu);
+document.getElementById('menuClose').addEventListener('click', closeMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+/* ---------- FAQ ---------- */
+document.querySelectorAll('.qa').forEach(qa => {
+  const btn = qa.querySelector('button'), panel = qa.querySelector('.panel');
+  btn.addEventListener('click', () => {
+    const open = !qa.classList.contains('open');
+    qa.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    panel.style.height = open ? panel.scrollHeight + 'px' : '0px';
+  });
+});
+if ('ResizeObserver' in window) {
+  new ResizeObserver(() => document.querySelectorAll('.qa.open .panel').forEach(p => p.style.height = p.scrollHeight + 'px')).observe(document.body);
+}
+
+/* ---------- estimate form opens a text ---------- */
+const form = document.getElementById('estForm');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(form);
+  const lines = [
+    'Hi Smith’s Home Services, I would like a free estimate.',
+    'Name: ' + (f.get('name') || ''),
+    'Phone: ' + (f.get('phone') || ''),
+    'Service: ' + (f.get('service') || ''),
+    'Town: ' + (f.get('town') || ''),
+    'Details: ' + (f.get('details') || '')
+  ];
+  const body = encodeURIComponent(lines.join('\n'));
+  window.location.href = `sms:${form.dataset.sms}?&body=${body}`;
+});
+
+/* ---------- preview pill ---------- */
+const pv = document.getElementById('pvNote');
+pv.querySelector('button').addEventListener('click', () => pv.classList.add('hide'));
+setTimeout(() => pv.classList.add('hide'), 6000);
+
+document.querySelectorAll('[data-year]').forEach(n => n.textContent = new Date().getFullYear());
+</script>
+</body>
+</html>
