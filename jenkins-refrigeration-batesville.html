@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jenkins Refrigeration | Heating, Air and Refrigeration in Batesville, MS</title>
-<meta name="description" content="Jenkins Refrigeration in Batesville, Mississippi. Trane dealer for heating and air: AC repair, heating repair, new systems, heat pumps, maintenance plans and refrigeration. Call (662) 604-0052.">
+<meta name="description" content="Jenkins Refrigeration in Batesville, Mississippi. Heating and air with new Trane systems: AC repair, heating repair, new systems, heat pumps, maintenance plans and refrigeration. Call (662) 604-0052.">
 <meta name="theme-color" content="#13212b">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -141,8 +141,6 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
   .st3 dd{font-size:1.9rem}.st3 dt{font-size:.58rem}
 }
 
-/* seams: chequered dissolve between sections (in flow, no overlap) */
-.seam{position:absolute;left:0;right:0;top:0;height:14svh;pointer-events:none;z-index:1}
 
 /* services */
 .work{position:relative;isolation:isolate;background:var(--bg);overflow:hidden;padding:6rem 2rem 5rem}
@@ -165,7 +163,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .srow.heat .n,.srow.heat .pr b{color:#b46f10}
 .figs{display:grid;gap:1rem}
 .fig{position:relative;overflow:hidden;clip-path:polygon(0 0,92% 0,100% 7%,100% 100%,8% 100%,0 93%)}
-.fig img{width:100%;height:100%;object-fit:cover}
+.fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fig{aspect-ratio:4/5;min-height:0}
 .fig.tall{aspect-ratio:4/5;max-height:70vh}
 .fig figcaption{position:absolute;left:0;bottom:0;right:0;padding:2.5rem 1.2rem 1rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:linear-gradient(to top,rgb(15 26 34/.8),rgb(15 26 34/0))}
 .badge{background:var(--ink9);color:#fff;padding:1.3rem 1.4rem;position:relative}
@@ -194,7 +193,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 }
 
 /* timeline */
-.tl{position:relative;isolation:isolate;background:var(--ink);color:#fff;padding:calc(14svh + 3rem) 2rem 6rem}
+.tl{position:relative;isolation:isolate;background:var(--ink);color:#fff;padding:6rem 2rem 6rem}
 .tlh{display:grid;gap:1.2rem;align-items:end;margin-bottom:3.5rem}
 @media (min-width:901px){.tlh{grid-template-columns:minmax(0,1fr) minmax(0,26rem)}}
 .tlh .eye{color:var(--accentL)}
@@ -215,12 +214,18 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .plate{position:relative;aspect-ratio:16/10;max-height:60vh}
 .plate .fill{position:absolute;inset:0;overflow:hidden;background:rgb(255 255 255/.08);clip-path:polygon(0 0,94% 0,100% 9%,100% 100%,6% 100%,0 91%);transition:inset .5s var(--ep)}
 .plate:hover .fill{inset:3%}
-.plate .fill img{position:absolute;left:0;top:-5%;width:100%;height:112%;object-fit:cover}
+.plate .fill img,.plate .fill .draw{position:absolute;left:0;top:-5%;width:100%;height:112%;object-fit:cover}
+.plate{min-height:0}
+.draw{display:flex;align-items:center;justify-content:center}
+.draw.cool{background:radial-gradient(120% 100% at 25% 20%,#1f6f68 0%,#14424a 50%,#0f1a22 100%)}
+.draw.warm{background:radial-gradient(120% 100% at 75% 25%,#8a5a1c 0%,#4a3421 50%,#16191c 100%)}
+.draw.deep{background:radial-gradient(120% 100% at 50% 15%,#2b4a5c 0%,#1a2b36 55%,#0f1a22 100%)}
+.draw .ln-draw{width:62%;height:auto;max-height:70%}
 .plate svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .cp h3{font-family:var(--display);font-weight:700;font-size:2.2rem;line-height:1.05;text-transform:uppercase}
 .cp p{margin-top:.7rem;font-size:1rem;line-height:1.5;color:var(--steel);max-width:26rem}
 @media (max-width:640px){
-  .tl{padding:calc(14svh + 2rem) 1.25rem 4rem}
+  .tl{padding:4rem 1.25rem 4rem}
   .tl h2{font-size:2.5rem}
   .tlh{margin-bottom:2rem}
   .rows{padding-left:0}.rail{display:none}
@@ -232,7 +237,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 }
 
 /* reviews */
-.pad{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);padding:calc(14svh + 3rem) 2rem 0}
+.pad{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);padding:6rem 2rem 0}
 .pad canvas.ct{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .pad .g{display:grid;gap:3rem;align-items:start}
 @media (min-width:1025px){.pad .g{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}
@@ -266,7 +271,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .map{position:relative;height:20rem;overflow:hidden;border:1px solid var(--ink7)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
 @media (max-width:640px){
-  .pad{padding:calc(14svh + 2rem) 1.25rem 0}
+  .pad{padding:4rem 1.25rem 0}
   .pad h2{font-size:2.6rem}
   .pad blockquote{font-size:1rem}.pad blockquote.sm{font-size:.9rem}.hl blockquote{font-size:.85rem}
   .score{padding:1.5rem 1.25rem 1.8rem}.score .big{font-size:4rem}.score li{font-size:.8rem}
@@ -364,7 +369,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 
 <main>
 <section class="hero" id="top" data-mode="cool">
-  <img class="bg" src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=2000&q=80" alt="Home exterior with a heat pump unit" fetchpriority="high">
+  <img class="bg" src="https://images.unsplash.com/photo-1615309662243-70f6df917b59?auto=format&fit=crop&w=2000&q=80" alt="Metal ductwork pipe" width="2000" height="1333" fetchpriority="high">
   <div class="tint" aria-hidden="true"></div>
   <div class="shadeL" aria-hidden="true"></div>
   <div class="col">
@@ -379,7 +384,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
       <ul class="meta" data-rv data-gate style="--d:320ms">
         <li><svg class="sq"><use href="#spark"/></svg>309 US-51, Batesville</li>
         <li><svg class="sq"><use href="#spark"/></svg>Closes 5:30 PM. Call for full hours.</li>
-        <li><svg class="sq"><use href="#spark"/></svg>Trane dealer</li>
+        <li><svg class="sq"><use href="#spark"/></svg>Homes and businesses</li>
       </ul>
     </div>
     <div class="pans" data-rv data-gate style="--d:360ms">
@@ -402,13 +407,13 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
     <div class="list">
       <div class="srow" data-rv><span class="n">01</span><div><h3>AC repair</h3><p>Warm air, iced lines, short cycling or a unit that will not start. Found and fixed.</p></div><p class="pr">Service call <b>$89</b></p></div>
       <div class="srow heat" data-rv><span class="n">02</span><div><h3>Heating repair</h3><p>Furnaces, heat strips and heat pumps that blow cold or will not come on.</p></div><p class="pr">Service call <b>$89</b></p></div>
-      <div class="srow" data-rv><span class="n">03</span><div><h3>New system installs</h3><p>Trane dealer. Sized for your space and quoted in writing before the old unit comes out.</p></div><p class="pr">From <b>$5,900</b></p></div>
+      <div class="srow" data-rv><span class="n">03</span><div><h3>New system installs</h3><p>New Trane systems sized for your space and quoted in writing before the old unit comes out.</p></div><p class="pr">From <b>$5,900</b></p></div>
       <div class="srow heat" data-rv><span class="n">04</span><div><h3>Heat pumps</h3><p>One efficient system for heating and cooling, installed new or brought back to life.</p></div><p class="pr">From <b>$6,500</b></p></div>
       <div class="srow" data-rv><span class="n">05</span><div><h3>Maintenance plans</h3><p>A spring cooling check and a fall heating check, with filters and coils cleaned.</p></div><p class="pr"><b>$149</b> a year</p></div>
       <div class="srow" data-rv><span class="n">06</span><div><h3>Commercial refrigeration</h3><p>Coolers, freezers and refrigeration equipment for local shops and kitchens.</p></div><p class="pr">Quoted on site</p></div>
     </div>
     <div class="figs" data-rv>
-      <figure class="fig tall"><img loading="lazy" src="https://images.unsplash.com/photo-1615309662243-70f6df917b59?auto=format&fit=crop&w=1000&q=80" alt="Metal ductwork pipe"><figcaption>Ductwork, airflow and returns checked on every visit</figcaption></figure>
+      <figure class="fig tall"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&h=1250&q=80" alt="Technician in a hard hat working at a wall box" width="1000" height="1250"><figcaption>Electrical, airflow and refrigerant checked on every visit</figcaption></figure>
       <div class="badge"><p class="big">Trane dealer</p><p class="sm">New heating and air systems installed and backed by a local team you can call.</p></div>
     </div>
   </div>
@@ -422,23 +427,21 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 </section>
 
 <section class="tl" id="process">
-  <canvas class="seam" data-carry="light" aria-hidden="true"></canvas>
   <div class="tlh">
     <div><p class="eye">Service call</p><h2 class="D"><span data-split="words">From the call</span><span data-split="words" style="--d:80ms">to the fix.</span></h2></div>
     <p class="sub" data-rv>Five steps, the same on every job. Reviews call out quick problem diagnosis and fast repair.</p>
   </div>
   <div class="rows" id="rows">
     <div class="rail" id="rail" aria-hidden="true"><svg id="railsvg"><line x1="8" y1="0" x2="8" y2="100%" stroke="rgb(255 255 255/.22)" stroke-dasharray="6 6"/><rect id="thread" x="7.5" y="0" width="1" height="0" fill="#5cc6b9"/><rect id="mark" x="-4.5" y="-4.5" width="9" height="9" fill="#5cc6b9"/></svg></div>
-    <div class="row"><p class="stp"><small>Step</small><b>01</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=1400&h=880&q=80" alt="Living room with a wall air conditioner"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Call</h3><p>Ring (662) 604-0052 and describe what the system is doing and when it started.</p></div></div>
-    <div class="row flip"><p class="stp"><small>Step</small><b>02</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1400&h=880&q=80" alt="Gloved technician testing an electrical panel with a meter"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Diagnose</h3><p>A technician tests the electrical side, refrigerant and airflow to find the real cause.</p></div></div>
-    <div class="row"><p class="stp"><small>Step</small><b>03</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=1400&h=880&q=80" alt="Outdoor air conditioning unit"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Quote</h3><p>A clear price before any work starts. Repair or replace, the choice is yours.</p></div></div>
-    <div class="row flip"><p class="stp"><small>Step</small><b>04</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1400&h=880&q=80" alt="Technician in a yellow hard hat at work with arms raised"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Fix</h3><p>Parts in, system tested and running cold or warm again before the truck leaves.</p></div></div>
-    <div class="row"><p class="stp"><small>Step</small><b>05</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1776860150305-108ed577d7d4?auto=format&fit=crop&w=1400&h=880&q=80" alt="Heat pump next to a brick building"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Follow up</h3><p>A check back to make sure you are comfortable, plus a reminder when the next tune up is due.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>01</b></p><div class="plate"><div class="fill"><div class="draw cool"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of an outdoor air conditioning condenser unit" fill="none" stroke="#dff7f3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="30" width="180" height="140" rx="10"/><path d="M78 46h28M78 58h28M78 70h28M78 82h28M78 94h28M78 106h28M78 118h28M78 130h28M78 142h28M78 154h28" opacity=".55"/><circle cx="182" cy="100" r="54"/><circle cx="182" cy="100" r="42" opacity=".7"/><circle cx="182" cy="100" r="30" opacity=".55"/><circle cx="182" cy="100" r="18" opacity=".45"/><circle cx="182" cy="100" r="6"/><path d="M182 46v108M128 100h108M144 62l76 76M220 62l-76 76" opacity=".4"/><path d="M90 170v10M230 170v10M80 180h160"/><path d="M250 70h22v20M272 90c0 14-8 18-8 30" opacity=".6"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Call</h3><p>Ring (662) 604-0052 and describe what the system is doing and when it started.</p></div></div>
+    <div class="row flip"><p class="stp"><small>Step</small><b>02</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1400&h=880&q=80" width="1400" height="880" alt="Gloved technician testing an electrical panel with a meter"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Diagnose</h3><p>A technician tests the electrical side, refrigerant and airflow to find the real cause.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>03</b></p><div class="plate"><div class="fill"><div class="draw warm"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of a written service quote on a clipboard" fill="none" stroke="#fff4e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="100" y="24" width="120" height="160" rx="8"/><rect x="132" y="16" width="56" height="18" rx="5"/><path d="M118 60h84M118 76h84M118 92h60" opacity=".6"/><path d="M118 116h50M118 132h50" opacity=".5"/><path d="M182 116h20M182 132h20"/><path d="M118 152h84"/><path d="M160 166h42" stroke-width="3"/><path d="M226 120l22-22 10 10-22 22-14 4z" opacity=".8"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Quote</h3><p>A clear price before any work starts. Repair or replace, the choice is yours.</p></div></div>
+    <div class="row flip"><p class="stp"><small>Step</small><b>04</b></p><div class="plate"><div class="fill"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1400&h=880&q=80" width="1400" height="880" alt="Technician in a yellow hard hat at work with arms raised"></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Fix</h3><p>Parts in, system tested and running cold or warm again before the truck leaves.</p></div></div>
+    <div class="row"><p class="stp"><small>Step</small><b>05</b></p><div class="plate"><div class="fill"><div class="draw deep"><svg class="ln-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of a round wall thermostat" fill="none" stroke="#e8f6f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="95" y="20" width="130" height="160" rx="18"/><circle cx="160" cy="92" r="46"/><circle cx="160" cy="92" r="34" opacity=".55"/><path d="M160 46v8M160 130v8M114 92h8M198 92h8M127 59l6 6M187 119l6 6M193 59l-6 6M133 119l-6 6" opacity=".6"/><path d="M160 92l18-20"/><circle cx="160" cy="92" r="4"/><path d="M125 156h70M135 166h50" opacity=".5"/></svg></div></div><svg viewBox="0 0 711 463" preserveAspectRatio="none"><path d="M.5.5H668L710.5 42V462.5H43L.5 420Z" fill="none" stroke="#2b3f4c" vector-effect="non-scaling-stroke"/></svg></div><div class="cp" data-rv><h3>Follow up</h3><p>A check back to make sure you are comfortable, plus a reminder when the next tune up is due.</p></div></div>
   </div>
 </section>
 
 <section class="pad" id="reviews">
-  <canvas class="seam" data-carry="dark" aria-hidden="true"></canvas>
   <canvas class="ct" id="ct2" aria-hidden="true"></canvas>
   <div class="g">
     <div>
@@ -470,7 +473,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
   <div class="g">
     <div><p class="eye">FAQ</p><h2 class="D" data-split="words">Questions, answered.</h2><p class="samp">Sample answers for this preview.</p></div>
     <div class="qa" data-rv>
-      <details open><summary>Do you install Trane systems?<i></i></summary><p>Yes. Jenkins Refrigeration is a Trane dealer for heating and air, and every new system is quoted in writing first.</p></details>
+      <details open><summary>Do you install Trane systems?<i></i></summary><p>Yes. Jenkins Refrigeration installs new Trane heating and air systems, and every new system is quoted in writing first.</p></details>
       <details><summary>Should I repair or replace my unit?<i></i></summary><p>If the system is older and the repair is costly, you get both prices side by side so you can choose.</p></details>
       <details><summary>How often should a system be serviced?<i></i></summary><p>Twice a year works best: the cooling side in spring and the heating side in fall. A maintenance plan covers both visits.</p></details>
       <details><summary>Do you work on refrigeration?<i></i></summary><p>Yes. Call about coolers, freezers and commercial refrigeration for shops, kitchens and other businesses.</p></details>
@@ -489,7 +492,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
     <nav aria-label="Footer"><h4>Pages</h4><a href="#services">Services</a><a href="#process">Service call</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
     <div><h4>Hours</h4><p>Closes 5:30 PM<br>Call for full hours</p><h4 style="margin-top:1.5rem">Find us</h4><p><a href="https://www.google.com/maps/search/Jenkins+Refrigeration+309+US-51+Batesville+MS" target="_blank" rel="noopener">Google Maps ↗</a></p></div>
   </div>
-  <div class="lg"><span>© <span data-year>2026</span> Jenkins Refrigeration</span><span>Trane dealer, Batesville, Mississippi</span></div>
+  <div class="lg"><span>© <span data-year>2026</span> Jenkins Refrigeration</span><span>Heating, air and refrigeration, Batesville, Mississippi</span></div>
 </div></footer>
 </main>
 
@@ -715,23 +718,6 @@ function contour(cv, colour, alpha) {
 }
 contour($('#ct2'), 'rgba(15,26,34,.08)', 1); contour($('#ct3'), 'rgba(255,255,255,.09)', 1);
 
-/* ---------- chequered dissolve seams (drawn inside each section, nothing overlaps) ---------- */
-const noise = (x, y) => { let h = Math.imul(x, 374761393) + Math.imul(y, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
-document.querySelectorAll('canvas.seam').forEach((cv) => {
-  const ctx = cv.getContext('2d'); const light = cv.dataset.carry === 'light'; const host = cv.parentElement;
-  let lastP = -1;
-  const render = (p) => {
-    const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); if (cv.width !== Math.round(r.width * d)) { cv.width = r.width * d; cv.height = r.height * d; }
-    ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, r.width, r.height);
-    const CELL = innerWidth < 640 ? 14 : 22, cols = Math.ceil(r.width / CELL), rows = Math.ceil(r.height / CELL), lift = p * 2;
-    const surf = light ? '#f3f6f8' : '#0f1a22';
-    for (let y = 0; y < rows; y++) { const depth = y / Math.max(1, rows - 1) + lift; if (depth > 1) break; const isSolid = depth <= .16; const fd = clamp01(1 - (depth - .16) / .84); if (!isSolid && fd <= 0) break;
-      for (let x = 0; x < cols; x++) { if (!isSolid) { if ((x + y) % 2) continue; if (noise(x, y) > fd) continue; } ctx.fillStyle = !isSolid && noise(x + 101, y + 57) < .06 ? '#5cc6b9' : surf; ctx.fillRect(x * CELL, y * CELL, CELL, CELL); } }
-  };
-  const loop = () => { const r = host.getBoundingClientRect(); const p = clamp01(1 - r.top / innerHeight); if (Math.abs(p - lastP) > .002) { lastP = p; render(p); } requestAnimationFrame(loop); };
-  requestAnimationFrame(loop);
-});
-
 /* ---------- halftone dots with cursor reticle ---------- */
 (function halftone() {
   const cv = $('#ht'), ctx = cv.getContext('2d'); let w = 0, h = 0, mx = -999, my = -999, vis = false;
@@ -762,7 +748,7 @@ const rail = $('#rail'), thread = $('#thread'), mark = $('#mark'), rowsEl = $('#
 const railLoop = () => { const r = rail.getBoundingClientRect(); if (r.height) { const vh = innerHeight; const pp = clamp01((vh / 2 - r.top) / Math.max(1, r.height - vh / 2)); const rest = r.height - 20; const run = pp * rest; thread.setAttribute('height', run); mark.setAttribute('transform', `translate(8 ${run}) rotate(${run / rest * 1080})`); } requestAnimationFrame(railLoop); };
 requestAnimationFrame(railLoop);
 document.querySelectorAll('.row').forEach((row) => {
-  const img = row.querySelector('.fill img'), plate = row.querySelector('.plate');
+  const img = row.querySelector('.fill img, .fill .draw'), plate = row.querySelector('.plate');
   if (!touch) { plate.addEventListener('pointerenter', () => { rowsEl.classList.add('dim'); row.classList.add('hov'); }); plate.addEventListener('pointerleave', () => { rowsEl.classList.remove('dim'); row.classList.remove('hov'); }); }
   const par = () => { const r = row.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) { const p = clamp01((innerHeight - r.top) / (innerHeight + r.height)); img.style.top = `${-10 + p * 10}%`; } requestAnimationFrame(par); };
   if (!reduce) requestAnimationFrame(par);

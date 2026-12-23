@@ -83,8 +83,9 @@ a{color:inherit}
 .hero-media.gl canvas{opacity:1}
 @keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.1) translateY(-1.5%)}}
 .hero-fade{position:absolute;left:0;right:0;top:-30vh;height:calc(30vh + 72%);z-index:-1;pointer-events:none;
-  background:radial-gradient(130% 78% at 50% 30%, var(--navy) 52%, rgba(11,23,38,.82) 66%, rgba(11,23,38,.35) 82%, rgba(11,23,38,0) 100%)}
-.hero-low{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:-1;pointer-events:none;background:linear-gradient(to top, rgba(11,23,38,.72), rgba(11,23,38,0))}
+  background:radial-gradient(130% 78% at 50% 30%, var(--navy) 52%, rgba(11,23,38,.82) 66%, rgba(11,23,38,.35) 82%, rgba(11,23,38,0) 100%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 62%,transparent 100%)}
+.hero-low{position:absolute;left:0;right:0;bottom:0;height:50%;z-index:-1;pointer-events:none;background:linear-gradient(to top, rgba(11,23,38,.74) 0%, rgba(11,23,38,.42) 45%, rgba(11,23,38,.12) 75%, rgba(11,23,38,0) 100%)}
 .hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(76px + 6vh);width:95%;max-width:1100px;margin:0 auto}
 .eyebrow{font-family:var(--display);font-size:.8rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--corn)}
 .hero .eyebrow{margin-bottom:1.1rem}
@@ -732,7 +733,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
     <footer class="footer-container">
       <div class="footer-top">
         <h2 class="footer-title">Stay in Touch</h2>
-        <h2 class="footer-title quote">Cook. Serve. Repeat.</h2>
+        <h2 class="footer-title">Cook. Serve. Repeat.</h2>
       </div>
       <hr class="footer-divider">
       <div class="footer-bottom">

@@ -45,7 +45,7 @@ input,textarea{font:inherit;color:inherit}
 
 :root{--background:#f6f0e4;--ink:#1c1d1f;--brand:#c8261d;--brand-d:#a51e16;--deep:#232527;--light:#f1dcb8;--graph:#3a3d41;--surface:#eee5d3;--card:#fffaf1;--soft:#665f56;--ghost:#e2d6bf;--hair:#ded1b8;--rc:1.5rem;--rcl:2rem}
 html,body{overflow-x:clip}
-html{scroll-padding-top:5rem}
+html{scroll-padding-top:5.5rem}
 body{font-family:"Onest",system-ui,sans-serif;background:var(--background);color:var(--ink);min-height:100vh}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 main{width:100%;overflow-x:clip;padding:.5rem .5rem 3.5rem}
@@ -78,7 +78,7 @@ main{width:100%;overflow-x:clip;padding:.5rem .5rem 3.5rem}
 
 /* hero */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--deep);color:#fff;border-radius:var(--rcl);min-height:max(36rem,calc(100svh - 1rem));display:flex;flex-direction:column}
-@media (min-width:640px){.hero{min-height:max(36rem,calc(100svh - 1.5rem))}}
+@media (min-width:640px){.hero{min-height:clamp(34rem,calc(100svh - 6rem),46rem)}}
 .plate{position:absolute;inset:0;z-index:-10;overflow:hidden}
 .plate .in{position:absolute;left:0;right:0;top:-16%;height:132%;will-change:transform}
 .plate img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
@@ -140,6 +140,7 @@ header.top{display:flex;align-items:center;gap:1rem;padding:1.5rem 1.5rem 0;font
 @media (min-width:640px){.badges{flex-direction:row;justify-content:space-between;align-items:flex-start}}
 .pct{width:7.5rem;height:7.5rem;border-radius:999px;background:var(--surface);display:grid;place-content:center;text-align:center;flex:none;--s:.9;--y:0px}
 @media (min-width:640px){.pct{width:8.5rem;height:8.5rem}}
+@media (max-width:639px){.pct{display:none}}
 .pct b{font-size:1.6rem;font-weight:500}.pct small{font-size:.62rem;color:var(--soft);max-width:7.5em;margin:0 auto;line-height:1.3}
 .bcard{max-width:29rem;min-width:0;border-radius:var(--rc);background:var(--surface);padding:1.5rem;--y:24px;--d:80ms}
 .bcard .k{font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--brand)}
@@ -359,8 +360,8 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 #est .ok h3{font-size:1.125rem;font-weight:500}#est .ok p{margin:.5rem 0 1.25rem;font-size:.9rem;color:var(--soft)}
 
 /* solid header once scrolled */
-.sbar{position:fixed;top:.6rem;left:50%;z-index:60;width:min(56rem,calc(100% - 1.5rem));display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.45rem .45rem .45rem 1.1rem;border-radius:999px;background:rgba(35,37,39,.96);color:#fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 12px 30px -12px rgba(22,23,25,.5);transform:translate(-50%,-160%);opacity:0;transition:transform .4s var(--eo),opacity .3s}
-.sbar.show{transform:translate(-50%,0);opacity:1}
+.sbar{position:fixed;top:0;left:0;right:0;z-index:60;width:100%;min-height:3.75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem max(1.25rem,calc((100% - 76rem)/2));border-radius:0;background:var(--deep);color:#fff;border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 10px 24px -16px rgba(22,23,25,.6);transform:translateY(-105%);opacity:0;transition:transform .35s var(--eo),opacity .25s}
+.sbar.show{transform:none;opacity:1}
 .sbar .brand{flex:none;font-size:.78rem;letter-spacing:.14em}
 .sbar .r{display:flex;align-items:center;gap:1rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
 .sbar .r>a:not(.pill):hover{text-decoration:underline}
@@ -395,7 +396,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1629335493470-f22db7852d39?auto=format&fit=crop&w=2000&q=80" alt="Black riding mower parked by a red barn"></div></div>
+  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1690068023694-053da714f95f?auto=format&fit=crop&w=2000&q=80" alt="Black push mower with orange wheels on grass"></div></div>
   <header class="top">
     <nav class="l" aria-label="Sections"><a href="#services">Services &amp; Prices</a><a href="#tip">Spring Tip</a><a href="#visit">Hours &amp; Visit</a></nav>
     <a class="brand" href="#top"><svg class="mark"><use href="#mk"/></svg>Small Engine ER</a>
@@ -411,7 +412,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
       <div class="slider" data-rv data-gate>
         <div class="slide" id="slide">
           <div class="glass"><img src="https://images.unsplash.com/photo-1723811898182-aff0c2eca53f?auto=format&fit=crop&w=200&h=200&q=70" alt="Close up of a red mower engine cover"><div><p class="b">Engine repair</p><p class="t">Small engines and power equipment</p><a class="c" href="#services">See services →</a></div></div>
-          <div class="glass off"><img src="https://images.unsplash.com/photo-1690068023694-053da714f95f?auto=format&fit=crop&w=200&h=200&q=70" alt="Black push mower with orange wheels on grass"><div><p class="b">Mower tune ups</p><p class="t">Push, riding and zero turn</p><a class="c" href="#services">See example prices →</a></div></div>
+          <div class="glass off"><img src="https://images.unsplash.com/photo-1721138941961-cb245dd928af?auto=format&fit=crop&w=200&h=200&q=70" alt="Orange push mower with a grass bag"><div><p class="b">Mower tune ups</p><p class="t">Push, riding and zero turn</p><a class="c" href="#services">See example prices →</a></div></div>
           <div class="glass off"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=200&h=200&q=70" alt="Greasy hands holding a wrench"><div><p class="b">Parts and service</p><p class="t">In Winnfield since 2016</p><a class="c" href="tel:+13182094511">Call (318) 209-4511 →</a></div></div>
         </div>
         <div class="dots lt" id="sdots"><button class="on" aria-label="Slide 1"><i></i></button><button aria-label="Slide 2"><i></i></button><button aria-label="Slide 3"><i></i></button></div>
@@ -752,7 +753,7 @@ onReady(() => { st = setInterval(() => showS(si + 1), 3800); });
 /* trust carousel: ghost words + photo crossfade */
 const SL = [
   { w: ['Triage', 'Repair', 'Back', 'To Work'], img: '1723811898182-aff0c2eca53f', n: 'Engine repair', r: 'Found, fixed and explained', alt: 'Close up of a red mower engine cover' },
-  { w: ['Ready', 'For', 'Spring', 'Cuts'], img: '1690068023694-053da714f95f', n: 'Mower tune ups', r: 'Oil, plug, filter and blade', alt: 'Black push mower with orange wheels on grass' },
+  { w: ['Ready', 'For', 'Spring', 'Cuts'], img: '1590820292118-e256c3ac2676', n: 'Mower tune ups', r: 'Oil, plug, filter and blade', alt: 'Grey push mower on a lawn' },
   { w: ['Sharp', 'Blades', 'Clean', 'Lawns'], img: '1608101854678-b45ad1d25556', n: 'Blade sharpening', r: 'Sharpened and balanced', alt: 'Orange reel mower in the sun' },
 ];
 const gws = [...document.querySelectorAll('#ghost .gw')], c0 = document.getElementById('c0'), c1 = document.getElementById('c1'), cn = document.getElementById('cn'), cr = document.getElementById('cr'), td = [...document.querySelectorAll('#tdots button')];
@@ -782,7 +783,8 @@ if (pv) onReady(() => setTimeout(() => { pv.classList.add('hide'); setTimeout(()
 /* solid header once the hero header has scrolled away */
 const sbar = document.getElementById('sbar'), sLinks = sbar.querySelectorAll('a,button');
 let sOn = null;
-const sCheck = () => { const on = scrollY > 0 && hero.getBoundingClientRect().top < -90; if (on === sOn) return; sOn = on; sbar.classList.toggle('show', on); sbar.setAttribute('aria-hidden', String(!on)); sLinks.forEach((a) => a.tabIndex = on ? 0 : -1); };
+const heroTop = hero.querySelector('header.top');
+const sCheck = () => { const on = scrollY > 0 && heroTop.getBoundingClientRect().bottom < 0; if (on === sOn) return; sOn = on; sbar.classList.toggle('show', on); sbar.setAttribute('aria-hidden', String(!on)); sLinks.forEach((a) => a.tabIndex = on ? 0 : -1); };
 addEventListener('scroll', sCheck, { passive: true }); sCheck();
 </script>
 </body>

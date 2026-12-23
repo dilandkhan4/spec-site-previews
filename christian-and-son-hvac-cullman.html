@@ -310,6 +310,9 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
 .pnote button { flex:none; width:1.9rem; height:1.9rem; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.1); font-size:1rem; line-height:1; }
 .pnote button:hover { background:rgba(255,255,255,.2); }
 .pnote.hide { display:none; }
+.card .bg-draw { display:flex; align-items:flex-start; justify-content:center; padding-top:1.5rem; background:radial-gradient(120% 90% at 30% 10%, #24406e 0%, #121d36 55%, #070b17 100%); }
+.card .bg-draw .ac-draw { width:min(70%,26rem); height:auto; max-height:62%; transition:transform 1.2s var(--ease-entrance); }
+.card:hover .bg-draw .ac-draw { transform:scale(1.05); }
 </style>
 </head>
 <body>
@@ -338,7 +341,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
 <section class="hero" id="hero">
   <canvas aria-hidden="true"></canvas>
   <div class="fallback" aria-hidden="true">
-    <img src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=1800&q=80" alt="" loading="eager">
+    <img src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=1800&q=80" alt="" loading="eager">
   </div>
   <div class="scrim" aria-hidden="true"></div>
 
@@ -409,7 +412,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
 
     <div class="bento">
       <article class="card s2" data-rv>
-        <div class="bg"><img src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=1400&q=80" alt="Outdoor air conditioning unit mounted on a brick wall" loading="lazy"></div>
+        <div class="bg bg-draw"><svg class="ac-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of an outdoor air conditioning condenser unit" fill="none" stroke="#d6e4ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="30" width="180" height="140" rx="10"/><path d="M78 46h28M78 58h28M78 70h28M78 82h28M78 94h28M78 106h28M78 118h28M78 130h28M78 142h28M78 154h28" opacity=".55"/><circle cx="182" cy="100" r="54"/><circle cx="182" cy="100" r="42" opacity=".7"/><circle cx="182" cy="100" r="30" opacity=".55"/><circle cx="182" cy="100" r="18" opacity=".45"/><circle cx="182" cy="100" r="6"/><path d="M182 46v108M128 100h108M144 62l76 76M220 62l-76 76" opacity=".4"/><path d="M90 170v10M230 170v10M80 180h160"/><path d="M250 70h22v20M272 90c0 14-8 18-8 30" opacity=".6"/></svg></div>
         <span class="tag">Cooling</span>
         <div class="body">
           <h3>AC Repair</h3>
@@ -427,7 +430,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
         </div>
       </article>
       <article class="card" data-rv style="--d:160ms">
-        <div class="bg"><img src="https://images.unsplash.com/photo-1776860150305-108ed577d7d4?auto=format&fit=crop&w=900&q=80" alt="Heat pump next to a brick building" loading="lazy"></div>
+        <div class="bg"><img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80" alt="Technician in a yellow hard hat at work with arms raised" loading="lazy"></div>
         <span class="tag">Year round</span>
         <div class="body">
           <h3>Heat Pumps</h3>
@@ -436,7 +439,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
         </div>
       </article>
       <article class="card s2" data-rv>
-        <div class="bg"><img src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1400&q=80" alt="House exterior with a heat pump unit" loading="lazy"></div>
+        <div class="bg"><img src="https://images.unsplash.com/photo-1780080013093-4a4d8acc3c3a?auto=format&fit=crop&w=1400&q=80" alt="White house with a garage and lawn" loading="lazy"></div>
         <span class="tag">Replacement</span>
         <div class="body">
           <h3>New System Install</h3>
@@ -459,7 +462,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
         </div>
       </article>
       <article class="card" data-rv style="--d:160ms">
-        <div class="bg"><img src="https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=900&q=80" alt="Living room with a wall air conditioner" loading="lazy"></div>
+        <div class="bg"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=900&q=80" alt="Gray wooden house" loading="lazy"></div>
         <span class="tag">Healthy home</span>
         <div class="body">
           <h3>Indoor Air Quality</h3>
@@ -505,7 +508,7 @@ footer.site { border-top:1px solid rgba(255,255,255,.1); padding:2.5rem 0 6rem; 
       <span class="eyebrow" data-rv>Why Cullman calls us back</span>
       <h2 class="h2" data-split data-stagger="45">Comfort you can count on, from people you can call.</h2>
       <div class="why-photo photo" data-rv>
-        <img src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1100&q=80" alt="Home with a heat pump outside" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1787094497609-5efe6029b950?auto=format&fit=crop&w=1100&q=80" alt="Two story white house with black shutters and a porch" loading="lazy">
       </div>
     </div>
     <div class="rows">

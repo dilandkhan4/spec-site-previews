@@ -288,6 +288,17 @@ h1,h2,h3{padding-bottom:.06em}
   html{scroll-behavior:auto}
   .js [data-reveal]{opacity:1;transform:none;transition:none}
 }
+
+/* fixes: drawn unit, tighter section rhythm, no lone MS */
+.nw{white-space:nowrap}
+.svc-draw{display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 30% 20%,#1d4f7a 0%,#0f2c4c 55%,#0a1d35 100%)}
+.svc-draw .ac-draw{width:78%;height:auto;max-height:86%;transition:transform .6s ease}
+.svc:hover .svc-draw .ac-draw{transform:scale(1.04)}
+#why{padding-bottom:clamp(28px,3.5vw,44px)}
+#reviews{padding-top:clamp(28px,3.5vw,44px);padding-bottom:clamp(28px,3.5vw,44px)}
+#area{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(24px,3vw,36px)}
+#faq{padding-top:clamp(40px,5vw,64px)}
+@media (max-width:560px){.hero-eyebrow{letter-spacing:.14em}}
 </style>
 </head>
 <body>
@@ -315,9 +326,9 @@ h1,h2,h3{padding-bottom:.06em}
 <div class="page" id="top">
 
   <header class="hero">
-    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1800&q=80" alt="House exterior with a heat pump unit" fetchpriority="high"></div>
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1787094497609-5efe6029b950?auto=format&fit=crop&w=1800&q=80" alt="Two story white house with black shutters and a porch" fetchpriority="high"></div>
     <div class="hero-inner">
-      <p class="hero-eyebrow" data-reveal style="--rd:0ms">HVAC and appliance specialists, Philadelphia MS</p>
+      <p class="hero-eyebrow" data-reveal style="--rd:0ms">HVAC and appliance specialists, <span class="nw">Philadelphia MS</span></p>
       <h1 class="hero-title" data-reveal style="--rd:60ms">Stay cool, stay warm, call <em>Sub Zero.</em></h1>
       <p class="hero-sub" data-reveal style="--rd:140ms">A local heating, air and appliance repair company serving Philadelphia, Mississippi and the towns around it. AC and heating repair, new units, duct cleaning and appliance repair, open 24 hours.</p>
       <div class="hero-actions" data-reveal style="--rd:220ms">
@@ -344,15 +355,15 @@ h1,h2,h3{padding-bottom:.06em}
     </div>
     <div class="svc-grid">
       <article class="svc" data-reveal style="--rd:0ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=800&q=80" alt="Outdoor air conditioning unit"></div>
+        <div class="svc-media svc-draw"><svg class="ac-draw" viewBox="0 0 320 200" role="img" aria-label="Line drawing of an outdoor air conditioning condenser unit" fill="none" stroke="#cfe9ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="30" width="180" height="140" rx="10"/><path d="M78 46h28M78 58h28M78 70h28M78 82h28M78 94h28M78 106h28M78 118h28M78 130h28M78 142h28M78 154h28" opacity=".55"/><circle cx="182" cy="100" r="54"/><circle cx="182" cy="100" r="42" opacity=".7"/><circle cx="182" cy="100" r="30" opacity=".55"/><circle cx="182" cy="100" r="18" opacity=".45"/><circle cx="182" cy="100" r="6"/><path d="M182 46v108M128 100h108M144 62l76 76M220 62l-76 76" opacity=".4"/><path d="M90 170v10M230 170v10M80 180h160"/><path d="M250 70h22v20M272 90c0 14-8 18-8 30" opacity=".6"/></svg></div>
         <div class="svc-body"><span class="svc-num">01</span><h3>AC repair</h3><p>Warm air, short cycling, iced lines or a unit that will not start. Capacitors, motors, refrigerant and controls diagnosed and fixed.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
       </article>
       <article class="svc warm" data-reveal style="--rd:60ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1776860150305-108ed577d7d4?auto=format&fit=crop&w=800&q=80" alt="Heat pump next to a brick building"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=800&q=80" alt="Grey house with a stone chimney and porch"></div>
         <div class="svc-body"><span class="svc-num">02</span><h3>Heating repair</h3><p>Heat pumps and furnaces that blow cold, trip breakers or run nonstop, brought back before the cold nights settle in.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:120ms">
-        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=800&q=80" alt="Living room with a wall air conditioner"></div>
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1780080013093-4a4d8acc3c3a?auto=format&fit=crop&w=800&q=80" alt="White house with a garage and lawn"></div>
         <div class="svc-body"><span class="svc-num">03</span><h3>System replacement</h3><p>New units sized for the house, including heat pumps and ductless wall units, with clear options laid out before anything is ordered.</p><div class="svc-price"><span>New units</span><b>From $4,200</b></div></div>
       </article>
       <article class="svc" data-reveal style="--rd:0ms">
@@ -472,7 +483,7 @@ h1,h2,h3{padding-bottom:.06em}
   <section class="section cta" id="request">
     <div class="cta-card" data-reveal>
       <div class="cta-photo">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1000&q=80" alt="House exterior with a heat pump unit">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80" alt="Gray wooden house">
         <p class="cap"><b>Open 24 hours</b>Heating, air and appliance repair in Philadelphia, MS.</p>
       </div>
       <div class="cta-copy">
