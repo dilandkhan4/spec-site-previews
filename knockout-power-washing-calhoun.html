@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knockout Power Washing | Soft Washing and Pressure Washing in Calhoun, GA</title>
+<meta name="description" content="Knockout Power Washing in Calhoun, GA: soft house washing, roof soft washing, gutter cleaning, window cleaning, concrete and driveway cleaning and commercial work. Rated 5.0 from 80 Google reviews.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+:root{
+  --black:#000000;
+  --ink:#0b0b0b;
+  --white:#ffffff;
+  --paper:#f6f5f3;
+  --red:#e3120b;
+  --red-glow:rgba(227,18,11,.45);
+  --muted:rgba(255,255,255,.62);
+  --line:rgba(255,255,255,.2);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Outfit',system-ui,sans-serif;
+  --display:'General Sans',-apple-system,'Outfit',sans-serif;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --reveal:cubic-bezier(0.05,0.9,0.1,1);
+}
+body{background:var(--black);color:var(--white);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;min-height:100vh}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{overflow-wrap:break-word}
+.wrap{width:min(1240px,100% - 40px);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- Buttons (spec pill + blinking dot, re-themed red) ---------- */
+.btn{font-family:var(--sans);font-size:1.05rem;font-weight:500;letter-spacing:.02em;color:var(--white);background:var(--black);border:1px solid rgba(255,255,255,.22);padding:1.15rem 2.2rem;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;gap:.9rem;cursor:pointer;text-decoration:none;transition:all .3s var(--ease);box-shadow:0 4px 25px rgba(0,0,0,.4);min-height:52px;white-space:nowrap}
+.btn:hover{background:var(--white);color:var(--black);border-color:var(--white);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.red{background:var(--red);border-color:var(--red)}
+.btn.red:hover{background:var(--white);color:var(--black);border-color:var(--white)}
+.btn.ghost{background:transparent}
+.btn.dark{background:var(--black);color:var(--white);border-color:var(--black)}
+.btn.dark:hover{background:var(--red);border-color:var(--red);color:var(--white)}
+.blinking-dot{width:10px;height:10px;background:var(--red);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.btn.red .blinking-dot{background:var(--white)}
+.btn.red .blinking-dot::after{background:rgba(255,255,255,.45)}
+.blinking-dot::after{content:'';position:absolute;inset:-5px;background:var(--red-glow);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.55;transform:scale(.85);box-shadow:0 0 4px rgba(227,18,11,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(227,18,11,.9)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* ---------- Sticky header (solid once scrolled) ---------- */
+.site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;background:#000000;border-bottom:1px solid #1f1f1f;transform:translateY(-105%);transition:transform .35s var(--ease)}
+.site-header.show{transform:translateY(0)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{font-family:var(--display);font-weight:600;font-size:1.2rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--red);font-weight:600}
+.head-nav{display:flex;align-items:center;gap:2rem}
+.head-nav a.l{font-size:.95rem;text-decoration:none;opacity:.85;letter-spacing:.03em}
+.head-nav a.l:hover{opacity:1;color:var(--red)}
+.head-actions{display:flex;gap:10px}
+.head-actions .btn{padding:.7rem 1.3rem;min-height:44px;font-size:.95rem}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate}
+.video-container{position:absolute;bottom:0;left:0;width:100%;height:90%;overflow:hidden;z-index:-2;background:linear-gradient(160deg,#2a2a2a,#0a0a0a)}
+.video-container img{width:100%;height:110%;object-fit:cover;transform-origin:50% 60%;animation:slow-loop 22s ease-in-out infinite alternate}
+@keyframes slow-loop{0%{transform:scale(1.02) translateY(0)}100%{transform:scale(1.1) translateY(-3%)}}
+#top-gradient{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+   radial-gradient(120% 55% at 50% 0%,#000 38%,rgba(0,0,0,.85) 55%,rgba(0,0,0,0) 80%),
+   linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.35) 70%,rgba(0,0,0,.82) 100%)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;padding:22px 20px 0;gap:12px;position:relative;z-index:2}
+.hero-top .call{font-size:.95rem;text-decoration:none;opacity:.85;white-space:nowrap}
+.hero-top .call:hover{color:var(--red);opacity:1}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:4vh;width:95%;max-width:1100px;margin:0 auto}
+.eyebrow{font-family:var(--display);font-size:.8rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:1.1rem}
+.eyebrow span{color:var(--red)}
+.hero-title{font-family:var(--serif);font-size:clamp(2.1rem,5.4vw,4.3rem);font-weight:500;line-height:1.12;letter-spacing:-.015em;margin-bottom:2rem;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero-title em{font-style:italic;color:var(--red);font-weight:600}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.18em;margin-bottom:-.18em;padding-right:.04em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(16px);animation:word-reveal-mask .85s var(--reveal) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(16px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* spec "footer block" re-used as the hero proof bar */
+.hero-bar{position:relative;z-index:3;width:calc(100% - 40px);margin:0 auto;padding-top:2.5vh}
+.hero-bar .bar-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 5px}
+.bar-title{font-family:var(--display);font-size:1.35rem;font-weight:500;letter-spacing:-.015em;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.bar-title .stars{color:var(--red);letter-spacing:.08em;margin-left:.35rem}
+.hero-bar hr{border:none;height:1px;background:rgba(255,255,255,.32);margin:1.2rem 0}
+.hero-bar .bar-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 5px;font-size:.95rem}
+.bar-bottom .muted{color:rgba(255,255,255,.75);flex:1}
+.bar-bottom nav{display:flex;gap:2.4rem;justify-content:center;flex:2}
+.bar-bottom nav a{text-decoration:none;letter-spacing:.03em;transition:opacity .3s,color .3s}
+.bar-bottom nav a:hover{color:var(--red)}
+.bar-bottom .right{flex:1;text-align:right;color:rgba(255,255,255,.75)}
+
+/* giant wordmark */
+.logo-wrap{position:relative;z-index:3;width:100%;padding:0 20px 18px;display:flex;justify-content:center;overflow:hidden}
+.logo-text{font-family:var(--display);font-size:21vw;font-weight:600;letter-spacing:-.045em;line-height:.8;white-space:nowrap;text-align:center;pointer-events:none;opacity:.96;padding-bottom:.04em}
+.logo-text .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.86;padding-bottom:.02em}
+.logo-text .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(16px)}
+.logo-text.play .letter-inner{animation:letter-reveal-mask .9s var(--reveal) forwards}
+.logo-text .o-red{color:var(--red)}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(16px)}25%{opacity:1}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+
+/* ---------- Generic sections ---------- */
+section{position:relative}
+.sec{padding:110px 0}
+.light{background:var(--paper);color:var(--ink)}
+.white{background:var(--white);color:var(--ink)}
+.kicker{font-family:var(--display);font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:1rem;display:block}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.1;letter-spacing:-.02em;padding-bottom:.08em}
+.h2 em{font-style:italic;color:var(--red)}
+.lead{font-size:1.12rem;max-width:56ch;margin-top:1.1rem;opacity:.8}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head > *{min-width:0}
+.note{font-size:.85rem;opacity:.6;margin-top:28px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.rv.in,.all-in .rv{opacity:1;transform:none}
+
+/* ---------- Proof ---------- */
+.proof{padding:84px 0;border-top:1px solid #161616}
+.proof-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:34px 26px;border-right:1px solid var(--line);min-width:0}
+.stat:last-child{border-right:none}
+.stat .num{font-family:var(--display);font-weight:600;font-size:clamp(2.8rem,5.5vw,4.6rem);line-height:1;letter-spacing:-.04em}
+.stat .num small{font-size:.42em;color:var(--red);margin-left:.15em;letter-spacing:.05em}
+.stat .num.red{color:var(--red)}
+.stat p{margin-top:12px;color:var(--muted);font-size:.98rem}
+.proof-quote{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:44px;flex-wrap:wrap}
+.proof-quote p{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.9rem);max-width:30ch;line-height:1.3}
+
+/* ---------- Services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.svc{background:var(--white);border:1px solid #e6e3df;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.svc:hover .ph img{transform:scale(1.05)}
+.svc .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc .no{font-family:var(--display);font-size:.8rem;font-weight:600;letter-spacing:.14em;color:var(--red)}
+.svc h3{font-family:var(--serif);font-size:1.6rem;font-weight:600;line-height:1.15}
+.svc p{font-size:.98rem;opacity:.75}
+.svc ul{list-style:none;font-size:.92rem;opacity:.8;display:grid;gap:4px}
+.svc ul li::before{content:'';display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;margin-right:10px;vertical-align:middle}
+.svc .price{margin-top:auto;padding-top:14px;border-top:1px solid #ece9e5;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.svc .price b{font-family:var(--display);font-size:1.5rem;font-weight:600;letter-spacing:-.02em}
+.svc .price span{font-size:.85rem;opacity:.6}
+
+/* ---------- How it works ---------- */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
+.how-photo{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#1a1a1a}
+.how-photo img{width:100%;height:100%;object-fit:cover}
+.how-photo .cap{position:absolute;left:16px;bottom:16px;right:16px;background:#000;color:#fff;padding:14px 18px;border-radius:12px;font-size:.92rem;border-left:3px solid var(--red)}
+.rounds{list-style:none;margin-top:40px;border-top:1px solid var(--line)}
+.rounds li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}
+.rounds .rd{font-family:var(--display);font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--red);padding-top:6px}
+.rounds h3{font-family:var(--serif);font-size:1.55rem;font-weight:500;line-height:1.2}
+.rounds p{color:var(--muted);margin-top:6px}
+
+/* ---------- Reviews ---------- */
+.reviews{background:#070707;border-top:1px solid #161616}
+.rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.rev{border:1px solid #232323;border-radius:18px;padding:30px;background:#0e0e0e;min-width:0}
+.rev .stars{color:var(--red);letter-spacing:.12em;font-size:1rem}
+.rev blockquote{font-family:var(--serif);font-size:1.22rem;line-height:1.45;margin:16px 0 20px}
+.rev .who{font-family:var(--display);font-weight:600;font-size:.98rem}
+.rev .when{color:var(--muted);font-size:.88rem}
+.reply{margin-top:20px;padding:16px 18px;border-left:3px solid var(--red);background:#151515;border-radius:0 12px 12px 0}
+.reply span{display:block;font-family:var(--display);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.reply blockquote{font-family:var(--sans);font-size:.95rem;margin:0;color:rgba(255,255,255,.8)}
+.rev.big{grid-column:span 2}
+.rev.big blockquote{font-size:clamp(1.4rem,2.3vw,1.9rem)}
+.topics{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;color:var(--muted);font-size:.95rem}
+.topics b{color:#fff;font-family:var(--display);font-weight:600}
+
+/* ---------- Area ---------- */
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:stretch}
+.towns{list-style:none;margin-top:34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;border-top:1px solid #e1ddd8}
+.towns li{padding:14px 0;border-bottom:1px solid #e1ddd8;display:flex;justify-content:space-between;gap:10px;font-size:1.02rem}
+.towns li span{font-size:.8rem;opacity:.55}
+.towns li.home{font-weight:600}
+.towns li.home span{color:var(--red);opacity:1}
+.facts{margin-top:28px;display:grid;gap:8px;font-size:1rem}
+.facts a{color:var(--ink);font-weight:500}
+.map-card{border-radius:20px;overflow:hidden;min-height:440px;background:#ddd;position:relative;display:flex;flex-direction:column}
+.map-card iframe{border:0;width:100%;flex:1;min-height:360px;filter:grayscale(1) contrast(1.05)}
+.map-card .map-foot{background:#000;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:.95rem}
+.map-card .map-foot a{color:#fff;font-weight:500}
+.map-card .map-foot a:hover{color:var(--red)}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
+.faq details{border-bottom:1px solid #e1ddd8}
+.faq details:first-child{border-top:1px solid #e1ddd8}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-family:var(--serif);font-size:1.3rem;font-weight:500;position:relative;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--display);font-size:1.6rem;color:var(--red);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 0 24px;opacity:.75;max-width:62ch}
+
+/* ---------- Quote ---------- */
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.quote-photo{border-radius:20px;overflow:hidden;aspect-ratio:1/1;background:#1a1a1a;position:relative}
+.quote-photo img{width:100%;height:100%;object-fit:cover}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:34px}
+.form label{display:flex;flex-direction:column;gap:7px;font-size:.85rem;letter-spacing:.05em;color:var(--muted);min-width:0}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:inherit;font-size:1rem;color:#fff;background:#0f0f0f;border:1px solid #2b2b2b;border-radius:12px;padding:14px 16px;min-height:52px;width:100%;transition:border-color .25s}
+.form textarea{min-height:110px;resize:vertical}
+.form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--red)}
+.form .send{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.form .send small{color:var(--muted);font-size:.85rem;flex:1;min-width:200px}
+
+/* ---------- Footer (spec footer block + wordmark) ---------- */
+.foot{padding:90px 0 0;border-top:1px solid #161616;overflow:hidden}
+.foot-cta{text-align:center;margin-bottom:70px}
+.foot-cta .h2{margin-bottom:28px}
+.foot-block{width:calc(100% - 40px);margin:0 auto}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;padding:0 5px;gap:20px}
+.foot-title{font-family:var(--display);font-size:1.4rem;font-weight:500;letter-spacing:-.015em}
+.foot-title.q{color:rgba(255,255,255,.85)}
+.foot-title.q b{color:var(--red);font-weight:500}
+.foot-divider{border:none;height:1px;background:var(--line);margin:1.6rem 0}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding:0 5px;gap:20px;flex-wrap:wrap}
+.foot-contact{display:flex;gap:1.4rem;flex:1;flex-wrap:wrap}
+.foot-contact a{color:rgba(255,255,255,.7);text-decoration:none;font-size:.95rem;transition:color .3s}
+.foot-contact a:hover{color:#fff}
+.foot-links{display:flex;gap:2.4rem;justify-content:center;flex:2}
+.foot-links a{text-decoration:none;font-size:.95rem;letter-spacing:.03em}
+.foot-links a:hover{color:var(--red)}
+.foot-copy{color:rgba(255,255,255,.5);font-size:.95rem;text-align:right;flex:1}
+.foot-note{text-align:center;color:rgba(255,255,255,.45);font-size:.85rem;margin-top:30px;padding:0 20px}
+.foot .logo-wrap{padding-top:36px;padding-bottom:20px}
+
+/* ---------- Custom cursor (spec) ---------- */
+.glass-cursor-card{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.15);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),background .35s var(--ease),border-color .35s var(--ease)}
+.glass-cursor-card.active{opacity:1}
+.glass-cursor-card.dark-mode{background:rgba(0,0,0,.85);border-color:rgba(255,255,255,.08)}
+.cursor-card-text{font-family:var(--display);font-size:.82rem;font-weight:600;letter-spacing:.07em;color:var(--red);text-transform:uppercase;white-space:nowrap;text-shadow:0 0 8px rgba(227,18,11,.35)}
+.cursor-card-text .text-white{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.cursor-ring-outline{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(255,255,255,.5);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),border-color .4s ease}
+.cursor-ring-outline.active{opacity:1}
+.cursor-ring-outline.on-light{border-color:rgba(0,0,0,.45)}
+.cursor-ring-outline.expanded{border-color:rgba(227,18,11,.55)}
+@media (hover:none),(pointer:coarse){.glass-cursor-card,.cursor-ring-outline{display:none}}
+
+/* ---------- Preview pill ---------- */
+.pv-pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:8px;background:#111;color:#f2f2f2;border:1px solid #2a2a2a;border-radius:999px;padding:6px 6px 6px 14px;font-size:.74rem;line-height:1.3;max-width:min(330px,calc(100% - 28px));box-shadow:0 6px 20px rgba(0,0,0,.35);transition:opacity .5s ease,transform .5s ease}
+.pv-pill.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+.pv-pill button{flex:none;width:26px;height:26px;border-radius:50%;border:none;background:#2a2a2a;color:#fff;cursor:pointer;font-size:.9rem;line-height:1}
+.pv-pill button:hover{background:var(--red)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .head-nav a.l{display:none}
+}
+@media (max-width:860px){
+  .sec{padding:80px 0}
+  .how,.area,.faq-grid,.quote{grid-template-columns:minmax(0,1fr);gap:40px}
+  .how-photo{aspect-ratio:4/3}
+  .quote-photo{aspect-ratio:16/10}
+  .hero-bar .bar-bottom nav{display:none}
+  .foot-links{display:none}
+}
+@media (max-width:640px){
+  body{font-size:1rem}
+  .wrap{width:calc(100% - 32px)}
+  .svc-grid,.rev-grid,.proof-grid,.form,.towns{grid-template-columns:minmax(0,1fr)}
+  .rev.big{grid-column:auto}
+  .stat{border-right:none;border-bottom:1px solid var(--line);padding:26px 6px}
+  .stat:last-child{border-bottom:none}
+  .hero-top{padding:16px 16px 0}
+  .hero-content{padding-top:7vh}
+  .eyebrow{font-size:.72rem;letter-spacing:.12em}
+  .hero-btns{flex-direction:column;width:100%;max-width:340px}
+  .hero-btns .btn{width:100%}
+  .hero-bar{width:calc(100% - 32px)}
+  .hero-bar .bar-top{flex-direction:column;align-items:flex-start;gap:6px}
+  .bar-title{font-size:1.1rem}
+  .hero-bar .bar-bottom{flex-direction:column;align-items:flex-start;gap:4px}
+  .bar-bottom .right{text-align:left}
+  .logo-wrap{padding:0 12px 14px}
+  .rounds li{grid-template-columns:minmax(0,1fr);gap:6px}
+  .foot-top,.foot-bottom{flex-direction:column;align-items:flex-start;gap:12px}
+  .foot-copy{text-align:left}
+  .head-actions .quote-btn{display:none}
+  .faq summary{font-size:1.15rem}
+  .map-card{min-height:380px}
+  .sec-head{margin-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  .video-container img{animation:none}
+  .hero-title .word-inner,.logo-text .letter-inner{animation:none!important;opacity:1;transform:none;filter:none}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a href="#top" class="brand">Knock<b>out</b> Power Washing</a>
+    <nav class="head-nav" aria-label="Main">
+      <a class="l" href="#services">Services</a>
+      <a class="l" href="#how">How it works</a>
+      <a class="l" href="#reviews">Reviews</a>
+      <a class="l" href="#area">Service area</a>
+      <div class="head-actions">
+        <a class="btn ghost" href="tel:+17069349364">Call</a>
+        <a class="btn red quote-btn" href="#quote">Free quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO (spec: footer hero with video, top gradient, word reveal, giant wordmark) ============ -->
+<section class="hero" aria-label="Intro">
+  <div class="video-container">
+    <img src="https://images.unsplash.com/photo-1568092775154-7fa176a29c0f?auto=format&fit=crop&w=2000&q=80" alt="Bright white wooden house with a clean exterior on a sunny day" fetchpriority="high">
+  </div>
+  <div id="top-gradient" aria-hidden="true"></div>
+
+  <div class="hero-top">
+    <a href="#top" class="brand">Knock<b>out</b></a>
+    <a class="call" href="tel:+17069349364">Call or text (706) 934-9364</a>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow">Soft washing and pressure washing <span>/</span> Calhoun, GA</p>
+    <h1 class="hero-title" id="heroTitle"><em>Knock out</em> years of grime <br> in a single round.</h1>
+    <div class="hero-btns">
+      <a class="btn hero-btn" href="#quote"><span>Get a free quote</span><span class="blinking-dot"></span></a>
+      <a class="btn ghost hero-btn" href="tel:+17069349364">Call (706) 934-9364</a>
+    </div>
+  </div>
+
+  <div class="hero-bar">
+    <div class="bar-top">
+      <p class="bar-title">5.0<span class="stars" aria-label="5 out of 5 stars">★★★★★</span> from 80 Google reviews</p>
+      <p class="bar-title">100% recommend on Facebook</p>
+    </div>
+    <hr>
+    <div class="bar-bottom">
+      <span class="muted">House washing, gutters, windows, concrete</span>
+      <nav aria-label="Hero">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Contact</a>
+      </nav>
+      <span class="right">Homes and businesses</span>
+    </div>
+  </div>
+
+  <div class="logo-wrap" aria-hidden="true">
+    <p class="logo-text" data-split>Knockout</p>
+  </div>
+</section>
+
+<!-- ============ PROOF ============ -->
+<section class="proof" aria-label="Ratings">
+  <div class="wrap">
+    <div class="proof-grid rv">
+      <div class="stat"><div class="num">5.0<small>★</small></div><p>Google rating</p></div>
+      <div class="stat"><div class="num">80</div><p>Google reviews, 79 of them five star</p></div>
+      <div class="stat"><div class="num red">100%</div><p>Recommend on Facebook, from 74 reviews</p></div>
+      <div class="stat"><div class="num">Free</div><p>Estimates by call or text</p></div>
+    </div>
+    <div class="proof-quote rv">
+      <p>Soft house washing. Gutter cleaning. Window cleaning. Concrete cleaning.</p>
+      <a class="btn red" href="#quote"><span>Book your free estimate</span><span class="blinking-dot"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec light" id="services" aria-labelledby="svcTitle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="kicker">The lineup</span>
+        <h2 class="h2" id="svcTitle">Six ways we <em>knock out</em> dirt.</h2>
+      </div>
+      <p class="lead">Low pressure soft washing for siding and roofs, real pressure for concrete, and careful hand work on gutters and glass.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1492889971304-ac16ab4a4a5a?auto=format&fit=crop&w=900&q=80" alt="Clean beige two story house"></div>
+        <div class="body">
+          <span class="no">01</span>
+          <h3>Soft house wash</h3>
+          <p>Mildew, pollen and red clay come off vinyl, brick and painted siding without blasting it.</p>
+          <ul><li>Siding, soffits and trim</li><li>Safe for paint and screens</li></ul>
+          <div class="price"><b>from $249</b><span>single story home</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1586501599751-58c582c907d7?auto=format&fit=crop&w=900&q=80" alt="Brick house with a clean roof near green trees"></div>
+        <div class="body">
+          <span class="no">02</span>
+          <h3>Roof soft wash</h3>
+          <p>Black streaks and algae lifted with a gentle cleaning mix, never high pressure on shingles.</p>
+          <ul><li>Shingle and metal roofs</li><li>Plants rinsed before and after</li></ul>
+          <div class="price"><b>from $399</b><span>average roof</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1787672358145-f7b3d4b55234?auto=format&fit=crop&w=900&q=80" alt="Brick and stucco house exterior with a white gutter"></div>
+        <div class="body">
+          <span class="no">03</span>
+          <h3>Gutter cleaning</h3>
+          <p>Leaves and packed debris cleared out, downspouts flushed, outside faces brightened.</p>
+          <ul><li>Debris bagged and hauled</li><li>Downspout flush included</li></ul>
+          <div class="price"><b>from $129</b><span>single story</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1527352774566-e4916e36c645?auto=format&fit=crop&w=900&q=80" alt="Clean gray wooden window pane"></div>
+        <div class="body">
+          <span class="no">04</span>
+          <h3>Window cleaning</h3>
+          <p>Streak free glass inside or out, with frames, sills and screens wiped down.</p>
+          <ul><li>Outside only or full service</li><li>Screens cleaned on request</li></ul>
+          <div class="price"><b>from $8</b><span>per pane</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1785088476622-8e4c52ee8b53?auto=format&fit=crop&w=900&q=80" alt="White house with a long clean paved driveway and green landscaping"></div>
+        <div class="body">
+          <span class="no">05</span>
+          <h3>Concrete and driveways</h3>
+          <p>Surface cleaned driveways, sidewalks, patios and garage floors, oil and rust spots treated.</p>
+          <ul><li>Driveways, walks and patios</li><li>Even finish, no wand stripes</li></ul>
+          <div class="price"><b>from $149</b><span>two car driveway</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1482449609509-eae2a7ea42b7?auto=format&fit=crop&w=900&q=80" alt="Worker on a lift platform cleaning large glass windows of a building"></div>
+        <div class="body">
+          <span class="no">06</span>
+          <h3>Commercial</h3>
+          <p>Storefront glass, window paint removal, dumpster pads and walkways for local businesses.</p>
+          <ul><li>After hours scheduling</li><li>Recurring plans available</li></ul>
+          <div class="price"><b>Custom quote</b><span>per property</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Prices shown are sample starting prices for this preview. Every job gets a free, exact quote first.</p>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="sec" id="how" aria-labelledby="howTitle">
+  <div class="wrap how">
+    <div class="how-photo rv">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1714261492509-175cd7a9b2ac?auto=format&fit=crop&w=1000&q=80" alt="Man rinsing pavement with a hose">
+      <p class="cap">Rinse, check, rinse again. The last round is always the walkaround.</p>
+    </div>
+    <div class="rv">
+      <span class="kicker">How it works</span>
+      <h2 class="h2" id="howTitle">Three rounds. <em>One knockout.</em></h2>
+      <p class="lead" style="color:var(--muted);opacity:1">Quick replies, fair prices and a crew that shows up when they say they will.</p>
+      <ol class="rounds">
+        <li><span class="rd">Round 01</span><div><h3>Call, text or send the form</h3><p>Tell us what needs cleaning. Photos by text help us quote fast.</p></div></li>
+        <li><span class="rd">Round 02</span><div><h3>Get a free, clear estimate</h3><p>One price for the whole job, no surprise add ons, and a date that works for you.</p></div></li>
+        <li><span class="rd">Round 03</span><div><h3>We clean, you inspect</h3><p>Plants rinsed, surfaces washed, then a walkaround together before we pack up.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="sec reviews" id="reviews" aria-labelledby="revTitle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="kicker">Reviews</span>
+        <h2 class="h2" id="revTitle">The judges' <em>scorecards.</em></h2>
+      </div>
+      <p class="lead" style="color:var(--muted);opacity:1">5.0 from 80 Google reviews. A few in their own words.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev big rv">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"So impressed with this company! From the first communication, they responded quickly and quoted me a very fair price. Came when they said they would, did a great job! My driveway looks brand new. I would highly recommend them for any of your pressure washing needs."</blockquote>
+        <p class="who">Christie Turner</p>
+        <p class="when">Google review</p>
+        <div class="reply">
+          <span>Reply from Knockout Power Washing</span>
+          <blockquote>"We greatly appreciate your business and taking the time to share your experience with us. Thank you so much for the referrals as well. Please let us know whenever you need anything else."</blockquote>
+        </div>
+      </article>
+      <article class="rev rv">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"They did a great job and were very friendly and professional. They went above and beyond giving my home a much needed cleaning. Total package wise the house, gutters, and drive look great."</blockquote>
+        <p class="who">Alicia Finley</p>
+        <p class="when">Google review</p>
+      </article>
+      <article class="rev rv">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"Jesse with knockout power washing is amazing. My house looks amazing. They took their time and got it done right. My house hasn't look this clean in 12 years."</blockquote>
+        <p class="who">Jessica Poole</p>
+        <p class="when">Google review</p>
+      </article>
+    </div>
+    <div class="topics rv">
+      <span>Most mentioned on Google:</span>
+      <span><b>Gutters</b> 10</span>
+      <span><b>Siding cleaning</b> 4</span>
+      <span><b>Quick work</b> 4</span>
+      <span><b>Garage washing</b> 2</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="sec white" id="area" aria-labelledby="areaTitle">
+  <div class="wrap area">
+    <div class="rv">
+      <span class="kicker">Service area</span>
+      <h2 class="h2" id="areaTitle">Based in Calhoun. <em>Ready to travel.</em></h2>
+      <p class="lead">Homes and businesses across northwest Georgia. Not sure if you are in range? Just call or text.</p>
+      <ul class="towns">
+        <li class="home">Calhoun <span>Home base</span></li>
+        <li>Gordon County <span>sample</span></li>
+        <li>Adairsville <span>sample</span></li>
+        <li>Resaca <span>sample</span></li>
+        <li>Fairmount <span>sample</span></li>
+        <li>Rome <span>sample</span></li>
+        <li>Dalton <span>sample</span></li>
+        <li>Nearby towns <span>call to check</span></li>
+      </ul>
+      <div class="facts">
+        <p><strong>Address:</strong> 196 Chance Dr, Calhoun, GA 30701</p>
+        <p><strong>Phone:</strong> <a href="tel:+17069349364">(706) 934-9364</a> (call or text)</p>
+        <p><strong>Hours:</strong> open until 7:30 PM on the day listed on Google. Call for full hours.</p>
+      </div>
+    </div>
+    <div class="map-card rv">
+      <iframe title="Map of Knockout Power Washing, 196 Chance Dr, Calhoun, GA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=196%20Chance%20Dr%2C%20Calhoun%2C%20GA%2030701&z=13&output=embed"></iframe>
+      <div class="map-foot">
+        <span>196 Chance Dr, Calhoun, GA</span>
+        <a href="https://www.google.com/maps/search/Knockout+power+washing+196+Chance+Dr+Calhoun+GA" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec light" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="kicker">FAQ</span>
+      <h2 class="h2" id="faqTitle">Questions before <em>the bell?</em></h2>
+      <p class="lead">Straight answers. Anything else, call or text (706) 934-9364.</p>
+    </div>
+    <div class="faq rv">
+      <details open>
+        <summary>What is the difference between soft washing and pressure washing?</summary>
+        <p>Soft washing uses low pressure and a cleaning solution to kill mildew and algae on siding and roofs. Pressure washing uses high pressure for hard surfaces like concrete and driveways. We pick the right method for each surface.</p>
+      </details>
+      <details>
+        <summary>Will the cleaning hurt my plants or grass?</summary>
+        <p>We wet down plants and grass before we start and rinse them again when we finish, so landscaping stays healthy.</p>
+      </details>
+      <details>
+        <summary>Do I need to be home?</summary>
+        <p>No. We just need access to an outside water spigot. Leave windows closed and we will text you when the job is done.</p>
+      </details>
+      <details>
+        <summary>How long does a typical house wash take?</summary>
+        <p>Most homes take two to four hours. Adding gutters, windows or a driveway usually fits in the same visit.</p>
+      </details>
+      <details>
+        <summary>Do you work on businesses?</summary>
+        <p>Yes. Storefront windows, window paint removal, sidewalks and building washes, with early or after hours times so customers are not in the way.</p>
+      </details>
+      <details>
+        <summary>How do I get a quote?</summary>
+        <p>Call, text or use the form below. Estimates are free, and photos by text help us quote even faster.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="sec" id="quote" aria-labelledby="quoteTitle">
+  <div class="wrap quote">
+    <div class="quote-photo rv">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1777713174772-5b2e4886b62d?auto=format&fit=crop&w=1000&q=80" alt="Blue garden hose lying on a paved walkway">
+    </div>
+    <div class="rv">
+      <span class="kicker">Free quote</span>
+      <h2 class="h2" id="quoteTitle">Step into the ring. <em>Get your price.</em></h2>
+      <p class="lead" style="color:var(--muted);opacity:1">Send this form and your phone opens a text to Knockout Power Washing with your details filled in.</p>
+      <form class="form" id="quoteForm" novalidate>
+        <label>Your name<input name="name" type="text" autocomplete="name" placeholder="Full name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(706) 555 0123" required></label>
+        <label class="full">Street address or town<input name="addr" type="text" autocomplete="street-address" placeholder="Calhoun, GA"></label>
+        <label>Service
+          <select name="service">
+            <option>Soft house wash</option>
+            <option>Roof soft wash</option>
+            <option>Gutter cleaning</option>
+            <option>Window cleaning</option>
+            <option>Concrete and driveway</option>
+            <option>Commercial</option>
+            <option>A few of these</option>
+          </select>
+        </label>
+        <label>Best time to reach you
+          <select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Any time</option></select>
+        </label>
+        <label class="full">Details<textarea name="notes" placeholder="Two story home, green on the north side, driveway too"></textarea></label>
+        <div class="send">
+          <button class="btn red" type="submit"><span>Text my quote request</span><span class="blinking-dot"></span></button>
+          <small>Opens your messages app. Nothing is sent until you press send.</small>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER (spec footer block + wordmark) ============ -->
+<footer class="foot">
+  <div class="foot-cta wrap rv">
+    <h2 class="h2">Ready for the <em>knockout?</em></h2>
+    <div class="hero-btns">
+      <a class="btn red hero-btn" href="#quote"><span>Get a free quote</span><span class="blinking-dot"></span></a>
+      <a class="btn ghost hero-btn" href="tel:+17069349364">Call (706) 934-9364</a>
+    </div>
+  </div>
+  <div class="foot-block">
+    <div class="foot-top">
+      <h2 class="foot-title">Stay in Touch</h2>
+      <h2 class="foot-title q">Soak. Rinse. <b>Knockout.</b></h2>
+    </div>
+    <hr class="foot-divider">
+    <div class="foot-bottom">
+      <div class="foot-contact">
+        <a href="tel:+17069349364">(706) 934-9364</a>
+        <a href="mailto:knockoutpw@yahoo.com">knockoutpw@yahoo.com</a>
+        <a href="https://www.facebook.com/knockoutpowerwashing/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#area">Service area</a>
+        <a href="#quote">Contact</a>
+      </nav>
+      <div class="foot-copy">© 2026 Knockout Power Washing</div>
+    </div>
+    <p class="foot-note">Preview built by Diland for Knockout Power Washing. Some details are sample content.</p>
+  </div>
+  <div class="logo-wrap" aria-hidden="true">
+    <p class="logo-text" data-split data-onview>Knockout</p>
+  </div>
+</footer>
+
+<div class="pv-pill" id="pvPill" role="note">
+  <span>Preview built by Diland for Knockout Power Washing. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note" id="pvClose">×</button>
+</div>
+
+<div id="cursor-ring" class="cursor-ring-outline" aria-hidden="true"></div>
+<div id="glass-card" class="glass-cursor-card" aria-hidden="true">
+  <span class="cursor-card-text"><span class="text-white">Free</span> Quote!</span>
+</div>
+
+<script type="module">
+const PHONE = '+17069349364';
+
+/* Safety: reveal everything after 6s no matter what */
+const failSafe = setTimeout(() => document.documentElement.classList.add('all-in'), 6000);
+
+/* Word split for the hero title, keeping <em> and <br> */
+function splitWords(el) {
+  let i = 0;
+  const walk = (node, target) => {
+    [...node.childNodes].forEach((child) => {
+      if (child.nodeType === 3) {
+        child.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { target.appendChild(document.createTextNode(' ')); return; }
+          const w = document.createElement('span');
+          w.className = 'word-wrapper';
+          const inner = document.createElement('span');
+          inner.className = 'word-inner';
+          inner.textContent = part;
+          inner.style.animationDelay = `${i * 0.07}s`;
+          i++;
+          w.appendChild(inner);
+          target.appendChild(w);
+        });
+      } else if (child.nodeName === 'BR') {
+        target.appendChild(document.createElement('br'));
+      } else {
+        const clone = child.cloneNode(false);
+        walk(child, clone);
+        target.appendChild(clone);
+      }
+    });
+  };
+  const frag = document.createDocumentFragment();
+  walk(el, frag);
+  el.innerHTML = '';
+  el.appendChild(frag);
+}
+const heroTitle = document.getElementById('heroTitle');
+if (heroTitle && !matchMedia('(prefers-reduced-motion: reduce)').matches) splitWords(heroTitle);
+
+/* Letter split for the giant wordmark */
+document.querySelectorAll('[data-split]').forEach((logo) => {
+  const text = logo.textContent.trim();
+  logo.innerHTML = '';
+  [...text].forEach((ch, idx) => {
+    const w = document.createElement('span');
+    w.className = 'letter-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'letter-inner' + ((idx === 1 || idx === 5) && ch.toLowerCase() === 'o' ? ' o-red' : '');
+    inner.textContent = ch === ' ' ? '\u00a0' : ch;
+    inner.style.animationDelay = `${0.25 + idx * 0.06}s`;
+    w.appendChild(inner);
+    logo.appendChild(w);
+  });
+  if (!logo.hasAttribute('data-onview')) logo.classList.add('play');
+});
+
+/* Scroll reveals */
+const rvEls = document.querySelectorAll('.rv, [data-onview]');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      if (e.target.hasAttribute('data-onview')) e.target.classList.add('play');
+      else e.target.classList.add('in');
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  rvEls.forEach((el) => io.observe(el));
+} else {
+  document.documentElement.classList.add('all-in');
+  document.querySelectorAll('[data-onview]').forEach((el) => el.classList.add('play'));
+}
+window.addEventListener('load', () => clearTimeout(failSafe));
+setTimeout(() => {
+  document.querySelectorAll('[data-onview]').forEach((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.top < innerHeight) el.classList.add('play');
+  });
+}, 6000);
+
+/* Sticky header after the hero */
+const header = document.getElementById('siteHeader');
+const hero = document.querySelector('.hero');
+const onScroll = () => {
+  const limit = hero ? hero.offsetHeight * 0.6 : 400;
+  header.classList.toggle('show', scrollY > limit);
+};
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* Preview pill: auto hide after about 6s */
+const pill = document.getElementById('pvPill');
+document.getElementById('pvClose').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+
+/* Quote form opens a text to the business */
+const form = document.getElementById('quoteForm');
+form.addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const f = new FormData(form);
+  const name = (f.get('name') || '').toString().trim();
+  const phone = (f.get('phone') || '').toString().trim();
+  if (!name || !phone) {
+    (name ? form.phone : form.name).focus();
+    return;
+  }
+  const lines = [
+    'Hi Knockout Power Washing, I would like a free quote.',
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    `Address: ${(f.get('addr') || '').toString().trim() || 'not given'}`,
+    `Service: ${f.get('service')}`,
+    `Best time: ${f.get('time')}`,
+  ];
+  const notes = (f.get('notes') || '').toString().trim();
+  if (notes) lines.push(`Details: ${notes}`);
+  window.location.href = `sms:${PHONE}?&body=${encodeURIComponent(lines.join('\n'))}`;
+});
+
+/* Custom cursor: instant ring + lagging glass pill (spec LERP physics) */
+const glassCard = document.getElementById('glass-card');
+const ring = document.getElementById('cursor-ring');
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (finePointer && glassCard && ring) {
+  let mouseX = innerWidth / 2, mouseY = innerHeight / 2;
+  let cardX = mouseX, cardY = mouseY;
+  let first = true, scale = 0, targetScale = 0, overAction = false;
+  const lightSections = [...document.querySelectorAll('.light, .white')];
+
+  document.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX; mouseY = e.clientY;
+    if (first) {
+      cardX = mouseX; cardY = mouseY; first = false;
+      glassCard.classList.add('active'); ring.classList.add('active');
+    }
+    const t = e.target;
+    overAction = !!(t.closest && t.closest('a, button, input, select, textarea, summary, iframe, label'));
+    targetScale = overAction ? 0 : 1;
+    ring.classList.toggle('expanded', overAction);
+    const onLight = lightSections.some((s) => { const r = s.getBoundingClientRect(); return mouseY >= r.top && mouseY <= r.bottom; });
+    glassCard.classList.toggle('dark-mode', onLight);
+    ring.classList.toggle('on-light', onLight);
+  });
+  document.addEventListener('mouseleave', () => { targetScale = 0; });
+  document.addEventListener('mouseenter', () => { if (!overAction) targetScale = 1; });
+
+  const tick = () => {
+    cardX += (mouseX - cardX) * 0.08;
+    cardY += (mouseY - cardY) * 0.08;
+    scale += (targetScale - scale) * 0.15;
+    const ringScale = overAction ? 1.6 : Math.max(scale, 0.001);
+    glassCard.style.transform = `translate3d(${cardX}px, ${cardY}px, 0) translate(-50%, -50%) scale(${scale})`;
+    ring.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%) scale(${first ? 0 : ringScale})`;
+    requestAnimationFrame(tick);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
