@@ -49,7 +49,7 @@ body{background:var(--cream);color:var(--fg);font-family:"Onest",sans-serif;over
 .shell{max-width:88rem;margin-inline:auto;padding-inline:1.25rem}
 @media (min-width:640px){.shell{padding-inline:2rem}}
 .ic{width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex:none}
-[data-split="lines"]{--from:100%;--dur:.9s;--ease:var(--ec);--st:120ms}
+[data-split="lines"]{--from:110%;--dur:.55s;--ease:var(--eo);--st:60ms}
 .eb{display:inline-flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:500;color:rgba(42,19,48,.7)}
 .eb::before{content:"";width:.375rem;height:.375rem;border-radius:999px;background:rgba(42,19,48,.5)}
 .eb.l{color:rgba(255,255,255,.7)}.eb.l::before{background:rgba(255,255,255,.6)}
@@ -60,7 +60,9 @@ body{background:var(--cream);color:var(--fg);font-family:"Onest",sans-serif;over
 .btn .bg .ic{transition:transform .35s var(--es)}.btn:hover .bg .ic{transform:translate(2px,-2px)}
 .btn.dark{background:var(--ink);color:#fff}.btn.dark .bg{background:#fff;color:var(--ink)}
 .btn.light{background:var(--surface);color:var(--fg)}
-.btn.outline{border:1px solid var(--line);color:var(--fg)}
+.btn.outline{border:1.5px solid var(--ink);color:var(--fg);background:transparent}
+.btn.outline:hover{background:var(--ink);color:#fff}
+.btn.outline .bg{background:var(--ink);color:#fff}
 
 /* loader */
 .loader{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;background:var(--ink);color:#fff;border-radius:0 0 2rem 2rem;transition:transform .75s cubic-bezier(.22,1,.36,1)}
@@ -98,16 +100,15 @@ body{background:var(--cream);color:var(--fg);font-family:"Onest",sans-serif;over
 
 /* hero */
 .hero{position:relative;isolation:isolate;overflow:hidden;border-radius:0 0 2rem 2rem;background:var(--surface)}
-.lq{position:absolute;inset:0;z-index:0;background:linear-gradient(135deg,#f7e3e9,#fdf7f2 55%,#f3d6df),url("https://images.unsplash.com/photo-1625277743460-43716b93507a?auto=format&fit=crop&w=1800&q=70") center/cover no-repeat;background-blend-mode:normal}
-.lq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 45%;opacity:0;transform:scale(1.14);filter:blur(10px);transition:opacity 1.6s var(--eo),transform 2.4s var(--eo),filter 1.6s var(--eo)}
-.ready .lq img.on{opacity:1;transform:scale(1.02);filter:none}
-.lq img.on.kb{transform:scale(1.08);transition:opacity 1.6s var(--eo),transform 9s linear,filter 1.6s}
-html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
-.vig{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(253,247,242,.82),rgba(253,247,242,.62) 45%,rgba(253,247,242,.9))}
-@media (min-width:1024px){.vig{background:linear-gradient(90deg,rgba(253,247,242,.95) 0%,rgba(253,247,242,.85) 38%,rgba(253,247,242,.25) 70%,rgba(253,247,242,.1)),linear-gradient(to bottom,rgba(253,247,242,.6),transparent 30%,transparent 75%,rgba(253,247,242,.85))}}
-.wmk{position:absolute;left:0;right:0;bottom:7rem;z-index:1;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:1;font-size:13rem;color:rgba(194,24,91,.07);white-space:nowrap}
-.js .wmk{opacity:0;transform:translateY(20px);transition:opacity 1.4s var(--eo) .3s,transform 1.4s var(--eo) .3s}
-.ready .wmk{opacity:1;transform:none}
+.lq{position:absolute;inset:0;z-index:0;overflow:hidden;background:#f4d4de;display:none}
+.lq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1);transform-origin:62% 50%}
+.ready .lq img{animation:hzoom 26s cubic-bezier(.25,.1,.25,1) forwards}
+@keyframes hzoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.vig{position:absolute;inset:0;z-index:1;pointer-events:none;display:none}
+@media (min-width:1024px){.lq,.vig{display:block}.vig{background:linear-gradient(90deg,rgba(253,247,242,.9) 0%,rgba(253,247,242,.72) 30%,rgba(253,247,242,0) 52%),linear-gradient(to bottom,rgba(253,247,242,.45),transparent 22%,transparent 82%,rgba(253,247,242,.55))}}
+.hm{border-radius:var(--rc);overflow:hidden;aspect-ratio:4/5;background:#f4d4de;max-height:70svh}
+.hm img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media (min-width:1024px){.hm{display:none}}
 .hgrid{position:relative;z-index:20;display:flex;flex-direction:column;gap:2rem;padding-top:7rem;padding-bottom:5rem}
 @media (min-width:1024px){.hgrid{display:grid;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-top:9rem;padding-bottom:7rem}}
 .hl{display:flex;flex-direction:column;gap:1.75rem}
@@ -118,12 +119,11 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 .rate p{font-size:.875rem;font-weight:500;color:rgba(42,19,48,.7)}
 .ctas{display:flex;flex-wrap:wrap;gap:.75rem}
 .hr{display:flex;flex-direction:column;align-items:flex-start;gap:2rem}
-.hcard{width:100%;max-width:24rem;border-radius:var(--rcs);background:rgba(255,255,255,.72);padding:.5rem;box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px rgba(236,220,212,.7);backdrop-filter:blur(12px);--y:16px;--s:.96;--d:400ms}
+.hcard{width:100%;max-width:24rem;border-radius:var(--rcs);background:rgba(255,255,255,.82);padding:.5rem;box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px rgba(236,220,212,.7);backdrop-filter:blur(12px);--y:16px;--s:.96;--d:400ms}
 @media (min-width:1024px){.hcard,.part{width:19rem}}
 .hcard .row{display:flex;gap:.5rem;cursor:pointer}
 .hcard .tile{aspect-ratio:1;width:6rem;display:grid;place-items:center;border-radius:var(--rctl);background:var(--ink);font-size:1.875rem;color:var(--af);overflow:hidden;position:relative}
-.hcard .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hcard .tile .ic{position:relative}
+.hcard .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hcard .pn{flex:1;border-radius:var(--rctl);background:rgba(247,235,229,.75);padding:.75rem;display:flex;flex-direction:column;justify-content:space-between}
 .hcard .slot{position:relative;min-height:3.25rem}
 .hcard .it{position:absolute;inset:0;transition:opacity .4s,transform .5s var(--eo)}
@@ -137,23 +137,23 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 .part{width:100%;max-width:24rem;--y:14px;--d:550ms}
 .part p{margin-bottom:.75rem;font-size:.75rem;font-weight:600;color:rgba(42,19,48,.72)}
 @media (min-width:1024px){.part p{text-align:right}}
-.part ul{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem 1rem}
-.part li{display:flex;align-items:center;gap:.375rem;font-size:.75rem;font-weight:500;color:rgba(42,19,48,.88);transition:transform .3s var(--es)}
-.part li:hover{transform:translateY(-2px)}.part li .ic{font-size:.875rem;color:var(--accent)}
+.part ul{display:flex;flex-wrap:wrap;gap:.35rem 0;font-size:.8rem;font-weight:500;color:rgba(42,19,48,.88)}
+@media (min-width:1024px){.part ul{justify-content:flex-end}}
+.part li{display:inline-flex;align-items:center}
+.part li+li::before{content:"";width:1px;height:.8em;background:rgba(42,19,48,.28);margin:0 .6rem}
 .status{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-top:1px solid rgba(42,19,48,.1);padding-block:1.25rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;color:rgba(42,19,48,.8);--y:0px;--d:900ms}
 .status .c{display:none}@media (min-width:640px){.status .c{display:block}}
 
 /* about */
 .about{display:grid;gap:3rem;align-items:center;padding-block:5rem}
 @media (min-width:1024px){.about{grid-template-columns:1fr 1fr;padding-block:7rem}}
-.gb{position:relative;min-height:14rem}
-@media (min-width:1024px){.gb{min-height:20rem}}
-.gb .big{position:absolute;left:-1rem;top:50%;transform:translateY(-50%);font-size:12rem;color:rgba(42,19,48,.08)}
-@media (min-width:640px){.gb .big{font-size:16rem}}@media (min-width:1024px){.gb .big{left:-1.5rem;font-size:20rem}}
-.gb .ft{position:absolute;bottom:0;left:0;display:flex;align-items:center;gap:.75rem;font-size:.875rem;color:rgba(42,19,48,.7);--y:12px}
-.gb .ft .ic{font-size:1.5rem;color:#2a1330}.gb .ft span{max-width:15rem}
+.gb{display:flex;flex-direction:column;gap:1.25rem}
+.gph{border-radius:var(--rc);overflow:hidden;aspect-ratio:5/4;background:var(--surface2);--y:24px}
+.gph img{width:100%;height:100%;object-fit:cover}
+.gb .ft{display:flex;align-items:flex-start;gap:.6rem;font-size:.875rem;line-height:1.5;color:rgba(42,19,48,.72);--y:12px;--d:120ms}
+.gb .ft .ic{font-size:1.1rem;margin-top:.1rem;color:#2a1330}.gb .ft span{max-width:30rem}
 .stm{display:flex;flex-direction:column;gap:2.5rem}
-.stm h2{font-size:1.5rem;font-weight:500;line-height:1.35;letter-spacing:-.01em;--from:24px;--st:35ms;--dur:.7s;--ease:var(--eq)}
+.stm h2{font-size:1.5rem;font-weight:500;line-height:1.35;letter-spacing:-.01em;--from:100%;--st:7ms;--dur:.45s;--ease:var(--eo)}
 @media (min-width:640px){.stm h2{font-size:1.875rem}}
 .stm h2 .mu .wi{color:var(--muted)}
 .stm .fr{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;border-top:1px solid var(--line);padding-top:1.5rem;--y:12px;--d:200ms}
@@ -161,25 +161,17 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 .soc{display:flex;gap:.5rem}.soc a{width:2.25rem;height:2.25rem;border-radius:999px;display:grid;place-items:center;font-size:.875rem;background:var(--surface);color:rgba(42,19,48,.7);transition:transform .3s var(--es)}
 .soc a:hover{transform:scale(1.12)}.soc a.ac{background:var(--accent);color:#fff}
 
-/* create band */
-.band{display:flex;flex-direction:column;gap:.75rem;padding-block:2.5rem}
-@media (min-width:640px){.band{flex-direction:row;gap:1rem}}
-.band li{flex:1;--y:28px;--d:calc(var(--i)*120ms)}
-.band div{display:grid;place-items:center;height:6rem;border-radius:999px;font-size:1.875rem;font-weight:500;transition:transform .35s var(--es)}
-@media (min-width:640px){.band div{height:10rem;font-size:2.25rem}}
-.band div:hover{transform:scale(1.03)}
-.band .v1{background:var(--surface)}.band .v2{background:linear-gradient(to bottom right,var(--af),var(--at));color:#fff}.band .v3{background:var(--ink);color:#fff;font-size:2.25rem}.band .v4{background:rgba(247,235,229,.6);color:rgba(42,19,48,.35)}
-@media (min-width:640px){.band .v3{font-size:3rem}}
-
 /* portfolio */
-.works{padding:2.5rem 0 5rem}@media (min-width:1024px){.works{padding-bottom:7rem}}
+.works{padding-top:2.5rem;padding-bottom:5rem}@media (min-width:1024px){.works{padding-bottom:7rem}}
+@media (min-width:1024px){.shell{padding-inline:2.5rem}}
 .ctr{text-align:center}.ctr .eb{border:1px solid var(--line);border-radius:999px;padding:.375rem 1rem}
-.works h2,.svc h2{font-size:2.25rem;font-weight:600;letter-spacing:-.02em;--d:120ms}
+.works h2,.svc h2,.price h2,.gd h2,.rv h2,.faq h2,.fcta h2,.sp h2{line-height:1.04}
+.works h2,.svc h2{font-size:2.25rem;font-weight:600;letter-spacing:-.02em;--d:80ms}
 @media (min-width:640px){.works h2,.svc h2{font-size:3rem}}
 .works h2{margin:1rem auto 0;width:fit-content}
 .works .sub{margin:.75rem auto 3rem;max-width:44ch;color:rgba(42,19,48,.72);font-size:.95rem}
 .wgrid{display:grid;gap:1.5rem}@media (min-width:768px){.wgrid{grid-template-columns:1fr 1fr}}
-.wgrid li{--y:48px;--d:calc(var(--i)*90ms)}
+.wgrid li{--y:32px;--d:calc(var(--i)*80ms)}
 .wc{position:relative;min-height:22rem;overflow:hidden;border-radius:var(--rc);background:var(--ink);padding:1.5rem;color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.05);transition:transform .5s var(--es);display:block}
 @media (min-width:640px){.wc{min-height:26rem;padding:2rem}}
 .wc:hover{transform:translateY(-8px) scale(1.012)}
@@ -199,7 +191,7 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 /* services */
 .svc{padding-block:5rem}@media (min-width:1024px){.svc{padding-block:7rem}}
 .svc h2{margin:1.25rem 0 3rem;max-width:16ch}
-.svc li{border-top:1px solid var(--line);--y:24px;--d:calc(var(--i)*80ms)}.svc li:first-child{border-top:0}
+.svc li{border-top:1px solid var(--line);--y:20px;--d:calc(var(--i)*50ms)}.svc li:first-child{border-top:0}
 .svc a{display:flex;align-items:center;gap:1rem;border-radius:var(--rcs);padding:1.5rem;transition:background .45s var(--es),padding .45s var(--es)}
 @media (min-width:640px){.svc a{gap:1.5rem;padding-block:2rem}}
 .svc a:hover{background:var(--surface);padding-left:2rem;padding-right:1.25rem}
@@ -221,8 +213,10 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 .pc.dk{background:var(--ink);color:#fff}
 .pc .k{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:rgba(42,19,48,.66)}.pc.dk .k{color:var(--af)}
 .pc .v{font-size:3rem;font-weight:600;letter-spacing:-.03em;line-height:1}.pc .v small{font-size:1rem;font-weight:500;letter-spacing:0;color:rgba(42,19,48,.66)}.pc.dk .v small{color:rgba(255,255,255,.75)}
-.pc ul{display:grid;gap:.6rem;font-size:.9rem}.pc li{display:flex;gap:.6rem}.pc li::before{content:"✓";color:var(--accent);font-weight:600}.pc.dk li::before{color:var(--af)}
+.pc ul{display:grid;gap:.6rem;font-size:.9rem}.pc li{display:flex;gap:.6rem}.pc li::before{content:"";flex:none;width:1rem;height:1rem;margin-top:.15rem;background:var(--accent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}.pc.dk li::before{background:var(--af)}
 .pc .btn{margin-top:auto;width:fit-content}
+.pc .btn.outline{border-color:var(--ink)}
+.pc.dk .btn.dark{background:#fff;color:var(--ink)}
 .fine{margin-top:1.25rem;font-size:.8rem;color:rgba(42,19,48,.68)}
 
 /* stats */
@@ -242,9 +236,10 @@ html:not(.js) .lq img.on{opacity:1;transform:none;filter:none}
 .qc .st{color:var(--accent);display:flex;gap:.15rem;font-size:.9rem}
 .qc blockquote{margin-top:.9rem;font-size:1.2rem;line-height:1.5;font-weight:500;letter-spacing:-.01em}
 .qc p{margin-top:1rem;font-size:.85rem;color:rgba(42,19,48,.7)}
-.mapw{border-radius:var(--rc);overflow:hidden;min-height:24rem;position:relative;background:var(--surface);--y:30px}
+.mapw{border-radius:var(--rc);overflow:hidden;position:relative;background:var(--surface);display:flex;flex-direction:column;--y:30px}
+.mapw .mf{position:relative;flex:1;min-height:20rem}
 .mapw iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
-.mapw .lab{position:absolute;left:1rem;bottom:1rem;right:1rem;border-radius:var(--rcs);background:rgba(255,255,255,.88);backdrop-filter:blur(10px);padding:1rem 1.25rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.875rem}
+.mapw .lab{position:relative;border-top:1px solid var(--line);background:var(--surface);padding:1.1rem 1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center;font-size:.875rem}
 .mapw .lab b{display:block;font-weight:600}
 
 /* footer */
@@ -263,7 +258,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .fcols ul a:hover{opacity:1;transform:translateX(4px)}
 .lgl{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid rgba(255,255,255,.1);padding-top:2rem;font-size:.75rem;color:rgba(255,255,255,.65)}
 @media (min-width:640px){.lgl{flex-direction:row}}
-.fwm{position:absolute;left:0;right:0;bottom:-1.5rem;z-index:0;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:1;font-size:13rem;color:rgba(255,255,255,.05);white-space:nowrap}
+.fwm{position:relative;z-index:0;display:block;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:.8;font-size:clamp(2.5rem,10.4vw,13rem);letter-spacing:-.03em;color:rgba(255,255,255,.06);white-space:nowrap;overflow:hidden;padding:0 1vw;margin:.5rem 0 -.06em}
 
 /* nav menu */
 #nm{z-index:115;display:flex;flex-direction:column;background:var(--ink);color:#fff;opacity:0;transition:opacity .45s,visibility 0s linear .45s}
@@ -315,7 +310,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .svc .sub2{margin:-2rem 0 2.5rem;max-width:46ch;font-size:.95rem;color:rgba(42,19,48,.72)}
 .wc .ls{margin-top:1rem;display:grid;gap:.4rem;font-size:.9rem;color:rgba(255,255,255,.9)}
 .wc .ls li::before{content:"";display:inline-block;width:.4rem;height:.4rem;border-radius:999px;background:var(--af);margin-right:.6rem;vertical-align:.12em}
-.wc .tagk{display:inline-block;margin-bottom:.75rem;border-radius:999px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:600;padding:.35rem .8rem;letter-spacing:.02em}
+.wc .tagk{display:block;margin-bottom:.6rem;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--af)}
 
 /* groom day steps */
 .gd{display:grid;gap:2.5rem;padding-bottom:5rem}
@@ -327,10 +322,9 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 .gd .ph .cap2 b{display:block;font-weight:600}
 .gd h2{font-size:2.25rem;font-weight:600;letter-spacing:-.02em;margin:1.25rem 0 2rem;max-width:16ch;--d:120ms}
 @media (min-width:640px){.gd h2{font-size:3rem}}
-.gd ol li{display:flex;gap:1.25rem;border-top:1px solid var(--line);padding-block:1.6rem;--y:24px;--d:calc(var(--i)*80ms)}
+.gd ol li{display:flex;gap:1.25rem;border-top:1px solid var(--line);padding-block:1.6rem;--y:20px;--d:calc(var(--i)*50ms)}
 .gd ol li:first-child{border-top:0}
-.gd .no{flex:none;width:3rem;height:3rem;border-radius:999px;display:grid;place-items:center;background:var(--surface);color:var(--accent);font-weight:600;font-size:.95rem}
-.gd ol li:nth-child(odd) .no{background:var(--accent);color:#fff}
+.gd .no{flex:none;width:3rem;height:3rem;border-radius:999px;display:grid;place-items:center;background:transparent;border:1.5px solid var(--accent);color:var(--accent);font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
 .gd h3{font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
 .gd ol p{margin-top:.35rem;font-size:.95rem;line-height:1.55;color:rgba(42,19,48,.74);max-width:46ch}
 
@@ -343,10 +337,10 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 
 /* service area */
 .area{padding-block:1rem 0}
-.sp .chips{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
-.sp .chips span{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.7rem 1.2rem;font-size:1rem;font-weight:500;color:#fff;--y:14px;--d:calc(var(--i)*70ms)}
-.sp .chips span .ic{color:var(--af)}
-.sp .chips span.on{background:var(--accent);border-color:var(--accent)}
+.sp .chips{margin-top:2.25rem;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;border-top:1px solid rgba(255,255,255,.14)}
+@media (min-width:640px){.sp .chips{grid-template-columns:repeat(3,1fr)}}
+.sp .chips span{display:block;border-bottom:1px solid rgba(255,255,255,.14);padding:.9rem 0;font-size:1.15rem;font-weight:500;letter-spacing:-.01em;color:rgba(255,255,255,.9);--y:12px;--d:calc(var(--i)*40ms)}
+.sp .chips span.on{color:var(--af)}
 .sp .note2{margin-top:1.75rem;font-size:.875rem;color:rgba(255,255,255,.75);max-width:52ch}
 .sp.pic{position:relative;overflow:hidden}
 .sp.pic>img{position:absolute;right:0;top:0;height:100%;width:42%;object-fit:cover;opacity:.9;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
@@ -359,37 +353,47 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 @media (min-width:1024px){.faq{grid-template-columns:5fr 7fr;gap:4rem;padding-block:7rem}}
 .faq h2{font-size:2.25rem;font-weight:600;letter-spacing:-.02em;margin-top:1.25rem;max-width:14ch}
 @media (min-width:640px){.faq h2{font-size:3rem}}
-.faq .lead{margin-top:1rem;font-size:.95rem;color:rgba(42,19,48,.72);max-width:36ch}
-.faq details{border-top:1px solid var(--line);--y:20px;--d:calc(var(--i)*70ms)}
+.faq .lead{margin-top:1.75rem;font-size:.95rem;line-height:1.55;color:rgba(42,19,48,.72);max-width:36ch}
+.faq details{border-top:1px solid var(--line);--y:16px;--d:calc(var(--i)*45ms)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.35rem;font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary i{flex:none;width:2rem;height:2rem;border-radius:999px;background:var(--surface);display:grid;place-items:center;font-style:normal;color:var(--accent);transition:transform .35s var(--es),background .3s}
+.faq summary i{position:relative}.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:.75rem;height:1.5px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%)}.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
 .faq details[open] summary i{transform:rotate(45deg);background:var(--accent);color:#fff}
 .faq details p{padding-bottom:1.35rem;font-size:.95rem;line-height:1.6;color:rgba(42,19,48,.76);max-width:60ch}
+/* QA: faster reveals, no clipped descenders, quieter preview note */
+.js [data-rv]{--dur:.5s}
+.js [data-split]{--dur:.55s}
+.ln{padding-bottom:.22em;margin-bottom:-.22em}
+[data-split="words"] .wd{padding-bottom:.2em;margin-bottom:-.2em}
+.pv-note{left:10px;bottom:10px;gap:8px;padding:5px 5px 5px 11px;font-size:11px;max-width:min(24rem,calc(100vw - 20px));transition:opacity .6s,transform .6s}
+.pv-note button{width:20px;height:20px;line-height:20px;font-size:11px}
+.pv-note.hide,html:has(.ov.open) .pv-note{opacity:0;transform:translateY(10px);pointer-events:none}
 #ways .wc{min-height:32rem}
 @media (min-width:640px){#ways .wc{min-height:30rem}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="lg" viewBox="0 0 48 48"><g fill="currentColor"><ellipse cx="12" cy="21" rx="4.6" ry="6"/><ellipse cx="20" cy="11.5" rx="4.6" ry="6"/><ellipse cx="29" cy="11.5" rx="4.6" ry="6"/><ellipse cx="37" cy="21" rx="4.6" ry="6"/><path d="M24.5 23.5c-6 0-12.5 8.5-12.5 14 0 4 3 6 6.5 6 2.5 0 4-1.3 6-1.3s3.5 1.3 6 1.3c3.5 0 6.5-2 6.5-6 0-5.5-6.5-14-12.5-14Z"/></g></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="staro" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.86-4.25 4.14 1 5.86L12 16.9l-5.25 2.76 1-5.86L3.5 9.66l5.9-.86L12 3.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="aur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.9l-5.8 3.05 1.1-6.46-4.69-4.58 6.49-.94L12 2.5z"/></symbol>
-  <symbol id="dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
-  <symbol id="xx" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="xx" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="grid" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
 </svg>
 
 <div class="loader" aria-hidden="true">
-  <div class="cn"><p class="wm"><svg class="ic"><use href="#lg"/></svg>Chelle Bella's</p><p>Salon and mobile pet grooming in Enterprise, Alabama.</p></div>
+  <div class="cn"><p class="wm">Chelle Bella's</p><p>Salon and mobile pet grooming in Enterprise, Alabama.</p></div>
   <div class="pb"><div class="tk"><i id="lf"></i></div><div class="rw"><span>Fluffing up</span><b id="lc">000</b></div></div>
 </div>
 
 <header class="hdr"><div class="shell">
-  <a href="#home" class="brand"><svg class="ic"><use href="#lg"/></svg>Chelle Bella's</a>
+  <a href="#home" class="brand">Chelle Bella's</a>
   <nav class="pnav" aria-label="Primary"><a href="#ways">Salon or mobile</a><a href="#groom-day">Groom day</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><button class="bk" data-open="rq">Book a groom</button></nav>
   <div class="r">
     <div class="chip"><span class="m">Enterprise</span><b class="tm">9:30am</b><i>•</i><span class="dt">Mon to Sat</span></div>
@@ -400,22 +404,21 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 <main id="main">
 <section class="hero" id="home">
   <div class="lq" id="lq">
-    <img class="on" src="https://images.unsplash.com/photo-1709777571247-39ad71a2d86e?auto=format&fit=crop&w=2200&q=80" alt="Small white dog sitting on a pink background" onerror="var n=this.nextElementSibling;if(n)n.classList.add('on');this.remove()">
-    <img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&w=2200&q=80" alt="Fluffy white dog wearing a blue bandana and tie" onerror="var p=this.previousElementSibling;if(this.classList.contains('on')&&p)p.classList.add('on');this.remove()">
+    <img class="on" loading="lazy" src="https://images.unsplash.com/photo-1709777571247-39ad71a2d86e?auto=format&fit=crop&w=2200&q=80" alt="Small white dog sitting on a pink background">
   </div>
   <div class="vig"></div>
-  <div class="wmk" aria-hidden="true">BELLA'S</div>
-  <div class="shell hgrid">
+    <div class="shell hgrid">
     <div class="hl">
-      <p class="eb" data-rv data-gate style="--y:10px;--d:200ms">Pet grooming in Enterprise, Alabama</p>
-      <h1 data-split="lines" data-gate data-lines="Gentle grooming,|at our salon|or at your door">Gentle grooming, at our salon or at your door</h1>
-      <div class="rate" data-rv data-gate style="--d:650ms;--y:10px"><span class="st"><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg></span><p>5.0 on Google · 21 reviews</p></div>
-      <div class="ctas" data-rv data-gate style="--d:750ms;--y:10px"><button class="btn dark" data-open="rq">Book a groom <span class="bg"><svg class="ic"><use href="#arr"/></svg></span></button><a class="btn outline na" href="#ways">Salon or mobile?</a></div>
+      <p class="eb" data-rv data-gate style="--y:10px;--d:150ms">Pet grooming in Enterprise, Alabama</p>
+      <h1 data-split="lines" data-gate style="--d:200ms" data-lines="Gentle grooming,|at our salon|or at your door">Gentle grooming, at our salon or at your door</h1>
+      <div class="rate" data-rv data-gate style="--d:450ms;--y:10px"><span class="st"><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg><svg class="ic"><use href="#star"/></svg></span><p>5.0 on Google · 21 reviews</p></div>
+      <div class="ctas" data-rv data-gate style="--d:520ms;--y:10px"><button class="btn dark" data-open="rq">Book a groom <span class="bg"><svg class="ic"><use href="#arr"/></svg></span></button><a class="btn outline na" href="#ways">Salon or mobile?</a></div>
+      <figure class="hm" data-rv data-gate style="--d:560ms;--y:14px"><img loading="lazy" src="https://images.unsplash.com/photo-1709777571247-39ad71a2d86e?auto=format&fit=crop&w=1100&q=80" alt="Small white dog sitting on a pink background"></figure>
     </div>
     <div class="hr">
       <div class="hcard" data-rv data-gate>
         <div class="row" id="hc">
-          <div class="tile"><img src="https://images.unsplash.com/photo-1611173622933-91942d394b04?auto=format&fit=crop&w=240&h=240&q=70" alt="Brown pomeranian wrapped in a pink towel"><svg class="ic"><use href="#lg"/></svg></div>
+          <div class="tile"><img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&w=240&h=240&q=70" alt="Fluffy white dog wearing a blue bandana and tie"></div>
           <div class="pn"><div class="slot" id="slot"></div>
             <div class="bt"><div class="dsh" id="dsh"><i class="on"></i><i></i><i></i></div><div class="cb"><button id="hp" aria-label="Previous"><svg class="ic" style="transform:rotate(180deg)"><use href="#arr"/></svg></button><button id="hn" aria-label="Next"><svg class="ic"><use href="#arr"/></svg></button></div></div>
           </div>
@@ -423,31 +426,25 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
       </div>
       <div class="part" data-rv data-gate>
         <p>Every visit can include</p>
-        <ul><li><svg class="ic"><use href="#dot"/></svg>Baths</li><li><svg class="ic"><use href="#dot"/></svg>Haircuts</li><li><svg class="ic"><use href="#dot"/></svg>Nails</li><li><svg class="ic"><use href="#dot"/></svg>Teeth</li><li><svg class="ic"><use href="#dot"/></svg>Deshed</li><li><svg class="ic"><use href="#dot"/></svg>Puppies</li><li><svg class="ic"><use href="#dot"/></svg>Mobile</li></ul>
+        <ul><li>Baths</li><li>Haircuts</li><li>Nails</li><li>Teeth</li><li>Deshedding</li><li>Puppies</li><li>Mobile visits</li></ul>
       </div>
     </div>
   </div>
-  <div class="shell"><div class="status" data-rv data-gate><span>Mon to Fri 9:30am to 4pm · Sat 9:30am to 2pm</span><span class="c">Women owned · Over 20 years of grooming</span><span>Scroll to explore ↓</span></div></div>
+  <div class="shell"><div class="status" data-rv data-gate><span>Mon to Fri 9:30am to 4pm · Sat 9:30am to 2pm</span><span class="c">Women owned · Over 20 years of grooming</span><span>Scroll to explore</span></div></div>
 </section>
 
 <section id="about"><div class="shell about">
-  <div class="gb"><svg class="ic big" aria-hidden="true"><use href="#lg"/></svg><p class="eb" style="position:relative">Meet Chelle Bella's</p>
+  <div class="gb"><p class="eb">Meet Chelle Bella's</p>
+    <figure class="gph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1611173622933-91942d394b04?auto=format&fit=crop&w=1100&q=75" alt="Brown pomeranian wrapped in a pink towel"></figure>
     <div class="ft" data-rv><svg class="ic"><use href="#pin"/></svg><span>Salon at 1014 Rucker Blvd, Suite A, in Enterprise. Mobile visits around the area.</span></div></div>
   <div class="stm">
     <h2 data-split="words" data-lines="Chelle Bella's is a women owned grooming salon and mobile service in Enterprise, run by Michelle, with over 20 years of experience behind every bath, brush and trim. One dog at a time, gentle hands, fair prices.">Chelle Bella's is a women owned grooming salon and mobile service in Enterprise, run by Michelle, with over 20 years of experience behind every bath, brush and trim. One dog at a time, gentle hands, fair prices.</h2>
     <div class="fr" data-rv>
-      <div><small>Find us</small><div class="soc"><a class="ac" href="https://www.google.com/maps/place/Chelle+Bella's+Moblie+and+Salon+Pet+Grooming/@31.3247422,-85.8231662,17z/data=!3m1!4b1!4m6!3m5!1s0x88926fb92a55f2b9:0x13d9d01258aa217e!8m2!3d31.3247422!4d-85.8231662!16s%2Fg%2F11s3xvnt_r" target="_blank" rel="noopener" aria-label="Google profile">G</a><a href="tel:+13348037456" aria-label="Call">☎</a><a href="#reviews" aria-label="Map"><svg class="ic"><use href="#pin"/></svg></a></div></div>
+      <div><small>Find us</small><div class="soc"><a class="ac" href="https://www.google.com/maps/place/Chelle+Bella's+Moblie+and+Salon+Pet+Grooming/@31.3247422,-85.8231662,17z/data=!3m1!4b1!4m6!3m5!1s0x88926fb92a55f2b9:0x13d9d01258aa217e!8m2!3d31.3247422!4d-85.8231662!16s%2Fg%2F11s3xvnt_r" target="_blank" rel="noopener" aria-label="Google profile"><svg class="ic"><use href="#staro"/></svg></a><a href="tel:+13348037456" aria-label="Call"><svg class="ic"><use href="#phone"/></svg></a><a href="#reviews" aria-label="Map"><svg class="ic"><use href="#pin"/></svg></a></div></div>
       <a class="btn outline" href="tel:+13348037456">Call (334) 803-7456 <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></a>
     </div>
   </div>
 </div></section>
-
-<section><ul class="shell band">
-  <li data-rv style="--i:0"><div class="v1">Clean</div></li>
-  <li data-rv style="--i:1"><div class="v2">Fluffy</div></li>
-  <li data-rv style="--i:2"><div class="v3"><svg class="ic"><use href="#lg"/></svg></div></li>
-  <li data-rv style="--i:3"><div class="v4">Happy</div></li>
-</ul></section>
 
 <section id="ways"><div class="shell works">
   <div class="ctr"><p class="eb" data-rv>Two ways to groom</p><h2 data-split="lines" data-lines="Come to the salon,|or we come to you">Come to the salon, or we come to you</h2><p class="sub" data-rv>Same gentle groom either way. Pick what fits your day and your dog. Photos are stock images for this preview.</p></div>
@@ -458,7 +455,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 </div></section>
 
 <section id="groom-day"><div class="shell gd">
-  <div class="ph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1528846104175-4fd300ee59da?auto=format&fit=crop&w=1200&q=75" alt="Man brushing a dog's hair"><div class="cap2"><b>Unhurried, one on one</b>Every groom gets full attention from start to finish.</div></div>
+  <div class="ph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1675430426271-d74b542f21e4?auto=format&fit=crop&w=1200&q=80" alt="Woman holding a small white dog wrapped in a blanket"><div class="cap2"><b>Unhurried, one on one</b>Every groom gets full attention from start to finish.</div></div>
   <div>
     <p class="eb" data-rv>Groom day</p>
     <h2 data-split="lines" data-lines="What happens|at a groom">What happens at a groom</h2>
@@ -490,9 +487,9 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
   <p class="eb" data-rv>Full groom pricing</p>
   <h2 data-split="lines" data-lines="A full groom,|priced by size">A full groom, priced by size</h2>
   <div class="pgrid">
-    <div class="pc" data-rv style="--i:0"><p class="k">Small · up to 20 lb</p><p class="v">$55 <small>sample</small></p><ul><li>Bath, dry and brush out</li><li>Haircut and style</li><li>Nails, ears and tidy trim</li></ul><button class="btn light na" data-open="rq">Book small</button></div>
+    <div class="pc" data-rv style="--i:0"><p class="k">Small · up to 20 lb</p><p class="v">$55 <small>sample</small></p><ul><li>Bath, dry and brush out</li><li>Haircut and style</li><li>Nails, ears and tidy trim</li></ul><button class="btn outline" data-open="rq">Book small <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></button></div>
     <div class="pc dk" data-rv style="--i:1"><p class="k">Most booked · Medium · 21 to 50 lb</p><p class="v">$70 <small>sample</small></p><ul><li>Bath, dry and brush out</li><li>Haircut and style</li><li>Nails, ears and tidy trim</li><li>Bandana or bow to finish</li></ul><button class="btn dark" data-open="rq" style="background:#fff;color:#2a1330">Book medium <span class="bg" style="background:#c2185b;color:#fff"><svg class="ic"><use href="#aur"/></svg></span></button></div>
-    <div class="pc" data-rv style="--i:2"><p class="k">Large · 51 lb and up</p><p class="v">$90 <small>sample</small></p><ul><li>Bath, dry and brush out</li><li>Haircut and style</li><li>Extra time for big coats</li></ul><button class="btn light na" data-open="rq">Book large</button></div>
+    <div class="pc" data-rv style="--i:2"><p class="k">Large · 51 lb and up</p><p class="v">$90 <small>sample</small></p><ul><li>Bath, dry and brush out</li><li>Haircut and style</li><li>Extra time for big coats</li></ul><button class="btn outline" data-open="rq">Book large <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></button></div>
   </div>
   <p class="fine">Sample prices for this preview. Heavy matting, doodle coats and mobile visits may add to the total, and Michelle confirms the price before starting.</p>
 </div></section>
@@ -502,10 +499,10 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <p class="eb l">By the numbers</p>
     <h2 data-split="lines" data-lines="Trusted by local|dog parents.">Trusted by local dog parents.</h2>
     <ul>
-      <li data-rv style="--i:0"><p class="n" data-count="5" data-dec="1">5.0</p><p class="lb">Star rating on Google</p></li>
-      <li data-rv style="--i:1"><p class="n" data-count="21">21</p><p class="lb">Google reviews</p></li>
-      <li data-rv style="--i:2"><p class="n" data-count="100" data-suffix="%">100%</p><p class="lb">Of those reviews are five stars</p></li>
-      <li data-rv style="--i:3"><p class="n" data-count="20" data-suffix="+">20+</p><p class="lb">Years of grooming experience</p></li>
+      <li data-rv style="--i:0"><p class="n" data-to="5" data-dec="1">5.0</p><p class="lb">Star rating on Google</p></li>
+      <li data-rv style="--i:1"><p class="n" data-to="21">21</p><p class="lb">Google reviews</p></li>
+      <li data-rv style="--i:2"><p class="n" data-to="100" data-suffix="%">100%</p><p class="lb">Of those reviews are five stars</p></li>
+      <li data-rv style="--i:3"><p class="n" data-to="20" data-suffix="+">20+</p><p class="lb">Years of grooming experience</p></li>
     </ul>
   </div>
 </div></section>
@@ -522,7 +519,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <div class="hlc" data-rv style="--i:0"><small>Review highlight on Google</small><blockquote>“Very reasonable prices for one to one service that comes to the house!”</blockquote></div>
     <div class="hlc" data-rv style="--i:1"><small>Review highlight on Google</small><blockquote>“Just a simple nice place to get animals groomed”</blockquote></div>
     <div class="mapw" data-rv>
-      <iframe title="Map to Chelle Bella's Pet Grooming" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1014%20Rucker%20Blvd%20A%2C%20Enterprise%2C%20AL%2036330&z=15&output=embed"></iframe>
+      <div class="mf"><iframe title="Map to Chelle Bella's Pet Grooming" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=1014%20Rucker%20Blvd%20A%2C%20Enterprise%2C%20AL%2036330&z=15&output=embed"></iframe></div>
       <div class="lab"><div><b>1014 Rucker Blvd A, Enterprise, AL 36330</b>Mon to Fri 9:30am to 4pm · Sat 9:30am to 2pm</div><a class="btn dark na" style="padding:.6rem 1rem;font-size:.8rem" href="https://www.google.com/maps/place/Chelle+Bella's+Moblie+and+Salon+Pet+Grooming/@31.3247422,-85.8231662,17z/data=!3m1!4b1!4m6!3m5!1s0x88926fb92a55f2b9:0x13d9d01258aa217e!8m2!3d31.3247422!4d-85.8231662!16s%2Fg%2F11s3xvnt_r" target="_blank" rel="noopener">Directions</a></div>
     </div>
   </div>
@@ -534,12 +531,12 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <p class="eb l">Service area</p>
     <h2 data-split="lines" data-lines="Mobile grooming around|Enterprise and the Wiregrass.">Mobile grooming around Enterprise and the Wiregrass.</h2>
     <div class="chips">
-      <span class="on" data-rv style="--i:0"><svg class="ic"><use href="#pin"/></svg>Enterprise</span>
-      <span data-rv style="--i:1"><svg class="ic"><use href="#pin"/></svg>Daleville</span>
-      <span data-rv style="--i:2"><svg class="ic"><use href="#pin"/></svg>Fort Novosel area</span>
-      <span data-rv style="--i:3"><svg class="ic"><use href="#pin"/></svg>Elba</span>
-      <span data-rv style="--i:4"><svg class="ic"><use href="#pin"/></svg>New Brockton</span>
-      <span data-rv style="--i:5"><svg class="ic"><use href="#pin"/></svg>Ozark</span>
+      <span class="on" data-rv style="--i:0">Enterprise</span>
+      <span data-rv style="--i:1">Daleville</span>
+      <span data-rv style="--i:2">Fort Novosel area</span>
+      <span data-rv style="--i:3">Elba</span>
+      <span data-rv style="--i:4">New Brockton</span>
+      <span data-rv style="--i:5">Ozark</span>
     </div>
     <p class="note2">Sample service area for this preview. Not sure if your street is covered? Call or text (334) 803-7456 and ask.</p>
   </div>
@@ -552,12 +549,12 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
     <p class="lead" data-rv>Anything else? Call or text (334) 803-7456 during open hours.</p>
   </div>
   <div>
-    <details data-rv style="--i:0" open><summary>Do you really come to my house?<i>+</i></summary><p>Yes. Mobile grooming brings the groom to your home, so your dog skips the car ride and the waiting room. A small visit fee is added once per visit, and the salon on Rucker Blvd is always an option too.</p></details>
-    <details data-rv style="--i:1"><summary>How long does a groom take?<i>+</i></summary><p>Most full grooms take about two to three hours depending on size and coat. A bath and brush is quicker, and a nail trim only takes a few minutes. You get a text when your dog is ready.</p></details>
-    <details data-rv style="--i:2"><summary>My dog is nervous. Is that okay?<i>+</i></summary><p>Absolutely. Every groom is one on one and unhurried, with breaks when needed. For very anxious dogs, mobile grooming at home is often the calmest choice.</p></details>
-    <details data-rv style="--i:3"><summary>What should I bring?<i>+</i></summary><p>Up to date vaccination records on the first visit, and a note about any allergies, skin issues or sore spots. A photo of the haircut you like always helps.</p></details>
-    <details data-rv style="--i:4"><summary>How do I book?<i>+</i></summary><p>Call or text (334) 803-7456, or use the booking form on this page. It opens a text with your details, ready to send, and Chelle Bella's replies to confirm a time.</p></details>
-    <details data-rv style="--i:5"><summary>What are your hours?<i>+</i></summary><p>Monday to Friday 9:30am to 4pm, Saturday 9:30am to 2pm, closed Sunday. Holiday hours may differ, so check before you come in around the holidays.</p></details>
+    <details data-rv style="--i:0" open><summary>Do you really come to my house?<i aria-hidden="true"></i></summary><p>Yes. Mobile grooming brings the groom to your home, so your dog skips the car ride and the waiting room. A small visit fee is added once per visit, and the salon on Rucker Blvd is always an option too.</p></details>
+    <details data-rv style="--i:1"><summary>How long does a groom take?<i aria-hidden="true"></i></summary><p>Most full grooms take about two to three hours depending on size and coat. A bath and brush is quicker, and a nail trim only takes a few minutes. You get a text when your dog is ready.</p></details>
+    <details data-rv style="--i:2"><summary>My dog is nervous. Is that okay?<i aria-hidden="true"></i></summary><p>Absolutely. Every groom is one on one and unhurried, with breaks when needed. For very anxious dogs, mobile grooming at home is often the calmest choice.</p></details>
+    <details data-rv style="--i:3"><summary>What should I bring?<i aria-hidden="true"></i></summary><p>Up to date vaccination records on the first visit, and a note about any allergies, skin issues or sore spots. A photo of the haircut you like always helps.</p></details>
+    <details data-rv style="--i:4"><summary>How do I book?<i aria-hidden="true"></i></summary><p>Call or text (334) 803-7456, or use the booking form on this page. It opens a text with your details, ready to send, and Chelle Bella's replies to confirm a time.</p></details>
+    <details data-rv style="--i:5"><summary>What are your hours?<i aria-hidden="true"></i></summary><p>Monday to Friday 9:30am to 4pm, Saturday 9:30am to 2pm, closed Sunday. Holiday hours may differ, so check before you come in around the holidays.</p></details>
   </div>
 </div></section>
 </main>
@@ -566,7 +563,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
   <div class="fcta"><h2 data-split="lines" data-lines="Time for a bath?|Book a fresh groom.">Time for a bath? Book a fresh groom.</h2>
     <button class="btn light" data-open="rq" style="width:fit-content">Book a groom <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></button></div>
   <div class="fcols">
-    <div><p class="bl"><svg class="ic"><use href="#lg"/></svg>Chelle Bella's</p><p class="tl">Women owned salon and mobile pet grooming in Enterprise, Alabama, with over 20 years of experience.</p></div>
+    <div><p class="bl">Chelle Bella's</p><p class="tl">Women owned salon and mobile pet grooming in Enterprise, Alabama, with over 20 years of experience.</p></div>
     <div><h4>Services</h4><ul><li><a href="#pricing">Full groom by size</a></li><li><a href="#services">Bath and brush</a></li><li><a href="#services">Puppy first groom</a></li><li><a href="#services">Nails, teeth and deshedding</a></li></ul></div>
     <div><h4>Explore</h4><ul><li><a href="#ways">Salon or mobile</a></li><li><a href="#groom-day">Groom day</a></li><li><a href="#faq">FAQ</a></li><li><a href="https://www.google.com/maps/place/Chelle+Bella's+Moblie+and+Salon+Pet+Grooming/@31.3247422,-85.8231662,17z/data=!3m1!4b1!4m6!3m5!1s0x88926fb92a55f2b9:0x13d9d01258aa217e!8m2!3d31.3247422!4d-85.8231662!16s%2Fg%2F11s3xvnt_r" target="_blank" rel="noopener">Google profile</a></li></ul></div>
     <div><h4>Contact</h4><ul><li><a href="tel:+13348037456">(334) 803-7456</a></li><li><span>1014 Rucker Blvd A, Enterprise, AL 36330</span></li><li><span>Mon to Fri 9:30am to 4pm</span></li><li><span>Sat 9:30am to 2pm · Sun closed</span></li></ul></div>
@@ -575,9 +572,9 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
 </div><div class="fwm" aria-hidden="true">CHELLE BELLA'S</div></footer>
 
 <div class="ov" id="nm" aria-hidden="true" role="dialog" aria-label="Menu">
-  <div class="shell tb"><a href="#home" class="brand"><svg class="ic"><use href="#lg"/></svg>Chelle Bella's</a><button class="cls" data-close><svg class="ic"><use href="#xx"/></svg>Close</button></div>
+  <div class="shell tb"><a href="#home" class="brand">Chelle Bella's</a><button class="cls" data-close><svg class="ic"><use href="#xx"/></svg>Close</button></div>
   <nav class="shell"><a href="#ways" style="--i:0"><small>01</small><span>Salon or mobile</span></a><a href="#groom-day" style="--i:1"><small>02</small><span>Groom day</span></a><a href="#services" style="--i:2"><small>03</small><span>Services</span></a><a href="#pricing" style="--i:3"><small>04</small><span>Pricing</span></a><a href="#reviews" style="--i:4"><small>05</small><span>Reviews</span></a><a href="#faq" style="--i:5"><small>06</small><span>FAQ</span></a><button data-open="rq" style="--i:6"><small>07</small><span>Book a groom</span></button></nav>
-  <div class="shell bt"><span>Enterprise time · <span class="tm">9:30am</span></span><button data-open="rq">Book a groom →</button></div>
+  <div class="shell bt"><span>Enterprise time · <span class="tm">9:30am</span></span><button data-open="rq">Book a groom</button></div>
 </div>
 
 <div class="ov" id="rq" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="rq-t" data-close-backdrop>
@@ -592,7 +589,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:2.5re
       <label><span>Preferred day and notes</span><textarea name="notes" rows="3" placeholder="Saturday morning works, a little shy with the dryer…"></textarea></label>
       <div class="br"><small>This opens a text to Chelle Bella's with your details, ready to send.</small><button class="btn dark" type="submit"><span class="lbl">Send request</span> <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></button></div>
     </form>
-    <div class="ok"><div class="bg2"><svg class="ic"><use href="#lg"/></svg></div><h2>Request ready</h2><p>Thanks, <span data-first>there</span>. Your text app is open with the details. Send it and Chelle Bella's will reply to confirm a time.</p><button class="btn dark na" data-close>Close</button></div>
+    <div class="ok"><div class="bg2"><svg class="ic"><use href="#chk"/></svg></div><h2>Request ready</h2><p>Thanks, <span data-first>there</span>. Your text app is open with the details. Send it and Chelle Bella's will reply to confirm a time.</p><button class="btn dark na" data-close>Close</button></div>
   </div>
 </div>
 
@@ -782,22 +779,9 @@ render(0, 1);
 document.getElementById('hc').addEventListener('click', (e) => { if (e.target.closest('#hp')) return step(-1); step(1); });
 setInterval(() => { if (!document.hidden) step(1); }, 4200);
 
-/* soft hero reveal: photo eases in from blur, then slow crossfade between two photos */
-(function heroFade() {
-  const imgs = () => [...document.querySelectorAll('#lq img')];
-  onReady(() => {
-    const first = imgs()[0]; if (!first) return;
-    if (reduce) return;
-    setTimeout(() => first.classList.add('kb'), 1700);
-    let i = 0;
-    setInterval(() => {
-      const list = imgs(); if (list.length < 2 || document.hidden) return;
-      const a = list[i % list.length]; i++; const b = list[i % list.length];
-      b.classList.remove('kb'); b.classList.add('on'); a.classList.remove('on');
-      setTimeout(() => { a.classList.remove('kb'); b.classList.add('kb'); }, 1700);
-    }, 7000);
-  });
-})();
+/* preview note: fades out after about 6 seconds (close button still works) */
+const pv = document.querySelector('.pv-note');
+if (pv) onReady(() => setTimeout(() => { pv.classList.add('hide'); setTimeout(() => pv.remove(), 700); }, 6000));
 </script>
 </body>
 </html>

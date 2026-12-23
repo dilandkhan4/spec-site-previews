@@ -88,16 +88,16 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 .dark .media{background:#4a2133}
 
 /* ===== Motion ===== */
-.js [data-rv]{opacity:0;transition:opacity .72s var(--ease),transform .72s var(--ease);transition-delay:var(--dl,0ms)}
-.js [data-rv="fadeUp"]{transform:translateY(2.5rem)}
-.js [data-rv="fade"]{transition-duration:.64s}
-.js [data-rv="plate"]{transform:translateY(3.5rem) scale(1.04);transition-duration:.7s}
+.js [data-rv]{opacity:0;transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:var(--dl,0ms)}
+.js [data-rv="fadeUp"]{transform:translateY(1.5rem)}
+.js [data-rv="fade"]{transition-duration:.45s}
+.js [data-rv="plate"]{transform:translateY(2rem) scale(1.02);transition-duration:.55s}
 .js [data-rv].in{opacity:1;transform:none}
-.lw{display:inline-block;overflow:hidden;vertical-align:top;padding:.16em .08em .22em;margin:-.16em -.08em -.22em}
-.js [data-split="lines"] .li{display:inline-block;transform:translateY(110%);opacity:0;transition:transform 1s var(--ease),opacity 1s var(--ease);transition-delay:var(--d,0ms)}
+.lw{display:inline-block;overflow:hidden;vertical-align:top;padding:.16em .08em .3em;margin:-.16em -.08em -.3em}
+.js [data-split="lines"] .li{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .55s var(--ease),opacity .55s var(--ease);transition-delay:var(--d,0ms)}
 .js [data-split="lines"].in .li{transform:none;opacity:1}
 .ww{display:inline-block}
-.js [data-split="words"] .ww{transform:translateY(.8rem);opacity:0;transition:transform .72s var(--quart),opacity .72s var(--quart);transition-delay:var(--d,0ms)}
+.js [data-split="words"] .ww{transform:translateY(.5rem);opacity:0;transition:transform .45s var(--quart),opacity .45s var(--quart);transition-delay:var(--d,0ms)}
 .js [data-split="words"].in .ww{transform:none;opacity:1}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -106,9 +106,11 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 
 /* ===== Header ===== */
 .hdr{position:fixed;inset-inline:0;top:0;z-index:50;color:var(--ink);transition:background .35s,color .35s,box-shadow .35s}
-.hdr.scrolled{background:rgba(251,246,240,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.hdr.scrolled{background:rgba(251,246,240,.94);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 var(--line);color:var(--ink)}
 .hdr.tone-dark{color:var(--on-dark)}
-.hdr.tone-dark.scrolled{background:rgba(58,20,37,.9);box-shadow:0 1px 0 var(--line-on-dark)}
+.hdr.tone-dark.scrolled{background:rgba(42,13,26,.95);color:var(--on-dark);box-shadow:0 1px 0 var(--line-on-dark)}
+.hdr.tone-dark .nav a,.hdr.tone-dark .logo,.hdr.tone-dark .menu-btn{color:var(--on-dark)}
+.hdr.tone-dark .logo .dia::after{background:var(--accent-dark)}
 .hdr-in{display:grid;grid-template-columns:1fr auto;align-items:center;padding:1.1rem 1.5rem;max-width:120rem;margin-inline:auto}
 .hdr-left{display:none}
 .hdr-left p:first-child{font-size:.875rem;letter-spacing:-.02em;font-weight:500}
@@ -186,7 +188,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 .sig{margin-top:3rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.25rem;color:var(--ink-muted)}
 
 /* ===== Services (zig-zag + parallax) ===== */
-.works{display:grid;grid-template-columns:1fr;gap:4rem;margin-top:4rem}
+.works{display:grid;grid-template-columns:1fr;gap:3rem;margin-top:3rem}
 .work figcaption{border-top:1px dashed var(--line);margin-top:1.5rem;padding-top:1.25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem}
 .work h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500;color:var(--ink);letter-spacing:-.01em}
 .work p{font-size:.875rem;color:var(--ink-muted);margin-top:.25rem;max-width:44ch}
@@ -197,10 +199,10 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 .note-line{margin-top:4rem;border-top:1px dashed var(--line);padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.9375rem;color:var(--ink-muted)}
 .note-line strong{color:var(--ink);font-weight:500}
 @media (min-width:1024px){
-  .works{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;row-gap:0;margin-top:6rem}
-  .work{grid-column:1/span 7}
-  .work:nth-child(n+2){margin-top:3rem}
-  .work:nth-child(even){grid-column:6/span 7;margin-top:6rem}
+  .works{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:3rem;row-gap:3rem;margin-top:4rem;align-items:start}
+  .work{grid-column:1/span 6}
+  .work:nth-child(even){grid-column:7/span 6;margin-top:4rem}
+  .work:last-child:nth-child(odd){grid-column:4/span 6}
 }
 
 /* ===== Pinned CTA ===== */
@@ -213,7 +215,8 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 @media (min-width:1024px){.pin h2{font-size:3.75rem}}
 .pin .body{margin-top:2rem;font-size:1.125rem;line-height:1.625;color:var(--on-dark-muted)}
 .pin .eyebrow{margin-bottom:1.5rem}
-.pin-img .media{aspect-ratio:3/4}
+.pin-img .media{aspect-ratio:3/4;background:var(--surface-dark)}
+.pin-img .para img{height:100%;object-fit:cover}
 @media (min-width:1024px){
   .pin-copy-col{grid-column:span 6}
   .pin-img{grid-column:8/span 5}
@@ -373,13 +376,14 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 .qa .panel p{padding-bottom:2.5rem;max-width:60ch;font-size:1.125rem;line-height:1.625;color:var(--ink-muted)}
 
 /* ===== Footer ===== */
-.foot{padding:6rem 1.5rem 3rem}
-@media (min-width:1024px){.foot{padding:6rem 3rem 3rem}}
+.foot{padding:6rem 1.5rem 5rem}
+@media (min-width:1024px){.foot{padding:6rem 3rem 4.5rem}}
 .foot .top{display:grid;grid-template-columns:1fr;gap:4rem}
 @media (min-width:640px){.foot .top{grid-template-columns:1fr 1fr}}
 @media (min-width:1024px){.foot .top{grid-template-columns:repeat(12,minmax(0,1fr));gap:3rem}.f-brand{grid-column:span 5}.f-c1,.f-c2{grid-column:span 2}.f-c3{grid-column:span 3}}
 .f-brand .tag{margin-top:1.5rem;max-width:28ch;font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--on-dark-muted);line-height:1.35}
-.f-brand .mail{display:inline-block;margin-top:2rem;font-size:.875rem;text-transform:uppercase;letter-spacing:.12em;color:var(--on-dark);word-break:break-all}
+.f-brand .mail{display:inline-block;max-width:100%;margin-top:2rem;font-size:1rem;text-transform:none;letter-spacing:0;color:var(--on-dark);overflow-wrap:anywhere;word-break:break-all}
+@media (max-width:640px){.f-brand .mail{font-size:.9375rem}}
 .f-brand .mail:hover{color:var(--on-dark-muted)}
 .f-title{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--on-dark-faint);font-weight:500}
 .f-list{margin-top:1.5rem;display:grid;gap:.75rem}
@@ -388,7 +392,6 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 .giant{margin-top:6rem;overflow:hidden;text-align:center;font-size:18vw;font-weight:900;text-transform:uppercase;line-height:.8;letter-spacing:-.04em;color:rgba(251,243,234,.1);user-select:none;padding-top:.04em}
 .legal{margin-top:3rem;border-top:1px dashed var(--line-on-dark);padding-top:2rem;display:flex;flex-direction:column;gap:1rem;font-size:.875rem;color:var(--on-dark-faint)}
 @media (min-width:640px){.legal{flex-direction:row;justify-content:space-between}}
-.legal ul{display:flex;gap:1.5rem}
 .legal a:hover{color:var(--on-dark-muted)}
 
 /* ===== Modal menu ===== */
@@ -416,11 +419,12 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
 .menu .mbot p{font-size:.875rem;color:var(--on-dark-muted)}
 
 /* ===== Preview pill ===== */
-.pill{position:fixed;left:1rem;bottom:1rem;z-index:55;display:flex;align-items:center;gap:.75rem;max-width:min(26rem,calc(100vw - 2rem));background:var(--surface-dark);color:var(--on-dark);padding:.6rem .6rem .6rem 1rem;border-radius:999px;font-size:.8125rem;line-height:1.35;box-shadow:0 1rem 2rem -1rem rgba(0,0,0,.5);border:1px solid var(--line-on-dark)}
-.pill button{flex:none;width:2rem;height:2rem;border-radius:50%;background:rgba(251,243,234,.12);font-size:1rem;line-height:1}
+.pill{position:fixed;left:.75rem;bottom:.75rem;z-index:55;display:flex;align-items:center;gap:.5rem;max-width:min(19rem,calc(100vw - 1.5rem));background:var(--surface-dark);color:var(--on-dark);padding:.35rem .35rem .35rem .75rem;border-radius:.9rem;font-size:.6875rem;line-height:1.3;box-shadow:0 .75rem 1.5rem -.75rem rgba(0,0,0,.5);border:1px solid var(--line-on-dark);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.pill.gone{opacity:0;transform:translateY(.5rem);pointer-events:none}
+.pill button{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:rgba(251,243,234,.12);font-size:1rem;line-height:1}
 .pill button:hover{background:rgba(251,243,234,.24)}
 .pill.hide{display:none}
-@media (max-width:640px){.pill{font-size:.75rem;border-radius:1rem}}
+@media (max-width:640px){.pill{font-size:.625rem;left:.5rem;bottom:.5rem;max-width:min(15rem,calc(100vw - 1rem))}}
 </style>
 </head>
 <body id="top">
@@ -462,7 +466,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       </div>
       <div class="facts" data-rv="fade" data-delay="1000">
         <dl>
-          <div><dt>Google rating</dt><dd>4.7 from 32 reviews</dd></div>
+          <div><dt>Business</dt><dd>Women owned, insured</dd></div>
           <div><dt>Hours</dt><dd>Mon to Fri, 9 AM to 5 PM</dd></div>
           <div><dt>Cleans</dt><dd>Homes, offices, move outs</dd></div>
         </dl>
@@ -507,7 +511,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       </article>
       <article class="work">
         <figure data-rv="plate">
-          <div class="media" style="aspect-ratio:3/4"><div class="para"><img src="https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=1100&q=80" alt="Man in yellow gloves vacuuming a carpeted office floor" loading="lazy"></div></div>
+          <div class="media" style="aspect-ratio:3/2"><div class="para"><img src="https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=1100&q=80" alt="Man in yellow gloves vacuuming a carpeted office floor" loading="lazy"></div></div>
           <figcaption><div><h3>Office and business cleaning</h3><p>Bi weekly office plans: desks, restrooms, break rooms, trash and floors.</p></div><div class="price"><small>Sample, per visit</small>from $150</div></figcaption>
         </figure>
       </article>
@@ -543,7 +547,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       </div>
     </div>
     <div class="pin-img" data-rv="plate">
-      <div class="media"><img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1000&q=80" alt="Gloved hand holding a blue spray bottle" loading="lazy"></div>
+      <div class="media"><div class="para"><img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1000&q=80" alt="Gloved hand holding a blue spray bottle" loading="lazy"></div></div>
     </div>
   </div>
 </section>
@@ -578,9 +582,9 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       </div>
     </div>
     <div class="photos">
-      <div class="media" data-rv="plate" data-delay="0"><img src="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=900&q=80" alt="Modern white kitchen with island and bar stools" loading="lazy"></div>
-      <div class="media" data-rv="plate" data-delay="100"><img src="https://images.unsplash.com/photo-1713365963723-655fa464b681?auto=format&fit=crop&w=900&q=80" alt="Bedroom with a neatly made bed and a dresser" loading="lazy"></div>
-      <div class="media" data-rv="plate" data-delay="200"><img src="https://images.unsplash.com/photo-1627905646269-7f034dcc5738?auto=format&fit=crop&w=900&q=80" alt="Hands in blue gloves cleaning a dark desk with spray bottle and cloth" loading="lazy"></div>
+      <div class="media" data-rv="plate" data-delay="0"><img src="https://images.unsplash.com/photo-1642505172378-a6f5e5b15580?auto=format&fit=crop&w=900&q=80" alt="Woman cleaning a kitchen sink with a rag" loading="lazy"></div>
+      <div class="media" data-rv="plate" data-delay="100"><img src="https://images.unsplash.com/photo-1646980241033-cd7abda2ee88?auto=format&fit=crop&w=900&q=80" alt="Woman carrying a cleaning caddy and broom up tiled stairs in a home" loading="lazy"></div>
+      <div class="media" data-rv="plate" data-delay="200"><img src="https://images.unsplash.com/photo-1740657254989-42fe9c3b8cce?auto=format&fit=crop&w=900&q=80" alt="Person in yellow and blue gloves cleaning a floor" loading="lazy"></div>
     </div>
     <dl class="ledger" data-rv="fadeUp">
       <div><dt>Based</dt><dd>Bossier City, LA</dd></div>
@@ -622,7 +626,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
     <div class="pgrid">
       <article class="pcard" data-rv="fadeUp" data-delay="0">
         <a href="#book" data-type="Home" aria-label="Book a home cleaning">
-          <div class="lift"><div class="media"><img src="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=1100&q=80" alt="Woman mopping a bright modern living room floor" loading="lazy"></div></div>
+          <div class="lift"><div class="media"><img src="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=1100&q=80" alt="Woman with headphones mopping a wooden floor" loading="lazy"></div></div>
           <div class="info"><div><h3>For your home</h3><p class="med">Bi weekly, monthly or one time deep cleans</p><p class="ed">Most booked: bi weekly</p></div><div class="pr"><small>Sample</small>from $120</div></div>
           <ul>
             <li>Kitchens and bathrooms scrubbed and sanitized</li>
@@ -635,7 +639,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       </article>
       <article class="pcard" data-rv="fadeUp" data-delay="90">
         <a href="#book" data-type="Office" aria-label="Book an office cleaning">
-          <div class="lift"><div class="media"><img src="https://images.unsplash.com/photo-1781637590564-01c65dbf2039?auto=format&fit=crop&w=1100&q=80" alt="Man in yellow gloves vacuuming a carpeted office floor" loading="lazy"></div></div>
+          <div class="lift"><div class="media"><img src="https://images.unsplash.com/photo-1713110824336-f78c320dcf8e?auto=format&fit=crop&w=1100&q=80" alt="Person in white gloves cleaning a chair" loading="lazy"></div></div>
           <div class="info"><div><h3>For your office</h3><p class="med">Bi weekly office plans for local businesses</p><p class="ed">Weekdays, 9 AM to 5 PM</p></div><div class="pr"><small>Sample, per visit</small>from $150</div></div>
           <ul>
             <li>Desks, counters and touch points wiped down</li>
@@ -737,7 +741,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
         <div class="eyebrow" data-rv="fade">In their words</div>
         <h2 data-split="lines">What homes and offices <span class="accent">say</span>.</h2>
       </div>
-      <div class="score" data-rv="fade"><b>4.7</b><div><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>From 32 Google reviews</p><a href="https://www.google.com/maps/place/Housekeeping+by+Bonita/data=!4m7!3m6!1s0x863133c7b3e40811:0xca93333581f26b82!8m2!3d32.4319285!4d-93.58227!16s%2Fg%2F1hc19w6kl!19sChIJEQjks8czMYYRgmvygTUzk8o" target="_blank" rel="noopener noreferrer">Read them on Google &rarr;</a></div></div>
+      <div class="score" data-rv="fade"><div><p>Quoted word for word from Google</p><a href="https://www.google.com/maps/place/Housekeeping+by+Bonita/data=!4m7!3m6!1s0x863133c7b3e40811:0xca93333581f26b82!8m2!3d32.4319285!4d-93.58227!16s%2Fg%2F1hc19w6kl!19sChIJEQjks8czMYYRgmvygTUzk8o" target="_blank" rel="noopener noreferrer">Read every review on Google &rarr;</a></div></div>
     </div>
     <div class="quotes">
       <figure data-rv="fadeUp" data-delay="0">
@@ -818,7 +822,7 @@ dd{font-size:.875rem;color:var(--ink);margin-top:.25rem}
       <div class="f-c3"><p class="f-title">Contact</p><ul class="f-list"><li><a href="tel:+13185721975">(318) 572-1975</a></li><li><a href="#book">Text a request</a></li><li><a href="https://www.facebook.com/greatestcleaners.co/" target="_blank" rel="noreferrer noopener">Facebook</a></li><li><a href="https://www.google.com/maps/place/Housekeeping+by+Bonita/data=!4m7!3m6!1s0x863133c7b3e40811:0xca93333581f26b82!8m2!3d32.4319285!4d-93.58227!16s%2Fg%2F1hc19w6kl!19sChIJEQjks8czMYYRgmvygTUzk8o" target="_blank" rel="noreferrer noopener">Google Maps</a></li></ul></div>
     </div>
     <div class="giant" aria-hidden="true" data-rv="fadeUp">Bonita</div>
-    <div class="legal"><p>&copy; 2026 Housekeeping by Bonita, Bossier City, LA. Women owned and insured.</p><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+    <div class="legal"><p>&copy; 2026 Housekeeping by Bonita, Bossier City, LA. Women owned and insured.</p></div>
   </div>
 </footer>
 
@@ -870,13 +874,13 @@ function splitText(el, mode) {
   });
 }
 function assignLineDelays(el) {
-  const stagger = +(el.dataset.stagger || 90);
+  const stagger = Math.min(+(el.dataset.stagger || 60), 60);
   const base = +(el.dataset.delay || 0);
   let lastTop = null, line = -1;
   el.querySelectorAll('.lw').forEach((w) => {
     const t = Math.round(w.offsetTop);
     if (lastTop === null || Math.abs(t - lastTop) > 4) { line++; lastTop = t; }
-    w.firstChild.style.setProperty('--d', (base + line * stagger) + 'ms');
+    w.firstChild.style.setProperty('--d', Math.min(base + line * stagger, 240) + 'ms');
   });
 }
 const lineEls = [...document.querySelectorAll('[data-split="lines"]')];
@@ -885,7 +889,10 @@ document.querySelectorAll('[data-split="words"]').forEach((el) => {
   splitText(el, 'words');
   const stagger = +(el.dataset.stagger || 16);
   const base = +(el.dataset.delay || 0);
-  el.querySelectorAll('.ww').forEach((w, i) => w.style.setProperty('--d', (base + i * stagger) + 'ms'));
+  const ws = el.querySelectorAll('.ww');
+  /* whole block finishes in about 0.7 s: per word delay is squeezed to fit 300 ms */
+  const step = ws.length > 1 ? Math.min(stagger, 300 / (ws.length - 1)) : 0;
+  ws.forEach((w, i) => w.style.setProperty('--d', Math.round(Math.min(base, 150) + i * step) + 'ms'));
 });
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => lineEls.forEach(assignLineDelays)).catch(() => {});
 let rz;
@@ -893,7 +900,8 @@ addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => lineE
 
 /* ---------- Reveal on enter ---------- */
 document.querySelectorAll('[data-rv]').forEach((el) => {
-  if (el.dataset.delay) el.style.setProperty('--dl', el.dataset.delay + 'ms');
+  /* delays capped so no block waits long before it shows */
+  if (el.dataset.delay) el.style.setProperty('--dl', Math.min(+el.dataset.delay, 450) + 'ms');
 });
 const revealables = document.querySelectorAll('[data-rv],[data-split]');
 if (reduce || !('IntersectionObserver' in window)) {
@@ -918,7 +926,7 @@ import('https://cdn.jsdelivr.net/npm/lenis@1.3.19/+esm').then((m) => {
 
 /* ---------- Scroll loop: parallax + header tone ---------- */
 const hdr = document.getElementById('hdr');
-const paras = [...document.querySelectorAll('#services .para')];
+const paras = [...document.querySelectorAll('#services .para, .pin-img .para')];
 const darkEls = [...document.querySelectorAll('[data-tone="dark"]')];
 const mqDesk = matchMedia('(min-width: 769px)');
 let ticking = false;
@@ -926,7 +934,7 @@ function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(upda
 function update() {
   ticking = false;
   const vh = innerHeight;
-  hdr.classList.toggle('scrolled', scrollY > 40);
+  hdr.classList.toggle('scrolled', scrollY > 8);
   const probe = hdr.offsetHeight / 2;
   hdr.classList.toggle('tone-dark', darkEls.some((el) => { const r = el.getBoundingClientRect(); return r.top <= probe && r.bottom >= probe; }));
   if (!reduce && mqDesk.matches) {
@@ -1029,7 +1037,9 @@ form.addEventListener('submit', (e) => {
 form.querySelectorAll('input').forEach((i) => i.addEventListener('input', () => i.removeAttribute('aria-invalid')));
 
 /* ---------- Preview pill ---------- */
-document.getElementById('pillClose').addEventListener('click', () => document.getElementById('pill').classList.add('hide'));
+const pill = document.getElementById('pill');
+document.getElementById('pillClose').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => { pill.classList.add('gone'); setTimeout(() => pill.classList.add('hide'), 800); }, 6000);
 </script>
 </body>
 </html>

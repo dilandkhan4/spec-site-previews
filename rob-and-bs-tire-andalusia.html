@@ -259,6 +259,56 @@ section.pad{padding:var(--section) var(--gutter)}
 #book .ok p{margin:.75rem auto 1.5rem;max-width:32ch;color:var(--muted)}
 
 html{scroll-padding-top:6rem}
+/* ===== QA round 7 overrides ===== */
+/* sticky header: solid as soon as the page scrolls */
+.nav.solid nav{background:rgba(11,11,10,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-top:1rem;padding-bottom:1rem;box-shadow:0 1px 0 var(--line)}
+/* hero: photo behind the brand name, full name readable */
+.portrait{z-index:5}
+.portrait .liquid{-webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,#000 28%,rgba(0,0,0,.5) 55%,transparent 78%);mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,#000 28%,rgba(0,0,0,.5) 55%,transparent 78%)}
+.portrait img{filter:url(#liq0) brightness(.5) contrast(1.05) saturate(.85)}
+.hero .base{z-index:6;height:18vh}
+.name{z-index:10;transform:none;bottom:2.25rem;text-shadow:0 .03em .25em rgba(0,0,0,.45)}
+.name .lt{padding-top:.12em;margin-top:-.12em}
+@media (min-width:641px){.hero{min-height:max(100svh,calc(27rem + min(36vw,42rem)))}}
+/* split text masks never clip descenders */
+.ln{padding-bottom:.22em;margin-bottom:-.22em}
+[data-split="words"] .wd,[data-split="letters"] .lt{padding-bottom:.22em;margin-bottom:-.22em}
+/* faster reveals (each block done in under ~0.8s) */
+[data-rv]{--dur:.5s}
+[data-split]{--dur:.55s;--st:45ms}
+.roles{--st:50ms;--dur:.5s;--d:80ms}
+.name{--st:28ms;--dur:.55s}
+.name .l2{--d:120ms}
+.quote blockquote p{--st:7ms;--dur:.45s}
+.rules li,.steps li{--d:calc(var(--i)*50ms)}
+.stats>div{--d:calc(var(--i)*60ms)}
+.cards li{--dur:.5s}.cards li:nth-child(even){--d:80ms}
+/* preview note: small, fades out on its own */
+.pv-note{left:10px;bottom:10px;gap:8px;padding:5px 5px 5px 11px;font-size:11px;max-width:min(24rem,calc(100vw - 20px));transition:opacity .6s,transform .6s}
+.pv-note button{width:20px;height:20px;line-height:20px;font-size:11px}
+.pv-note.hide,html:has(.ov.open) .pv-note{opacity:0;transform:translateY(10px);pointer-events:none}
+/* fixed width number columns */
+.steps li{grid-template-columns:4.25rem 1fr}
+.steps .n{font-variant-numeric:tabular-nums;width:4.25rem}
+.rules li{grid-template-columns:3rem 1fr}
+/* tighter section rhythm */
+:root{--section:6.5rem}
+.numbers,#reviews,#hours{padding-bottom:3.5rem}
+/* mobile hero: everything in flow, dark scrim over the photo */
+@media (max-width:640px){
+  :root{--section:4.5rem}
+  .numbers,#reviews,#hours{padding-bottom:2.5rem}
+  .hero .top{padding-top:6.5rem;gap:1.5rem}
+  .hero .desc{color:#e4e0d6}
+  .hero .desc b{color:#fff}
+  .hero::after{content:"";position:absolute;inset:0;z-index:7;pointer-events:none;background:linear-gradient(to bottom,var(--bg) 0%,rgba(11,11,10,.9) 38%,rgba(11,11,10,.55) 62%,rgba(11,11,10,.35) 80%,rgba(11,11,10,.75) 100%)}
+  .portrait{height:56svh;width:100vw}
+  .cue{display:none}
+  .hero .book{position:relative;z-index:30;bottom:auto;right:auto;padding:1.75rem var(--gutter) 0}
+  .name{position:relative;inset:auto;bottom:auto;margin-top:auto;padding:2.5rem 0 1.5rem}
+  .hero .base{z-index:6}
+}
+
 /* hazard tread band */
 .tread{height:.9rem;background:repeating-linear-gradient(-45deg,var(--accent) 0 .9rem,transparent .9rem 1.8rem);opacity:.85}
 /* hero fallback when the photo cannot load */
@@ -337,7 +387,7 @@ html{scroll-padding-top:6rem}
 <section class="hero" id="top">
   <div class="top">
     <h2 class="disp roles" data-split="lines" data-gate data-lines="Flats|Tires|Brakes|Repairs">Flats Tires Brakes Repairs</h2>
-    <div class="desc" data-rv data-gate style="--y:16px;--d:400ms;--dur:.52s">
+    <div class="desc" data-rv data-gate style="--y:16px;--d:220ms;--dur:.5s">
       <p>The tire and repair shop on <b>River Falls Street in Andalusia</b>. Fast flat repairs, honest prices on new and used tires, and a crew that gets travelers back on the road.</p>
       <p class="rate"><i>★★★★★</i> 4.7 on Google · 162 reviews</p>
     </div>
@@ -345,15 +395,15 @@ html{scroll-padding-top:6rem}
   <div class="portrait"><div class="liquid" data-liquid="30" data-f="liq0"><img src="https://images.unsplash.com/photo-1764015805414-df7de89d405b?auto=format&fit=crop&w=1400&q=80" alt="Mechanic using an impact wrench on a car wheel" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1400&q=80';this.alt='Man working on a tire in a garage'}else{this.parentElement.classList.add('noimg')}"></div></div>
   <h1 class="disp name" aria-label="Rob &amp; B's Tire"><span class="l1" data-split="letters" data-gate>Rob &amp; B's</span><span class="l2" data-split="letters" data-gate>Tire</span></h1>
   <div class="base"></div>
-  <div class="cue" data-rv data-gate style="--y:0px;--d:900ms">Scroll to roll in</div>
-  <div class="book" data-rv data-gate style="--y:12px;--d:1000ms"><button class="btn hot" data-open="book">Request service <span class="ar">→</span></button></div>
+  <div class="cue" data-rv data-gate style="--y:0px;--d:450ms">Scroll to roll in</div>
+  <div class="book" data-rv data-gate style="--y:12px;--d:450ms"><button class="btn hot" data-open="book">Request service <span class="ar">→</span></button></div>
 </section>
 
 <div class="tread" aria-hidden="true"></div>
 <section class="marquee" aria-label="What we do">
   <div class="track disp" aria-hidden="true">
-    <span>Flat Repair</span><span>New &amp; Used Tires</span><span>Mount &amp; Balance</span><span>Brakes</span><span>Exhaust</span><span>AC Service</span><span>Andalusia Made</span>
-    <span>Flat Repair</span><span>New &amp; Used Tires</span><span>Mount &amp; Balance</span><span>Brakes</span><span>Exhaust</span><span>AC Service</span><span>Andalusia Made</span>
+    <span>Flat Repair</span><span>New &amp; Used Tires</span><span>Mount &amp; Balance</span><span>Brakes</span><span>Exhaust</span><span>AC Service</span><span>Transmission</span>
+    <span>Flat Repair</span><span>New &amp; Used Tires</span><span>Mount &amp; Balance</span><span>Brakes</span><span>Exhaust</span><span>AC Service</span><span>Transmission</span>
   </div>
 </section>
 
@@ -381,7 +431,7 @@ html{scroll-padding-top:6rem}
   <ul class="cards">
     <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1200&q=80" alt="Man working on a tire in a garage"></div>
       <div class="row"><div><h3>Tire Repair &amp; Patching</h3><p>Nails, screws, slow leaks and valve stems. Patched properly from the inside so it holds for the long haul.</p></div><div class="pr"><p class="t">Sample price</p><p class="p">$20</p></div></div><p class="cat">Most requested</p></article></li>
-    <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1786489623872-2ebdfe51297c?auto=format&fit=crop&w=1200&q=80" alt="Person stacking tires in an auto shop with wheels on the wall"></div>
+    <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1200&q=80" alt="Piles of car tires"></div>
       <div class="row"><div><h3>New &amp; Used Tires</h3><p>Replacement tires for cars, trucks and SUVs. Mounted, balanced and checked for pressure before you leave.</p></div><div class="pr"><p class="t">Used, sample from</p><p class="p">$45</p></div></div><p class="cat">Fits most budgets</p></article></li>
     <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6?auto=format&fit=crop&w=1200&q=80" alt="Close up of a brake rotor and caliper"></div>
       <div class="row"><div><h3>Brakes</h3><p>Squealing, grinding or a soft pedal? Pads, rotors and calipers inspected and replaced when they are worn.</p></div><div class="pr"><p class="t">Pads, sample</p><p class="p">$129</p></div></div><p class="cat">Per axle</p></article></li>
@@ -416,13 +466,13 @@ html{scroll-padding-top:6rem}
   </div>
 </section>
 
-<section class="pad">
-  <div class="hrow"><div><p class="eyebrow">By The Numbers</p><h2 class="disp h2" data-split="lines" data-lines="River Falls Street,|measured.">River Falls Street, measured.</h2></div></div>
+<section class="pad numbers">
+  <div class="hrow"><div><p class="eyebrow">By The Numbers</p><h2 class="disp h2" data-split="lines" data-lines="The shop|in numbers.">The shop in numbers.</h2></div></div>
   <dl class="stats">
-    <div data-rv style="--i:0"><dd data-count="4.7" data-dec="1">4.7</dd><dt>Star rating on Google</dt></div>
-    <div data-rv style="--i:1"><dd data-count="162">162</dd><dt>Google reviews and counting</dt></div>
-    <div data-rv style="--i:2"><dd data-count="127">127</dd><dt>Of those are five star reviews</dt></div>
-    <div data-rv style="--i:3"><dd data-count="6" data-suffix="AM">6AM</dd><dt>Doors open every weekday</dt></div>
+    <div data-rv style="--i:0"><dd data-cnt="4.7" data-dec="1">4.7</dd><dt>Star rating on Google</dt></div>
+    <div data-rv style="--i:1"><dd data-cnt="162">162</dd><dt>Google reviews and counting</dt></div>
+    <div data-rv style="--i:2"><dd data-cnt="127">127</dd><dt>Five star reviews on Google</dt></div>
+    <div data-rv style="--i:3"><dd>6AM</dd><dt>Doors open every weekday</dt></div>
   </dl>
 </section>
 
@@ -433,7 +483,7 @@ html{scroll-padding-top:6rem}
       <p data-split="words">“I had a flat tire, I pulled in they immediately patched it up from the inside professionally for a very very low cost! I was expecting to pay for a new tire. I was so thankful they were honest n fast!”</p>
       <footer data-rv style="--d:300ms">Ashlee Blansett · Google review · <a href="https://www.google.com/maps/place/Rob+%26+B's+Tire/@31.3193649,-86.4999428,17z/data=!3m1!4b1!4m6!3m5!1s0x8891e94eb8b62093:0x4f65875cb8090c21!8m2!3d31.3193649!4d-86.4999428!16s%2Fg%2F1tfvh_02" target="_blank" rel="noopener">Read all 162 on Google ↗</a></footer>
     </blockquote>
-    <div class="ph" data-rv><div class="liquid" data-liquid="22" data-f="liq2" style="height:100%"><img loading="lazy" src="https://images.unsplash.com/photo-1760836395760-9831facb4754?auto=format&fit=crop&w=900&h=1125&q=80" alt="Stack of car tires with an alloy wheel on top"></div></div>
+    <div class="ph" data-rv><div class="liquid" data-liquid="22" data-f="liq2" style="height:100%"><img loading="lazy" src="https://images.unsplash.com/photo-1527266258038-6ae3e089a609?auto=format&fit=crop&w=900&q=80" alt="Assorted vehicle tires in a lot"></div></div>
   </div>
   <div class="more">
     <blockquote data-rv><span class="st">★★★★★</span><p>“Had a valve stem failure on my tractor tire. Dealership couldn't get to it for a week and wasn't covered under warranty. Rob &amp; B's got to it within 15 minutes. Took them less than an hour and I was on my way. $30! Saved me an hour drive, a week's wait and more than likely quite a bit more money. Very happy with the service, highly recommend.”</p><footer>Walter Sanders · Google review</footer></blockquote>
@@ -667,7 +717,38 @@ window.KIT = KIT;
 
 /* ---- page ---- */
 const nav = document.getElementById('nav');
-addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > innerHeight * 0.6), { passive: true });
+const navSolid = () => nav.classList.toggle('solid', scrollY > 0);
+addEventListener('scroll', navSolid, { passive: true }); navSolid();
+
+/* anchor links land below the sticky header */
+addEventListener('click', (e) => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  const t = document.querySelector(id); if (!t) return;
+  e.preventDefault(); e.stopPropagation();
+  document.querySelectorAll('.ov.open').forEach((o) => closeOv(o));
+  const off = id === '#top' ? 0 : -nav.offsetHeight + 8;
+  if (lenis) lenis.scrollTo(t, { offset: off, duration: 1.2, force: true });
+  else scrollTo({ top: t.getBoundingClientRect().top + scrollY + off, behavior: reduce ? 'auto' : 'smooth' });
+}, true);
+
+/* count-up: real values stay in the HTML; animate only once a stat is on screen */
+document.querySelectorAll('[data-cnt]').forEach((el) => {
+  if (reduce) return;
+  const to = parseFloat(el.dataset.cnt), dec = +(el.dataset.dec || 0);
+  const o = new IntersectionObserver((es) => {
+    if (!es[0].isIntersecting) return; o.disconnect();
+    const from = to * 0.6; let t0 = null;
+    const step = (t) => { if (t0 === null) t0 = t; const k = Math.min(1, (t - t0) / 900); const e = 1 - Math.pow(1 - k, 3);
+      el.textContent = (from + (to - from) * e).toFixed(dec); if (k < 1) requestAnimationFrame(step); else el.textContent = to.toFixed(dec); };
+    requestAnimationFrame(step);
+  }, { threshold: 0.3 });
+  o.observe(el);
+});
+
+/* preview note fades out after about 6 seconds */
+const pv = document.querySelector('.pv-note');
+if (pv) setTimeout(() => { pv.classList.add('hide'); setTimeout(() => pv.remove(), 700); }, 6000);
 
 /* preloader 0 -> 100 over 2s */
 const loader = document.querySelector('.loader'), ct = document.getElementById('ct');

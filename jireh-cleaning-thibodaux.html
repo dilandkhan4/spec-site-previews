@@ -90,7 +90,7 @@ html.lenis, html.lenis body { height: auto; }
 .hero {
   position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-height: 100lvh; min-height: 100vh; width: 100%; overflow: hidden; background: var(--hero-base);
-  text-align: center; padding: 6rem 1.25rem 9.5rem; color: var(--heading);
+  text-align: center; padding: 6rem 1.25rem 6.5rem; color: var(--heading);
 }
 @supports (min-height: 100lvh) { .hero { min-height: 100lvh; } }
 @media (min-width: 640px) { .hero { padding: 6rem 2.5rem 6rem; } }
@@ -174,7 +174,7 @@ html.lenis, html.lenis body { height: auto; }
 @media (min-width: 640px) { .hero .sub { margin-top: 1.25rem; max-width: 34rem; font-size: 1.1rem; } }
 @media (min-width: 1024px) { .hero .sub { max-width: 44rem; font-size: 1.2rem; } }
 
-.w { display: inline-block; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+.w { display: inline-block; padding-bottom: 0.16em; margin-bottom: -0.16em; }
 .anim .w { opacity: 0; transform: translateY(var(--wy, 26px)); }
 .anim .w.on { opacity: 1; transform: none; transition: opacity var(--wd, 720ms) cubic-bezier(0.33, 1, 0.68, 1), transform var(--wd, 720ms) cubic-bezier(0.33, 1, 0.68, 1); }
 
@@ -193,10 +193,15 @@ html.lenis, html.lenis body { height: auto; }
 .hero-quick a { color: var(--heading); border-bottom: 1px solid rgba(255,255,255,0.3); }
 
 .hero-foot {
-  position: absolute; inset-inline: 0; bottom: 0; z-index: 20; display: flex; justify-content: center; padding: 1.25rem 1.25rem 4.6rem;
+  position: relative; z-index: 20; display: flex; justify-content: center; margin-top: 1.75rem; width: 100%;
   font-size: 0.72rem; color: var(--body-muted);
 }
-@media (min-width: 640px) { .hero-foot { padding: 1.5rem 2.5rem; font-size: 0.8rem; justify-content: flex-end; } }
+/* mobile: meter sits under the top bar, far from the bottom-left preview note */
+@media (max-width: 639px) {
+  .hero { padding-top: 8.25rem; }
+  .hero-foot { position: absolute; inset-inline: 0; top: 4.5rem; margin-top: 0; padding: 0 1.25rem; }
+}
+@media (min-width: 640px) { .hero-foot { position: absolute; inset-inline: 0; bottom: 0; margin-top: 0; width: auto; padding: 1.5rem 2.5rem; font-size: 0.8rem; justify-content: flex-end; } }
 .calm-meter {
   display: flex; align-items: center; gap: 0.75rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: rgba(6,26,23,0.45);
   backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 0.45rem 0.5rem 0.45rem 1rem;
@@ -207,9 +212,14 @@ html.lenis, html.lenis body { height: auto; }
 .calm-meter button { border-radius: 9999px; padding: 0.35rem 0.75rem; background: rgba(255,255,255,0.1); color: var(--heading); white-space: nowrap; font-size: inherit; }
 .calm-meter button:hover { background: rgba(255,255,255,0.2); }
 @media (min-width: 640px) { .calm-meter .track { width: 9rem; } }
+@media (max-width: 639px) {
+  .calm-meter { gap: 0.6rem; padding-left: 0.85rem; }
+  .calm-meter .lbl { min-width: 6.9rem; }
+  .calm-meter .track { width: 4.5rem; }
+}
 
 .anim [data-r] { opacity: 0; transform: translateY(var(--ry, 1.25rem)); }
-.anim [data-r].on { opacity: 1; transform: none; transition: opacity 700ms var(--ease-entrance), transform 700ms var(--ease-entrance); }
+.anim [data-r].on { opacity: 1; transform: none; transition: opacity 480ms var(--ease-entrance), transform 480ms var(--ease-entrance); }
 .anim .topnav[data-r] { --ry: -0.75rem; }
 
 /* ---------- body sections ---------- */
@@ -221,7 +231,7 @@ html.lenis, html.lenis body { height: auto; }
   padding: 0.35rem 0.85rem; font-size: 0.78rem; color: var(--teal); font-weight: 500;
 }
 .eyebrow::before { content: ""; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--accent); }
-.h2 { margin-top: 1rem; font-size: 2rem; line-height: 1.1; letter-spacing: -0.025em; font-weight: 500; padding-bottom: 0.08em; }
+.h2 { margin-top: 1rem; font-size: 2rem; line-height: 1.12; letter-spacing: -0.025em; font-weight: 500; padding-bottom: 0.14em; }
 @media (min-width: 640px) { .h2 { font-size: 3rem; } }
 @media (min-width: 1024px) { .h2 { font-size: 3.6rem; } }
 .lead { margin-top: 1rem; font-size: 1.02rem; line-height: 1.6; color: var(--ink-muted); max-width: 38rem; }
@@ -231,7 +241,7 @@ html.lenis, html.lenis body { height: auto; }
 .sample-note { font-size: 0.78rem; color: var(--ink-muted); }
 
 .reveal { opacity: 1; }
-.anim .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 800ms var(--ease-entrance), transform 800ms var(--ease-entrance); transition-delay: var(--d, 0ms); }
+.anim .reveal { opacity: 0; transform: translateY(1rem); transition: opacity 500ms var(--ease-entrance), transform 500ms var(--ease-entrance); transition-delay: calc(var(--d, 0ms) * 0.5); }
 .anim .reveal.in { opacity: 1; transform: none; }
 
 /* stats strip */
@@ -257,15 +267,16 @@ html.lenis, html.lenis body { height: auto; }
 }
 .floater .dot { width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--teal-deep); color: #fff; display: grid; place-items: center; flex: none; font-weight: 500; }
 .promise { margin-top: 2rem; display: grid; gap: 1rem; }
-.promise div { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.9rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.promise > div { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 0.9rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.promise > div > div { min-width: 0; }
 .promise .num { font-size: 0.85rem; color: var(--teal); font-weight: 500; padding-top: 0.15rem; }
 .promise h3 { font-size: 1.12rem; font-weight: 500; letter-spacing: -0.01em; }
 .promise p { margin-top: 0.3rem; color: var(--ink-muted); line-height: 1.55; font-size: 0.95rem; }
 
 /* services */
 .services { background: var(--paper-2); }
-.size-switch { display: inline-flex; padding: 0.3rem; border-radius: 9999px; background: #fff; border: 1px solid var(--line); flex-wrap: wrap; gap: 0.2rem; }
-.size-switch button { border-radius: 9999px; padding: 0.55rem 0.95rem; font-size: 0.85rem; color: var(--ink-muted); min-height: 2.5rem; }
+.size-switch { display: inline-flex; max-width: 100%; padding: 0.3rem; border-radius: 1.6rem; background: #fff; border: 1px solid var(--line); flex-wrap: wrap; gap: 0.2rem; }
+.size-switch button { flex: 0 0 auto; border-radius: 9999px; padding: 0.55rem 0.95rem; font-size: 0.85rem; color: var(--ink-muted); min-height: 2.5rem; white-space: nowrap; }
 .size-switch button[aria-pressed="true"] { background: var(--teal-deep); color: #fff; }
 .svc-grid { margin-top: 2.5rem; display: grid; gap: 1rem; }
 @media (min-width: 640px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -311,7 +322,9 @@ html.lenis, html.lenis body { height: auto; }
 .ba-frame { position: relative; border-radius: 1.75rem; overflow: hidden; aspect-ratio: 4 / 3; background: #0c2a26; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .ba-frame img, .ba-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .ba-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos, 50%)) 0 0); }
-.ba-before img { filter: saturate(0.5) sepia(0.35) brightness(0.72) contrast(0.88); }
+.ba-before img { filter: saturate(0.6) sepia(0.28) brightness(0.82) contrast(0.88); }
+.ba-before canvas { opacity: 0; }
+.ba-before canvas.ready { opacity: 1; }
 .ba-handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; margin-left: -1px; background: rgba(255,255,255,0.9); pointer-events: none; }
 .ba-handle::after {
   content: ""; position: absolute; top: 50%; left: 50%; width: 3rem; height: 3rem; margin: -1.5rem 0 0 -1.5rem; border-radius: 50%;
@@ -446,14 +459,16 @@ html.lenis, html.lenis body { height: auto; }
 
 /* preview pill */
 .preview-pill {
-  position: fixed; left: 1rem; bottom: 1rem; z-index: 70; display: flex; align-items: center; gap: 0.6rem; max-width: calc(100% - 2rem);
-  padding: 0.55rem 0.55rem 0.55rem 1rem; border-radius: 9999px; background: rgba(255,255,255,0.95); color: var(--ink); font-size: 0.78rem; line-height: 1.35;
-  box-shadow: 0 0.75rem 2rem -0.5rem rgba(0,0,0,0.35); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  position: fixed; left: 0.75rem; bottom: 0.75rem; z-index: 70; display: flex; align-items: center; gap: 0.45rem; max-width: min(18rem, calc(100% - 1.5rem));
+  padding: 0.35rem 0.35rem 0.35rem 0.7rem; border-radius: 0.9rem; background: rgba(255,255,255,0.95); color: var(--ink); font-size: 0.68rem; line-height: 1.3;
+  box-shadow: 0 0.5rem 1.5rem -0.5rem rgba(0,0,0,0.35); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  transition: opacity 600ms var(--ease-entrance), transform 600ms var(--ease-entrance);
 }
-.preview-pill button { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--paper-2); display: grid; place-items: center; font-size: 1rem; line-height: 1; color: var(--ink); }
+.preview-pill.gone { opacity: 0; transform: translateY(0.5rem); pointer-events: none; }
+.preview-pill button { flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--paper-2); display: grid; place-items: center; font-size: 0.85rem; line-height: 1; color: var(--ink); }
 .preview-pill button:hover { background: #dfe7df; }
-@media (min-width: 640px) { .preview-pill { max-width: 25rem; border-radius: 1.2rem; } }
-@media (max-width: 639px) { .preview-pill { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; max-width: none; border-radius: 1.2rem; font-size: 0.72rem; } }
+@media (max-width: 639px) { .preview-pill { left: 0.5rem; bottom: 0.5rem; max-width: min(15rem, calc(100% - 1rem)); font-size: 0.6rem; } }
+.foot { padding-bottom: 4.5rem; }
 
 /* mobile sticky call */
 .m-call { display: none; }
@@ -470,7 +485,7 @@ html.lenis, html.lenis body { height: auto; }
   <canvas id="fluid" aria-hidden="true"></canvas>
   <div class="scrim" aria-hidden="true"></div>
 
-  <header class="topnav" data-r data-delay="150">
+  <header class="topnav" data-r data-delay="80">
     <a class="brand" href="#top" aria-label="Jireh Cleaning, back to top">
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <path d="M2.5 9c2.5 0 2.5 4.2 5 4.2S10 9 12 9s2.5 4.2 5 4.2S19.5 9 21.5 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -495,10 +510,10 @@ html.lenis, html.lenis body { height: auto; }
   </header>
 
   <div class="hero-col">
-    <p class="badge" data-r data-delay="320"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google from 45 reviews</p>
-    <h1 data-words data-delay="480" data-stagger="85" data-dur="720" data-y="26">From Busy and Messy to <em>Calm and Spotless</em></h1>
-    <p class="sub" data-words data-delay="1150" data-stagger="22" data-dur="600" data-y="14">Deep cleaning, post construction cleanup and recurring house cleaning for homes across Thibodaux and Bayou Lafourche.</p>
-    <div class="hero-form-wrap" data-r data-delay="1450">
+    <p class="badge" data-r data-delay="160"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google from 45 reviews</p>
+    <h1 data-words data-delay="240" data-stagger="40" data-dur="500" data-y="20">From Busy and Messy to <em>Calm and Spotless</em></h1>
+    <p class="sub" data-words data-delay="560" data-stagger="8" data-dur="420" data-y="12">Deep cleaning, post construction cleanup and recurring house cleaning for homes across Thibodaux and Bayou Lafourche.</p>
+    <div class="hero-form-wrap" data-r data-delay="720">
       <form class="hero-form" id="heroForm" autocomplete="on">
         <div class="glassbar">
           <label class="sr-only" for="heroTown">Your town</label>
@@ -507,13 +522,13 @@ html.lenis, html.lenis body { height: auto; }
         </div>
       </form>
     </div>
-    <div class="hero-quick" data-r data-delay="1550">
+    <div class="hero-quick" data-r data-delay="800">
       <span>Mon to Sat, 8 AM to 5 PM</span>
       <a href="tel:+19853816640">Call (985) 381-6640</a>
     </div>
   </div>
 
-  <div class="hero-foot" data-r data-delay="1650">
+  <div class="hero-foot" data-r data-delay="880">
     <div class="calm-meter" role="group" aria-label="Busy to spotless effect">
       <span class="lbl" id="calmLbl">Busy week</span>
       <span class="track" aria-hidden="true"><span class="fill" id="calmFill"></span></span>
@@ -604,7 +619,7 @@ html.lenis, html.lenis body { height: auto; }
         </div>
       </article>
       <article class="svc reveal" style="--d:80ms">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1646980241033-cd7abda2ee88?auto=format&fit=crop&w=1200&q=80" alt="Woman carrying a cleaning caddy and broom up tiled stairs in a home" loading="lazy"><span class="tag">After the contractors</span></div>
+        <div class="ph"><img src="https://images.unsplash.com/photo-1786204697642-328c597b6f05?auto=format&fit=crop&w=1200&q=80" alt="Person in a grey hoodie applying caulk to a window frame in a kitchen" loading="lazy"><span class="tag">After the contractors</span></div>
         <div class="body">
           <h3>Post construction cleanup</h3>
           <p>Fine drywall dust, paint specks, sticker residue and debris. We clean vents, sills, tracks, cabinets inside and out, and every floor.</p>
@@ -628,7 +643,7 @@ html.lenis, html.lenis body { height: auto; }
         </div>
       </article>
       <article class="svc reveal" style="--d:160ms">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" alt="Person holding a yellow spray bottle" loading="lazy"></div>
+        <div class="ph"><img src="https://images.unsplash.com/photo-1758272422155-d898efd14f81?auto=format&fit=crop&w=900&q=80" alt="Woman with headphones mopping a wooden floor" loading="lazy"></div>
         <div class="body">
           <h3>Recurring plans</h3>
           <p>Weekly, biweekly or monthly visits on a set day, so the house stays calm between deep cleans.</p>
@@ -721,7 +736,7 @@ html.lenis, html.lenis body { height: auto; }
       <button role="tab" id="t-l" aria-controls="p-l" aria-selected="false" tabindex="-1">Living areas</button>
     </div>
     <div class="panel reveal" role="tabpanel" id="p-k" aria-labelledby="t-k">
-      <div class="ph"><img src="https://images.unsplash.com/photo-1642505172378-a6f5e5b15580?auto=format&fit=crop&w=1000&q=80" alt="Woman cleaning a kitchen sink with a rag" loading="lazy"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1773579305267-8d75e0af5be4?auto=format&fit=crop&w=1000&q=80" alt="Modern white kitchen with island and bar stools" loading="lazy"></div>
       <div class="list"><h3>Kitchen</h3><ul>
         <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Counters and backsplash wiped and sanitized</li>
         <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Sink and faucet scrubbed and polished</li>
@@ -745,7 +760,7 @@ html.lenis, html.lenis body { height: auto; }
       </ul></div>
     </div>
     <div class="panel" role="tabpanel" id="p-r" aria-labelledby="t-r" hidden>
-      <div class="ph"><img src="https://images.unsplash.com/photo-1647870988181-5298e3b9036e?auto=format&fit=crop&w=1000&q=80" alt="Bedroom with a bed, nightstand and lamp" loading="lazy"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1713365963723-655fa464b681?auto=format&fit=crop&w=1000&q=80" alt="Bedroom with a neatly made bed and a dresser" loading="lazy"></div>
       <div class="list"><h3>Bedrooms</h3><ul>
         <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Beds made, fresh linens if left out</li>
         <li><span class="cb"><svg viewBox="0 0 16 16" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></span>Nightstands, lamps and dressers dusted</li>
@@ -2334,40 +2349,70 @@ baRange.addEventListener("input", () => baFrame.style.setProperty("--pos", baRan
 const grime = document.getElementById("grime");
 function paintGrime() {
   const r = baFrame.getBoundingClientRect();
-  if (!r.width) return;
+  if (!r.width || !r.height) return;
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   grime.width = Math.round(r.width * dpr);
   grime.height = Math.round(r.height * dpr);
   const g = grime.getContext("2d");
-  const W = grime.width, H = grime.height;
-  let seed = 7;
+  const W = grime.width, H = grime.height, U = Math.min(W, H);
+  let seed = 11;
   const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
   g.clearRect(0, 0, W, H);
-  g.fillStyle = "rgba(70,52,30,0.16)";
+  /* dull film over the whole photo */
+  g.fillStyle = "rgba(88,72,48,0.22)";
   g.fillRect(0, 0, W, H);
-  for (let i = 0; i < 26; i++) {
-    const x = rnd() * W, y = rnd() * H, rad = (0.04 + rnd() * 0.12) * W;
-    const grd = g.createRadialGradient(x, y, 0, x, y, rad);
-    grd.addColorStop(0, "rgba(92,70,40," + (0.18 + rnd() * 0.18) + ")");
-    grd.addColorStop(1, "rgba(92,70,40,0)");
-    g.fillStyle = grd;
-    g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
+  /* soft smudges spread evenly on a jittered grid so every part of the image gets some */
+  const cols = 7, rows = 5;
+  for (let cy = 0; cy < rows; cy++) {
+    for (let cx = 0; cx < cols; cx++) {
+      for (let k = 0; k < 2; k++) {
+        const x = (cx + rnd()) / cols * W, y = (cy + rnd()) / rows * H;
+        const rad = (0.05 + rnd() * 0.09) * U;
+        const grd = g.createRadialGradient(x, y, 0, x, y, rad);
+        const a = 0.1 + rnd() * 0.16;
+        grd.addColorStop(0, "rgba(78,60,36," + a.toFixed(3) + ")");
+        grd.addColorStop(0.6, "rgba(78,60,36," + (a * 0.45).toFixed(3) + ")");
+        grd.addColorStop(1, "rgba(78,60,36,0)");
+        g.fillStyle = grd;
+        g.beginPath(); g.ellipse(x, y, rad, rad * (0.55 + rnd() * 0.5), rnd() * Math.PI, 0, Math.PI * 2); g.fill();
+      }
+    }
   }
+  /* wipe streaks: thin arcs left by a dirty cloth, light and dark */
   g.lineCap = "round";
-  for (let i = 0; i < 18; i++) {
-    const x = rnd() * W, y = rnd() * H;
-    g.strokeStyle = "rgba(240,232,215," + (0.05 + rnd() * 0.08) + ")";
-    g.lineWidth = (8 + rnd() * 26) * dpr;
+  for (let i = 0; i < 34; i++) {
+    const x = rnd() * W, y = rnd() * H, len = (0.15 + rnd() * 0.3) * W;
+    const light = rnd() > 0.45;
+    g.strokeStyle = light ? "rgba(236,228,210," + (0.06 + rnd() * 0.08).toFixed(3) + ")" : "rgba(60,46,28," + (0.07 + rnd() * 0.08).toFixed(3) + ")";
+    g.lineWidth = (2 + rnd() * 9) * dpr;
     g.beginPath();
-    g.moveTo(x, y);
-    g.bezierCurveTo(x + rnd() * 160 * dpr, y - 40 * dpr, x + rnd() * 220 * dpr, y + 60 * dpr, x + (120 + rnd() * 200) * dpr, y + (rnd() - 0.5) * 80 * dpr);
+    g.moveTo(x - len / 2, y);
+    g.quadraticCurveTo(x, y + (rnd() - 0.5) * 0.18 * H, x + len / 2, y + (rnd() - 0.5) * 0.08 * H);
     g.stroke();
   }
-  for (let i = 0; i < 900; i++) {
-    g.fillStyle = rnd() > 0.5 ? "rgba(40,30,18,0.5)" : "rgba(235,225,205,0.35)";
-    const s = (0.6 + rnd() * 2.2) * dpr;
-    g.fillRect(rnd() * W, rnd() * H, s, s);
+  /* fingerprints and water rings */
+  for (let i = 0; i < 26; i++) {
+    const x = rnd() * W, y = rnd() * H, rad = (0.008 + rnd() * 0.02) * U;
+    g.strokeStyle = "rgba(70,55,35," + (0.12 + rnd() * 0.12).toFixed(3) + ")";
+    g.lineWidth = Math.max(1, 0.9 * dpr);
+    for (let k = 0; k < 4; k++) {
+      g.beginPath(); g.ellipse(x, y, rad * (1 + k * 0.35), rad * (0.75 + k * 0.28), 0.4, 0, Math.PI * 2); g.stroke();
+    }
   }
+  /* dust and crumbs everywhere */
+  for (let i = 0; i < 1600; i++) {
+    const dark = rnd() > 0.4;
+    g.fillStyle = dark ? "rgba(45,34,20," + (0.25 + rnd() * 0.35).toFixed(3) + ")" : "rgba(232,222,200," + (0.18 + rnd() * 0.25).toFixed(3) + ")";
+    const s = (0.5 + rnd() * 1.8) * dpr;
+    g.beginPath(); g.arc(rnd() * W, rnd() * H, s, 0, Math.PI * 2); g.fill();
+  }
+  /* darker edges so the busy side reads tired */
+  const v = g.createRadialGradient(W / 2, H / 2, U * 0.25, W / 2, H / 2, Math.max(W, H) * 0.75);
+  v.addColorStop(0, "rgba(40,30,18,0)");
+  v.addColorStop(1, "rgba(40,30,18,0.32)");
+  g.fillStyle = v;
+  g.fillRect(0, 0, W, H);
+  grime.classList.add("ready");
 }
 paintGrime();
 let rT;
@@ -2456,10 +2501,15 @@ bookForm.addEventListener("submit", (e) => {
   window.location.href = "sms:9853816640?&body=" + body;
 });
 
-/* ---------- preview pill ---------- */
-document.getElementById("pillClose").addEventListener("click", () => {
-  document.getElementById("previewPill").remove();
-});
+/* ---------- preview pill: small, closable, fades out after about 6 seconds ---------- */
+const previewPill = document.getElementById("previewPill");
+if (previewPill) {
+  document.getElementById("pillClose").addEventListener("click", () => previewPill.remove());
+  setTimeout(() => {
+    previewPill.classList.add("gone");
+    setTimeout(() => previewPill.remove(), 800);
+  }, 6000);
+}
 
 </script>
 </body>
