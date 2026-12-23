@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saved By The Well | Mobile Coffee and Mocktail Bus, Ogallala NE</title>
+<meta name="description" content="Saved By The Well is a mobile coffee and mocktail bar in a little red bus. At Lake McConaughy in summer and at weddings, graduations, proms and office parties year round across western Nebraska and eastern Colorado. 5.0 on Google from 19 reviews. Call (308) 289-4261.">
+<meta name="theme-color" content="#efe4cf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<style>
+:root{
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --font-raleway:"Raleway",system-ui,sans-serif;
+  --ink:#24170f; --ink7:#4d3b2e; --ink5:#7a6656; --ink4:#a08d7c;
+  --esp:#2b1a12; --esp2:#4a2e20; --esp-l:#c9a888;
+  --sky:#8fc8e8; --sky-d:#2c78a6; --sky-l:#d6ecf8;
+  --lime:#9ccc2c; --lime-d:#55800f; --lime-l:#d9efa6;
+  --sand:#efe4cf; --sand2:#e5d5b8; --card:#fbf6ec;
+  --accent:#2c78a6;
+  --orb:radial-gradient(circle at 50% 30%, #dcf38a 0%, #8cc21f 55%, #2f4706 100%);
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --glass-shadow:inset 0 1.5px 2px rgba(255,255,255,0.7), 0 8px 30px rgba(36,23,15,0.06);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;overflow-x:clip}
+body{color:var(--ink);background:var(--sand);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,p{overflow-wrap:break-word}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(74,46,32,0.22);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:rgba(74,46,32,0.36)}
+.ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.label{font-family:var(--font-mono);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent)}
+
+/* ---------- fixed layers ---------- */
+#bg{position:fixed;inset:0;z-index:-10;transition:background 1.2s cubic-bezier(0.65,0,0.35,1);background:radial-gradient(circle at center,#ffffff 0%,#f8f0e1 35%,#e8d6b6 100%)}
+#stage{position:fixed;inset:0;z-index:0;pointer-events:none}
+#stage canvas{display:block;width:100%;height:100%}
+#fallback{position:fixed;inset:0;z-index:0;pointer-events:none;display:none;background:#d9cbb0 url("https://images.unsplash.com/photo-1781974183580-fafeff995c34?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat}
+#fallback::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(239,228,207,.97) 0%,rgba(239,228,207,.8) 42%,rgba(239,228,207,.25) 100%)}
+html.no-gl #fallback{display:block}
+html:not(.gl-on) .gl-only{display:none!important}
+
+/* ---------- loader ---------- */
+#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:radial-gradient(circle at 50% 42%,#ffffff 0%,#f6eddc 45%,#e6d4b4 100%);transition:opacity .55s cubic-bezier(0.65,0,0.35,1)}
+#loader.leaving{opacity:0;pointer-events:none}
+#loader.gone{display:none}
+#loader .li{opacity:0;transform:translateY(18px);filter:blur(6px);transition:opacity .8s cubic-bezier(.34,1.35,.64,1),transform .8s cubic-bezier(.34,1.35,.64,1),filter .8s var(--ease)}
+#loader.in .li{opacity:1;transform:none;filter:blur(0)}
+#loader .li:nth-child(1){transition-delay:.1s}#loader .li:nth-child(2){transition-delay:.26s}#loader .li:nth-child(3){transition-delay:.42s}
+.l-status{font-family:var(--font-mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#8a6a52}
+.l-bar{width:clamp(180px,32vw,280px);height:2px;border-radius:99px;background:rgba(74,46,32,.15)}
+.l-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#c9e86b 0%,#6fa012 100%);box-shadow:0 0 14px rgba(140,194,31,.55);transition:width .45s var(--ease)}
+.l-count{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--esp2);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+header.top{position:fixed;top:0;left:0;right:0;width:100%;z-index:30;height:76px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;opacity:0;transform:translateY(-16px);transition:opacity .8s var(--ease),transform .8s var(--ease),background-color .3s,box-shadow .3s;background-color:transparent}
+body.revealed header.top{opacity:1;transform:none}
+header.top.scrolled{background-color:#efe4cf;box-shadow:0 1px 0 rgba(36,23,15,.1),0 10px 30px -20px rgba(36,23,15,.35)}
+.wordmark{display:flex;flex-direction:column;line-height:1;min-width:0}
+.wordmark b{font-family:var(--font-display);font-weight:900;font-size:14px;letter-spacing:.14em;color:var(--ink);white-space:nowrap}
+.wordmark small{font-family:var(--font-mono);font-size:9px;letter-spacing:.2em;color:var(--ink5);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav.links{display:none;gap:30px;font-family:var(--font-raleway);font-size:14px;font-weight:600}
+nav.links a{transition:opacity .25s}
+nav.links a:hover{opacity:.6}
+.hright{display:flex;gap:8px;align-items:center;flex:none}
+.roundbtn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(36,23,15,.12);background:#fbf6ec;box-shadow:var(--glass-shadow);transition:background .25s;flex:none}
+.roundbtn:hover{background:#fff}
+.pill{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 20px;border-radius:999px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.2);border-top-color:rgba(255,255,255,.9);border-bottom-color:rgba(255,255,255,.85);box-shadow:var(--glass-shadow);font-family:var(--font-raleway);font-weight:700;font-size:14px;min-height:44px;white-space:nowrap}
+header.top.scrolled .pill{background:#fff;border-color:rgba(36,23,15,.1)}
+.orb{width:32px;height:32px;border-radius:50%;background:var(--orb);display:grid;place-items:center;color:#fff;transition:transform .35s var(--ease);box-shadow:0 6px 16px -6px rgba(85,128,15,.8);flex:none}
+.pill:hover .orb{transform:scale(1.07)}
+.hdr-book{display:none}
+.menubtn{display:grid}
+.mmenu{position:fixed;top:76px;left:0;right:0;z-index:29;background:#efe4cf;border-bottom:1px solid rgba(36,23,15,.1);box-shadow:0 20px 40px -24px rgba(36,23,15,.4);padding:8px 16px 18px;display:none;flex-direction:column}
+.mmenu.open{display:flex}
+.mmenu a{min-height:48px;display:flex;align-items:center;font-family:var(--font-raleway);font-weight:600;font-size:17px;border-bottom:1px solid rgba(36,23,15,.07)}
+.mmenu a:last-child{border-bottom:0}
+@media(min-width:600px){.hdr-book{display:inline-flex}}
+@media(min-width:768px){header.top{height:92px;padding:0 40px}.wordmark b{font-size:17px;letter-spacing:.2em}.mmenu{top:92px}}
+@media(min-width:1180px){nav.links{display:flex}.menubtn{display:none}.mmenu{display:none!important}}
+
+/* ---------- scroll sections ---------- */
+main{position:relative;z-index:10}
+.ss{position:relative;min-height:100vh;min-height:100svh;pointer-events:none;padding-left:20px;padding-right:20px}
+.ss .auto{pointer-events:auto}
+@media(min-width:768px){.ss{padding-left:48px;padding-right:48px}}
+.display{font-family:var(--font-raleway);font-weight:500;color:var(--ink);margin:0;letter-spacing:-0.035em;padding-bottom:.08em}
+.body-lg{font-family:var(--font-raleway);font-weight:500;font-size:16px;line-height:1.55;color:var(--ink7);margin:0}
+@media(min-width:768px){.body-lg{font-size:19px}}
+
+#hero{display:flex;align-items:flex-end;padding-bottom:40px;padding-top:100px}
+.hero-row{width:100%;display:flex;flex-direction:column;gap:26px;justify-content:space-between}
+.hero-left{display:flex;flex-direction:column;gap:12px;align-items:flex-start;min-width:0}
+.eyebrow{font-family:var(--font-raleway);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.h-hero{font-size:clamp(2.6rem,12vw,3.6rem);line-height:.98;letter-spacing:-0.05em}
+.hero-right{max-width:360px;min-width:0}
+.hero-right p{font-family:var(--font-raleway);font-weight:500;font-size:15px;line-height:1.42;margin:0;color:var(--ink)}
+.credit{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink5);margin-top:18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.stars{color:#d9951e;letter-spacing:.06em}
+.cue{display:none;margin-top:14px;align-items:center;gap:8px;color:var(--ink5);font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes pulse{50%{opacity:.4}}
+.hero-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ghostlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(36,23,15,.16);background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:var(--font-raleway);font-weight:700;font-size:14px;white-space:nowrap}
+.ghostlink:hover{background:rgba(255,255,255,.8)}
+.hin{opacity:0;transform:translateY(var(--y,14px));transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+body.revealed .hin{opacity:1;transform:none}
+@media(min-width:768px){
+  #hero{padding-bottom:52px}
+  .eyebrow{font-size:14px;margin-bottom:18px}
+  .h-hero{font-size:clamp(4.2rem,9vw,104px);line-height:.94}
+  .cue{display:flex}
+}
+@media(min-width:1024px){
+  .hero-row{flex-direction:row;align-items:flex-end}
+  .h-hero{font-size:clamp(4.6rem,7.4vw,108px)}
+  .hero-right{width:340px;flex:none}
+}
+
+#drop{display:flex;align-items:center;padding-top:120px;padding-bottom:120px}
+.grid12{width:100%;display:grid;grid-template-columns:1fr;gap:36px;align-items:start}
+.grid12 > *{min-width:0}
+.h-sec{font-size:clamp(2.3rem,10vw,3.75rem);line-height:1.02;margin-top:22px}
+@media(min-width:768px){#drop{padding-top:150px;padding-bottom:150px}.h-sec{font-size:clamp(3.75rem,6vw,80px);line-height:.96}}
+@media(min-width:1024px){.grid12{grid-template-columns:7fr 5fr;gap:64px}.cards{padding-top:12px}}
+.cards{display:flex;flex-direction:column;gap:14px}
+.gcard{position:relative;border-radius:1.4rem;padding:1px;background:linear-gradient(to bottom,rgba(255,255,255,.9),rgba(255,255,255,.35),rgba(255,255,255,.12));box-shadow:0 14px 40px -12px rgba(74,46,32,.22);transition:transform .4s var(--ease)}
+.gcard:hover{transform:translateY(-2px)}
+.gcard-in{position:relative;border-radius:1.35rem;background:rgba(251,246,236,.74);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:20px 22px;overflow:hidden}
+.gcard-in::before{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent)}
+.gc-head{display:flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em}
+.gc-head .k{text-transform:uppercase;color:var(--ink5);flex:1}
+.dot{width:8px;height:8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#dcf38a,#8cc21f);box-shadow:0 0 8px rgba(140,194,31,.7)}
+.gc-v{font-family:var(--font-raleway);font-weight:700;font-size:19px;margin-top:10px}
+.gc-d{font-size:13px;color:var(--ink5);margin-top:4px;line-height:1.45}
+
+#shape{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-top:120px;padding-bottom:120px}
+#shape .bot{align-self:flex-end;max-width:400px}
+.swipe{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink7);font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+@media(min-width:768px){#shape{padding-top:160px;padding-bottom:160px}#shape .bot{text-align:right}}
+
+#release{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:120px;padding-bottom:120px}
+#release .inner{max-width:780px}
+.h-rel{font-size:clamp(2.6rem,11vw,4.5rem);line-height:1.02;margin-top:24px}
+@media(min-width:768px){#release{padding-top:160px;padding-bottom:160px}.h-rel{font-size:clamp(4.5rem,6.6vw,92px);line-height:.96}}
+
+/* no WebGL: compact sections, readable cards over the fixed photo */
+html.no-gl .ss:not(#hero){min-height:0;padding-top:64px;padding-bottom:64px}
+html.no-gl .ss:not(#hero) .auto{background:rgba(251,246,236,.95);border-radius:26px;padding:26px;box-shadow:0 20px 50px -30px rgba(36,23,15,.4)}
+html.no-gl #drop .cards.auto{background:transparent;box-shadow:none;padding:0}
+html.no-gl #shape{gap:20px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(24px);filter:blur(4px);transition:opacity .7s var(--ease),transform .7s var(--ease),filter .7s var(--ease);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none;filter:blur(0)}
+
+/* ---------- content panel ---------- */
+.panel{position:relative;z-index:10;background:var(--sand);border-radius:36px 36px 0 0;box-shadow:0 -30px 80px -40px rgba(74,46,32,.35)}
+@media(min-width:768px){.panel{border-radius:60px 60px 0 0}}
+.blk{padding:80px 20px;max-width:1320px;margin:0 auto}
+@media(min-width:768px){.blk{padding:110px 48px}}
+.blk + .blk{padding-top:24px}
+@media(min-width:768px){.blk + .blk{padding-top:40px}}
+.blk-head{display:flex;flex-direction:column;gap:18px;margin-bottom:40px}
+.blk-head > *{min-width:0}
+@media(min-width:900px){.blk-head{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:48px}.blk-head .side{max-width:420px}}
+.h-blk{font-size:clamp(2.1rem,9vw,3rem);line-height:1.02;margin-top:18px}
+@media(min-width:768px){.h-blk{font-size:clamp(3rem,5vw,64px);line-height:.98}}
+.note-s{font-family:var(--font-mono);font-size:11px;letter-spacing:.05em;color:var(--ink5);line-height:1.6;margin:0}
+.cap{position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);padding:8px 12px;border-radius:14px;background:#24170f;color:#fff;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}
+
+/* proof */
+.proof{display:grid;grid-template-columns:1fr;gap:16px}
+.proof > *{min-width:0}
+@media(min-width:960px){.proof{grid-template-columns:1.1fr 1fr}}
+.bigrate{border-radius:30px;background:var(--esp);color:#fff;padding:32px;position:relative;overflow:hidden}
+.bigrate::after{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(156,204,44,.32),transparent 65%)}
+.bigrate > *{position:relative;z-index:1}
+.bigrate .num{font-family:var(--font-raleway);font-weight:500;font-size:clamp(5rem,20vw,8.5rem);letter-spacing:-.06em;line-height:.88;padding-bottom:.06em}
+.bigrate .stars{font-size:24px;margin-top:14px;display:block}
+.bigrate p{margin:14px 0 0;font-family:var(--font-raleway);font-weight:500;font-size:18px;line-height:1.45;color:rgba(255,255,255,.82);max-width:30rem}
+.bigrate a{display:inline-flex;align-items:center;gap:8px;margin-top:22px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-family:var(--font-raleway);font-weight:700;font-size:14px}
+.bigrate a:hover{background:rgba(255,255,255,.08)}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.statgrid > *{min-width:0}
+.stat{border-radius:24px;background:var(--card);border:1px solid rgba(36,23,15,.07);padding:22px 20px}
+.stat b{display:block;font-family:var(--font-raleway);font-weight:500;font-size:clamp(1.9rem,8vw,2.8rem);letter-spacing:-.04em;line-height:1}
+.stat span{display:block;margin-top:10px;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink5);line-height:1.5}
+.stat.sky{background:var(--sky-d);color:#fff;border-color:transparent}
+.stat.sky span{color:rgba(255,255,255,.75)}
+.stat.lime{background:var(--lime-l);border-color:transparent}
+.topics{grid-column:1/-1;border-radius:24px;background:var(--card);border:1px solid rgba(36,23,15,.07);padding:22px 20px}
+.topics h3{margin:0 0 14px;font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink5);font-weight:500}
+.topics ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:4px 18px}
+@media(min-width:520px){.topics ul{grid-template-columns:1fr 1fr}}
+.topics li{display:flex;justify-content:space-between;gap:10px;font-family:var(--font-raleway);font-weight:600;font-size:15px;padding:10px 0;border-bottom:1px solid rgba(36,23,15,.08)}
+.topics li b{font-family:var(--font-mono);font-size:12px;color:var(--lime-d);font-weight:700;white-space:nowrap}
+
+/* menu */
+.menu-wrap{display:grid;grid-template-columns:1fr;gap:28px}
+.menu-wrap > *{min-width:0}
+@media(min-width:1000px){.menu-wrap{grid-template-columns:1.5fr 1fr;gap:44px}}
+.mcats{display:grid;grid-template-columns:1fr;gap:14px}
+.mcats > *{min-width:0}
+@media(min-width:720px){.mcats{grid-template-columns:1fr 1fr}}
+.mcat{border-radius:28px;background:var(--card);border:1px solid rgba(36,23,15,.07);padding:24px}
+.mcat.dark{background:var(--esp);color:#fff;border-color:transparent}
+.mcat.sky{background:var(--sky-l);border-color:transparent}
+.mcat.lime{background:var(--lime-l);border-color:transparent}
+.mcat h3{margin:0;font-family:var(--font-raleway);font-weight:600;font-size:clamp(1.4rem,5vw,1.7rem);letter-spacing:-.02em;line-height:1.1}
+.mcat .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink5);margin-top:6px}
+.mcat.dark .tag{color:var(--esp-l)}
+.mcat ul{list-style:none;margin:16px 0 0;padding:0}
+.mcat li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:11px 0;border-top:1px solid rgba(36,23,15,.1)}
+.mcat.dark li{border-top-color:rgba(255,255,255,.12)}
+.mcat li > *{min-width:0}
+.mcat li span{font-family:var(--font-raleway);font-weight:700;font-size:15.5px}
+.mcat li b{font-family:var(--font-mono);font-size:13px;font-weight:700;white-space:nowrap;color:var(--esp2)}
+.mcat.dark li b{color:#d4ef86}
+.mcat li small{grid-column:1/-1;font-size:13px;color:var(--ink5);line-height:1.45}
+.mcat.dark li small{color:rgba(255,255,255,.62)}
+.mphotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.mphotos figure{margin:0;border-radius:26px;overflow:hidden;position:relative;background:var(--sand2);aspect-ratio:3/4}
+.mphotos figure.wide{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:1000px){.mphotos{grid-template-columns:1fr}.mphotos figure,.mphotos figure.wide{aspect-ratio:4/3}}
+.mphotos img{width:100%;height:100%;object-fit:cover}
+.m-note{margin-top:18px}
+
+/* find the bus */
+.find{display:grid;grid-template-columns:1fr;gap:18px}
+.find > *{min-width:0}
+@media(min-width:980px){.find{grid-template-columns:1fr 1.1fr}}
+.seasons{display:grid;grid-template-columns:1fr;gap:12px}
+.season{border-radius:26px;padding:24px;background:var(--card);border:1px solid rgba(36,23,15,.07)}
+.season.sky{background:var(--sky-d);color:#fff;border-color:transparent}
+.season h3{margin:0;font-family:var(--font-raleway);font-weight:600;font-size:22px;letter-spacing:-.02em}
+.season p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink7)}
+.season.sky p{color:rgba(255,255,255,.82)}
+.season .k{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink5);margin-bottom:10px}
+.season.sky .k{color:var(--sky-l)}
+.week{list-style:none;margin:14px 0 0;padding:0}
+.week li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:10px 0;border-top:1px solid rgba(36,23,15,.1);font-size:14.5px;line-height:1.45}
+.week li > *{min-width:0}
+.week li b{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky-d);padding-top:2px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.towns span{display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:999px;background:var(--card);border:1px solid rgba(36,23,15,.1);font-family:var(--font-raleway);font-weight:600;font-size:14px}
+.towns span.home{background:var(--esp);color:#fff;border-color:transparent}
+.find-right{display:grid;grid-template-columns:1fr;gap:12px;align-content:start}
+.lakeph{margin:0;border-radius:30px;overflow:hidden;position:relative;aspect-ratio:16/9;background:var(--sand2)}
+.lakeph img{width:100%;height:100%;object-fit:cover}
+.mapcard{border-radius:30px;overflow:hidden;min-height:320px;background:var(--sand2);border:1px solid rgba(36,23,15,.07);position:relative}
+.mapcard iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.maplink{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:#24170f;color:#fff;font-family:var(--font-raleway);font-weight:700;font-size:14px}
+.info{border-radius:26px;padding:22px 24px;background:var(--card);border:1px solid rgba(36,23,15,.07);display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:560px){.info{grid-template-columns:1fr 1fr}}
+.info h4{margin:0 0 6px;font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink4);font-weight:500}
+.info p,.info a{margin:0;font-family:var(--font-raleway);font-weight:600;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.info a{display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.info a:hover{color:var(--sky-d)}
+
+/* events */
+.pk{display:grid;grid-template-columns:1fr;gap:14px}
+.pk > *{min-width:0}
+@media(min-width:900px){.pk{grid-template-columns:repeat(3,1fr)}}
+.pcard{border-radius:28px;padding:28px;background:var(--card);border:1px solid rgba(36,23,15,.07);display:flex;flex-direction:column}
+.pcard.feat{background:var(--esp);color:#fff;border-color:transparent}
+.pcard .k{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink5);min-height:16px}
+.pcard.feat .k{color:#d4ef86}
+.pcard h3{margin:12px 0 0;font-family:var(--font-raleway);font-weight:600;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.pcard .price{font-family:var(--font-raleway);font-weight:500;font-size:clamp(2.6rem,10vw,3.4rem);letter-spacing:-.05em;line-height:1;margin-top:16px;padding-bottom:.05em}
+.pcard .price small{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;font-weight:500;color:var(--ink5);margin-left:8px;text-transform:uppercase}
+.pcard.feat .price small{color:rgba(255,255,255,.6)}
+.pcard ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
+.pcard li{font-size:14.5px;line-height:1.5;color:var(--ink7);padding-left:18px;position:relative}
+.pcard li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.pcard.feat li{color:rgba(255,255,255,.82)}
+.pcard .go{margin-top:auto;padding-top:22px}
+.pcard .go a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(36,23,15,.18);font-family:var(--font-raleway);font-weight:700;font-size:14px}
+.pcard.feat .go a{background:#d4ef86;color:var(--esp);border-color:transparent}
+.ev-row{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+.ev-row > *{min-width:0}
+@media(min-width:900px){.ev-row{grid-template-columns:1.1fr 1fr 1.1fr}}
+.ev-row figure{margin:0;border-radius:28px;overflow:hidden;position:relative;background:var(--sand2);min-height:280px}
+.ev-row figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.addons{border-radius:28px;padding:26px;background:var(--sky-l)}
+.addons h3{margin:0 0 6px;font-family:var(--font-raleway);font-weight:600;font-size:22px;letter-spacing:-.02em}
+.addons ul{list-style:none;margin:10px 0 0;padding:0}
+.addons li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid rgba(36,23,15,.1);font-family:var(--font-raleway);font-weight:600;font-size:15px}
+.addons li b{font-family:var(--font-mono);font-size:12.5px;color:var(--sky-d);white-space:nowrap}
+.ev-types{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ev-types span{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:var(--card);border:1px solid rgba(36,23,15,.1);font-family:var(--font-raleway);font-weight:600;font-size:14px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr;gap:12px}
+.gal figure{position:relative;margin:0;border-radius:24px;overflow:hidden;background:var(--sand2);aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.05)}
+@media(min-width:640px){.gal{grid-template-columns:1fr 1fr}.gal .big{grid-column:1/-1;aspect-ratio:16/9}}
+@media(min-width:960px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:16px}.gal figure,.gal .big{aspect-ratio:auto}.gal .big{grid-column:span 2;grid-row:span 2}.gal .wide{grid-column:span 2}}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.rev-grid > *{min-width:0}
+@media(min-width:900px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev{border-radius:28px;padding:30px;background:var(--card);border:1px solid rgba(36,23,15,.07);box-shadow:0 20px 50px -34px rgba(36,23,15,.35);display:flex;flex-direction:column;gap:22px}
+.rev.dark{background:var(--esp);color:#fff;border-color:transparent}
+.rev .stars{font-size:16px}
+.rev blockquote{margin:0;font-family:var(--font-raleway);font-weight:500;font-size:clamp(17px,4.4vw,20px);line-height:1.45;letter-spacing:-.01em}
+.rev .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}
+.rev .who i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:var(--font-raleway);font-weight:700;background:var(--sky-l);color:var(--sky-d);flex:none}
+.rev.dark .who i{background:#d4ef86;color:var(--esp)}
+.rev .who small{display:block;font-weight:400;color:var(--ink5);font-size:12px;margin-top:2px}
+.rev.dark .who small{color:rgba(255,255,255,.6)}
+.rev-foot{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.cbtn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;background:#fff;color:var(--ink);font-family:var(--font-raleway);font-weight:700;font-size:14px;border:1px solid rgba(36,23,15,.12)}
+.cbtn.ol{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3)}
+.cbtn.ol:hover{background:rgba(255,255,255,.08)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:900px){.faq{grid-template-columns:1fr 1fr;gap:12px}}
+.faq details{border-radius:22px;background:var(--card);border:1px solid rgba(36,23,15,.08);padding:0 22px;align-self:start}
+.faq summary{list-style:none;cursor:pointer;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-family:var(--font-raleway);font-weight:700;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--font-mono);font-size:20px;color:var(--sky-d);transition:transform .3s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 20px;font-size:15px;line-height:1.6;color:var(--ink7)}
+
+/* booking */
+.est{display:grid;grid-template-columns:1fr;gap:18px}
+.est > *{min-width:0}
+@media(min-width:1000px){.est{grid-template-columns:1.35fr 1fr}}
+.formcard{border-radius:32px;padding:26px;background:var(--esp);color:#fff;position:relative;overflow:hidden}
+@media(min-width:768px){.formcard{padding:42px}}
+.formcard::before{content:"";position:absolute;width:380px;height:380px;right:-150px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(143,200,232,.3),transparent 65%)}
+.formcard > *{position:relative;z-index:1}
+.formcard h3{font-family:var(--font-raleway);font-weight:500;font-size:clamp(2rem,8vw,2.6rem);letter-spacing:-.04em;line-height:1.02;margin:14px 0 10px;padding-bottom:.06em}
+.formcard .sub{color:rgba(255,255,255,.72);font-size:14.5px;line-height:1.55;margin:0 0 24px}
+.formcard .label{color:#d4ef86}
+.fgrid{display:grid;grid-template-columns:1fr;gap:12px}
+.fgrid > *{min-width:0}
+@media(min-width:600px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .full{grid-column:1/-1}}
+.field label{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.62);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;min-height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font:500 15px/1.3 var(--font-sans);padding:12px 14px;outline:none;transition:border-color .25s,background .25s;-webkit-appearance:none;appearance:none;color-scheme:dark}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.field select option{color:#24170f}
+.field textarea{min-height:100px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sky);background:rgba(255,255,255,.11)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(255,255,255,.42)}
+.sendbtn{margin-top:18px;display:inline-flex;align-items:center;gap:14px;padding:7px 7px 7px 24px;border-radius:999px;background:#fff;color:var(--ink);font-family:var(--font-raleway);font-weight:700;font-size:15px;min-height:52px}
+.sendbtn .orb{width:38px;height:38px}
+.sendbtn:hover .orb{transform:scale(1.07)}
+.fmsg{margin-top:14px;font-size:13px;color:#d4ef86;min-height:18px}
+.contactcard{border-radius:32px;padding:30px;background:var(--sky-d);color:#fff;display:flex;flex-direction:column;gap:18px}
+.contactcard .label{color:var(--sky-l)}
+.bigphone{font-family:var(--font-raleway);font-weight:500;font-size:clamp(2rem,8.4vw,3rem);letter-spacing:-.04em;line-height:1.02}
+.contactcard p{margin:0;color:rgba(255,255,255,.82);font-size:15px;line-height:1.6}
+.cbtns{display:flex;flex-wrap:wrap;gap:10px}
+.cc-ph{position:relative;margin:4px 0 0;flex:1 1 auto;min-height:200px;border-radius:22px;overflow:hidden;background:#1f5679}
+.cc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wo{margin-top:auto;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky-l);line-height:1.6}
+
+/* ---------- footer ---------- */
+footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:36px 36px 0 0;overflow:hidden;margin-top:24px;padding-bottom:20px}
+@media(min-width:768px){footer{border-radius:60px 60px 0 0}}
+.fglow1{position:absolute;width:28rem;height:28rem;right:-8rem;top:-10rem;border-radius:50%;background:radial-gradient(circle,rgba(156,204,44,.25) 0%,transparent 65%);filter:blur(40px);pointer-events:none}
+.fglow2{position:absolute;width:32rem;height:32rem;left:-10rem;bottom:-12rem;border-radius:50%;background:radial-gradient(circle,rgba(143,200,232,.22) 0%,transparent 65%);filter:blur(40px);pointer-events:none}
+.marquee{border-bottom:1px solid rgba(255,255,255,.1);padding:20px 0;overflow:hidden;position:relative}
+.track{display:inline-flex;white-space:nowrap;animation:mq 26s linear infinite;font-family:var(--font-raleway);font-weight:500;font-size:clamp(28px,6vw,64px);color:rgba(255,255,255,.9);will-change:transform}
+.track span{display:inline-flex;align-items:center}
+.track em{font-style:normal;padding:0 32px}
+.track i{width:10px;height:10px;border-radius:50%;display:inline-block}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.fbody{position:relative;padding:60px 20px 20px;display:grid;grid-template-columns:1fr;gap:44px}
+.fbody > *{min-width:0}
+@media(min-width:768px){.fbody{padding:90px 48px 24px}}
+@media(min-width:1100px){.fbody{grid-template-columns:5fr 7fr;gap:48px}}
+.flab{font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.fcta h2{font-family:var(--font-raleway);font-weight:500;font-size:clamp(2.1rem,8vw,3.6rem);line-height:1;letter-spacing:-.04em;margin:18px 0 28px;padding-bottom:.06em}
+.mailpill{display:inline-flex;align-items:center;gap:14px;padding:8px 8px 8px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);font-family:var(--font-raleway);font-weight:500;font-size:15px;transition:background .3s;max-width:100%}
+.mailpill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mailpill:hover{background:rgba(255,255,255,.1)}
+.mailpill .orb{width:40px;height:40px}
+.mailpill .orb svg{transition:transform .4s var(--ease)}
+.mailpill:hover .orb svg{transform:rotate(45deg)}
+@media(min-width:768px){.mailpill{font-size:17px}}
+.fcols{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.fcols > *{min-width:0}
+@media(min-width:640px){.fcols{grid-template-columns:repeat(3,1fr)}}
+.fcol ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.fcol a,.fcol li > span{font-family:var(--font-raleway);font-size:15px;color:rgba(255,255,255,.75);display:inline-flex;align-items:center;gap:6px;transition:color .25s;overflow-wrap:anywhere}
+.fcol a:hover{color:#fff}
+.fcol a svg{width:13px;height:13px;opacity:0;transform:translate(-4px,4px);transition:opacity .3s,transform .3s var(--ease)}
+.fcol a:hover svg{opacity:1;transform:none}
+.fbar{grid-column:1/-1;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+@media(min-width:900px){.fbar{flex-direction:row;align-items:center;margin-top:70px}}
+.fbar .l{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fbar .wm{font-family:var(--font-display);font-weight:900;letter-spacing:.2em}
+.fbar .l i{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.fbar small{font-family:var(--font-mono);font-size:11px;color:rgba(255,255,255,.5);line-height:1.6}
+
+/* preview note */
+.pv-note{position:fixed;left:10px;bottom:10px;z-index:400;display:flex;align-items:center;gap:8px;max-width:min(320px,calc(100vw - 20px));padding:6px 6px 6px 12px;border-radius:14px;background:#24170f;color:#efe4cf;font:500 11px/1.35 var(--font-sans);box-shadow:0 10px 30px -10px rgba(0,0,0,.5);transition:opacity .6s,transform .6s}
+.pv-note.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pv-note button{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:12px;line-height:24px;flex:none}
+
+@media (prefers-reduced-motion: reduce){
+  .rv,.hin{transition:none!important;opacity:1!important;transform:none!important;filter:none!important}
+  .track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="stage" aria-hidden="true"></div>
+<div id="fallback" aria-hidden="true"></div>
+
+<!-- loader -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="li l-status" id="lStatus">Pulling the first shot</div>
+  <div class="li l-bar"><div class="l-fill" id="lFill"></div></div>
+  <div class="li l-count" id="lCount">000%</div>
+</div>
+
+<!-- header -->
+<header class="top" id="hdr">
+  <a href="#hero" class="wordmark" aria-label="Saved By The Well, back to top"><b>SAVED BY THE WELL</b><small>COFFEE AND MOCKTAIL BUS</small></a>
+  <nav class="links" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#find">Find the bus</a>
+    <a href="#events">Events</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hright">
+    <a href="tel:+13082894261" class="roundbtn" aria-label="Call Saved By The Well at (308) 289-4261">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a href="#book" class="pill hdr-book">Book the bus<span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span></a>
+    <button class="roundbtn menubtn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Mobile">
+  <a href="#menu">Menu and sample prices</a>
+  <a href="#find">Find the bus</a>
+  <a href="#events">Events and weddings</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#book">Book the bus</a>
+</nav>
+
+<main>
+  <!-- 01 HERO -->
+  <section class="ss" id="hero" data-stage>
+    <div class="hero-row">
+      <div class="hero-left auto">
+        <div class="eyebrow hin" style="--d:.15s">[ Mobile coffee and mocktail bus, Ogallala NE ]</div>
+        <h1 class="display h-hero hin" style="--d:.28s;--y:22px">Lake days.<br>Cold pours.</h1>
+      </div>
+      <div class="hero-right auto hin" style="--d:.45s">
+        <p>Coffee, cold brew, lemonade and mocktails from a little red bus. At Lake McConaughy in summer, and at weddings, graduations, proms and office parties all year.</p>
+        <div class="hero-ctas">
+          <a href="sms:+13082894261?&amp;body=Hi%20Saved%20By%20The%20Well%2C%20I%20would%20like%20to%20book%20the%20bus%20for%20an%20event." class="pill" id="heroBook">Book for your event<span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span></a>
+          <a href="#find" class="ghostlink"><svg class="ico" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Find us</a>
+        </div>
+        <div class="credit"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 on Google, 19 reviews</span></div>
+        <div class="cue"><svg class="ico" style="width:14px;height:14px" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>Scroll</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 DROP -->
+  <section class="ss" id="drop" data-stage>
+    <div class="grid12">
+      <div class="auto">
+        <div class="label rv">[ 02 / The pour ]</div>
+        <h2 class="display h-sec rv" style="--d:.1s">When the ice<br>hits the cup.</h2>
+        <p class="body-lg rv" style="--d:.2s;margin-top:28px;max-width:34rem">Every drink starts the same way: roasted beans, clear ice and real citrus. Pulled and poured to order at the window of a little red bus, from the first iced latte at the lake to the last mocktail at the reception.</p>
+      </div>
+      <div class="cards auto rv" style="--d:.25s">
+        <div class="gcard"><div class="gcard-in">
+          <div class="gc-head"><span>01</span><span class="k">Espresso bar</span><span class="dot"></span></div>
+          <div class="gc-v">Lattes, organic chai, cold brew</div>
+          <div class="gc-d">Hot or iced, including the peaches and cream cold brew</div>
+        </div></div>
+        <div class="gcard"><div class="gcard-in">
+          <div class="gc-head"><span>02</span><span class="k">Zero proof bar</span><span class="dot"></span></div>
+          <div class="gc-v">Lemonade, Italian sodas, mocktails</div>
+          <div class="gc-d">Fresh, fizzy and good for every age at the party</div>
+        </div></div>
+        <div class="gcard"><div class="gcard-in">
+          <div class="gc-head"><span>03</span><span class="k">On the road</span><span class="dot"></span></div>
+          <div class="gc-v">Western Nebraska and Eastern Colorado</div>
+          <div class="gc-d">Summer at the lake, events and weddings year round</div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SHAPE -->
+  <section class="ss" id="shape" data-stage>
+    <div class="auto">
+      <div class="label rv">[ 03 / Built to order ]</div>
+      <h2 class="display h-sec rv" style="--d:.1s;max-width:46rem">Beans, ice and citrus, then a cup.</h2>
+    </div>
+    <div class="bot auto">
+      <p class="body-lg rv" style="--d:.15s">A fresh shot or cold brew, a scoop of ice, a squeeze of lemon or lime. Hot or iced, sweet or simple, every cup is built at the window while you wait.</p>
+      <div class="rv gl-only" style="--d:.28s"><span class="swipe"><svg class="ico" style="width:14px;height:14px" viewBox="0 0 24 24"><path d="M12.586 12.586 19 19"/><path d="M3.688 3.037a.497.497 0 0 0-.651.651l6.5 15.999a.501.501 0 0 0 .947-.062l1.569-6.083a2 2 0 0 1 1.448-1.479l6.124-1.579a.5.5 0 0 0 .063-.947z"/></svg>Stir the cup with your cursor</span></div>
+    </div>
+  </section>
+
+  <!-- 04 RELEASE -->
+  <section class="ss" id="release" data-stage>
+    <div class="inner auto">
+      <div class="label rv">[ 04 / Out the window ]</div>
+      <h2 class="display h-rel rv" style="--d:.12s">And then,<br>it is all yours.</h2>
+      <p class="body-lg rv" style="--d:.24s;margin:28px auto 0;max-width:30rem">Handed out the window, cold and sweating in the summer sun. Back to the beach, the camper or the dance floor.</p>
+    </div>
+  </section>
+</main>
+
+<div class="panel" id="panel">
+
+  <!-- PROOF -->
+  <section class="blk" id="proof" aria-label="Google rating">
+    <div class="proof">
+      <div class="bigrate rv">
+        <div class="label" style="color:#d4ef86">[ Google rating ]</div>
+        <div class="num" style="margin-top:18px">5.0</div>
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <p>From 19 Google reviews, and every one of them is five stars. Guests keep naming the lemonade, the chai and the range of drinks.</p>
+        <a href="https://www.google.com/maps/place/Saved+By+The+Well+-+Mobile+Coffee+Bus/data=!4m7!3m6!1s0x8776e7efb5c7d4ad:0xdc442e0d3b31b574!8m2!3d41.0797751!4d-101.7216872!16s%2Fg%2F11v6sjfy87!19sChIJrdTHte_ndocRdLUxOw0uRNw" target="_blank" rel="noopener">Read the reviews on Google<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+      </div>
+      <div class="statgrid rv" style="--d:.1s">
+        <div class="stat"><b>19 of 19</b><span>Google reviews at five stars</span></div>
+        <div class="stat sky"><b>1.4K</b><span>Facebook followers</span></div>
+        <div class="stat lime"><b>100%</b><span>Recommend on Facebook, 7 reviews</span></div>
+        <div class="stat"><b>Women owned</b><span>As listed on Google</span></div>
+        <div class="topics">
+          <h3>What reviewers mention most on Google</h3>
+          <ul>
+            <li>Lemonade <b>5 reviews</b></li>
+            <li>Chai <b>4 reviews</b></li>
+            <li>Variety of drinks <b>2 reviews</b></li>
+            <li>Food truck <b>2 reviews</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="blk" id="menu">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ The menu ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">Coffee, cold brew<br>and zero proof.</h2>
+      </div>
+      <p class="note-s side rv" style="--d:.14s">Sample menu and prices for this preview. The real board changes with the season, so call or check Facebook for today's drinks.</p>
+    </div>
+    <div class="menu-wrap">
+      <div class="mcats">
+        <div class="mcat dark rv">
+          <h3>Espresso drinks</h3>
+          <div class="tag">Hot or iced, 16 oz</div>
+          <ul>
+            <li><span>Latte</span><b>$5.00</b><small>Double shot, steamed or cold milk, any flavor</small></li>
+            <li><span>Organic chai latte</span><b>$5.50</b><small>Spiced, creamy, a reviewer favorite</small></li>
+            <li><span>Mocha</span><b>$5.75</b><small>Espresso, dark chocolate, whipped cream</small></li>
+            <li><span>Caramel macchiato</span><b>$5.75</b><small>Vanilla milk, espresso, caramel drizzle</small></li>
+            <li><span>Americano</span><b>$3.75</b><small>Two shots over hot water or ice</small></li>
+          </ul>
+        </div>
+        <div class="mcat sky rv" style="--d:.06s">
+          <h3>Cold brew</h3>
+          <div class="tag">Steeped slow, served over ice</div>
+          <ul>
+            <li><span>Peaches and cream cold brew</span><b>$5.75</b><small>Peach syrup and sweet cream</small></li>
+            <li><span>Classic cold brew</span><b>$4.50</b><small>Smooth and strong, black or with milk</small></li>
+            <li><span>Vanilla sweet cream</span><b>$5.25</b><small>House vanilla cream float</small></li>
+            <li><span>Honey cinnamon cold brew</span><b>$5.25</b><small>Local honey and a dash of cinnamon</small></li>
+          </ul>
+        </div>
+        <div class="mcat lime rv">
+          <h3>Lemonades and mocktails</h3>
+          <div class="tag">Zero proof, all ages</div>
+          <ul>
+            <li><span>Fresh lemonade</span><b>$4.50</b><small>Classic, or add strawberry or peach</small></li>
+            <li><span>Italian soda</span><b>$4.25</b><small>Pick a flavor, add cream if you like</small></li>
+            <li><span>Cucumber lime fizz</span><b>$6.00</b><small>Lime, cucumber, mint and soda</small></li>
+            <li><span>Blackberry mint mule</span><b>$6.25</b><small>Ginger beer, blackberry, fresh mint</small></li>
+            <li><span>Sunset cooler</span><b>$6.00</b><small>Orange, grenadine and sparkling water</small></li>
+          </ul>
+        </div>
+        <div class="mcat rv" style="--d:.06s">
+          <h3>Seasonal specials</h3>
+          <div class="tag">Rotates through the year</div>
+          <ul>
+            <li><span>Lake day lavender lemonade</span><b>$5.50</b><small>Summer, while the bus is at the lake</small></li>
+            <li><span>Pumpkin spice latte</span><b>$5.75</b><small>Fall, hot or iced</small></li>
+            <li><span>Peppermint mocha</span><b>$5.75</b><small>Winter events and markets</small></li>
+            <li><span>Honey lavender latte</span><b>$5.75</b><small>Spring weddings and grad parties</small></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mphotos">
+        <figure class="rv"><img src="https://images.unsplash.com/photo-1761673930163-8d3d6d73cd7a?auto=format&fit=crop&w=900&q=80" alt="Iced coffee with ice cubes and a dusting of cinnamon" loading="lazy"><figcaption class="cap">Iced coffee, stock stand in</figcaption></figure>
+        <figure class="rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=900&q=80" alt="Red drink over ice in a clear glass with a lemon slice" loading="lazy"><figcaption class="cap">Mocktail, stock stand in</figcaption></figure>
+        <figure class="wide rv"><img src="https://images.unsplash.com/photo-1507281549113-040fcfef650e?auto=format&fit=crop&w=1100&q=80" alt="Glass of fresh lime drink next to sliced limes" loading="lazy"><figcaption class="cap">Lime fizz, stock stand in</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND THE BUS -->
+  <section class="blk" id="find">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ Where to find the bus ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">Look for the<br>little red bus.</h2>
+      </div>
+      <p class="body-lg side rv" style="--d:.14s">Summers at Lake McConaughy, events the rest of the year. Hours are seasonal and event based, so call for full hours.</p>
+    </div>
+    <div class="find">
+      <div class="seasons">
+        <div class="season sky rv">
+          <div class="k">Summer</div>
+          <h3>Lake McConaughy</h3>
+          <p>The bus spends the summer at the lake, serving campers, boaters and beach days. The exact spot and the day's hours go up on Facebook.</p>
+        </div>
+        <div class="season rv" style="--d:.06s">
+          <div class="k">Recent stop, from Facebook</div>
+          <h3>Farmers market, North Platte</h3>
+          <p>Set up at The Original Farmer's Market of North Platte at the Ramada Inn in December 2026.</p>
+        </div>
+        <div class="season rv">
+          <div class="k">Sample week</div>
+          <h3>A summer week at a glance</h3>
+          <ul class="week">
+            <li><b>Wed</b><span>Lake McConaughy, 7 am to 1 pm</span></li>
+            <li><b>Fri</b><span>Lake McConaughy, then an office party in Ogallala</span></li>
+            <li><b>Sat</b><span>Wedding reception, booked privately</span></li>
+            <li><b>Sun</b><span>Lake McConaughy, 8 am to noon</span></li>
+          </ul>
+        </div>
+        <div class="towns rv" aria-label="Service area">
+          <span class="home">Ogallala</span><span>Lake McConaughy</span><span>North Platte</span><span>Western Nebraska</span><span>Eastern Colorado</span>
+        </div>
+      </div>
+      <div class="find-right">
+        <figure class="lakeph rv"><img src="https://images.unsplash.com/photo-1757031300646-d178e67a5f5a?auto=format&fit=crop&w=1300&q=80" alt="Driftwood on a sandy shore beside a calm lake" loading="lazy"><figcaption class="cap">Sandy lake shore, stock stand in</figcaption></figure>
+        <div class="mapcard rv">
+          <iframe title="Map of Saved By The Well, 622 NE-61, Ogallala, NE" src="https://maps.google.com/maps?q=622%20NE-61%2C%20Ogallala%2C%20NE%2069153&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="maplink" href="https://www.google.com/maps/place/Saved+By+The+Well+-+Mobile+Coffee+Bus/data=!4m7!3m6!1s0x8776e7efb5c7d4ad:0xdc442e0d3b31b574!8m2!3d41.0797751!4d-101.7216872!16s%2Fg%2F11v6sjfy87!19sChIJrdTHte_ndocRdLUxOw0uRNw" target="_blank" rel="noopener">Open in Google Maps<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        </div>
+        <div class="info rv">
+          <div><h4>Home base</h4><p>622 NE-61, Ogallala, NE 69153</p></div>
+          <div><h4>Hours</h4><p>Seasonal and event based. Call for full hours.</p></div>
+          <div><h4>Call or text</h4><a href="tel:+13082894261">(308) 289-4261</a></div>
+          <div><h4>Daily updates</h4><a href="https://www.facebook.com/profile.php?id=100091763093392" target="_blank" rel="noopener">Facebook page<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="blk" id="events">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ Events and weddings ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">Bring the bus<br>to the party.</h2>
+        <div class="ev-types rv" style="--d:.12s"><span>Weddings</span><span>Graduations</span><span>Prom</span><span>Office parties</span></div>
+      </div>
+      <p class="note-s side rv" style="--d:.14s">Sample packages and prices for this preview. Every event is quoted by guest count, hours and distance.</p>
+    </div>
+    <div class="pk">
+      <div class="pcard rv">
+        <div class="k">Short and sweet</div>
+        <h3>Office party</h3>
+        <div class="price">$395</div>
+        <ul>
+          <li>2 hours of service</li>
+          <li>Up to 60 drinks</li>
+          <li>Lattes, cold brew and Italian sodas</li>
+          <li>Printed menu card for the break room</li>
+        </ul>
+        <div class="go"><a href="#book">Request this</a></div>
+      </div>
+      <div class="pcard feat rv" style="--d:.06s">
+        <div class="k">Full service</div>
+        <h3>Wedding bar</h3>
+        <div class="price">$895</div>
+        <ul>
+          <li>4 hours of service, setup and teardown included</li>
+          <li>Up to 175 drinks</li>
+          <li>Coffee and mocktail menu for every age</li>
+          <li>Two signature drinks named for the couple</li>
+        </ul>
+        <div class="go"><a href="#book">Request this</a></div>
+      </div>
+      <div class="pcard rv" style="--d:.12s">
+        <div class="k">Big night</div>
+        <h3>Grad and prom</h3>
+        <div class="price">$595</div>
+        <ul>
+          <li>3 hours of service</li>
+          <li>Up to 120 drinks</li>
+          <li>Lemonades, mocktails and iced lattes</li>
+          <li>Custom menu board in school colors</li>
+        </ul>
+        <div class="go"><a href="#book">Request this</a></div>
+      </div>
+    </div>
+    <div class="ev-row">
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1750178942865-ba5449475e91?auto=format&fit=crop&w=1000&q=80" alt="Drinks and refreshments set up on a table outdoors" loading="lazy"><figcaption class="cap">Event drink table, stock stand in</figcaption></figure>
+      <div class="addons rv" style="--d:.06s">
+        <h3>Add ons</h3>
+        <p class="note-s">Priced per event</p>
+        <ul>
+          <li>Extra hour of service <b>$125</b></li>
+          <li>Travel past 60 miles <b>$1.50 per mile</b></li>
+          <li>Hot cocoa bar for kids <b>$95</b></li>
+          <li>Custom cup stickers <b>$60</b></li>
+        </ul>
+      </div>
+      <figure class="rv" style="--d:.12s"><img src="https://images.unsplash.com/photo-1574482211311-45a2169db57c?auto=format&fit=crop&w=1000&q=80" alt="Guests gathered under trees strung with lights at an outdoor celebration" loading="lazy"><figcaption class="cap">Outdoor reception, stock stand in</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="blk" id="gallery">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ Gallery ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">Summer in<br>a cup.</h2>
+      </div>
+      <p class="note-s side rv" style="--d:.14s">Stock photos as stand ins. The finished site would show the little red bus and real drinks from the Facebook page.</p>
+    </div>
+    <div class="gal">
+      <figure class="big rv"><img src="https://images.unsplash.com/photo-1670805534579-59efb3ddd832?auto=format&fit=crop&w=1400&q=80" alt="Coffee trailer parked in an open field under a wide sky" loading="lazy"><figcaption class="cap">Coffee trailer at a field event, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1533007716222-4b465613a984?auto=format&fit=crop&w=800&q=80" alt="Ice cube dropping into a cup, close up" loading="lazy"><figcaption class="cap">Fresh ice, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1771210849472-84a07b2e793a?auto=format&fit=crop&w=800&q=80" alt="Iced coffee with cream and a straw on a wooden table" loading="lazy"><figcaption class="cap">Iced coffee, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1782849205997-335c93fdc6c8?auto=format&fit=crop&w=800&q=80" alt="Tall drinks garnished with lime, mint and blueberries" loading="lazy"><figcaption class="cap">Mocktails, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=800&q=80" alt="Sliced lemon beside two glasses of lemonade" loading="lazy"><figcaption class="cap">Lemonade, stand in</figcaption></figure>
+      <figure class="wide rv"><img src="https://images.unsplash.com/photo-1674122120854-5abff7aaa8f7?auto=format&fit=crop&w=1200&q=80" alt="Clear water washing over a sandy beach, close up" loading="lazy"><figcaption class="cap">Beach day, stand in</figcaption></figure>
+      <figure class="wide rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1764298490445-6add12301888?auto=format&fit=crop&w=1200&q=80" alt="Iced coffee with milk and ice in a glass" loading="lazy"><figcaption class="cap">Iced latte, stand in</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="blk" id="reviews">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ Reviews ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">In their<br>own words.</h2>
+      </div>
+      <p class="body-lg side rv" style="--d:.14s">Exact quotes from Google reviews. 5.0 stars from 19 reviews.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>Go try out this awesome Coffee Bus! My personal favorites are the chai which is the best I’ve ever had and the peaches and cream cold brew which is so unique and delicious!!</blockquote>
+        <div class="who"><i>KA</i><div>Keely Armstrong<small>Google review</small></div></div>
+      </article>
+      <article class="rev dark rv" style="--d:.06s">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>Amazing owner, I look forward to getting a delicious iced latte every morning I can, I have to buy two cause the first one is gone before I make it back to the camper. Amazing all around.</blockquote>
+        <div class="who"><i>FO</i><div>Fugawi Offroaders<small>Google review</small></div></div>
+      </article>
+      <article class="rev rv" style="--d:.12s">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>The little red bus coffee shop provides something special with every cup♡♡. Their family have served my family for my son's Wedding.</blockquote>
+        <div class="who"><i>LW</i><div>Lisa Wilson<small>Google review</small></div></div>
+      </article>
+    </div>
+    <div class="rev-foot rv">
+      <a class="cbtn" href="https://www.google.com/maps/place/Saved+By+The+Well+-+Mobile+Coffee+Bus/data=!4m7!3m6!1s0x8776e7efb5c7d4ad:0xdc442e0d3b31b574!8m2!3d41.0797751!4d-101.7216872!16s%2Fg%2F11v6sjfy87!19sChIJrdTHte_ndocRdLUxOw0uRNw" target="_blank" rel="noopener">All 19 reviews on Google<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="blk" id="faq">
+    <div class="blk-head">
+      <div>
+        <div class="label rv">[ FAQ ]</div>
+        <h2 class="display h-blk rv" style="--d:.08s">Good to know.</h2>
+      </div>
+      <p class="note-s side rv" style="--d:.14s">Sample answers for this preview. The bus would confirm the details for your date.</p>
+    </div>
+    <div class="faq rv">
+      <details><summary>How far will the bus travel?</summary><p>The bus serves western Nebraska and eastern Colorado. Events within about 60 miles of Ogallala have no travel fee, and longer drives are quoted by the mile.</p></details>
+      <details><summary>How far ahead should we book?</summary><p>Summer Saturdays and wedding season fill first, so three to six months ahead is best. Office parties and smaller events can often fit in with a few weeks of notice.</p></details>
+      <details><summary>What does the bus need at our venue?</summary><p>A level spot about 30 feet long with room for a line to form. Let us know if power is close by when you send your request.</p></details>
+      <details><summary>Do you have dairy free and sugar free options?</summary><p>Yes. Oat and almond milk are on board, plus sugar free vanilla and caramel syrups.</p></details>
+      <details><summary>Can we have our own signature drinks?</summary><p>Yes. Wedding and grad packages include custom drinks named for your event, built from any coffee, lemonade or mocktail on the menu.</p></details>
+      <details><summary>Where is the bus at the lake today?</summary><p>The spot changes with the summer crowds. The Facebook page posts where the bus is parked, or call or text (308) 289-4261.</p></details>
+      <details><summary>Are there drinks for kids?</summary><p>Plenty. Lemonades, Italian sodas and hot cocoa are easy favorites, and every mocktail is zero proof.</p></details>
+      <details><summary>How do we pay for an event?</summary><p>A deposit holds your date and the rest is due on the day of the event. Cards and cash are both fine.</p></details>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="blk" id="book">
+    <div class="est">
+      <div class="formcard rv">
+        <div class="label">[ Event request ]</div>
+        <h3>Book the bus for your event.</h3>
+        <p class="sub">Fill this in and your phone opens a text to (308) 289-4261 with the details. Nothing is sent until you press send in your messages app.</p>
+        <form id="bookForm" novalidate>
+          <div class="fgrid">
+            <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" placeholder="First and last name"></div>
+            <div class="field"><label for="fPhone">Your phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="(308) 555 0123"></div>
+            <div class="field"><label for="fType">Event type</label>
+              <select id="fType" name="type">
+                <option>Wedding</option>
+                <option>Graduation party</option>
+                <option>Prom</option>
+                <option>Office party</option>
+                <option>Other event</option>
+              </select>
+            </div>
+            <div class="field"><label for="fDate">Event date</label><input id="fDate" name="date" type="date"></div>
+            <div class="field"><label for="fVenue">Town or venue</label><input id="fVenue" name="venue" placeholder="Ogallala, North Platte, a ranch"></div>
+            <div class="field"><label for="fGuests">Guest count</label><input id="fGuests" name="guests" type="number" min="1" inputmode="numeric" placeholder="120"></div>
+            <div class="field full"><label for="fPkg">Package</label>
+              <select id="fPkg" name="pkg">
+                <option>Not sure yet</option>
+                <option>Office party</option>
+                <option>Grad and prom</option>
+                <option>Wedding bar</option>
+              </select>
+            </div>
+            <div class="field full"><label for="fNotes">Details</label><textarea id="fNotes" name="notes" placeholder="Hours, drinks you are dreaming of, anything that helps"></textarea></div>
+          </div>
+          <button type="submit" class="sendbtn">Text my request<span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span></button>
+          <div class="fmsg" id="fMsg" aria-live="polite"></div>
+        </form>
+      </div>
+      <div class="contactcard rv" style="--d:.08s">
+        <div class="label">[ Talk to the bus ]</div>
+        <a class="bigphone" href="tel:+13082894261">(308) 289-4261</a>
+        <p>Call or text about weddings, graduations, prom, office parties or where the bus is parked today.</p>
+        <div class="cbtns">
+          <a class="cbtn" href="tel:+13082894261">Call now</a>
+          <a class="cbtn ol" href="sms:+13082894261">Send a text</a>
+          <a class="cbtn ol" href="mailto:savedbtwell@gmail.com">Email</a>
+        </div>
+        <figure class="cc-ph"><img src="https://images.unsplash.com/photo-1792015939228-93d1e2474983?auto=format&fit=crop&w=1000&q=80" alt="Long dining table with a white tablecloth and clear chairs set on a green lawn" loading="lazy"><figcaption class="cap">Lawn reception, stock stand in</figcaption></figure>
+        <div class="wo">Women owned, per the Google profile<br>622 NE-61, Ogallala, NE 69153</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- footer -->
+<footer>
+  <div class="fglow1"></div><div class="fglow2"></div>
+  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+  <div class="fbody">
+    <div class="fcta rv">
+      <div class="flab">[ Plan your event ]</div>
+      <h2>A wedding, a grad party<br>or a lake day?</h2>
+      <a class="mailpill" href="mailto:savedbtwell@gmail.com"><span>savedbtwell@gmail.com</span><span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
+    </div>
+    <div class="fcols">
+      <div class="fcol rv">
+        <div class="flab">Drinks</div>
+        <ul>
+          <li><a href="#menu">Espresso drinks<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#menu">Cold brew<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#menu">Lemonades and mocktails<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#menu">Seasonal specials<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="fcol rv" style="--d:.08s">
+        <div class="flab">The bus</div>
+        <ul>
+          <li><a href="#find">Find the bus<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#events">Events and weddings<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#gallery">Gallery<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#reviews">Reviews<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="#faq">FAQ<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="fcol rv" style="--d:.16s">
+        <div class="flab">Contact</div>
+        <ul>
+          <li><a href="tel:+13082894261">(308) 289-4261<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><span>622 NE-61, Ogallala, NE 69153</span></li>
+          <li><a href="mailto:savedbtwell@gmail.com">Email<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100091763093392" target="_blank" rel="noopener">Facebook<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="https://www.google.com/maps/place/Saved+By+The+Well+-+Mobile+Coffee+Bus/data=!4m7!3m6!1s0x8776e7efb5c7d4ad:0xdc442e0d3b31b574!8m2!3d41.0797751!4d-101.7216872!16s%2Fg%2F11v6sjfy87!19sChIJrdTHte_ndocRdLUxOw0uRNw" target="_blank" rel="noopener">Google Maps<svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbar">
+      <div class="l"><span class="wm">SAVED BY THE WELL</span><i></i><small>© 2026 Saved By The Well, Ogallala, NE</small></div>
+      <small>Preview built by Diland for Saved By The Well. Some details are sample content.</small>
+    </div>
+  </div>
+</footer>
+
+<div class="pv-note" role="note"><span>Preview built by Diland for Saved By The Well. Some details are sample content.</span><button aria-label="Hide note">✕</button></div>
+
+<script type="module">
+/* ================= shared state ================= */
+const mousePos = { x: 99, y: 99, isDown: false };
+const control = { progress: 0, started: false };
+const PHONE = '+13082894261';
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (!location.hash) window.scrollTo(0, 0);
+
+/* ================= background stages: sand, lake sky, fresh lime ================= */
+const STAGE_BG = [
+  'radial-gradient(circle at center, #ffffff 0%, #f8f0e1 35%, #e8d6b6 100%)',
+  'radial-gradient(circle at center, #ffffff 0%, #eef7fc 38%, #bfe0f2 100%)',
+  'radial-gradient(circle at center, #ffffff 0%, #f5fbe6 38%, #d6eda0 100%)',
+];
+let bgStage = -1;
+const bgEl = document.getElementById('bg');
+const setBg = () => {
+  const p = control.progress;
+  const stage = p > 1.55 ? 2 : p > 0.7 ? 1 : 0;
+  if (stage === bgStage) return;
+  bgStage = stage;
+  bgEl.style.background = STAGE_BG[stage];
+};
+
+/* ================= pointer ================= */
+window.addEventListener('pointermove', (e) => {
+  mousePos.x = (e.clientX / window.innerWidth) * 2 - 1;
+  mousePos.y = -(e.clientY / window.innerHeight) * 2 + 1;
+}, { passive: true });
+window.addEventListener('mousedown', () => { mousePos.isDown = true; });
+window.addEventListener('mouseup', () => { mousePos.isDown = false; });
+const offTouch = (e) => { if (e.pointerType === 'touch') { mousePos.x = 99; mousePos.y = 99; } };
+window.addEventListener('pointerup', offTouch);
+window.addEventListener('pointercancel', offTouch);
+document.addEventListener('mouseleave', () => { mousePos.x = 99; mousePos.y = 99; });
+
+/* ================= scroll progress + header ================= */
+const hdr = document.getElementById('hdr');
+const stageSecs = [...document.querySelectorAll('[data-stage]')];
+const computeProgress = () => {
+  const y = window.scrollY;
+  const vh = window.innerHeight || 1;
+  const tops = stageSecs.map((s) => s.getBoundingClientRect().top + y);
+  let p = 0;
+  if (y >= tops[3]) {
+    p = 3 + (y - tops[3]) / (stageSecs[3].offsetHeight || vh);
+  } else {
+    for (let i = 0; i < 3; i++) {
+      if (y < tops[i + 1]) { p = i + (y - tops[i]) / ((tops[i + 1] - tops[i]) || vh); break; }
+    }
+  }
+  control.progress = Math.max(0, p);
+  setBg();
+  hdr.classList.toggle('scrolled', y > 24);
+};
+let progTick = false;
+const onScroll = () => {
+  if (progTick) return;
+  progTick = true;
+  requestAnimationFrame(() => { progTick = false; computeProgress(); });
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', onScroll);
+computeProgress();
+
+/* ================= mobile menu ================= */
+const menuBtn = document.getElementById('menuBtn');
+const mmenu = document.getElementById('mmenu');
+const setMenu = (open) => {
+  mmenu.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  if (open) hdr.classList.add('scrolled'); else computeProgress();
+};
+menuBtn.addEventListener('click', () => setMenu(!mmenu.classList.contains('open')));
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+/* ================= smooth scroll (Lenis-style, vanilla) ================= */
+const smooth = { target: window.scrollY, current: window.scrollY, active: false };
+const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+const smoothLoop = () => {
+  if (!smooth.active) return;
+  smooth.current += (smooth.target - smooth.current) * 0.09;
+  if (Math.abs(smooth.target - smooth.current) < 0.5) {
+    smooth.current = smooth.target;
+    window.scrollTo(0, smooth.current);
+    smooth.active = false;
+    return;
+  }
+  window.scrollTo(0, smooth.current);
+  requestAnimationFrame(smoothLoop);
+};
+const smoothTo = (y) => {
+  smooth.target = Math.min(maxScroll(), Math.max(0, y));
+  if (reduceMotion) { window.scrollTo(0, smooth.target); smooth.current = smooth.target; return; }
+  if (!smooth.active) { smooth.active = true; smooth.current = window.scrollY; requestAnimationFrame(smoothLoop); }
+};
+const finePointer = window.matchMedia('(pointer: fine)').matches;
+if (!reduceMotion && finePointer) {
+  window.addEventListener('wheel', (e) => {
+    if (e.ctrlKey) return;
+    if (e.target.closest && e.target.closest('iframe, textarea, select')) return;
+    e.preventDefault();
+    let d = e.deltaY;
+    if (e.deltaMode === 1) d *= 32; else if (e.deltaMode === 2) d *= window.innerHeight;
+    const base = smooth.active ? smooth.target : window.scrollY;
+    smoothTo(base + d);
+  }, { passive: false });
+}
+window.addEventListener('scroll', () => { if (!smooth.active) { smooth.target = smooth.current = window.scrollY; } }, { passive: true });
+['keydown', 'touchstart'].forEach((ev) => window.addEventListener(ev, () => {
+  smooth.active = false; smooth.target = smooth.current = window.scrollY;
+}, { passive: true }));
+document.querySelectorAll('a[href^="#"]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href').slice(1);
+    const el = id ? document.getElementById(id) : null;
+    if (!el) return;
+    e.preventDefault();
+    setMenu(false);
+    const off = id === 'hero' ? 0 : (window.innerWidth >= 768 ? 92 : 76);
+    smoothTo(el.getBoundingClientRect().top + window.scrollY - off);
+  });
+});
+
+/* ================= reveal ================= */
+const rvEls = [...document.querySelectorAll('.rv')];
+if (reduceMotion || !('IntersectionObserver' in window)) {
+  rvEls.forEach((el) => el.classList.add('on'));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  rvEls.forEach((el) => io.observe(el));
+  window.addEventListener('scroll', () => {
+    for (const el of rvEls) {
+      if (!el.classList.contains('on') && el.getBoundingClientRect().top < window.innerHeight) el.classList.add('on');
+    }
+  }, { passive: true });
+}
+
+/* ================= marquee ================= */
+const words = ['Lake days', 'Cold pours', 'Coffee and mocktails', 'Ogallala, Nebraska', 'Book the bus'];
+const dotCols = ['#9CCC2C', '#8FC8E8', '#C9A888', '#9CCC2C', '#8FC8E8'];
+const seq = words.map((w, i) => `<span><em>${w}</em><i style="background:${dotCols[i]}"></i></span>`).join('');
+document.getElementById('track').innerHTML = seq + seq;
+
+/* ================= event request form to sms ================= */
+const form = document.getElementById('bookForm');
+const fMsg = document.getElementById('fMsg');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const v = (n) => (form.elements[n].value || '').trim();
+  if (!v('name') || !v('phone')) {
+    fMsg.style.color = '#f2c48d';
+    fMsg.textContent = 'Please add your name and a phone number.';
+    (v('name') ? form.elements.phone : form.elements.name).focus();
+    return;
+  }
+  const lines = [
+    'Hi Saved By The Well, I would like to book the bus for an event.',
+    `Name: ${v('name')}`,
+    `Phone: ${v('phone')}`,
+    `Event: ${v('type')}`,
+  ];
+  if (v('date')) lines.push(`Date: ${v('date')}`);
+  if (v('venue')) lines.push(`Town or venue: ${v('venue')}`);
+  if (v('guests')) lines.push(`Guests: ${v('guests')}`);
+  lines.push(`Package: ${v('pkg')}`);
+  if (v('notes')) lines.push(`Details: ${v('notes')}`);
+  fMsg.style.color = '';
+  fMsg.textContent = 'Opening your messages app with your request.';
+  window.location.href = `sms:${PHONE}?&body=${encodeURIComponent(lines.join('\n'))}`;
+});
+
+/* ================= preview note ================= */
+const note = document.querySelector('.pv-note');
+note.querySelector('button').addEventListener('click', () => note.remove());
+setTimeout(() => note.classList.add('hide'), 6500);
+
+/* ================= loader ================= */
+const loaderEl = document.getElementById('loader');
+const lFill = document.getElementById('lFill');
+const lCount = document.getElementById('lCount');
+const lStatus = document.getElementById('lStatus');
+const loader = { value: 0, ready: false, leaving: false, done: false };
+let sceneReady = false;
+requestAnimationFrame(() => loaderEl.classList.add('in'));
+const onDone = () => {
+  if (loader.done) return;
+  loader.done = true;
+  control.started = true;
+  document.body.classList.add('revealed');
+  loaderEl.classList.add('leaving');
+  setTimeout(() => loaderEl.classList.add('gone'), 700);
+};
+const leave = () => {
+  if (loader.leaving) return;
+  loader.leaving = true;
+  setTimeout(() => { loaderEl.classList.add('leaving'); }, 140);
+  setTimeout(onDone, 140 + 520);
+};
+let lt = performance.now();
+const loaderTick = (now) => {
+  if (loader.done) return;
+  const dt = Math.min(0.05, (now - lt) / 1000);
+  lt = now;
+  if (!loader.ready) loader.value += (92 - loader.value) * 1.7 * dt;
+  else { loader.value += (100 - loader.value) * 6 * dt; if (loader.value >= 99.4) loader.value = 100; }
+  const v = Math.min(100, loader.value);
+  lFill.style.width = v + '%';
+  lCount.textContent = String(Math.floor(v)).padStart(3, '0') + '%';
+  if (v >= 100) lStatus.textContent = 'Order up';
+  if (v >= 99.9 && loader.ready) leave();
+  requestAnimationFrame(loaderTick);
+};
+requestAnimationFrame(loaderTick);
+/* hard timeout: the page always reveals, even if a CDN fails */
+setTimeout(() => {
+  if (!sceneReady) root.classList.add('no-gl');
+  loader.ready = true;
+  onDone();
+}, 6000);
+
+const noGL = () => {
+  root.classList.add('no-gl');
+  root.classList.remove('gl-on');
+  loader.ready = true;
+};
+
+/* ================= the drink field (Three.js) ================= */
+const glOK = (() => {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) { return false; }
+})();
+
+const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+const smoothstep = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+async function initScene() {
+  const THREE = await import('three');
+  let RoomEnvironment = null;
+  let RoundedBoxGeometry = null;
+  try { ({ RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js')); } catch (e) { RoomEnvironment = null; }
+  try { ({ RoundedBoxGeometry } = await import('three/addons/geometries/RoundedBoxGeometry.js')); } catch (e) { RoundedBoxGeometry = null; }
+
+  const container = document.getElementById('stage');
+  const canvas = document.createElement('canvas');
+  container.appendChild(canvas);
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (err) { canvas.remove(); throw err; }
+  const cw = () => container.clientWidth || window.innerWidth;
+  const ch = () => container.clientHeight || window.innerHeight;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, cw() / ch(), 0.1, 100);
+  camera.position.set(0, 0, 11);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(cw(), ch());
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  if (RoomEnvironment) {
+    const pm = new THREE.PMREMGenerator(renderer);
+    scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+    pm.dispose();
+  }
+
+  const hemiLight = new THREE.HemisphereLight(0xffffff, new THREE.Color('#7a5235'), 1.5);
+  scene.add(hemiLight);
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.4);
+  keyLight.position.set(-6, 10, 8);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 2048;
+  keyLight.shadow.mapSize.height = 2048;
+  keyLight.shadow.camera.near = 0.5;
+  keyLight.shadow.camera.far = 30;
+  keyLight.shadow.camera.left = -8;
+  keyLight.shadow.camera.right = 8;
+  keyLight.shadow.camera.top = 8;
+  keyLight.shadow.camera.bottom = -8;
+  keyLight.shadow.bias = -0.0003;
+  keyLight.shadow.radius = 12.0;
+  scene.add(keyLight);
+  const rimLight = new THREE.DirectionalLight(0xffffff, 1.25);
+  rimLight.position.set(8, 7, -8);
+  scene.add(rimLight);
+  const frontLight = new THREE.DirectionalLight(0xffffff, 0.4);
+  frontLight.position.set(0, 0, 11);
+  scene.add(frontLight);
+  const sideBounceLight = new THREE.DirectionalLight(0xffffff, 0.3);
+  sideBounceLight.position.set(-9, -2, 4);
+  scene.add(sideBounceLight);
+
+  let viewportWidth = 10;
+  let viewportHeight = 6;
+  const updateFrustumBounds = () => {
+    const fovRad = THREE.MathUtils.degToRad(camera.fov);
+    viewportHeight = 2 * Math.tan(fovRad / 2) * camera.position.z;
+    viewportWidth = viewportHeight * (cw() / ch());
+  };
+  updateFrustumBounds();
+
+  const isMobile = window.innerWidth < 768;
+  const total = isMobile ? 54 : 96;
+  const nCitrus = isMobile ? 10 : 18;
+  const nIce = isMobile ? 18 : 32;
+
+  /* ---------- geometry: coffee bean with a center crease ---------- */
+  const beanGeo = (() => {
+    const g = new THREE.SphereGeometry(1, 40, 28);
+    const p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+      const X = x, Y = y * 0.76;
+      let Z = z * 0.6;
+      if (z > 0) {
+        const line = 0.12 * Math.sin(x * 2.4);
+        const groove = Math.exp(-Math.pow((y - line) / 0.14, 2)) * (1 - 0.55 * x * x);
+        Z -= 0.24 * groove * z;
+      }
+      p.setXYZ(i, X, Y, Z);
+    }
+    g.computeVertexNormals();
+    return g;
+  })();
+
+  /* ---------- geometry: ice cube ---------- */
+  const iceGeo = RoundedBoxGeometry ? new RoundedBoxGeometry(1.5, 1.5, 1.5, 4, 0.26) : new THREE.BoxGeometry(1.5, 1.5, 1.5);
+
+  /* ---------- geometry + textures: citrus slice ---------- */
+  const sliceGeo = new THREE.CylinderGeometry(1, 1, 0.2, 48, 1);
+  sliceGeo.rotateX(Math.PI / 2); // faces look along z
+  const sliceTex = (rind, pith, pulp, pulpDeep) => {
+    const c = document.createElement('canvas');
+    c.width = 256; c.height = 256;
+    const g = c.getContext('2d');
+    const C = 128;
+    g.fillStyle = rind; g.beginPath(); g.arc(C, C, 128, 0, Math.PI * 2); g.fill();
+    g.fillStyle = pith; g.beginPath(); g.arc(C, C, 117, 0, Math.PI * 2); g.fill();
+    const seg = 10;
+    for (let s = 0; s < seg; s++) {
+      const a0 = (s / seg) * Math.PI * 2 + 0.05;
+      const a1 = ((s + 1) / seg) * Math.PI * 2 - 0.05;
+      const rg = g.createRadialGradient(C, C, 10, C, C, 108);
+      rg.addColorStop(0, pulpDeep); rg.addColorStop(0.55, pulp); rg.addColorStop(1, pulpDeep);
+      g.fillStyle = rg;
+      g.beginPath(); g.moveTo(C + Math.cos((a0 + a1) / 2) * 12, C + Math.sin((a0 + a1) / 2) * 12);
+      g.arc(C, C, 108, a0, a1); g.closePath(); g.fill();
+    }
+    for (let k = 0; k < 420; k++) {
+      const a = Math.random() * Math.PI * 2, r = 14 + Math.random() * 92;
+      g.fillStyle = `rgba(255,255,255,${0.08 + Math.random() * 0.18})`;
+      g.beginPath(); g.ellipse(C + Math.cos(a) * r, C + Math.sin(a) * r, 1 + Math.random() * 2.4, 0.8 + Math.random(), a, 0, Math.PI * 2); g.fill();
+    }
+    g.fillStyle = pith; g.beginPath(); g.arc(C, C, 9, 0, Math.PI * 2); g.fill();
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.anisotropy = 4;
+    return t;
+  };
+  const CITRUS = [
+    { rind: '#5f9f1c', tex: sliceTex('#5f9f1c', '#eef3d2', '#b9dc58', '#8fbf2c') },
+    { rind: '#e9c11b', tex: sliceTex('#e9c11b', '#fbf5d8', '#f8e06a', '#efc93a') },
+    { rind: '#e98a17', tex: sliceTex('#e98a17', '#fdf0d8', '#f7b04a', '#ec8f26') },
+  ];
+
+  const beanTints = ['#3a2216', '#4b2c1b', '#5a3621', '#2e1a10', '#6a4128'];
+  const ICE_HERO = new THREE.Color('#fff3df');
+  const ICE_SKY = new THREE.Color('#d6efff');
+  const ICE_LIME = new THREE.Color('#eefad0');
+  const iceCol = new THREE.Color();
+
+  const bodies = [];
+  const randQ = () => new THREE.Quaternion().setFromEuler(new THREE.Euler(Math.random() * Math.PI * 2, Math.random() * Math.PI * 2, Math.random() * Math.PI * 2));
+  const addBody = (type, mesh, mats, extra) => {
+    const group = new THREE.Group();
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    group.add(mesh);
+    group.quaternion.copy(randQ());
+    scene.add(group);
+    const b = Object.assign({
+      id: bodies.length, type, mesh, mats, group,
+      position: new THREE.Vector3(), velocity: new THREE.Vector3(),
+      shapeTarget: new THREE.Vector3(), shapeQ: new THREE.Quaternion(),
+    }, extra);
+    b.visualScale = b.radius;
+    b.mass = Math.pow(b.radius, 3) * (type === 'ice' ? 1.15 : 1);
+    bodies.push(b);
+    return b;
+  };
+
+  for (let i = 0; i < nCitrus; i++) {
+    const kind = CITRUS[i % 3 === 2 && i > 3 ? 2 : i % 2];
+    const rindMat = new THREE.MeshPhysicalMaterial({ color: kind.rind, roughness: 0.5, clearcoat: 0.4, clearcoatRoughness: 0.4, transparent: true });
+    const faceMat = new THREE.MeshPhysicalMaterial({ map: kind.tex, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.2, transmission: 0, transparent: true });
+    const radius = 0.36 + Math.random() * 0.12;
+    addBody('citrus', new THREE.Mesh(sliceGeo, [rindMat, faceMat, faceMat]), [rindMat, faceMat], { radius, k: 0.72, rollR: radius });
+  }
+  for (let i = 0; i < nIce; i++) {
+    const mat = new THREE.MeshPhysicalMaterial({
+      color: '#fff3df', roughness: 0.07, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.03,
+      transmission: 0.92, ior: 1.31, thickness: 1.4, specularIntensity: 1,
+      attenuationColor: new THREE.Color('#e9f6ff'), attenuationDistance: 1.6,
+      emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.06, transparent: true,
+    });
+    const radius = 0.26 + Math.random() * 0.13;
+    addBody('ice', new THREE.Mesh(iceGeo, mat), [mat], { radius, k: 0.95, rollR: radius });
+  }
+  while (bodies.length < total) {
+    const mat = new THREE.MeshPhysicalMaterial({ color: beanTints[(Math.random() * beanTints.length) | 0], roughness: 0.4, metalness: 0, clearcoat: 0.55, clearcoatRoughness: 0.28, transparent: true });
+    const radius = 0.2 + Math.random() * 0.11;
+    addBody('bean', new THREE.Mesh(beanGeo, mat), [mat], { radius, k: 0.82, rollR: radius });
+  }
+  const iceMats = bodies.filter((b) => b.type === 'ice').map((b) => b.mats[0]);
+  const meshScale = (b) => (b.type === 'bean' ? 1.15 : 1);
+
+  /* ---------- the cup: a faint glass tumbler and a lime straw that fade in with the shape ---------- */
+  const cupMat = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.06, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.05, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false });
+  const strawMat = new THREE.MeshPhysicalMaterial({ color: '#8cc21f', roughness: 0.32, clearcoat: 0.5, transparent: true, opacity: 0 });
+  const cup = new THREE.Mesh(new THREE.BufferGeometry(), cupMat);
+  cup.renderOrder = 10;
+  cup.visible = false;
+  scene.add(cup);
+  const straw = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 1, 20), strawMat);
+  straw.visible = false;
+  scene.add(straw);
+
+  let shapeScale = 1;
+  const layoutCup = () => {
+    const H = Math.min(viewportHeight * 0.58, (viewportWidth * 0.66) / 0.74);
+    const Wt = H * 0.74, Wb = H * 0.52;
+    const cy = -viewportHeight * 0.04;
+    const bottom = cy - H / 2, top = cy + H / 2;
+    const hw = (y) => (Wb + (Wt - Wb) * clamp01((y - bottom) / H)) / 2;
+    const area = H * (Wt + Wb) / 2;
+    let sum = 0;
+    for (const b of bodies) sum += Math.PI * Math.pow(b.radius * b.k, 2);
+    shapeScale = Math.max(0.34, Math.min(1, Math.sqrt((area * 0.95) / sum)));
+    const place = (b, y0, y1, zFront) => {
+      const y = y0 + Math.random() * (y1 - y0);
+      const w = Math.max(0.05, hw(y) - b.radius * shapeScale * 0.9 - 0.06);
+      const zr = Math.min(0.5, w * 0.45);
+      b.shapeTarget.set((Math.random() * 2 - 1) * w, y, zFront == null ? (Math.random() - 0.5) * 2 * zr : zFront);
+    };
+    let ci = 0;
+    for (const b of bodies) {
+      if (b.type === 'bean') place(b, bottom + 0.12, bottom + H * 0.4, null);
+      else if (b.type === 'ice') place(b, bottom + H * 0.4, bottom + H * 0.9, null);
+      else {
+        if (ci % 5 < 2) {
+          // wedged on the rim, tilted
+          const side = ci % 2 ? 1 : -1;
+          b.shapeTarget.set(side * (Wt / 2) * (0.55 + Math.random() * 0.3), top + 0.02, 0.2);
+          b.shapeQ.setFromEuler(new THREE.Euler(0.15, side * 0.5, side * -0.25));
+        } else {
+          place(b, bottom + H * 0.42, bottom + H * 0.86, 0.45);
+          b.shapeQ.setFromEuler(new THREE.Euler((Math.random() - 0.5) * 0.5, (Math.random() - 0.5) * 0.6, Math.random() * Math.PI));
+        }
+        ci++;
+      }
+    }
+    // rebuild the glass outline
+    const pts = [
+      new THREE.Vector2(0.001, -H / 2),
+      new THREE.Vector2(Wb / 2, -H / 2),
+      new THREE.Vector2(Wt / 2, H / 2),
+      new THREE.Vector2(Wt / 2 - 0.05, H / 2),
+      new THREE.Vector2(Wb / 2 - 0.05, -H / 2 + 0.08),
+      new THREE.Vector2(0.001, -H / 2 + 0.08),
+    ];
+    cup.geometry.dispose();
+    cup.geometry = new THREE.LatheGeometry(pts, 72);
+    cup.position.set(0, cy, 0);
+    straw.scale.set(1, H * 1.02, 1);
+    straw.position.set(Wt * 0.17, cy + H * 0.3, -0.25);
+    straw.rotation.set(0, 0, -0.2);
+  };
+  layoutCup();
+
+  const scatterFar = (withInwardVelocity) => {
+    const R = Math.max(viewportWidth, viewportHeight) * 1.5;
+    for (const b of bodies) {
+      const a = Math.random() * Math.PI * 2;
+      const px = Math.cos(a) * R * 1.25;
+      const py = Math.sin(a) * R * 0.85;
+      const pz = (Math.random() - 0.5) * 4;
+      b.position.set(px, py, pz);
+      b.group.position.copy(b.position);
+      if (withInwardVelocity) b.velocity.set(-px, -py, -pz).normalize().multiplyScalar(0.08 + Math.random() * 0.05);
+      else b.velocity.set(0, 0, 0);
+    }
+  };
+  scatterFar(false);
+
+  const params = { rebound: -0.3, mouseRepelForce: 0.05, mouseRepelRadius: 4.4, centerAttractForce: 0.0035, bounciness: 0.02 };
+
+  const mouseProjVec = new THREE.Vector3();
+  const mouseWorld3D = new THREE.Vector3();
+  const updateMouse3D = () => {
+    mouseProjVec.set(mousePos.x, mousePos.y, 0.5);
+    mouseProjVec.unproject(camera);
+    const dir = mouseProjVec.sub(camera.position).normalize();
+    const distance = -camera.position.z / dir.z;
+    mouseWorld3D.copy(camera.position).add(dir.multiplyScalar(distance));
+  };
+
+  const clock = new THREE.Clock();
+  let localStarted = false;
+  let entranceStart = 0;
+  let reported = false;
+  const diffVec = new THREE.Vector3();
+  const collideDiff = new THREE.Vector3();
+  const relVel = new THREE.Vector3();
+  const deltaPos = new THREE.Vector3();
+  const rotAxis = new THREE.Vector3();
+  const prevMouseWorld = new THREE.Vector3();
+  const groundHero = new THREE.Color('#7a5235');
+  const groundSky = new THREE.Color('#5aa6d6');
+  const groundLime = new THREE.Color('#8cc21f');
+  let mouseSpeed = 0;
+
+  const firstFrame = () => {
+    if (reported) return;
+    reported = true;
+    sceneReady = true;
+    root.classList.remove('no-gl');
+    root.classList.add('gl-on');
+    loader.ready = true;
+  };
+
+  const loop = () => {
+    requestAnimationFrame(loop);
+    const time = clock.getElapsedTime();
+    updateMouse3D();
+
+    if (control.started && !localStarted) {
+      localStarted = true;
+      entranceStart = time;
+      scatterFar(true);
+    }
+    if (!localStarted) { renderer.render(scene, camera); firstFrame(); return; }
+
+    const progress = control.progress;
+    if (progress > 3.95) { firstFrame(); return; } // the content panel covers the field
+
+    const heroF = 1 - smoothstep(0.30, 0.80, progress);
+    const dropRaw = smoothstep(0.40, 0.95, progress);
+    const flyF = smoothstep(2.7, 3.45, progress);
+    const shapeF = smoothstep(1.40, 2.05, progress) * (1 - smoothstep(2.55, 3.0, progress));
+    const dropF = dropRaw * (1 - smoothstep(1.25, 1.75, progress));
+
+    // scroll driven tint: sand, then lake sky, then fresh lime
+    const bSky = smoothstep(0.55, 1.05, progress);
+    const bLime = smoothstep(1.40, 1.95, progress);
+    iceCol.copy(ICE_HERO).lerp(ICE_SKY, bSky).lerp(ICE_LIME, bLime);
+    for (const m of iceMats) m.color.copy(iceCol);
+    hemiLight.groundColor.copy(groundHero).lerp(groundSky, bSky).lerp(groundLime, bLime);
+
+    const entranceT = easeOutCubic(clamp01((time - entranceStart) / 2.2));
+    const attractionBoost = lerp(7.5, 1, entranceT);
+    const isMouseInteracting = Math.abs(mousePos.x) < 0.99 || Math.abs(mousePos.y) < 0.99;
+    mouseSpeed = isMouseInteracting ? mouseWorld3D.distanceTo(prevMouseWorld) : 0;
+    if (mouseSpeed > 3) mouseSpeed = 3;
+    prevMouseWorld.copy(mouseWorld3D);
+
+    let damping = 0.91;
+    damping = lerp(damping, 0.992, dropF);
+    damping = lerp(damping, 0.90, shapeF);
+    damping = lerp(damping, 0.985, flyF);
+
+    const camZ = camera.position.z;
+    const clusterActive = Math.max(heroF, entranceT < 1 ? 1 : 0);
+
+    // 1. accelerations
+    for (const b of bodies) {
+      if (heroF > 0.01) {
+        b.velocity.x += Math.sin(time * 0.4 + b.id * 1.5) * 0.0004 * b.radius * heroF;
+        b.velocity.y += Math.cos(time * 0.5 + b.id * 1.2) * 0.0004 * b.radius * heroF;
+        b.velocity.z += Math.sin(time * 0.35 + b.id) * 0.0001 * heroF;
+      }
+      const clusterStrength = params.centerAttractForce * attractionBoost * clusterActive;
+      if (clusterStrength > 0.00001) {
+        b.velocity.x += (0 - b.position.x) * clusterStrength * 0.38;
+        b.velocity.y += (0 - b.position.y) * clusterStrength * 1.85;
+        b.velocity.z += (0 - b.position.z) * clusterStrength * 1.8;
+      }
+      if (dropF > 0.001) b.velocity.y -= 0.011 * dropF;
+      if (shapeF > 0.001) {
+        const k = 0.06 * shapeF;
+        b.velocity.x += (b.shapeTarget.x - b.position.x) * k;
+        b.velocity.y += (b.shapeTarget.y - b.position.y) * k;
+        b.velocity.z += (b.shapeTarget.z - b.position.z) * k;
+      }
+      if (flyF > 0.001) {
+        const stagger = (b.id * 0.6180339887) % 1;
+        const local = smoothstep(stagger * 0.55, stagger * 0.55 + 0.45, flyF);
+        b.velocity.z += 0.05 * local;
+        b.velocity.x += b.position.x * 0.006 * local;
+        b.velocity.y += b.position.y * 0.006 * local;
+      }
+      if (isMouseInteracting) {
+        diffVec.subVectors(b.position, mouseWorld3D);
+        const rawDist = diffVec.length();
+        const down = mousePos.isDown;
+        const activeRepelRadius = down ? params.mouseRepelRadius * 1.4 : params.mouseRepelRadius;
+        const activeRepelForce = down ? params.mouseRepelForce * 1.7 : params.mouseRepelForce;
+        if (rawDist < activeRepelRadius && rawDist > 0.0001) {
+          const ratio = rawDist / activeRepelRadius;
+          const smoothFactor = 1.0 - (ratio * ratio * (3.0 - 2.0 * ratio));
+          const speedBoost = 1 + mouseSpeed * 3.2;
+          const push = smoothFactor * activeRepelForce * speedBoost;
+          diffVec.normalize();
+          diffVec.z *= 0.12;
+          diffVec.normalize();
+          b.velocity.addScaledVector(diffVec, push);
+        }
+      }
+      b.velocity.multiplyScalar(damping);
+      b.position.addScaledVector(b.velocity, 1);
+      if (flyF > 0.001) { // keep far flyers finite so the field can rebuild on scroll back
+        if (b.position.z > camZ + 6) { b.position.z = camZ + 6; b.velocity.z = 0; }
+        if (Math.abs(b.position.x) > 60) { b.position.x = Math.sign(b.position.x) * 60; b.velocity.x = 0; }
+        if (Math.abs(b.position.y) > 60) { b.position.y = Math.sign(b.position.y) * 60; b.velocity.y = 0; }
+      }
+
+      const op = flyF > 0.001 ? 1 - smoothstep(camZ - 2.6, camZ - 0.3, b.position.z) : 1;
+      for (const m of b.mats) m.opacity = op;
+
+      const targetVis = b.radius * (1 - (1 - shapeScale) * shapeF);
+      b.visualScale += (targetVis - b.visualScale) * 0.12;
+      b.mesh.scale.setScalar(b.visualScale * meshScale(b));
+    }
+
+    // glass and straw fade in as the cup forms
+    const cupF = shapeF * (1 - flyF);
+    cup.visible = cupF > 0.003;
+    straw.visible = cupF > 0.003;
+    cupMat.opacity = 0.2 * cupF;
+    strawMat.opacity = cupF;
+
+    // 2. pairwise collisions (nearly off in shape mode so pieces settle into the cup)
+    const collideScale = 0.28 * (1 - 0.93 * shapeF) * (1 - flyF);
+    if (collideScale > 0.0005) {
+      for (let step = 0; step < 4; step++) {
+        for (let i = 0; i < bodies.length; i++) {
+          const b1 = bodies[i];
+          for (let j = i + 1; j < bodies.length; j++) {
+            const b2 = bodies[j];
+            collideDiff.subVectors(b2.position, b1.position);
+            const dist = collideDiff.length();
+            const minDist = b1.visualScale * b1.k + b2.visualScale * b2.k;
+            if (dist < minDist && dist > 0.001) {
+              const overlap = minDist - dist;
+              collideDiff.multiplyScalar(1 / dist);
+              const totalMass = b1.mass + b2.mass;
+              const ratio1 = b2.mass / totalMass;
+              const ratio2 = b1.mass / totalMass;
+              b1.position.addScaledVector(collideDiff, -overlap * ratio1 * collideScale);
+              b2.position.addScaledVector(collideDiff, overlap * ratio2 * collideScale);
+              relVel.subVectors(b2.velocity, b1.velocity);
+              const velAlongNormal = relVel.dot(collideDiff);
+              if (velAlongNormal < -0.0001) {
+                const impulse = -(1 + params.bounciness) * velAlongNormal / (1 / b1.mass + 1 / b2.mass);
+                b1.velocity.addScaledVector(collideDiff, -impulse / b1.mass);
+                b2.velocity.addScaledVector(collideDiff, impulse / b2.mass);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // 3. viewport walls + bouncy counter, then tumble
+    const borderPad = 0.2;
+    const xBound = viewportWidth / 2 - borderPad;
+    const topY = viewportHeight / 2 - 0.05;
+    const floorY = -viewportHeight / 2 + 0.05;
+    const zBound = 2.0;
+    const restitution = 0.30 + 0.35 * dropF;
+    const contain = flyF < 0.5;
+    const zContain = flyF < 0.02;
+
+    for (const b of bodies) {
+      const r = b.visualScale * b.k;
+      if (contain) {
+        if (b.position.x < -xBound - r) { b.position.x = -xBound - r; b.velocity.x *= params.rebound; }
+        else if (b.position.x > xBound + r) { b.position.x = xBound + r; b.velocity.x *= params.rebound; }
+        if (b.position.y - r < floorY) {
+          b.position.y = floorY + r;
+          if (b.velocity.y < 0) b.velocity.y = -b.velocity.y * restitution;
+          if (dropF > 0.3) { b.velocity.x *= 0.86; b.velocity.z *= 0.86; }
+        }
+        if (b.position.y + r > topY) {
+          b.position.y = topY - r;
+          if (b.velocity.y > 0) b.velocity.y *= params.rebound;
+        }
+      }
+      if (zContain) {
+        if (b.position.z < -zBound) { b.position.z = -zBound; b.velocity.z *= params.rebound; }
+        else if (b.position.z > zBound) { b.position.z = zBound; b.velocity.z *= params.rebound; }
+      }
+
+      const orient = b.type === 'citrus' ? shapeF : 0;
+      const freeF = 1 - orient;
+      deltaPos.copy(b.position).sub(b.group.position);
+      if (freeF > 0.01 && deltaPos.lengthSq() > 0.000001) {
+        rotAxis.set(deltaPos.y, -deltaPos.x, 0);
+        if (rotAxis.lengthSq() > 1e-10) {
+          rotAxis.normalize();
+          b.group.rotateOnWorldAxis(rotAxis, (deltaPos.length() / b.rollR) * 0.95 * freeF);
+        }
+      }
+      if (orient > 0.01) b.group.quaternion.slerp(b.shapeQ, 0.12 * orient);
+      b.group.position.copy(b.position);
+    }
+
+    renderer.render(scene, camera);
+    firstFrame();
+  };
+  loop();
+
+  const handleResize = () => {
+    camera.aspect = cw() / ch();
+    camera.updateProjectionMatrix();
+    renderer.setSize(cw(), ch());
+    updateFrustumBounds();
+    layoutCup();
+  };
+  new ResizeObserver(handleResize).observe(container);
+}
+
+if (!glOK) noGL();
+else initScene().catch((err) => { console.warn('3D scene unavailable, showing photo fallback.', err); noGL(); });
+</script>
+</body>
+</html>
