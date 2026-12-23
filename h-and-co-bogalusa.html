@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&amp;Co By Holly Cotton | Hair Salon and Spa in Bogalusa, LA</title>
+<meta name="description" content="H&amp;Co By Holly Cotton is a hair salon and spa at 426 Ave B in Bogalusa, Louisiana. Cuts, color, highlights, blowouts, treatments and spa services. Request a visit or call (985) 241-5500.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap">
+<style>
+:root{
+  --canvas:#f4eee4;
+  --surface-grey:#e9dfcf;
+  --surface-dark:#2b221c;
+  --ink:#2b221c;
+  --ink-muted:rgba(43,34,28,.7);
+  --ink-faint:rgba(43,34,28,.48);
+  --on-dark:#f6f0e7;
+  --on-dark-muted:rgba(246,240,231,.72);
+  --on-dark-faint:rgba(246,240,231,.45);
+  --line:rgba(43,34,28,.24);
+  --line-strong:rgba(43,34,28,.42);
+  --line-on-dark:rgba(246,240,231,.22);
+  --sage:#9aa88f;
+  --sage-deep:#566650;
+  --sage-soft:#d5dccd;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-q:cubic-bezier(.165,.84,.44,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;scroll-padding-top:5.5rem}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:max(1.111111vw,13px)}}
+@media (max-width:1024px){html{font-size:max(1.5625vw,14px)}}
+@media (max-width:640px){html{font-size:min(4.444444vw,17px)}}
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+.lenis.lenis-stopped{overflow:hidden}
+html,body{overflow-x:clip}
+body{background:var(--canvas);color:var(--ink);font-family:"Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--ink);color:var(--canvas)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.12}
+.accent{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--sage-deep)}
+.dark .accent{color:var(--sage)}
+.container{max-width:120rem;margin-inline:auto;width:100%}
+.sec{border-top:1px dashed var(--line);padding:6rem 1.5rem;scroll-margin-top:5rem}
+.sec.grey{background:var(--surface-grey)}
+.sec.light{background:var(--canvas)}
+@media (min-width:1024px){.sec{padding:8rem 3rem}}
+.grid12{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem}
+.grid12>*{min-width:0}
+@media (min-width:1024px){.grid12{grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
+
+/* eyebrow */
+.eyebrow{display:inline-flex;align-items:center;gap:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.2em;color:var(--ink-muted);font-weight:500}
+.eyebrow::before{content:"";width:2rem;height:1px;background:currentColor;flex:none}
+.dark .eyebrow{color:var(--on-dark-muted)}
+.sh .eyebrow{margin-bottom:1.5rem}
+.sh h2{max-width:18ch;font-size:2.25rem;color:var(--ink)}
+@media (min-width:640px){.sh h2{font-size:3rem}}
+@media (min-width:1024px){.sh h2{font-size:4.5rem}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;padding:1rem 1.75rem;font-size:.875rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s,opacity .3s;min-height:48px;white-space:nowrap;cursor:pointer}
+.btn .arr{display:inline-block;transition:transform .4s var(--ease)}
+.btn:hover .arr{transform:translateX(.4rem)}
+@media (max-width:640px){.btn{white-space:normal;text-align:center;padding:.95rem 1.35rem}}
+.btn-sage{background:var(--sage-deep);color:#fff}
+.btn-sage:hover{background:#4a5945}
+.btn-solid{background:var(--ink);color:var(--canvas)}
+.btn-solid:hover{opacity:.9}
+.btn-ghost{border:1px dashed var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--canvas);border-style:solid;border-color:var(--ink)}
+.dark .btn-solid{background:var(--on-dark);color:var(--ink)}
+.dark .btn-ghost{border-color:rgba(246,240,231,.45);color:var(--on-dark)}
+.dark .btn-ghost:hover{background:var(--on-dark);color:var(--ink)}
+.dark .btn-sage{background:var(--sage);color:var(--ink)}
+.dark .btn-sage:hover{background:#aab79f}
+
+/* header */
+.hdr{position:fixed;inset-inline:0;top:0;z-index:50;transition:background .35s,box-shadow .35s,border-color .35s;border-bottom:1px solid transparent}
+.hdr.scrolled{background:rgba(244,238,228,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.5rem;max-width:120rem;margin-inline:auto}
+@media (min-width:1024px){.hdr-in{padding:1.1rem 3rem}}
+.logo{display:inline-flex;align-items:center;gap:.7rem;white-space:nowrap}
+.logo .dia{width:.625rem;height:.625rem;border:1px solid currentColor;transform:rotate(45deg);flex:none}
+.logo .wm{font-family:"Playfair Display",serif;font-style:italic;font-size:1.35rem;letter-spacing:.02em;line-height:1}
+.logo .by{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-muted)}
+.hdr-r{display:flex;align-items:center;gap:2rem}
+.nav{display:none;gap:1.75rem}
+.nav a{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500}
+.nav a::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--sage-deep);opacity:0;transition:opacity .3s}
+.nav a:hover::before{opacity:1}
+.hdr .btn{padding:.75rem 1.25rem;font-size:.78rem;min-height:44px}
+.hdr-book{display:none}
+.hdr-call{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;letter-spacing:.06em;padding:.6rem .95rem;border:1px solid var(--line-strong);border-radius:999px;min-height:44px;white-space:nowrap}
+.menu-btn{display:inline-flex;align-items:center;gap:.75rem;background:none;border:0;cursor:pointer;font-size:.8rem;text-transform:uppercase;letter-spacing:.16em;font-weight:500;min-height:44px;min-width:44px;justify-content:center}
+.menu-btn .bars{display:flex;flex-direction:column;gap:.375rem}
+.menu-btn .bars i{display:block;height:1px;width:1.5rem;background:currentColor}
+@media (max-width:640px){.menu-btn .lbl{display:none}.logo .by{display:none}}
+@media (min-width:1024px){.nav{display:flex}.hdr-book{display:inline-flex}.menu-btn,.hdr-call{display:none}}
+
+/* hero */
+.hero{position:relative;padding:7rem 1.5rem 4rem;background:var(--canvas);overflow:hidden}
+@media (min-width:1024px){.hero{min-height:100svh;padding:8.5rem 3rem 4rem;display:flex;align-items:center}}
+.hero .grid12{align-items:center}
+.hero-copy{grid-column:1/-1}
+@media (min-width:1024px){.hero-copy{grid-column:1/span 6}.hero-media{grid-column:7/span 6}}
+.hero h1{max-width:14ch;font-size:3.4rem;line-height:1.06;margin-top:1.5rem}
+@media (min-width:640px){.hero h1{font-size:4.5rem}}
+@media (min-width:1024px){.hero h1{font-size:6rem;line-height:1.04}}
+.hero .lead{max-width:46ch;font-size:1.06rem;line-height:1.62;color:var(--ink-muted);margin-top:1.75rem}
+@media (min-width:1024px){.hero .lead{font-size:1.125rem;margin-top:2.25rem}}
+.cta-row{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem;align-items:center}
+.tel-link{font-size:.95rem;font-weight:700;border-bottom:1px solid var(--line-strong);padding:.6rem 0;margin-left:.25rem}
+.g-link{font-size:.85rem;letter-spacing:.02em;opacity:.75;border-bottom:1px solid currentColor;padding:.3rem 0;transition:opacity .3s}.g-link:hover{opacity:1}
+.facts{display:none;margin-top:3rem;border-top:1px solid var(--line);padding-top:2rem;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.facts>div{min-width:0}
+@media (min-width:1024px){.facts{display:grid}}
+dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-faint);font-weight:500}
+dd{font-size:.95rem;margin-top:.3rem}
+.plate{position:relative;overflow:hidden;background:var(--surface-grey)}
+.plate .pi{position:absolute;inset:-3rem 0;will-change:transform}
+.plate img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.plate>img{position:absolute;inset:0}
+.r34{aspect-ratio:3/4}.r32{aspect-ratio:3/2}.r45{aspect-ratio:4/5}
+.hero-media{position:relative}
+.hero-media .plate{max-height:78svh}
+.rate-card{position:absolute;left:1.25rem;bottom:1.25rem;background:rgba(244,238,228,.95);padding:1rem 1.25rem;display:flex;align-items:center;gap:1rem;max-width:calc(100% - 2.5rem)}
+.rate-card b{font-family:"Playfair Display",serif;font-weight:400;font-size:2rem;line-height:1}
+.rate-card .stars{color:var(--sage-deep);letter-spacing:.12em;font-size:.95rem}
+.rate-card small{display:block;font-size:.78rem;color:var(--ink-muted)}
+
+/* statement */
+.statement{padding:7rem 1.5rem;background:var(--canvas)}
+@media (min-width:1024px){.statement{padding:10rem 3rem}}
+.statement .container{max-width:80rem}
+.statement blockquote{font-family:"Playfair Display",serif;font-size:2.1rem;line-height:1.28;margin-top:3rem;max-width:26ch}
+@media (min-width:640px){.statement blockquote{font-size:2.6rem}}
+@media (min-width:1024px){.statement blockquote{font-size:3.5rem;line-height:1.22}}
+.statement .sig{display:block;margin-top:2.5rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.2rem;color:var(--ink-muted)}
+.statement .after{margin-top:2.5rem;max-width:56ch;font-size:1.06rem;line-height:1.65;color:var(--ink-muted)}
+
+/* services zigzag */
+.works{margin-top:4rem;display:grid;grid-template-columns:minmax(0,1fr);gap:4rem}
+.works>*{min-width:0}
+@media (min-width:1024px){.works{margin-top:5rem;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;row-gap:0}
+  .works article{grid-column:1/span 7}
+  .works article:nth-child(even){grid-column:6/span 7;margin-top:6rem}
+  .works article:nth-child(odd):not(:first-child){margin-top:2rem}
+}
+.works .plate{max-height:72vh}
+.works figcaption{border-top:1px dashed var(--line);margin-top:1.5rem;padding-top:1.25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem}
+.works figcaption>div{min-width:0}
+.works h3{font-family:"Satoshi",sans-serif;font-size:1.25rem;font-weight:500;letter-spacing:0}
+.works p{font-size:.92rem;color:var(--ink-muted);margin-top:.3rem}
+.works .from{font-family:"Playfair Display",serif;font-size:1.1rem;white-space:nowrap;text-align:right}
+.works .from small{display:block;font-family:"Satoshi",sans-serif;font-size:.68rem;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-faint)}
+
+/* pinned dark */
+.pinned{border-top:1px dashed var(--line);background:var(--surface-dark);color:var(--on-dark);padding:6rem 1.5rem;display:flex;align-items:center;scroll-margin-top:4rem}
+@media (min-width:1024px){.pinned{min-height:100svh;padding:6rem 3rem}}
+.pinned .grid12{align-items:center}
+.pinned .copy{max-width:36rem}
+@media (min-width:1024px){.pinned .copy{grid-column:1/span 6}.pinned .pm{grid-column:8/span 5}}
+.pinned h2{font-size:2.25rem;color:var(--on-dark);margin-top:1.5rem}
+@media (min-width:640px){.pinned h2{font-size:3rem}}
+@media (min-width:1024px){.pinned h2{font-size:3.75rem}}
+.pinned .body{margin-top:1.75rem;font-size:1.1rem;line-height:1.65;color:var(--on-dark-muted)}
+.pinned .cta-row{margin-top:2.25rem}
+.pinned .plate{background:#3a2f27}
+
+/* principles */
+.cards3{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem 3rem;margin-top:4rem}
+.cards3>*{min-width:0}
+@media (min-width:640px){.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards3 article{border-top:1px dashed var(--line-strong);padding-top:2rem}
+.cards3 .idx{font-family:"Playfair Display",serif;font-size:1.5rem;color:var(--sage-deep)}
+.cards3 h3{font-family:"Satoshi",sans-serif;font-weight:500;font-size:1.25rem;line-height:1.25;margin-top:1.5rem;letter-spacing:0}
+.cards3 p{margin-top:.75rem;line-height:1.65;color:var(--ink-muted)}
+
+/* about */
+@media (min-width:1024px){.about-l{grid-column:1/span 7}.about-r{grid-column:8/span 5}}
+.about-l h2{max-width:20ch;font-size:2.25rem;line-height:1.1;margin-top:2rem}
+@media (min-width:640px){.about-l h2{font-size:3rem}}
+@media (min-width:1024px){.about-l h2{font-size:3.75rem}}
+.about-r p{max-width:52ch;line-height:1.68;color:var(--ink-muted)}
+.about-r p+p{margin-top:1.5rem}
+.about-ph{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;margin-top:4rem}
+.about-ph>*{min-width:0}
+@media (min-width:640px){.about-ph{grid-template-columns:2fr 1fr}}
+@media (min-width:1024px){.about-ph{margin-top:5rem}}
+.about-ph .plate img{transition:transform .7s var(--ease)}
+@media (hover:hover) and (min-width:769px){.about-ph .plate:hover img{transform:scale(1.06)}}
+.type-panel{background:var(--sage-soft);padding:2.5rem 2rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;min-height:16rem}
+.type-panel p{font-family:"Playfair Display",serif;font-size:2rem;line-height:1.2;padding-bottom:.1em}
+.type-panel p em{color:var(--sage-deep)}
+.type-panel span{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-muted)}
+.ledger{margin-top:4rem;border-top:1px dashed var(--line);padding-top:2.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem 2rem}
+.ledger>div{min-width:0}
+.ledger dd{font-size:1rem;margin-top:.5rem;overflow-wrap:anywhere}
+@media (min-width:640px){.ledger{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* process */
+@media (min-width:1024px){.proc-l{grid-column:1/span 5}.proc-r{grid-column:6/span 7}.proc-sticky{position:sticky;top:8rem}}
+.steps{list-style:none}
+.steps li{border-top:1px dashed var(--line);padding-block:2.5rem;display:flex;flex-direction:column;gap:1rem}
+@media (min-width:640px){.steps li{flex-direction:row;gap:3rem;padding-block:3rem}}
+.steps .n{font-family:"Playfair Display",serif;font-size:4.5rem;line-height:1;color:var(--ink-faint);width:7rem;flex:none;padding-bottom:.08em}
+@media (min-width:640px){.steps .n{font-size:6rem;width:9rem}}
+.steps .t{min-width:0}
+@media (min-width:640px){.steps .t{padding-top:.75rem}}
+.steps h3{font-family:"Satoshi",sans-serif;font-weight:500;font-size:1.5rem;letter-spacing:0}
+@media (min-width:1024px){.steps h3{font-size:1.875rem}}
+.steps p{margin-top:1rem;max-width:48ch;font-size:1.1rem;line-height:1.65;color:var(--ink-muted)}
+
+/* prices */
+.pr-head{display:flex;flex-direction:column;gap:2rem}
+@media (min-width:1024px){.pr-head{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.pr-head .lead{max-width:44ch;line-height:1.65;color:var(--ink-muted)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem 2.5rem;margin-top:4rem}
+.menu-grid>*{min-width:0}
+@media (min-width:640px){.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mcard{border-top:1px dashed var(--line-strong);padding-top:1.5rem}
+.mcard h3{font-size:1.6rem}
+.mcard .sub{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-faint);margin-top:.4rem}
+.mcard ul{list-style:none;margin-top:1.25rem}
+.mcard li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px dotted var(--line)}
+.mcard li span:first-child{min-width:0}
+.mcard li span:last-child{font-family:"Playfair Display",serif;font-size:1.1rem;white-space:nowrap}
+.mcard.note{background:var(--surface-dark);color:var(--on-dark);padding:2rem;border-top:0;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.mcard.note h3{color:var(--on-dark)}
+.mcard.note p{color:var(--on-dark-muted);line-height:1.6}
+.pr-foot{margin-top:4rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:center;text-align:center}
+.pr-foot small{flex-basis:100%;color:var(--ink-faint);font-size:.8rem;letter-spacing:.04em}
+
+/* contact */
+.pinned.center .wrap{max-width:46rem;margin-inline:auto;text-align:center;width:100%}
+.pinned.center .eyebrow{justify-content:center}
+.pinned.center .cta-row{justify-content:center}
+.req{margin-top:3rem;text-align:left;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;border-top:1px dashed var(--line-on-dark);padding-top:2rem}
+.req>*{min-width:0}
+@media (min-width:640px){.req{grid-template-columns:repeat(2,minmax(0,1fr))}.req .full{grid-column:1/-1}}
+.req label{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:var(--on-dark-muted);margin-bottom:.45rem}
+.req input,.req select,.req textarea{width:100%;background:rgba(246,240,231,.06);border:1px solid rgba(246,240,231,.28);color:var(--on-dark);padding:.85rem 1rem;font-size:1rem;border-radius:0;min-height:48px}
+.req select option{color:#2b221c}
+.req textarea{min-height:6.5rem;resize:vertical}
+.req input:focus,.req select:focus,.req textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+.req .actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.req .hint{font-size:.82rem;color:var(--on-dark-faint);line-height:1.5}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;margin-top:4rem}
+.revs>*{min-width:0}
+@media (min-width:768px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.revs figure{border-top:1px dashed var(--line-strong);padding-top:2rem;display:flex;flex-direction:column;justify-content:space-between;height:100%}
+.revs blockquote{font-family:"Playfair Display",serif;font-size:1.2rem;line-height:1.6}
+@media (min-width:1024px){.revs blockquote{font-size:1.35rem}}
+.revs figcaption{margin-top:2.25rem}
+.revs figcaption b{display:block;font-weight:500}
+.revs figcaption small{display:block;color:var(--ink-muted);font-size:.875rem;margin-top:.2rem}
+.score{background:var(--surface-dark);color:var(--on-dark);padding:2rem;border-top:0 !important}
+.score .big{font-family:"Playfair Display",serif;font-size:4.5rem;line-height:1;padding-bottom:.08em}
+.score .stars{color:var(--sage);letter-spacing:.14em;margin-top:.5rem}
+.score p{color:var(--on-dark-muted);margin-top:1rem;line-height:1.6}
+.score ul{list-style:none;margin-top:1.5rem;border-top:1px dashed var(--line-on-dark);padding-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.9rem}
+.score .src{margin-top:1.75rem;font-size:.8rem;color:var(--on-dark-faint)}
+.score a{text-decoration:underline;text-underline-offset:3px}
+
+/* visit */
+.visit-grid{margin-top:4rem}
+@media (min-width:1024px){.visit-l{grid-column:1/span 5}.visit-r{grid-column:7/span 6}}
+.towns{list-style:none;display:grid;grid-template-columns:minmax(0,1fr)}
+.towns>*{min-width:0}
+@media (min-width:640px){.towns{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}}
+.towns li{border-top:1px dashed var(--line);padding-block:1.25rem;display:flex;align-items:baseline;gap:1.25rem}
+.towns .i{font-family:"Playfair Display",serif;font-size:.875rem;color:var(--ink-muted);width:1.6rem;flex:none}
+.towns .nm{font-family:"Playfair Display",serif;font-size:1.4rem}
+.info{margin-top:2.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
+.info>div{min-width:0}
+.info dd{font-size:1.05rem;line-height:1.55;overflow-wrap:anywhere}
+.info a{border-bottom:1px solid var(--line-strong)}
+.map{aspect-ratio:4/3;width:100%;border:0;display:block;filter:sepia(.18) saturate(.9)}
+.map-link{display:inline-flex;margin-top:1.25rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500;border-bottom:1px solid var(--line-strong);padding-bottom:.25rem}
+
+/* faq */
+@media (min-width:1024px){.faq-l{grid-column:1/span 4}.faq-r{grid-column:5/span 8}}
+.faq-note{margin-top:1.5rem;font-size:.9rem;color:var(--ink-muted);max-width:34ch;line-height:1.6}
+.qa{border-top:1px dashed var(--line)}
+.qa:last-child{border-bottom:1px dashed var(--line)}
+.qa h3{font-family:"Satoshi",sans-serif;letter-spacing:0}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:1.75rem;background:none;border:0;cursor:pointer;text-align:left}
+.qa .q{font-size:1.2rem;font-weight:500;line-height:1.35}
+@media (min-width:1024px){.qa .q{font-size:1.4rem}}
+.qa .plus{font-size:1.5rem;line-height:1;transition:transform .45s var(--ease);flex:none;color:var(--sage-deep)}
+.qa button[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.qa .panel{overflow:hidden}
+html.js .qa .panel{height:0;opacity:0;transition:height .55s var(--ease),opacity .55s var(--ease)}
+.qa .panel p{padding-bottom:2rem;max-width:60ch;font-size:1.08rem;line-height:1.65;color:var(--ink-muted)}
+
+/* footer */
+.ftr{background:var(--surface-dark);color:var(--on-dark);padding:6rem 1.5rem 3rem}
+@media (min-width:1024px){.ftr{padding:6rem 3rem 3rem}}
+.ftr .grid12{gap:3rem}
+@media (min-width:1024px){.f-brand{grid-column:1/span 5}.f-c1{grid-column:6/span 2}.f-c2{grid-column:8/span 2}.f-c3{grid-column:10/span 3}}
+@media (min-width:640px) and (max-width:1023px){.ftr .grid12{grid-template-columns:repeat(3,minmax(0,1fr))}.f-brand{grid-column:1/-1}}
+.ftr .logo .by{color:var(--on-dark-muted)}
+.f-tag{font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--on-dark-muted);margin-top:1.5rem;max-width:28ch}
+.f-mail{display:inline-block;margin-top:1.75rem;font-size:1rem;word-break:break-all;border-bottom:1px solid var(--line-on-dark)}
+.f-t{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--on-dark-faint)}
+.f-list{list-style:none;margin-top:1.5rem;display:grid;gap:.75rem}
+.f-list a,.f-list li{color:var(--on-dark-muted);transition:color .3s;overflow-wrap:anywhere}
+.f-list a:hover{color:var(--on-dark)}
+.giant{margin-top:5rem;overflow:hidden;text-align:center;font-weight:900;text-transform:uppercase;font-size:clamp(4rem,22vw,26rem);line-height:.86;letter-spacing:-.04em;color:rgba(246,240,231,.09);padding-bottom:.04em;user-select:none}
+.legal{margin-top:3rem;border-top:1px dashed var(--line-on-dark);padding-top:2rem;display:flex;flex-direction:column;gap:.75rem;font-size:.875rem;color:var(--on-dark-faint)}
+@media (min-width:640px){.legal{flex-direction:row;justify-content:space-between}}
+
+/* modal menu */
+.mm{position:fixed;inset:0;z-index:60;color:var(--on-dark);pointer-events:none;visibility:hidden}
+.mm.open{pointer-events:auto;visibility:visible}
+.mm .bg{position:absolute;inset:0;background:var(--surface-dark);transform-origin:top;transform:scaleY(0);transition:transform .6s var(--ease)}
+.mm.open .bg{transform:scaleY(1)}
+.mm .in{position:relative;height:100%;display:flex;flex-direction:column;padding:1.25rem 1.5rem 2rem;overflow-y:auto}
+.mm .top{display:flex;justify-content:space-between;align-items:center}
+.mm .top span{font-size:.75rem;text-transform:uppercase;letter-spacing:.28em;color:var(--on-dark-faint)}
+.mm .close{background:none;border:0;cursor:pointer;font-size:.8rem;text-transform:uppercase;letter-spacing:.18em;min-height:44px;padding:0 .25rem}
+.mm nav{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding-block:1.5rem}
+.mm nav a{display:flex;align-items:baseline;gap:1.25rem;opacity:0;transform:translateY(1.5rem);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.mm.open nav a{opacity:1;transform:none}
+.mm nav a .i{width:2rem;font-size:.875rem;color:var(--on-dark-muted)}
+.mm nav a .l{font-family:"Playfair Display",serif;font-size:2.2rem;line-height:1.2;min-width:0}
+.mm nav a:hover .l{font-style:italic}
+.mm .bot{border-top:1px dashed var(--line-on-dark);padding-top:1.5rem;display:flex;flex-direction:column;gap:1rem;opacity:0;transition:opacity .4s .35s}
+.mm.open .bot{opacity:1}
+.mm .bot a{font-size:1.1rem}
+.mm .bot small{color:var(--on-dark-muted);font-size:.875rem}
+html.locked,html.locked body{overflow:hidden}
+
+/* preview pill */
+.pill{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;align-items:center;gap:8px;max-width:min(300px,calc(100vw - 24px));background:rgba(43,34,28,.9);color:#f6f0e7;font:500 11.5px/1.35 "Satoshi",system-ui,sans-serif;padding:7px 8px 7px 12px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:opacity .6s,transform .6s}
+.pill.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+.pill button{flex:none;width:24px;height:24px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font-size:14px;line-height:1}
+
+/* reveals (only when JS runs) */
+html.js [data-r]{opacity:0;transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--dl,0ms)}
+html.js [data-r="up"]{transform:translateY(1.5rem)}
+html.js [data-r="plate"]{transform:translateY(2rem)}
+html.js [data-r="plate"] img{transform:scale(1.04);transition:transform .8s var(--ease)}
+html.js [data-r].in{opacity:1;transform:none}
+html.js [data-r="plate"].in img{transform:scale(1)}
+.lw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.16em;margin-bottom:-.16em;padding-right:.04em;margin-right:-.04em}
+.li{display:inline-block}
+html.js .split .li{transform:translateY(112%);opacity:0;transition:transform .65s var(--ease),opacity .5s var(--ease);transition-delay:var(--d,0ms)}
+html.js .split.in .li{transform:none;opacity:1}
+.ww{display:inline-block}
+html.js .words .ww{transform:translateY(.6rem);opacity:0;transition:transform .5s var(--ease-q),opacity .5s var(--ease-q);transition-delay:var(--d,0ms)}
+html.js .words.in .ww{transform:none;opacity:1}
+@media (prefers-reduced-motion:reduce){
+  html.js [data-r],html.js .split .li,html.js .words .ww,html.js [data-r="plate"] img{opacity:1!important;transform:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function(){if(!window.__hcoReady){document.querySelectorAll('[data-r],.split,.words').forEach(function(e){e.classList.add('in')});}},3500);
+</script>
+</head>
+<body id="top">
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#top" aria-label="H&amp;Co By Holly Cotton, back to top">
+      <span class="dia" aria-hidden="true"></span>
+      <span class="wm">H&amp;Co</span>
+      <span class="by">by Holly Cotton</span>
+    </a>
+    <div class="hdr-r">
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="btn btn-sage hdr-book" href="#contact">Book a visit <span class="arr">&rarr;</span></a>
+      <a class="hdr-call" href="tel:+19852415500" aria-label="Call H&amp;Co at (985) 241-5500">Call</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mm"><span class="lbl">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="container grid12">
+    <div class="hero-copy">
+      <span class="eyebrow" data-r="fade">Hair salon and spa in Bogalusa</span>
+      <h1 class="split" data-stagger="110">Your hair, in <span class="accent">good</span> hands.</h1>
+      <p class="lead words" data-delay="220" data-stagger="14">A hair salon and spa on Avenue B in Bogalusa. Cuts, color, all over highlights, blowouts and treatments in a calm, comfy room, with easy booking by text or phone.</p>
+      <div class="cta-row" data-r="up" style="--dl:300ms">
+        <a class="btn btn-sage" href="#contact">Book a visit <span class="arr">&rarr;</span></a>
+        <a class="tel-link" href="tel:+19852415500">(985) 241-5500</a>
+        <a class="g-link" href="https://www.google.com/maps/place/H%26Co+By+Holly+Cotton/@30.7777119,-89.8661864,17z/data=!3m1!4b1!4m6!3m5!1s0x889d84ea5c6deba5:0xb97821fea457b6dc!8m2!3d30.7777119!4d-89.8661864!16s%2Fg%2F11b6szcxl3" target="_blank" rel="noopener">See us on Google &#8599;</a>
+      </div>
+      <dl class="facts" data-r="fade" style="--dl:420ms">
+        <div><dt>Find us</dt><dd>426 Ave B, Bogalusa</dd></div>
+        <div><dt>Phone</dt><dd>(985) 241-5500</dd></div>
+        <div><dt>Booking</dt><dd>Text or call</dd></div>
+      </dl>
+    </div>
+    <div class="hero-media">
+      <figure class="plate r34" data-r="plate" style="--dl:120ms">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80" alt="Stylist in a denim apron blow drying a client's hair" fetchpriority="high">
+      </figure>
+      <div class="rate-card" data-r="up" style="--dl:500ms">
+        <b>4.8</b>
+        <div><span class="stars" aria-label="Rated 4.8 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>36 Google reviews</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" style="border-top:1px dashed var(--line)">
+  <div class="container">
+    <span class="eyebrow" data-r="fade">The salon</span>
+    <blockquote class="words" data-stagger="30">&ldquo;Welcome to a new type of Salon and Spa experience.&rdquo;</blockquote>
+    <span class="sig" data-r="up" style="--dl:200ms">From the H&amp;Co Facebook page</span>
+    <p class="after words" data-stagger="10">Hair and spa care under one roof, a few minutes from anywhere in Bogalusa. Come in for a quick trim or block out the afternoon for color, a treatment and a fresh blowout.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec light" id="services">
+  <div class="container">
+    <div class="sh">
+      <span class="eyebrow" data-r="fade">Services</span>
+      <h2 class="split">Every service, done with <span class="accent">care.</span></h2>
+    </div>
+    <div class="works">
+      <article>
+        <figure>
+          <div class="plate r32" data-r="plate" data-par><div class="pi"><img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1400&q=80" alt="Person holding a hair curler" loading="lazy"></div></div>
+          <figcaption data-r="up"><div><h3>Cuts and styling</h3><p>Trims, reshapes, kids cuts, curls and blowouts</p></div><span class="from"><small>From</small>$15</span></figcaption>
+        </figure>
+      </article>
+      <article>
+        <figure>
+          <div class="plate r34" data-r="plate" data-par><div class="pi"><img src="https://images.unsplash.com/photo-1785860333038-5c6dce348544?auto=format&fit=crop&w=1100&q=80" alt="Professional applying hair treatment to a client" loading="lazy"></div></div>
+          <figcaption data-r="up"><div><h3>Color and highlights</h3><p>All over highlights, root touch ups, gloss and toner</p></div><span class="from"><small>From</small>$35</span></figcaption>
+        </figure>
+      </article>
+      <article>
+        <figure>
+          <div class="plate r32" data-r="plate" data-par><div class="pi"><img src="https://images.unsplash.com/photo-1791714887492-d0fe7f9e9993?auto=format&fit=crop&w=1400&q=80" alt="Person washing another person's hair in a white salon sink" loading="lazy"></div></div>
+          <figcaption data-r="up"><div><h3>Wash and treatments</h3><p>Deep conditioning, scalp care and smoothing</p></div><span class="from"><small>From</small>$20</span></figcaption>
+        </figure>
+      </article>
+      <article>
+        <figure>
+          <div class="plate r32" data-r="plate" data-par><div class="pi"><img src="https://images.unsplash.com/photo-1544717304-a2db4a7b16ee?auto=format&fit=crop&w=1400&q=80" alt="Woman wearing a white towel at a spa" loading="lazy"></div></div>
+          <figcaption data-r="up"><div><h3>Spa services</h3><p>Facials and waxing to round out the visit</p></div><span class="from"><small>From</small>$10</span></figcaption>
+        </figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PINNED CTA 1 -->
+<section class="pinned dark">
+  <div class="container grid12">
+    <div class="copy">
+      <span class="eyebrow" data-r="fade">Book a visit</span>
+      <h2 class="split">Your next chair is a quick text away.</h2>
+      <p class="body words" data-stagger="16">Send a request with the service and a time that suits you, and the salon texts back. Rather talk it through first? Call the salon at (985) 241-5500.</p>
+      <div class="cta-row" data-r="up" style="--dl:200ms">
+        <a class="btn btn-sage" href="#contact">Book a visit <span class="arr">&rarr;</span></a>
+        <a class="btn btn-ghost" href="tel:+19852415500">Call the salon</a>
+      </div>
+    </div>
+    <div class="pm">
+      <div class="plate r34" data-r="plate"><img src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&fit=crop&w=1100&q=80" alt="Luxurious salon chairs and sinks in a dimly lit salon" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="sec grey">
+  <div class="container">
+    <div class="sh">
+      <span class="eyebrow" data-r="fade">How the salon works</span>
+      <h2 class="split">Three promises for every chair.</h2>
+    </div>
+    <div class="cards3">
+      <article data-r="up" style="--dl:0ms"><span class="idx">01</span><h3>Listen first.</h3><p>Bring a picture or an idea. The look, the upkeep and the price get talked through before a single cut.</p></article>
+      <article data-r="up" style="--dl:80ms"><span class="idx">02</span><h3>Take the time it needs.</h3><p>Good color and highlights are never rushed. Each appointment is planned around the service you book.</p></article>
+      <article data-r="up" style="--dl:160ms"><span class="idx">03</span><h3>Leave it easy.</h3><p>You go home knowing how to style it and which products will keep it looking like day one.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec light" id="about">
+  <div class="container">
+    <div class="grid12">
+      <div class="about-l">
+        <span class="eyebrow" data-r="fade">About H&amp;Co</span>
+        <h2 class="split">A calm room on Avenue B, made for <span class="accent">easy</span> hair days.</h2>
+      </div>
+      <div class="about-r">
+        <p class="words" data-stagger="8">H&amp;Co By Holly Cotton is a hair salon and spa at 426 Ave B in Bogalusa. The team handles cuts, color, all over highlights, blowouts and styling, with spa services alongside.</p>
+        <p class="words" data-stagger="8">Google reviews mention haircuts, hairstyling, kind staff and highlights most often. Clients describe stylists who listen, explain each service and pay close attention to detail.</p>
+        <p class="words" data-stagger="8">Book with a quick request from this page, or call the salon if you would rather talk first.</p>
+      </div>
+    </div>
+    <div class="about-ph">
+      <div class="plate r32" data-r="plate"><img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1500&q=80" alt="Modern hair salon with black chairs, round mirrors and a brick wall" loading="lazy"></div>
+      <div class="type-panel" data-r="up" style="--dl:100ms">
+        <span>On the menu</span>
+        <p>Cuts. Color. Highlights. Blowouts. <em>Spa.</em></p>
+        <span>426 Ave B, Bogalusa</span>
+      </div>
+    </div>
+    <dl class="ledger" data-r="up">
+      <div><dt>Address</dt><dd>426 Ave B, Bogalusa, LA 70427</dd></div>
+      <div><dt>Facebook</dt><dd>100% recommend (33 reviews)</dd></div>
+      <div><dt>Price range</dt><dd>$$</dd></div>
+      <div><dt>Booking</dt><dd>Text request or phone</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec light" id="process">
+  <div class="container grid12">
+    <div class="proc-l"><div class="proc-sticky sh">
+      <span class="eyebrow" data-r="fade">Your visit</span>
+      <h2 class="split">From hello to the final blowout.</h2>
+    </div></div>
+    <div class="proc-r">
+      <ol class="steps">
+        <li data-r="up"><span class="n">01</span><div class="t"><h3>Book</h3><p>Send a request from this page or call (985) 241-5500 to choose a service and a time.</p></div></li>
+        <li data-r="up"><span class="n">02</span><div class="t"><h3>Talk it through</h3><p>Show a photo or describe the look. Your stylist walks through the plan, the timing and the price before starting.</p></div></li>
+        <li data-r="up"><span class="n">03</span><div class="t"><h3>The chair</h3><p>Wash, cut, color or highlights, done at a steady pace in a calm, comfortable room.</p></div></li>
+        <li data-r="up"><span class="n">04</span><div class="t"><h3>The finish</h3><p>A blowout and style to finish, plus simple tips for keeping it fresh at home.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="sec grey" id="prices">
+  <div class="container">
+    <div class="pr-head">
+      <div class="sh">
+        <span class="eyebrow" data-r="fade">Services and prices</span>
+        <h2 class="split">A simple menu, <span class="accent">clearly</span> priced.</h2>
+      </div>
+      <p class="lead" data-r="fade">Prices shown are examples. Some services depend on hair length and thickness.</p>
+    </div>
+    <div class="menu-grid">
+      <article class="mcard" data-r="up">
+        <h3>Cuts and styling</h3>
+        <ul>
+          <li><span>Women's cut and style</span><span>$35</span></li>
+          <li><span>Men's cut</span><span>$20</span></li>
+          <li><span>Kids cut, 12 and under</span><span>$15</span></li>
+          <li><span>Blowout and style</span><span>$30</span></li>
+          <li><span>Special occasion updo</span><span>$60</span></li>
+        </ul>
+      </article>
+      <article class="mcard" data-r="up" style="--dl:80ms">
+        <h3>Color</h3>
+        <ul>
+          <li><span>Root touch up</span><span>$65</span></li>
+          <li><span>All over color</span><span>$85</span></li>
+          <li><span>Gloss or toner</span><span>$35</span></li>
+          <li><span>Color correction</span><span>By consult</span></li>
+        </ul>
+      </article>
+      <article class="mcard" data-r="up" style="--dl:160ms">
+        <h3>Highlights</h3>
+        <ul>
+          <li><span>Partial highlights</span><span>$75</span></li>
+          <li><span>Highlights with a trim</span><span>$95</span></li>
+          <li><span>All over highlights</span><span>$110</span></li>
+          <li><span>Balayage</span><span>$130</span></li>
+        </ul>
+      </article>
+      <article class="mcard" data-r="up">
+        <h3>Treatments</h3>
+        <ul>
+          <li><span>Deep conditioning</span><span>$20</span></li>
+          <li><span>Scalp treatment</span><span>$25</span></li>
+          <li><span>Smoothing treatment</span><span>$150</span></li>
+        </ul>
+      </article>
+      <article class="mcard" data-r="up" style="--dl:80ms">
+        <h3>Spa</h3>
+        <ul>
+          <li><span>Express facial</span><span>$45</span></li>
+          <li><span>Signature facial</span><span>$70</span></li>
+          <li><span>Brow wax</span><span>$12</span></li>
+          <li><span>Lip or chin wax</span><span>$10</span></li>
+        </ul>
+      </article>
+      <article class="mcard note dark" data-r="up" style="--dl:160ms">
+        <div><h3>Not sure what to book?</h3><p style="margin-top:1rem">Send a quick request with a photo idea or a question, and the salon can point you to the right service and time.</p></div>
+        <a class="btn btn-sage" href="#contact">Ask the salon <span class="arr">&rarr;</span></a>
+      </article>
+    </div>
+    <div class="pr-foot" data-r="up">
+      <a class="btn btn-solid" href="#contact">Book a visit <span class="arr">&rarr;</span></a>
+      <a class="btn btn-ghost" href="tel:+19852415500">Call (985) 241-5500</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="pinned dark center" id="contact">
+  <div class="wrap">
+    <span class="eyebrow" data-r="fade">Request a visit</span>
+    <h2 class="split">Start with a quick text.</h2>
+    <p class="body words" data-stagger="16">Tell the salon what you have in mind and when works for you. The form opens a text message to (985) 241-5500 with your details filled in, ready to send.</p>
+    <form class="req" id="reqForm" data-r="up" style="--dl:150ms">
+      <div><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required></div>
+      <div><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      <div><label for="fSvc">Service</label>
+        <select id="fSvc" name="service">
+          <option>Haircut</option><option>Color</option><option>Highlights</option><option>Blowout and style</option><option>Treatment</option><option>Spa service</option><option>Not sure yet</option>
+        </select></div>
+      <div><label for="fWhen">Preferred day and time</label><input id="fWhen" name="when" placeholder="Friday morning"></div>
+      <div class="full"><label for="fNote">Notes</label><textarea id="fNote" name="note" placeholder="Hair length, the look you want, any questions"></textarea></div>
+      <div class="full actions">
+        <button class="btn btn-sage" type="submit">Open text to the salon <span class="arr">&rarr;</span></button>
+        <a class="g-link" href="https://www.google.com/maps/place/H%26Co+By+Holly+Cotton/@30.7777119,-89.8661864,17z/data=!3m1!4b1!4m6!3m5!1s0x889d84ea5c6deba5:0xb97821fea457b6dc!8m2!3d30.7777119!4d-89.8661864!16s%2Fg%2F11b6szcxl3" target="_blank" rel="noopener">See us on Google &#8599;</a>
+      </div>
+      <p class="full hint">Nothing is sent until you press send in your messages app.</p>
+    </form>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec light" id="reviews">
+  <div class="container">
+    <div class="sh">
+      <span class="eyebrow" data-r="fade">In their words</span>
+      <h2 class="split">What clients say.</h2>
+    </div>
+    <div class="revs">
+      <figure data-r="up">
+        <blockquote>&ldquo;I got highlights and a hair trim, and it turned out AMAZING. I was nervous at first but my stylist was very nice and very easy to talk too; which is always a great attribute to a hair stylist. I showed her the picture and got the exact product and was in love with how my hair felt and how it looked, and her attention to detail was reassuring that I’d get my exact product. I HIGHLYYY recommend this place for all types of ages!!&rdquo;</blockquote>
+        <figcaption><b>Rosalie Magee</b><small>Google review, 5 stars</small></figcaption>
+      </figure>
+      <figure data-r="up" style="--dl:100ms">
+        <blockquote>&ldquo;I absolutely love this salon and I'm so sad that it took me this long to find H&amp;Co. Haley is my hairdresser and she's amazingly talented. I've gotten the all-over highlights at other salons but Hailey only takes half of the time and it's never looked this beautiful. She answered all of my questions about their other services and even explained the process of getting them done. I will not go to another salon as long as H&amp;Co is around.&rdquo;</blockquote>
+        <figcaption><b>Megan</b><small>Google review, Local Guide, 5 stars</small></figcaption>
+      </figure>
+      <figure class="score dark" data-r="up" style="--dl:200ms">
+        <div>
+          <div class="big">4.8</div>
+          <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>Out of 5 on Google from 36 reviews, and 100% recommend on Facebook from 33 reviews.</p>
+          <ul aria-label="Topics clients mention most"><li>Haircuts</li><li>Hairstyling</li><li>Kind staff</li><li>Highlights</li></ul>
+        </div>
+        <p class="src"><a href="https://www.google.com/maps/place/H%26Co+By+Holly+Cotton/@30.7777119,-89.8661864,17z/data=!3m1!4b1!4m6!3m5!1s0x889d84ea5c6deba5:0xb97821fea457b6dc!8m2!3d30.7777119!4d-89.8661864!16s%2Fg%2F11b6szcxl3" target="_blank" rel="noopener">Read all reviews on Google</a></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT + SERVICE AREA -->
+<section class="sec grey" id="visit">
+  <div class="container">
+    <div class="sh">
+      <span class="eyebrow" data-r="fade">Visit and service area</span>
+      <h2 class="split">On Avenue B, <span class="accent">close</span> to home.</h2>
+    </div>
+    <div class="grid12 visit-grid">
+      <div class="visit-l">
+        <ul class="towns">
+          <li data-r="up"><span class="i">01</span><span class="nm">Bogalusa</span></li>
+          <li data-r="up" style="--dl:60ms"><span class="i">02</span><span class="nm">Franklinton</span></li>
+          <li data-r="up"><span class="i">03</span><span class="nm">Varnado</span></li>
+          <li data-r="up" style="--dl:60ms"><span class="i">04</span><span class="nm">Angie</span></li>
+          <li data-r="up"><span class="i">05</span><span class="nm">Poplarville, MS</span></li>
+          <li data-r="up" style="--dl:60ms"><span class="i">06</span><span class="nm">Covington</span></li>
+        </ul>
+        <dl class="info" data-r="up">
+          <div><dt>Address</dt><dd>426 Ave B<br>Bogalusa, LA 70427</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+19852415500">(985) 241-5500</a></dd></div>
+          <div><dt>Hours</dt><dd>Opens 9 AM. Call for full hours.</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:h.co.bogalusa@gmail.com">h.co.bogalusa@gmail.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="visit-r" data-r="plate">
+        <iframe class="map" title="Map of H&amp;Co By Holly Cotton, 426 Ave B, Bogalusa" src="https://maps.google.com/maps?q=426%20Ave%20B%2C%20Bogalusa%2C%20LA%2070427&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="map-link" href="https://www.google.com/maps/place/H%26Co+By+Holly+Cotton/@30.7777119,-89.8661864,17z/data=!3m1!4b1!4m6!3m5!1s0x889d84ea5c6deba5:0xb97821fea457b6dc!8m2!3d30.7777119!4d-89.8661864!16s%2Fg%2F11b6szcxl3" target="_blank" rel="noopener">Open in Google Maps &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec light" id="faq">
+  <div class="container grid12">
+    <div class="faq-l sh">
+      <span class="eyebrow" data-r="fade">Questions</span>
+      <h2 class="split">Before your visit.</h2>
+      <p class="faq-note" data-r="fade">Anything else? Call the salon at (985) 241-5500.</p>
+    </div>
+    <div class="faq-r">
+      <div class="qa" data-r="up"><h3><button aria-expanded="false" aria-controls="p1" id="q1"><span class="q">How do I book an appointment?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p1" role="region" aria-labelledby="q1"><p>Use the Book a visit button to send a request from the form on this page, or call (985) 241-5500.</p></div></div>
+      <div class="qa" data-r="up" style="--dl:60ms"><h3><button aria-expanded="false" aria-controls="p2" id="q2"><span class="q">What are your hours?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p2" role="region" aria-labelledby="q2"><p>Hours are listed in the Visit section above. You can also call the salon at (985) 241-5500.</p></div></div>
+      <div class="qa" data-r="up" style="--dl:120ms"><h3><button aria-expanded="false" aria-controls="p3" id="q3"><span class="q">How long do highlights take?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p3" role="region" aria-labelledby="q3"><p>Most highlight appointments take two to three hours, depending on hair length, thickness and whether a cut is included.</p></div></div>
+      <div class="qa" data-r="up" style="--dl:180ms"><h3><button aria-expanded="false" aria-controls="p4" id="q4"><span class="q">Can I bring a photo of the look I want?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p4" role="region" aria-labelledby="q4"><p>Yes, please do. A photo makes the consultation quicker and helps your stylist plan the color, cut and timing.</p></div></div>
+      <div class="qa" data-r="up" style="--dl:240ms"><h3><button aria-expanded="false" aria-controls="p5" id="q5"><span class="q">Do you offer spa services?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p5" role="region" aria-labelledby="q5"><p>H&amp;Co is a salon and spa. Call or send a request to see which spa services are available on the day you want.</p></div></div>
+      <div class="qa" data-r="up" style="--dl:300ms"><h3><button aria-expanded="false" aria-controls="p6" id="q6"><span class="q">Are walk ins welcome?</span><span class="plus" aria-hidden="true">+</span></button></h3>
+        <div class="panel" id="p6" role="region" aria-labelledby="q6"><p>Appointments are the surest way to get a chair. Call ahead to check for same day openings.</p></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr dark">
+  <div class="container">
+    <div class="grid12">
+      <div class="f-brand" data-r="up">
+        <a class="logo" href="#top"><span class="dia" aria-hidden="true"></span><span class="wm">H&amp;Co</span><span class="by">by Holly Cotton</span></a>
+        <p class="f-tag">Hair salon and spa, Bogalusa.</p>
+        <a class="f-mail" href="mailto:h.co.bogalusa@gmail.com">h.co.bogalusa@gmail.com</a>
+      </div>
+      <div class="f-c1"><p class="f-t">Explore</p><ul class="f-list"><li><a href="#services">Services</a></li><li><a href="#prices">Prices</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div class="f-c2"><p class="f-t">Visit</p><ul class="f-list"><li>426 Ave B<br>Bogalusa, LA 70427</li><li><a href="tel:+19852415500">(985) 241-5500</a></li><li><a href="#visit">Hours and directions</a></li></ul></div>
+      <div class="f-c3"><p class="f-t">Book and follow</p><ul class="f-list"><li><a href="#contact">Book a visit</a></li><li><a href="#contact">Request by text</a></li><li><a href="https://www.facebook.com/hcobyhollycotton/" target="_blank" rel="noreferrer noopener">Facebook</a></li><li><a href="https://www.google.com/maps/place/H%26Co+By+Holly+Cotton/@30.7777119,-89.8661864,17z/data=!3m1!4b1!4m6!3m5!1s0x889d84ea5c6deba5:0xb97821fea457b6dc!8m2!3d30.7777119!4d-89.8661864!16s%2Fg%2F11b6szcxl3" target="_blank" rel="noreferrer noopener">Google Maps</a></li></ul></div>
+    </div>
+    <div class="giant" aria-hidden="true">H&amp;Co</div>
+    <div class="legal"><p>&copy; 2026 H&amp;Co By Holly Cotton. Bogalusa, Louisiana.</p><p>Preview site with sample content.</p></div>
+  </div>
+</footer>
+
+<!-- MODAL MENU -->
+<div class="mm dark" id="mm" aria-hidden="true">
+  <div class="bg"></div>
+  <div class="in">
+    <div class="top"><span>Menu</span><button class="close" id="mmClose">Close &times;</button></div>
+    <nav aria-label="Menu">
+      <a href="#services" style="transition-delay:180ms"><span class="i">01</span><span class="l">Services</span></a>
+      <a href="#prices" style="transition-delay:240ms"><span class="i">02</span><span class="l">Prices</span></a>
+      <a href="#about" style="transition-delay:300ms"><span class="i">03</span><span class="l">About</span></a>
+      <a href="#reviews" style="transition-delay:360ms"><span class="i">04</span><span class="l">Reviews</span></a>
+      <a href="#visit" style="transition-delay:420ms"><span class="i">05</span><span class="l">Visit</span></a>
+      <a href="#contact" style="transition-delay:480ms"><span class="i">06</span><span class="l">Request a visit</span></a>
+    </nav>
+    <div class="bot">
+      <a class="btn btn-sage" href="#contact" style="align-self:flex-start">Book a visit <span class="arr">&rarr;</span></a>
+      <a href="tel:+19852415500">(985) 241-5500</a>
+      <small>426 Ave B, Bogalusa, LA 70427</small>
+    </div>
+  </div>
+</div>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for H&amp;Co By Holly Cotton. Some details are sample content.</span>
+  <button type="button" id="pillX" aria-label="Close preview note">&times;</button>
+</div>
+
+<script type="module">
+// Booking: no online booking address is known, so "Book a visit" scrolls to the request form.
+const PHONE = "+19852415500";
+
+const root = document.documentElement;
+root.classList.add("js");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+
+/* preview pill: auto hide */
+const pill = document.getElementById("pill");
+document.getElementById("pillX").addEventListener("click", () => pill.classList.add("hide"));
+setTimeout(() => pill.classList.add("hide"), 6000);
+
+/* header solid once scrolled */
+const hdr = document.getElementById("hdr");
+const onHdr = () => hdr.classList.toggle("scrolled", window.scrollY > 4);
+onHdr();
+addEventListener("scroll", onHdr, { passive: true });
+
+/* text splitting */
+function wrapWords(el, cls, inner) {
+  const nodes = [...el.childNodes];
+  el.textContent = "";
+  const units = [];
+  for (const n of nodes) {
+    if (n.nodeType === 3) {
+      n.textContent.split(/(\s+)/).forEach(part => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { el.appendChild(document.createTextNode(" ")); return; }
+        units.push(addUnit(el, document.createTextNode(part), cls, inner));
+      });
+    } else {
+      units.push(addUnit(el, n, cls, inner));
+    }
+  }
+  return units;
+}
+function addUnit(parent, content, cls, inner) {
+  const o = document.createElement("span");
+  o.className = cls;
+  if (inner) {
+    const i = document.createElement("span");
+    i.className = inner;
+    i.appendChild(content);
+    o.appendChild(i);
+  } else o.appendChild(content);
+  parent.appendChild(o);
+  return o;
+}
+const splits = [...document.querySelectorAll(".split")];
+splits.forEach(el => { el._units = wrapWords(el, "lw", "li"); });
+function lineDelays() {
+  splits.forEach(el => {
+    const stagger = Number(el.dataset.stagger || 70);
+    const base = Number(el.dataset.delay || 0);
+    let line = -1, lastTop = null;
+    el._units.forEach(u => {
+      const t = u.offsetTop;
+      if (lastTop === null || Math.abs(t - lastTop) > 4) { line++; lastTop = t; }
+      u.firstChild.style.setProperty("--d", (base + line * stagger) + "ms");
+    });
+  });
+}
+lineDelays();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(lineDelays).catch(() => {});
+
+document.querySelectorAll(".words").forEach(el => {
+  const units = wrapWords(el, "ww", null);
+  const base = Number(el.dataset.delay || 0);
+  const s = Math.min(Number(el.dataset.stagger || 14), 320 / Math.max(units.length, 1));
+  units.forEach((u, i) => u.style.setProperty("--d", Math.round(base + i * s) + "ms"));
+});
+
+/* reveal on view */
+const targets = [...document.querySelectorAll("[data-r], .split, .words")];
+const showAll = () => targets.forEach(t => t.classList.add("in"));
+if (reduce || !("IntersectionObserver" in window)) {
+  showAll();
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0, rootMargin: "0px 0px -8% 0px" });
+  targets.forEach(t => io.observe(t));
+  // failsafe: anything already passed or stuck becomes visible
+  setTimeout(() => {
+    targets.forEach(t => { if (t.getBoundingClientRect().top < innerHeight * 1.2) t.classList.add("in"); });
+  }, 6000);
+  addEventListener("beforeprint", showAll);
+}
+window.__hcoReady = true;
+
+/* FAQ accordion */
+document.querySelectorAll(".qa button").forEach(btn => {
+  const panel = document.getElementById(btn.getAttribute("aria-controls"));
+  btn.addEventListener("click", () => {
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    panel.style.height = open ? "0px" : panel.scrollHeight + "px";
+    panel.style.opacity = open ? "0" : "1";
+  });
+});
+if ("ResizeObserver" in window) {
+  const ro = new ResizeObserver(() => {
+    document.querySelectorAll('.qa button[aria-expanded="true"]').forEach(b => {
+      const p = document.getElementById(b.getAttribute("aria-controls"));
+      p.style.height = p.firstElementChild.offsetHeight + "px";
+    });
+  });
+  ro.observe(document.body);
+}
+
+/* modal menu */
+let lenis = null;
+const mm = document.getElementById("mm");
+const menuBtn = document.getElementById("menuBtn");
+function setMenu(open) {
+  mm.classList.toggle("open", open);
+  mm.setAttribute("aria-hidden", String(!open));
+  menuBtn.setAttribute("aria-expanded", String(open));
+  root.classList.toggle("locked", open);
+  if (lenis) open ? lenis.stop() : lenis.start();
+}
+menuBtn.addEventListener("click", () => setMenu(true));
+document.getElementById("mmClose").addEventListener("click", () => setMenu(false));
+addEventListener("keydown", e => { if (e.key === "Escape" && mm.classList.contains("open")) setMenu(false); });
+mm.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", () => setMenu(false)));
+addEventListener("resize", () => { if (innerWidth >= 1024 && mm.classList.contains("open")) setMenu(false); });
+
+/* anchor links with header offset */
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const id = a.getAttribute("href");
+  if (id.length < 2) return;
+  const t = document.querySelector(id);
+  if (!t || !lenis) return;
+  e.preventDefault();
+  lenis.scrollTo(t, { offset: -76 });
+});
+
+/* request form opens sms */
+document.getElementById("reqForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target;
+  const v = n => (f.elements[n].value || "").trim();
+  const lines = ["Hi H&Co, I'd like to request a visit."];
+  if (v("name")) lines.push("Name: " + v("name"));
+  if (v("phone")) lines.push("Phone: " + v("phone"));
+  lines.push("Service: " + v("service"));
+  if (v("when")) lines.push("Preferred time: " + v("when"));
+  if (v("note")) lines.push("Notes: " + v("note"));
+  location.href = "sms:" + PHONE + "?&body=" + encodeURIComponent(lines.join("\n"));
+});
+
+/* parallax for service plates (desktop only) */
+const pars = [...document.querySelectorAll("[data-par] .pi")];
+const remPx = () => parseFloat(getComputedStyle(root).fontSize) || 16;
+function parallax() {
+  if (reduce || innerWidth < 1024) { pars.forEach(p => { p.style.transform = ""; }); return; }
+  const vh = innerHeight, amp = 2.5 * remPx();
+  pars.forEach(p => {
+    const r = p.parentElement.getBoundingClientRect();
+    if (r.bottom < -50 || r.top > vh + 50) return;
+    const prog = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+    p.style.transform = "translate3d(0," + (amp - prog * 2 * amp).toFixed(1) + "px,0)";
+  });
+}
+addEventListener("scroll", parallax, { passive: true });
+addEventListener("resize", parallax);
+parallax();
+
+/* Lenis smooth scroll (optional; page works without it) */
+if (!reduce && matchMedia("(pointer: fine)").matches) {
+  import("https://cdn.jsdelivr.net/npm/lenis@1.3.19/+esm").then(m => {
+    const Lenis = m.default || m.Lenis;
+    lenis = new Lenis({ smoothWheel: true });
+    lenis.on("scroll", () => { onHdr(); parallax(); });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }).catch(() => { lenis = null; });
+}
+</script>
+</body>
+</html>

@@ -85,6 +85,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .bar .go button{background:var(--ink9);color:#fff;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:.75rem 1.1rem;white-space:nowrap;border-radius:999px;transition:background .2s,color .2s}
 .bar .go button:hover{background:var(--accent);color:var(--ink)}
 .bar .callm{display:none}
+.bar .burg{margin-right:-.5rem}
 @media (max-width:599px){
   .bar{padding:.6rem 1.1rem}
   .bar .go a.tel,.bar .go button{display:none}
@@ -93,12 +94,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .mast{transition:opacity .25s var(--ee),visibility 0s linear .25s}
 .bar-on .mast{opacity:0;visibility:hidden;pointer-events:none}
 
-/* sticky stack */
-.stack{position:relative;background:var(--ink)}
-.layer{position:sticky;top:0}
-.layer.l0{z-index:0}.layer.l1{z-index:10}
-.inner{transform-origin:center}
-.shade{position:absolute;inset:0;background:var(--ink);opacity:0;pointer-events:none}
+/* sections sit in normal flow */
+.stack{position:relative}
 
 /* hero */
 .hero{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:var(--bg)}
@@ -131,7 +128,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .meta li .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);flex:none}
 @media (max-width:639px){.id .lede{display:none}.meta{margin-top:1rem;gap:.5rem}.meta li{font-size:.9rem}.meta li:nth-child(3){display:none}}
 .hpic{position:relative;height:30svh;min-height:13rem;--y:1.5rem;--d:150ms}
-@media (min-width:640px){.hpic{height:min(64vh,38rem);min-height:20rem}}
+@media (min-width:640px){.hpic{height:min(52vh,32rem);min-height:20rem}}
 .hpic .fr{position:absolute;inset:0;overflow:hidden;background:var(--ice200);clip-path:polygon(0 0,92% 0,100% 8%,100% 100%,8% 100%,0 92%)}
 .hpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .hpic .cap{position:absolute;left:1rem;bottom:1rem;display:flex;align-items:center;gap:.5rem;padding:.55rem .9rem;border-radius:999px;background:rgb(244 237 226/.92);font-size:.8rem;font-weight:700}
@@ -139,7 +136,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 @media (max-width:639px){.hpic .cap{display:none}}
 .pans{display:none;flex-direction:column;gap:1.25rem;width:14.5rem;--y:1.25rem;--d:250ms}
 @media (min-width:1024px){.pans{display:flex}}
-.pan{position:relative;padding:1rem 1.25rem 1.15rem;background:rgb(244 237 226/.7);backdrop-filter:blur(6px)}
+.pan{position:relative;padding:1rem 1.25rem 1.15rem;background:rgb(255 252 246/.92);backdrop-filter:blur(6px)}
 .pv-note{text-transform:none}
 .br{position:absolute;width:.625rem;height:.625rem;color:var(--ink)}
 .br.tr{top:0;right:0}.br.btl{top:0;left:0;transform:scaleX(-1)}.br.bl{bottom:0;left:0;transform:scale(-1)}.br.brr{bottom:0;right:0;transform:scaleY(-1)}
@@ -148,8 +145,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .pan dl dd{color:var(--muted)}
 .pan .ph{display:inline-block;margin-top:.8rem;font-size:.85rem;font-weight:700;color:var(--accentD)}
 .st3{margin-top:1.1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;text-align:center}
-.st3 dt{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;color:var(--muted)}
-.st3 dd{font-family:var(--display);font-weight:800;font-size:2.1rem;line-height:1;letter-spacing:-.04em;margin-top:.45rem;color:var(--ink)}
+.st3 dt{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;color:var(--ink7)}
+.st3 dd{font-family:var(--display);font-weight:800;font-size:2.1rem;line-height:1;letter-spacing:-.04em;margin-top:.45rem;color:#1c120b}
 .coat{display:flex;gap:.35rem;margin-top:.9rem}
 .coat button{flex:1;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;padding:.55rem .2rem;border:1px solid var(--ice200);background:var(--bg);border-radius:999px;transition:background .25s,color .25s,border-color .25s}
 .coat button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -175,19 +172,15 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .soc{display:none;justify-content:flex-end;gap:2rem;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 @media (min-width:640px){.soc{display:flex}}.soc a:hover{color:var(--accentD)}
 .mstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin-top:1rem}
-.mstats div{background:rgb(255 255 255/.5);border:1px solid var(--ice200);padding:.7rem .4rem;text-align:center;min-width:0}
-.mstats b{display:block;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1}
-.mstats span{display:block;margin-top:.3rem;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mstats div{background:rgb(255 252 246/.95);border:1px solid var(--ice200);padding:.7rem .4rem;text-align:center;min-width:0}
+.mstats b{display:block;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1;color:#1c120b}
+.mstats span{display:block;margin-top:.3rem;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--ink7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (min-width:1024px){.mstats{display:none}}
 
-/* seam */
-.seam{position:absolute;left:0;right:0;top:0;height:34svh;pointer-events:none;z-index:30}
 
 /* dark block: services */
-.work{position:relative;isolation:isolate;min-height:100lvh;background:var(--ink9);color:#fff;overflow:hidden;padding:8rem 1.5rem 4rem;--eyec:var(--accent)}
-@media (min-width:640px){.work{padding:9rem 2rem 5rem}}
-.work>.seam{height:7rem}
-@media (max-width:639px){.work>.seam{height:5rem}}
+.work{position:relative;isolation:isolate;background:var(--ink9);color:#fff;overflow:hidden;padding:5rem 1.5rem 4rem;--eyec:var(--accent)}
+@media (min-width:640px){.work{padding:6rem 2rem 5rem}}
 .work canvas.ht{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .work h2{font-size:3rem;color:var(--accent);display:flex;flex-wrap:wrap;column-gap:.25em}
 @media (min-width:1024px){.work h2{font-size:4rem}}
@@ -213,7 +206,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .calc .out small{display:block;margin-top:.5rem;font-family:var(--sans);font-weight:400;font-size:.78rem;letter-spacing:0;line-height:1.35;color:var(--steel)}
 
 /* timeline */
-.tl{position:relative;z-index:20;isolation:isolate;background:var(--ink);color:#fff;padding:12rem 0 7rem;--eyec:var(--accent)}
+.tl{position:relative;isolation:isolate;background:var(--ink);color:#fff;padding:11rem 0 6rem;--eyec:var(--accent)}
 .tl h2{position:absolute;z-index:20;top:4.5rem;right:2rem;font-size:3.6rem;color:var(--accent);text-align:right;display:flex;flex-direction:column;align-items:flex-end}
 .rail{position:absolute;top:12rem;bottom:7rem;left:50%;width:1rem;transform:translateX(-50%);z-index:10;display:none}
 @media (min-width:640px){.rail{display:block}}
@@ -245,11 +238,12 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 }
 
 /* reviews */
-.pad{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);padding:7rem 1.5rem 0}
-@media (min-width:640px){.pad{padding:7rem 2rem 0}}
+.pad{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);padding:6rem 0 0}
+.pad .g{padding:0 1.5rem}
+@media (min-width:640px){.pad .g{padding:0 2rem}}
 .pad canvas.ct{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .pad .g{display:grid;gap:2.5rem;align-items:end}
-@media (min-width:1024px){.pad .g{grid-template-columns:1.05fr 1fr}}
+@media (min-width:1024px){.pad .g{grid-template-columns:1.05fr 1fr;padding-right:0}}
 .pad h2{font-size:3.4rem;display:flex;flex-wrap:wrap;column-gap:.25em;padding-bottom:.08em}
 @media (min-width:768px){.pad h2{font-size:5.2rem}}
 .pad .score{margin-top:1.25rem;font-size:1rem;font-weight:500;color:var(--muted)}
@@ -263,11 +257,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 .pad .hl li{display:flex;gap:.65rem;align-items:baseline}.pad .hl li::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-.1rem)}
 .cham{display:inline-flex;align-items:center;gap:1rem;margin-top:2rem;background:var(--ink9);color:#fff;padding:1rem 1.6rem;font-size:.9rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;clip-path:polygon(0 0,100% 0,100% 70%,93% 100%,0 100%);transition:background .25s,color .25s}
 .cham:hover{background:var(--accent);color:var(--ink)}
-.portrait{position:relative;height:30rem;margin:0 -1.5rem;--y:2rem}
-@media (min-width:1024px){.portrait{margin:0 -2rem 0 0;height:42rem}}
+.portrait{position:relative;height:30rem;--y:2rem}
+@media (min-width:1024px){.portrait{height:42rem}}
 .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
-.band{position:relative;margin:0 -1.5rem;background:var(--ink9);color:#fff;padding:2.5rem 1.5rem 3rem;--eyec:var(--accent)}
-@media (min-width:640px){.band{margin:0 -2rem;padding:2.5rem 2rem 3rem}}
+.band{position:relative;background:var(--ink9);color:#fff;padding:2.5rem 1.5rem 3rem;--eyec:var(--accent)}
+@media (min-width:640px){.band{padding:2.5rem 2rem 3rem}}
 .band .hd{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}
 .band .hd p:last-child{font-size:.85rem;color:var(--steel)}
 .days{margin-top:2rem;display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative;isolation:isolate}
@@ -371,12 +365,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 <header class="bar" id="bar" aria-label="Site header">
   <a class="logo" href="#top"><i></i>Leslie’s Muddy Paws</a>
   <nav aria-label="Sections"><a href="#work">Services</a><a href="#process">Groom day</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
-  <div class="go"><a class="tel" href="tel:+13374765064">(337) 476-5064</a><button data-open="est">Book a groom</button><a class="callm" href="tel:+13374765064">Call</a></div>
+  <div class="go"><a class="tel" href="tel:+13374765064">(337) 476-5064</a><button data-open="est">Book a groom</button><a class="callm" href="tel:+13374765064">Call</a><button class="burg" data-open="sheet" aria-label="Open menu"><i></i><i></i></button></div>
 </header>
 
 <main>
 <div class="stack" id="stack">
-  <div class="layer l0"><div class="inner">
   <section class="hero" id="top">
     <canvas class="ct" id="ct1" aria-hidden="true"></canvas>
     <div class="ramp"></div>
@@ -404,7 +397,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
         </div>
         <div class="pans" data-rv data-gate>
           <div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
-            <p class="eye">Hours</p><dl><dt>Opens</dt><dd>7:30 AM</dd><dt>Full week</dt><dd>Call for hours</dd></dl><a class="ph" href="tel:+13374765064">(337) 476-5064</a></div>
+            <p class="eye">Find us</p><dl><dt>Address</dt><dd>2500 Maplewood Dr, Suite 1</dd><dt>City</dt><dd>Sulphur, LA 70663</dd></dl><a class="ph" href="tel:+13374765064">(337) 476-5064</a></div>
           <div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
             <p class="eye">On Google</p><dl class="st3"><div><dt>Rating</dt><dd>4.7</dd></div><div><dt>Reviews</dt><dd>48</dd></div><div><dt>Five star</dt><dd>43</dd></div></dl></div>
           <div class="pan"><svg class="br tr"><use href="#brk"/></svg><svg class="br btl"><use href="#brk"/></svg><svg class="br bl"><use href="#brk"/></svg><svg class="br brr"><use href="#brk"/></svg>
@@ -421,11 +414,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
       <div class="mstats" aria-label="Google rating"><div><b>4.7</b><span>Rating</span></div><div><b>48</b><span>Reviews</span></div><div><b>43</b><span>Five star</span></div></div>
     </div>
   </section>
-  </div><div class="shade"></div></div>
 
-  <div class="layer l1"><div class="inner">
   <section class="work" id="work">
-    <canvas class="seam" data-carry="light" aria-hidden="true"></canvas>
     <canvas class="ht" id="ht" aria-hidden="true"></canvas>
     <p class="eye" data-rv style="margin-bottom:1rem">Groom menu</p>
     <h2 class="D" data-split="words">Muddy in. Fluffy out.</h2>
@@ -441,13 +431,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
     <div class="pan calc" id="prices" data-rv style="margin-top:1rem;background:rgb(48 34 26/.9);color:#fff"><svg class="br tr" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br btl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br bl" style="color:var(--accent)"><use href="#brk"/></svg><svg class="br brr" style="color:var(--accent)"><use href="#brk"/></svg>
       <label><span>Service</span><select id="cp"><option value="35,45,60,75">Bath and brush</option><option value="55,70,85,100" selected>Full groom</option><option value="60,70,85,105">Bath plus de shedding</option></select></label>
       <label><span>Size: <b id="cs">Medium, 21 to 50 lb</b></span><input type="range" id="cr" min="0" max="3" step="1" value="1" aria-label="Dog size"></label>
-      <p class="out" id="co">$70<small>Sample price for this preview. The final price depends on coat and condition, confirmed when you book.</small></p>
+      <p class="out" id="co">$70<small>Prices shown are examples. The final price depends on coat and condition.</small></p>
     </div>
   </section>
-  </div><div class="shade"></div></div>
 
   <section class="tl" id="process">
-    <canvas class="seam" data-carry="light" aria-hidden="true" style="height:22svh"></canvas>
     <h2 class="D"><span data-split="words">From muddy</span><span data-split="words" style="--d:80ms">to fluffy.</span></h2>
     <div class="rail" id="rail"><svg id="railsvg"><line x1="8" y1="0" x2="8" y2="100%" stroke="rgb(255 255 255/.2)" stroke-dasharray="6 6"/><rect id="thread" x="7.5" y="0" width="1" height="0" fill="#fff"/><circle id="mark" cx="0" cy="0" r="5" fill="#3cc4bd"/></svg></div>
     <div class="rows" id="rows">
@@ -461,7 +449,6 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
 </div>
 
 <section class="pad" id="reviews">
-  <canvas class="seam" data-carry="dark" aria-hidden="true" style="height:24svh"></canvas>
   <canvas class="ct" id="ct2" aria-hidden="true"></canvas>
   <div class="g">
     <div>
@@ -501,7 +488,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
     </div>
     <div class="qa">
       <details data-rv style="--i:0" open><summary>How do I book a groom?<span class="pm" aria-hidden="true"></span></summary><p>Call or text (337) 476-5064, or use the booking form on this page. It opens a text message with your pup’s details ready to send.</p></details>
-      <details data-rv style="--i:1"><summary>What are your hours?<span class="pm" aria-hidden="true"></span></summary><p>Google lists a 7:30 AM opening. Hours change through the week, so call for hours before you drive over.</p></details>
+      <details data-rv style="--i:1"><summary>What are your hours?<span class="pm" aria-hidden="true"></span></summary><p>Hours are listed at the bottom of this page under Hours. You can also call (337) 476-5064 before you drive over.</p></details>
       <details data-rv style="--i:2"><summary>How long does a groom take?<span class="pm" aria-hidden="true"></span></summary><p>Most baths take about one to two hours and full grooms about two to three, depending on size, coat and how relaxed your pup feels.</p></details>
       <details data-rv style="--i:3"><summary>My dog gets nervous. Is that okay?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Nervous pups get a slower pace, quiet breaks and plenty of patience. Tell us about any worries when you book so we can plan around them.</p></details>
       <details data-rv style="--i:4"><summary>Do you groom doodles and poodles?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Reviews mention giant golden doodles, maltipoos, standard and toy poodles and Maltese. Curly coats are booked as a full groom.</p></details>
@@ -518,7 +505,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:10
     <div><h4>Visit</h4><p><a href="tel:+13374765064">(337) 476-5064</a><br><a class="em" href="mailto:Lesliesmuddypaws@gmail.com">Lesliesmuddypaws@gmail.com</a><br>2500 Maplewood Dr, Suite 1<br>Sulphur, LA 70663</p>
       <button class="cta" data-open="est"><svg class="f" viewBox="0 0 220 50" preserveAspectRatio="none"><path d="M220 42L212.932 50H0V0H220V42Z" fill="#3e2d21"/><path class="fl" d="M220 42L212.932 50H0V0H220V42Z" fill="var(--accent)"/><path d="M205 49.5H213L219.5 42V36M212 .5H219.5V7M8 .5H.5V7M7.5 49.5H.5V42.5" fill="none" stroke="var(--accent)"/></svg><span>Book a groom</span><svg class="ar"><use href="#arw"/></svg></button></div>
     <nav aria-label="Footer"><h4>Pages</h4><a href="#work">Services</a><a href="#process">Groom day</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
-    <div><h4>Hours</h4><p>Opens 7:30 AM<br>Call for hours</p><h4 style="margin-top:1.5rem">Find us</h4><p><a href="https://www.google.com/maps/place/Leslie's+Muddy+Paws+Dog+Spa+LLC/@30.2279209,-93.3485433,17z/data=!3m1!4b1!4m6!3m5!1s0x863b8f38c5de398d:0x58a54187167b73b8!8m2!3d30.2279209!4d-93.3485433!16s%2Fg%2F11j320xvkd" target="_blank" rel="noopener">Google Maps ↗</a></p></div>
+    <div><h4>Hours</h4><p>Opens 7:30 AM. Call for full hours.</p><h4 style="margin-top:1.5rem">Find us</h4><p><a href="https://www.google.com/maps/place/Leslie's+Muddy+Paws+Dog+Spa+LLC/@30.2279209,-93.3485433,17z/data=!3m1!4b1!4m6!3m5!1s0x863b8f38c5de398d:0x58a54187167b73b8!8m2!3d30.2279209!4d-93.3485433!16s%2Fg%2F11j320xvkd" target="_blank" rel="noopener">Google Maps ↗</a></p></div>
   </div>
   <div class="lg"><span>© <span data-year>2026</span> Leslie’s Muddy Paws Dog Spa LLC</span><span>Sulphur, Louisiana</span></div>
 </div></footer>
@@ -754,34 +741,6 @@ function contour(cv, colour, alpha) {
 }
 contour($('#ct1'), '#e3d7c3', .95); contour($('#ct2'), 'rgba(43,30,21,.08)', 1); contour($('#ct3'), 'rgba(255,255,255,.08)', 1);
 
-/* ---------- chequered dissolve seams ---------- */
-const noise = (x, y) => { let h = Math.imul(x, 374761393) + Math.imul(y, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
-document.querySelectorAll('canvas.seam').forEach((cv) => {
-  const ctx = cv.getContext('2d'); const light = cv.dataset.carry === 'light'; const host = cv.parentElement;
-  let lastP = -1;
-  const render = (p) => {
-    const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); if (cv.width !== Math.round(r.width * d)) { cv.width = r.width * d; cv.height = r.height * d; }
-    ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, r.width, r.height);
-    const CELL = innerWidth < 640 ? 16 : 24, cols = Math.ceil(r.width / CELL), rows = Math.ceil(r.height / CELL), lift = p * 2;
-    const surf = light ? '#f4ede2' : '#2b1e15';
-    for (let y = 0; y < rows; y++) { const depth = y / Math.max(1, rows - 1) + lift; if (depth > 1) break; const solid = depth <= .16; const fade = clamp01(1 - (depth - .16) / .84); if (!solid && fade <= 0) break;
-      for (let x = 0; x < cols; x++) { if (!solid) { if ((x + y) % 2) continue; if (noise(x, y) > fade) continue; } ctx.fillStyle = !solid && noise(x + 101, y + 57) < .06 ? '#3cc4bd' : surf; ctx.fillRect(x * CELL, y * CELL, CELL, CELL); } }
-  };
-  const loop = () => { const r = host.getBoundingClientRect(); const p = clamp01(1 - r.top / innerHeight); if (Math.abs(p - lastP) > .002) { lastP = p; render(p); } requestAnimationFrame(loop); };
-  requestAnimationFrame(loop);
-});
-
-/* ---------- sticky stack recede ---------- */
-const layers = [...document.querySelectorAll('.layer')];
-const pinned = layers.map((l, i) => ({ inner: l.querySelector('.inner'), shade: l.querySelector('.shade'), next: layers[i + 1] || $('#process') }));
-const phone = matchMedia('(max-width: 639px)');
-const recede = () => { const vh = innerHeight || 1, shrink = phone.matches ? 0 : .1;
-  for (const { inner, shade, next } of pinned) { const p = clamp01(1 - next.getBoundingClientRect().top / vh);
-    inner.style.transform = p > 0 && shrink > 0 ? `scale(${1 - shrink * p})` : ''; shade.style.opacity = .55 * p; inner.style.visibility = p >= 1 ? 'hidden' : 'visible'; } };
-const pinTop = () => layers.forEach((l) => { l.style.top = Math.min(0, innerHeight - l.offsetHeight) + 'px'; });
-new ResizeObserver(pinTop).observe(document.body); addEventListener('resize', pinTop); pinTop();
-let rq = false; addEventListener('scroll', () => { if (!rq) { rq = true; requestAnimationFrame(() => { rq = false; recede(); }); } }, { passive: true }); recede();
-
 /* ---------- halftone dots with cursor reticle ---------- */
 (function halftone() {
   const cv = $('#ht'), ctx = cv.getContext('2d'); let w = 0, h = 0, mx = -999, my = -999, vis = false;
@@ -800,7 +759,7 @@ let rq = false; addEventListener('scroll', () => { if (!rq) { rq = true; request
   requestAnimationFrame(draw);
 })();
 
-/* ---------- sample price picker ---------- */
+/* ---------- price picker ---------- */
 const cp = $('#cp'), cr = $('#cr'), cs = $('#cs'), co = $('#co');
 const SIZES = ['Small, up to 20 lb', 'Medium, 21 to 50 lb', 'Large, 51 to 90 lb', 'Giant, over 90 lb'];
 const calc = () => { const p = cp.value.split(',').map(Number), s = +cr.value; cs.textContent = SIZES[s]; co.firstChild.textContent = `$${p[s]}${s === 3 ? '+' : ''}`; };

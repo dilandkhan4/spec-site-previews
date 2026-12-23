@@ -119,6 +119,8 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 .hbg{position:absolute;inset:0;z-index:0}
 .hbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.08);transition:transform 2.4s var(--eo)}
 .ready .hbg img{transform:scale(1)}
+@media (max-width:1023px){.hbg img{object-position:50% 0%}
+  .vig{background:linear-gradient(to bottom,rgba(27,25,23,.6) 0%,rgba(27,25,23,.86) 30%,rgba(27,25,23,.93) 60%,rgba(27,25,23,.96) 100%)}}
 .vig{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(27,25,23,.9),rgba(27,25,23,.62) 48%,rgba(27,25,23,.3)),linear-gradient(to top,rgba(27,25,23,.75),rgba(27,25,23,0) 42%)}
 .wmk{position:absolute;left:0;right:0;bottom:6rem;z-index:1;text-align:center;pointer-events:none;user-select:none;font-family:"Archivo",sans-serif;font-weight:800;line-height:1;font-size:15rem;color:rgba(255,255,255,.06);white-space:nowrap;letter-spacing:-.02em}
 @media (max-width:1023px){.wmk{display:none}}
@@ -139,7 +141,7 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 @media (min-width:1024px){.hcard,.part{width:20rem}}
 .hcard .row{display:flex;gap:.5rem;cursor:pointer}
 .hcard .tile{aspect-ratio:1;width:6rem;display:grid;place-items:center;border-radius:var(--rctl);background:var(--ink);font-size:1.875rem;color:#fff;overflow:hidden;position:relative;flex:none}
-.hcard .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.hcard .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hcard .tile .ic{position:relative}
 .hcard .pn{flex:1;border-radius:var(--rctl);background:rgba(242,237,230,.9);padding:.75rem;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
 .hcard .slot{position:relative;min-height:3.4rem}
@@ -163,33 +165,19 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 /* about */
 .about{display:grid;gap:3rem;align-items:center;padding-block:5rem}
 @media (min-width:1024px){.about{grid-template-columns:1fr 1fr;padding-block:6.5rem}}
-.gb{position:relative;min-height:14rem;overflow:hidden}
-@media (min-width:1024px){.gb{min-height:20rem}}
-.gb .big{position:absolute;left:-1rem;top:50%;transform:translateY(-50%);font-size:12rem;color:rgba(168,64,44,.09)}
-@media (min-width:640px){.gb .big{font-size:16rem}}@media (min-width:1024px){.gb .big{left:-1.5rem;font-size:20rem}}
-.gb .ft{position:absolute;bottom:0;left:0;display:flex;align-items:center;gap:.75rem;font-size:.875rem;color:rgba(27,25,23,.7);--y:12px}
-.gb .ft .ic{font-size:1.5rem;color:var(--accent)}.gb .ft span{max-width:16rem}
+.gb{display:flex;flex-direction:column;gap:1.5rem;align-self:start}
+.gb .ft{max-width:24rem;font-family:"Archivo",sans-serif;font-size:1.75rem;font-weight:700;line-height:1.2;letter-spacing:-.02em;color:var(--ink);--y:12px}
+@media (min-width:1024px){.gb .ft{font-size:2.25rem}}
 .stm{display:flex;flex-direction:column;gap:2.5rem}
 .stm h2{font-family:"Onest",sans-serif;font-size:1.5rem;font-weight:500;line-height:1.38;letter-spacing:-.01em}
 @media (min-width:640px){.stm h2{font-size:1.875rem}}
 .stm h2 .mu{color:var(--muted)}
 .stm .fr{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;border-top:1px solid var(--line);padding-top:1.5rem;--y:12px;--d:120ms}
 .stm .fr small{display:block;font-size:.875rem;color:rgba(27,25,23,.45);margin-bottom:.5rem}
-.soc{display:flex;gap:.5rem}.soc a{width:2.25rem;height:2.25rem;border-radius:999px;display:grid;place-items:center;font-size:.875rem;font-weight:600;background:var(--surface);color:rgba(27,25,23,.75);transition:transform .3s var(--es)}
-.soc a:hover{transform:scale(1.12)}.soc a.ac{background:var(--accent);color:#fff}
+.flines{display:grid;gap:.35rem;font-size:.95rem;color:var(--ink)}.flines a{border-bottom:1px solid var(--line);transition:border-color .3s}.flines a:hover{border-color:var(--accent)}
 
-/* band */
-.band{display:flex;flex-direction:column;gap:.75rem;padding-block:1.5rem}
-@media (min-width:640px){.band{flex-direction:row;gap:1rem}}
-.band li{flex:1;--y:24px;--d:calc(var(--i)*70ms)}
-.band div{display:grid;place-items:center;height:5.5rem;border-radius:999px;font-family:"Archivo",sans-serif;font-size:1.75rem;font-weight:700;letter-spacing:-.01em;transition:transform .35s var(--es)}
-@media (min-width:640px){.band div{height:9rem;font-size:2.25rem}}
-.band div:hover{transform:scale(1.03)}
-.band .v1{background:var(--surface)}.band .v2{background:linear-gradient(to bottom right,var(--af),var(--at));color:#fff}.band .v3{background:var(--ink);color:#fff;font-size:2.25rem}.band .v4{background:var(--surface2);color:rgba(27,25,23,.55)}
-@media (min-width:640px){.band .v3{font-size:3rem}}
-
-/* sample projects */
-.works{padding:3.5rem 0 5rem}@media (min-width:1024px){.works{padding-bottom:6rem}}
+/* projects */
+.works{padding-top:5rem;padding-bottom:5rem}@media (min-width:640px){.works{padding-inline:40px}}@media (min-width:1024px){.works{padding-bottom:6rem}}
 .ctr{text-align:center}.ctr .eb{border:1px solid var(--line);border-radius:999px;padding:.375rem 1rem}
 .works h2,.svc h2,.insp h2,.rv h2,.area h2,.faqg h2{font-size:2.25rem;font-weight:700;letter-spacing:-.025em;line-height:1.05;--d:60ms}
 @media (min-width:640px){.works h2,.svc h2,.insp h2,.rv h2,.area h2,.faqg h2{font-size:3rem}}
@@ -213,7 +201,7 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 .wc p{margin-top:.5rem;max-width:28rem;font-size:.875rem;color:rgba(255,255,255,.75)}
 .tags{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}.tags span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.45rem .95rem;font-size:.8rem}
 
-/* services with sample prices */
+/* services with prices */
 .svc{padding-block:4.5rem}@media (min-width:1024px){.svc{padding-block:6rem}}
 .svc .hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;margin:1.25rem 0 2.5rem}
 .svc h2{max-width:16ch}
@@ -243,14 +231,14 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 .insp .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .insp .ph figcaption{position:absolute;left:1rem;right:1rem;bottom:1rem;border-radius:var(--rcs);background:rgba(27,25,23,.88);color:#fff;padding:1rem 1.2rem;font-size:.85rem;line-height:1.45}
 .insp .ph figcaption b{display:block;font-size:1rem;margin-bottom:.15rem}
-.insp h2{margin:1.1rem 0 1rem;max-width:15ch}
-.insp .in{max-width:34rem;color:rgba(27,25,23,.62);font-size:.95rem}
+.insp h2{margin:1.1rem 0 1rem;max-width:15ch;color:var(--ink)}
+.insp .insp-intro{max-width:34rem;color:rgba(27,25,23,.62);font-size:.95rem}
 .steps{margin-top:2.25rem;display:grid;gap:.85rem}
 .steps li{display:grid;grid-template-columns:3rem 1fr;gap:1.1rem;align-items:start;border-radius:var(--rcs);background:#fff;padding:1.4rem 1.4rem 1.5rem;box-shadow:0 0 0 1px var(--line);--y:20px;--d:calc(var(--i)*70ms)}
 .steps .nb{width:3rem;height:3rem;border-radius:999px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
 .steps li:nth-child(2) .nb,.steps li:nth-child(4) .nb{background:var(--accent)}
-.steps h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
-.steps p{margin-top:.35rem;font-size:.9rem;color:rgba(27,25,23,.62);line-height:1.5}
+.steps h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;line-height:1.2;color:var(--ink)}
+.steps p{margin-top:.35rem;font-size:.9rem;color:rgba(27,25,23,.72);line-height:1.5}
 
 /* storm season */
 .storm{padding-block:4.5rem 0}
@@ -295,10 +283,10 @@ h1,h2,h3,.brand,.loader .wm,.fcols .bl{font-family:"Archivo","Onest",sans-serif}
 @media (min-width:640px){.hls{grid-template-columns:1fr 1fr}}
 .hls div{border-radius:var(--rcs);border:1px solid var(--line);padding:1.1rem 1.25rem;font-size:.95rem;font-weight:500;--y:16px}
 .hls small{display:block;margin-top:.45rem;font-size:.75rem;font-weight:400;color:rgba(27,25,23,.5)}
-.mapw{border-radius:var(--rc);overflow:hidden;min-height:26rem;position:relative;background:var(--surface);--y:24px}
+.mapw{border-radius:var(--rc);overflow:hidden;min-height:26rem;position:relative;background:var(--surface);display:flex;flex-direction:column;--y:24px}
 @media (min-width:1024px){.mapw{position:sticky;top:6.5rem;height:calc(100svh - 9rem);max-height:44rem}}
-.mapw iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) sepia(.08) contrast(1.05)}
-.mapw .lab{position:absolute;left:1rem;bottom:1rem;right:1rem;border-radius:var(--rcs);background:rgba(250,248,244,.94);backdrop-filter:blur(10px);padding:1rem 1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1rem;align-items:center;font-size:.875rem}
+.mapw iframe{position:relative;display:block;flex:1;width:100%;min-height:20rem;border:0;filter:grayscale(.35) sepia(.08) contrast(1.05)}
+.mapw .lab{position:relative;flex:none;background:var(--surface);border-top:1px solid var(--line);padding:1rem 1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1rem;align-items:center;font-size:.875rem}
 .mapw .lab b{display:block;font-weight:600}
 
 /* service area */
@@ -417,7 +405,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
   <a href="#home" class="brand"><svg class="ic"><use href="#lg"/></svg>Sanchez Roofing</a>
   <nav class="pnav" aria-label="Primary"><a href="#works">Work</a><a href="#services">Services</a><a href="#inspection">Inspection</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a></nav>
   <div class="r">
-    <div class="chip"><span>Mount Vernon</span><b class="tm"></b><i>•</i><span>Opens 8 AM</span></div>
+    <div class="chip"><span>Mount Vernon</span><b class="tm"></b></div>
     <a class="hcall" href="tel:+19032850101"><svg class="ic"><use href="#ph"/></svg><span class="n">(903) 285-0101</span><span class="s">Call</span></a>
     <button class="hest" data-open="rq">Free estimate</button>
     <button class="mbtn" data-open="nm" aria-label="Open menu"><span><svg class="ic"><use href="#grid"/></svg><em>Menu</em></span></button>
@@ -440,7 +428,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
     <div class="hr">
       <div class="hcard" data-rv data-gate>
         <div class="row" id="hc">
-          <div class="tile"><img src="https://images.unsplash.com/photo-1643225523483-e2c434191bba?auto=format&fit=crop&w=240&h=240&q=70" alt="Roofer working on shingles"><svg class="ic"><use href="#lg"/></svg></div>
+          <div class="tile"><img src="https://images.unsplash.com/photo-1643225523483-e2c434191bba?auto=format&fit=crop&w=240&h=240&q=70" alt="Roofer working on shingles"></div>
           <div class="pn"><div class="slot" id="slot"></div>
             <div class="bt"><div class="dsh" id="dsh"><i class="on"></i><i></i><i></i></div><div class="cb"><button id="hp" aria-label="Previous"><svg class="ic" style="transform:rotate(180deg)"><use href="#arr"/></svg></button><button id="hn" aria-label="Next"><svg class="ic"><use href="#arr"/></svg></button></div></div>
           </div>
@@ -452,49 +440,42 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
       </div>
     </div>
   </div>
-  <div class="shell"><div class="status" data-rv data-gate><span>Opens 8 AM, call for hours</span><span class="c">300 Keith St, Mount Vernon, TX</span><span>Scroll to explore ↓</span></div></div>
+  <div class="shell"><div class="status" data-rv data-gate><span>Free roof estimates</span><span class="c">300 Keith St, Mount Vernon, TX</span><span>Scroll to explore ↓</span></div></div>
 </section>
 
 <section id="about"><div class="shell about">
-  <div class="gb"><svg class="ic big" aria-hidden="true"><use href="#lg"/></svg><p class="eb" style="position:relative">Who we are</p>
-    <div class="ft" data-rv><svg class="ic"><use href="#pin"/></svg><span>Based on Keith St in Mount Vernon, working across Franklin County and nearby towns.</span></div></div>
+  <div class="gb"><p class="eb">Who we are</p>
+    <p class="ft" data-rv>Based on Keith St in Mount Vernon, working across Franklin County and nearby towns.</p></div>
   <div class="stm">
     <h2 data-rv>Sanchez Roofing is a local crew for new roofs and repairs, <span class="mu">from storm and wind damage to leaks, skylights, metal roofs and gutters, with honest estimates and work that shows up on time.</span></h2>
     <div class="fr" data-rv>
-      <div><small>Find us</small><div class="soc"><a class="ac" href="https://www.google.com/maps/place/Sanchez+Roofing+Inc/@33.1863354,-95.2250784,17z/data=!3m1!4b1!4m6!3m5!1s0x864a0fd64f8c06c3:0xf746196a901225e6!8m2!3d33.1863354!4d-95.2250784!16s%2Fg%2F11b7hhwp09" target="_blank" rel="noopener" aria-label="Google profile">G</a><a href="tel:+19032850101" aria-label="Call"><svg class="ic"><use href="#ph"/></svg></a><a href="#reviews" aria-label="Map"><svg class="ic"><use href="#pin"/></svg></a></div></div>
+      <div><small>Find us</small><ul class="flines"><li>300 Keith St, Mount Vernon, TX 75457</li><li><a href="tel:+19032850101">(903) 285-0101</a></li><li><a href="https://www.google.com/maps/place/Sanchez+Roofing+Inc/@33.1863354,-95.2250784,17z/data=!3m1!4b1!4m6!3m5!1s0x864a0fd64f8c06c3:0xf746196a901225e6!8m2!3d33.1863354!4d-95.2250784!16s%2Fg%2F11b7hhwp09" target="_blank" rel="noopener">Google profile and reviews ↗</a></li></ul></div>
       <a class="btn outline" href="tel:+19032850101">Call (903) 285-0101 <span class="bg"><svg class="ic"><use href="#aur"/></svg></span></a>
     </div>
   </div>
 </div></section>
 
-<section><ul class="shell band">
-  <li data-rv style="--i:0"><div class="v1">Inspect</div></li>
-  <li data-rv style="--i:1"><div class="v2">Repair</div></li>
-  <li data-rv style="--i:2"><div class="v3"><svg class="ic"><use href="#arr"/></svg></div></li>
-  <li data-rv style="--i:3"><div class="v4">Protect</div></li>
-</ul></section>
-
 <section id="works"><div class="shell works">
-  <div class="ctr"><p class="eb" data-rv>Sample projects</p><h2 data-split="lines" data-lines="The kind of work we do">The kind of work we do</h2><p class="sub" data-rv>Example jobs to show the range. Photos are stock images for this preview.</p></div>
+  <div class="ctr"><p class="eb" data-rv>Our work</p><h2 data-split="lines" data-lines="The kind of work we do">The kind of work we do</h2><p class="sub" data-rv>Example jobs from roof to gutter. Photos shown are stock images.</p></div>
   <ul class="wgrid">
-    <li data-rv style="--i:0"><a class="wc" href="#" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?auto=format&fit=crop&w=1200&q=70" alt="Roofers installing a new roof"><div class="mt"><span>Roof replacement</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Full tear off, new roof</h3><p>Old layers stripped to the deck, soft spots replaced, new underlayment and architectural shingles, then a magnet sweep for nails.</p><div class="tags"><span>Tear off</span><span>Decking</span><span>Cleanup</span></div></div></a></li>
-    <li data-rv style="--i:1"><a class="wc" href="#" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=1200&q=70" alt="Roofing work on a house"><div class="mt"><span>Storm repair</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Wind and hail repair</h3><p>Lifted and missing shingles replaced, flashing resealed and the roof dried in before the next round of rain.</p><div class="tags"><span>Storm damage</span><span>Flashing</span></div></div></a></li>
-    <li data-rv style="--i:2"><a class="wc" href="#" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1200&q=70" alt="Hands fastening metal roofing"><div class="mt"><span>Metal roofing</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Metal roof repair</h3><p>Loose screws, worn washers and damaged panels replaced on homes, barns and lake houses.</p><div class="tags"><span>Panels</span><span>Fasteners</span><span>Trim</span></div></div></a></li>
-    <li data-rv style="--i:3"><a class="wc" href="#" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1758158452965-ef267a639880?auto=format&fit=crop&w=1200&q=70" alt="Tan two story farmhouse with a wrap around porch"><div class="mt"><span>Gutters and leaks</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Porch roof and gutters</h3><p>A porch leak traced to a failed valley, new gutters hung with downspouts that carry water away from the foundation.</p><div class="tags"><span>Leak repair</span><span>Gutters</span></div></div></a></li>
+    <li data-rv style="--i:0"><a class="wc" href="#rq" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?auto=format&fit=crop&w=1200&q=70" alt="Roofers installing a new roof"><div class="mt"><span>Roof replacement</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Full tear off, new roof</h3><p>Old layers stripped to the deck, soft spots replaced, new underlayment and architectural shingles, then a magnet sweep for nails.</p><div class="tags"><span>Tear off</span><span>Decking</span><span>Cleanup</span></div></div></a></li>
+    <li data-rv style="--i:1"><a class="wc" href="#rq" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=1200&q=70" alt="Roofing work on a house"><div class="mt"><span>Storm repair</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Wind and hail repair</h3><p>Lifted and missing shingles replaced, flashing resealed and the roof dried in before the next round of rain.</p><div class="tags"><span>Storm damage</span><span>Flashing</span></div></div></a></li>
+    <li data-rv style="--i:2"><a class="wc" href="#rq" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?auto=format&fit=crop&w=1200&q=70" alt="Hands fastening metal roofing"><div class="mt"><span>Metal roofing</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Metal roof repair</h3><p>Loose screws, worn washers and damaged panels replaced on homes, barns and lake houses.</p><div class="tags"><span>Panels</span><span>Fasteners</span><span>Trim</span></div></div></a></li>
+    <li data-rv style="--i:3"><a class="wc" href="#rq" data-open="rq"><img loading="lazy" src="https://images.unsplash.com/photo-1758158452965-ef267a639880?auto=format&fit=crop&w=1200&q=70" alt="Tan two story farmhouse with a wrap around porch"><div class="mt"><span>Gutters and leaks</span><span class="bdg"><svg class="ic"><use href="#aur"/></svg></span></div><div class="bb"><h3>Porch roof and gutters</h3><p>A porch leak traced to a failed valley, new gutters hung with downspouts that carry water away from the foundation.</p><div class="tags"><span>Leak repair</span><span>Gutters</span></div></div></a></li>
   </ul>
 </div></section>
 
 <section id="services"><div class="shell svc">
   <p class="eb" data-rv>Services</p>
-  <div class="hd"><h2 data-split="lines" data-lines="What we do,|with sample prices">What we do, with sample prices</h2><p data-rv>Every estimate is written after a look at your roof. The prices below are sample figures for this preview.</p></div>
+  <div class="hd"><h2 data-split="lines" data-lines="What we do,|and what it costs">What we do, and what it costs</h2><p data-rv>Every estimate is written after a look at your roof, with photos of what we found.</p></div>
   <ul>
-    <li data-rv style="--i:0"><a href="#" data-open="rq"><span class="ix">01</span><div><h3>Roof replacement</h3><p class="ds">Full tear off to a finished ridge with architectural shingles, usually one to two days.</p></div><span class="pr">From $8,900<small>Sample price</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
-    <li data-rv style="--i:1"><a href="#" data-open="rq"><span class="ix">02</span><div><h3>Roof repairs</h3><p class="ds">Leaks, skylights, flashing, vents and missing shingles fixed at the source.</p></div><span class="pr">From $325<small>Sample price</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
-    <li data-rv style="--i:2"><a href="#" data-open="rq"><span class="ix">03</span><div><h3>Storm and hail inspections</h3><p class="ds">A roof walk after wind or hail, with photos of anything we find.</p></div><span class="pr">Free<small>Sample price</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
-    <li data-rv style="--i:3"><a href="#" data-open="rq"><span class="ix">04</span><div><h3>Metal roofing</h3><p class="ds">New metal roofs and metal roof repair for homes, shops, barns and porches.</p></div><span class="pr">From $8.50<small>Per sq ft, sample</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
-    <li data-rv style="--i:4"><a href="#" data-open="rq"><span class="ix">05</span><div><h3>Gutters</h3><p class="ds">Seamless gutters, downspouts and gutter repair that keep water off the fascia.</p></div><span class="pr">From $9<small>Per foot, sample</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
+    <li data-rv style="--i:0"><a href="#rq" data-open="rq"><span class="ix">01</span><div><h3>Roof replacement</h3><p class="ds">Full tear off to a finished ridge with architectural shingles, usually one to two days.</p></div><span class="pr">From $8,900</span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
+    <li data-rv style="--i:1"><a href="#rq" data-open="rq"><span class="ix">02</span><div><h3>Roof repairs</h3><p class="ds">Leaks, skylights, flashing, vents and missing shingles fixed at the source.</p></div><span class="pr">From $325</span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
+    <li data-rv style="--i:2"><a href="#rq" data-open="rq"><span class="ix">03</span><div><h3>Storm and hail inspections</h3><p class="ds">A roof walk after wind or hail, with photos of anything we find.</p></div><span class="pr">Free<small>No charge</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
+    <li data-rv style="--i:3"><a href="#rq" data-open="rq"><span class="ix">04</span><div><h3>Metal roofing</h3><p class="ds">New metal roofs and metal roof repair for homes, shops, barns and porches.</p></div><span class="pr">From $8.50<small>Per sq ft</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
+    <li data-rv style="--i:4"><a href="#rq" data-open="rq"><span class="ix">05</span><div><h3>Gutters</h3><p class="ds">Seamless gutters, downspouts and gutter repair that keep water off the fascia.</p></div><span class="pr">From $9<small>Per foot</small></span><span class="ar"><svg class="ic"><use href="#aur"/></svg></span></a></li>
   </ul>
-  <p class="fine">Sample prices for this preview. Final pricing depends on roof size, pitch and materials.</p>
+  <p class="fine">Prices shown are examples. Final pricing depends on roof size, pitch and materials.</p>
 </div></section>
 
 <section id="inspection"><div class="shell"><div class="inspw"><div class="shell insp">
@@ -502,7 +483,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
   <div>
     <p class="eb" data-rv>Roof inspection</p>
     <h2 data-split="lines" data-lines="How an inspection|works with us">How an inspection works with us</h2>
-    <p class="in" data-rv>Whether it is a drip in the hallway or a roof that took a beating in the last storm, every job starts the same way.</p>
+    <p class="insp-intro" data-rv>Whether it is a drip in the hallway or a roof that took a beating in the last storm, every job starts the same way.</p>
     <ol class="steps">
       <li data-rv style="--i:0"><span class="nb">01</span><div><h3>Call or text</h3><p>Tell us what you are seeing: a leak, missing shingles, dents after hail or a skylight that drips.</p></div></li>
       <li data-rv style="--i:1"><span class="nb">02</span><div><h3>Roof walk</h3><p>Our crew checks shingles, flashing, vents, valleys, skylights, gutters and soft spots in the decking.</p></div></li>
@@ -549,7 +530,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
   </div>
   <div class="mapw" data-rv>
     <iframe title="Map to Sanchez Roofing in Mount Vernon" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=300%20Keith%20St%2C%20Mt%20Vernon%2C%20TX%2075457&z=14&output=embed"></iframe>
-    <div class="lab"><div><b>300 Keith St, Mt Vernon, TX 75457</b>Opens 8 AM, call for full hours</div><a class="btn dark na" style="padding:.6rem 1rem;font-size:.8rem" href="https://www.google.com/maps/place/Sanchez+Roofing+Inc/@33.1863354,-95.2250784,17z/data=!3m1!4b1!4m6!3m5!1s0x864a0fd64f8c06c3:0xf746196a901225e6!8m2!3d33.1863354!4d-95.2250784!16s%2Fg%2F11b7hhwp09" target="_blank" rel="noopener">Directions</a></div>
+    <div class="lab"><div><b>300 Keith St, Mt Vernon, TX 75457</b>Free estimates across Northeast Texas</div><a class="btn dark na" style="padding:.6rem 1rem;font-size:.8rem" href="https://www.google.com/maps/place/Sanchez+Roofing+Inc/@33.1863354,-95.2250784,17z/data=!3m1!4b1!4m6!3m5!1s0x864a0fd64f8c06c3:0xf746196a901225e6!8m2!3d33.1863354!4d-95.2250784!16s%2Fg%2F11b7hhwp09" target="_blank" rel="noopener">Directions</a></div>
   </div>
 </div></section>
 
@@ -575,7 +556,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
   <div>
     <p class="eb" data-rv>FAQ</p>
     <h2 data-split="lines" data-lines="Good questions,|straight answers">Good questions, straight answers</h2>
-    <p class="tx" data-rv>Sample answers for this preview. Call (903) 285-0101 for anything not covered here.</p>
+    <p class="tx" data-rv>Call (903) 285-0101 for anything not covered here.</p>
   </div>
   <div class="faq">
     <details data-rv style="--i:0" open><summary>Do you charge for an estimate?<i aria-hidden="true">+</i></summary><p>No. Estimates are free. Our crew looks at the roof, takes photos and writes the price down so you can compare it with anyone else.</p></details>
@@ -583,7 +564,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
     <details data-rv style="--i:2"><summary>Can you help with an insurance claim?<i aria-hidden="true">+</i></summary><p>We document storm and wind damage with photos and measurements you can send to your adjuster, and we can meet the adjuster at the house if you want us there.</p></details>
     <details data-rv style="--i:3"><summary>How long does a roof replacement take?<i aria-hidden="true">+</i></summary><p>Most homes are torn off and finished in one to two days, weather permitting. If rain moves in, the roof is dried in and protected before the crew leaves.</p></details>
     <details data-rv style="--i:4"><summary>Do you work on metal roofs?<i aria-hidden="true">+</i></summary><p>Yes. We repair and install metal roofing on homes, shops, barns and lake houses, including loose fasteners, worn washers and damaged panels.</p></details>
-    <details data-rv style="--i:5"><summary>What are your hours?<i aria-hidden="true">+</i></summary><p>The office opens at 8 AM. Call (903) 285-0101 for the full weekly hours or to set a time that works for you.</p></details>
+    <details data-rv style="--i:5"><summary>What are your hours?<i aria-hidden="true">+</i></summary><p>Hours are listed at the bottom of the page under Contact. Call (903) 285-0101 to set a time that works for you.</p></details>
   </div>
 </div></section>
 </main>
@@ -595,7 +576,7 @@ footer .shell{position:relative;z-index:10;padding-top:5rem;padding-bottom:4.5re
     <div><p class="bl"><svg class="ic"><use href="#lg"/></svg>Sanchez Roofing</p><p class="tl">Roofing for Mount Vernon and Northeast Texas. New roofs, repairs, storm damage, metal roofs and gutters.</p></div>
     <div><h4>Services</h4><ul><li><a href="#services">Roof replacement</a></li><li><a href="#services">Roof repairs</a></li><li><a href="#storm">Storm and hail inspections</a></li><li><a href="#services">Metal roofing</a></li><li><a href="#services">Gutters</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#works">Work</a></li><li><a href="#inspection">Inspection</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Service area</a></li><li><a href="https://www.google.com/maps/place/Sanchez+Roofing+Inc/@33.1863354,-95.2250784,17z/data=!3m1!4b1!4m6!3m5!1s0x864a0fd64f8c06c3:0xf746196a901225e6!8m2!3d33.1863354!4d-95.2250784!16s%2Fg%2F11b7hhwp09" target="_blank" rel="noopener">Google profile</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+19032850101">(903) 285-0101</a></li><li><span>300 Keith St, Mt Vernon, TX 75457</span></li><li><span>Opens 8 AM, call for hours</span></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+19032850101">(903) 285-0101</a></li><li><span>300 Keith St, Mt Vernon, TX 75457</span></li><li><span>Opens 8 AM. Call for full hours.</span></li></ul></div>
   </div>
   <div class="lgl"><p>© <span data-year>2026</span> Sanchez Roofing Inc. All rights reserved.</p><p>Mount Vernon, Texas</p></div>
 </div><div class="fwm" aria-hidden="true">SANCHEZ</div></footer>

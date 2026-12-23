@@ -43,11 +43,12 @@ input,textarea{font:inherit;color:inherit}
 .pv-note button{width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:22px;flex:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-:root{--bg:#0c0b0b;--fg:#f5eee4;--surface:#151312;--surface2:#1c1918;--muted:#a39a90;--line:rgba(245,238,228,.1);--line2:rgba(245,238,228,.24);--accent:#d4a289;--accent2:#ecc6b1;--ink:#1a120e;--gutter:2.5rem;--section:7.5rem;--display:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
-@media (max-width:640px){:root{--gutter:16px;--section:4.75rem}}
+:root{--bg:#0c0b0b;--fg:#f5eee4;--surface:#151312;--surface2:#1c1918;--muted:#a39a90;--line:rgba(245,238,228,.1);--line2:rgba(245,238,228,.24);--accent:#d4a289;--accent2:#ecc6b1;--ink:#1a120e;--gutter:2.5rem;--section:5.5rem;--display:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+@media (max-width:640px){:root{--gutter:16px;--section:3.75rem}}
 html,body{overflow-x:clip}
 html{background:var(--bg);scroll-padding-top:5.5rem}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;font-size:1.0625rem;line-height:1.6}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;font-size:1.0625rem;line-height:1.6;font-variant-numeric:lining-nums tabular-nums}
+body *{font-variant-numeric:lining-nums tabular-nums}
 ::selection{background:var(--accent);color:var(--ink)}
 .disp{font-family:var(--display);font-weight:500;letter-spacing:-.005em}
 .eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);line-height:1.2}
@@ -164,7 +165,7 @@ section.pad{padding:var(--section) var(--gutter)}
 .hrow h2{margin-top:1.5rem;max-width:15ch}
 .small{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
 .cards{margin-top:3.5rem;display:grid;gap:3.5rem var(--gutter)}
-@media (min-width:768px){.cards{grid-template-columns:1fr 1fr}.cards li:nth-child(even){margin-top:5rem}}
+@media (min-width:768px){.cards{grid-template-columns:1fr 1fr}.cards li:nth-child(even){margin-top:3rem}}
 .cards li{--y:36px}
 .cards li:nth-child(even){--d:90ms}
 .card .liquid{aspect-ratio:16/11;border-radius:3px;background:var(--surface)}
@@ -180,7 +181,7 @@ section.pad{padding:var(--section) var(--gutter)}
 .card .pr .p{margin-top:.3rem;font-family:var(--display);font-size:2.5rem;line-height:1;color:var(--accent)}
 .card .pr .p small{font-size:.9rem;font-family:var(--sans);color:var(--muted);margin-right:.3rem}
 .card .cat{margin-top:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.22em;color:var(--accent2)}
-.prices{margin-top:5rem;display:grid;gap:0 var(--gutter);border-top:1px solid var(--line2)}
+.prices{margin-top:3.5rem;display:grid;gap:0 var(--gutter);border-top:1px solid var(--line2)}
 @media (min-width:768px){.prices{grid-template-columns:1fr 1fr}}
 .prices li{display:flex;align-items:baseline;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
 .prices li span:first-child{font-size:1.1rem;font-weight:500}
@@ -256,6 +257,11 @@ section.pad{padding:var(--section) var(--gutter)}
 .towns li:not(:last-child)::after{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);margin:0 1.4rem}
 .towns li:first-child{font-style:italic;color:var(--accent)}
 .area-note{margin-top:2rem;max-width:56ch;color:var(--muted)}
+.area{display:grid;gap:2.5rem}
+@media (min-width:1024px){.area{grid-template-columns:7fr 5fr;gap:var(--gutter);align-items:end}.area .towns{font-size:2.6rem}}
+.panel.find .big{font-size:4.5rem}
+@media (max-width:640px){.panel.find .big{font-size:3rem}}
+.panel.find .act{display:flex;flex-wrap:wrap;gap:.75rem}
 
 /* faq */
 .faq{display:grid;gap:3rem}
@@ -287,7 +293,7 @@ section.pad{padding:var(--section) var(--gutter)}
 .visit .btn{display:inline-flex;margin-top:.75rem}
 .map{margin-top:3.5rem;border:1px solid var(--line);border-radius:4px;overflow:hidden;height:22rem;background:var(--surface)}
 .map iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
-.bar{margin-top:5rem;border-top:1px solid var(--line);padding:3rem 0 5rem;display:grid;gap:2.5rem}
+.bar{margin-top:3.5rem;border-top:1px solid var(--line);padding:3rem 0 5rem;display:grid;gap:2.5rem}
 @media (min-width:1024px){.bar{grid-template-columns:6fr 3fr 3fr}.bar .cp{text-align:right}}
 .bar .sig{font-size:3.25rem;line-height:1.1;font-style:italic}
 .bar .sm{margin-top:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
@@ -398,7 +404,7 @@ section.pad{padding:var(--section) var(--gutter)}
       <div class="row"><div><h3>Signature Blowout</h3><p>Shampoo, conditioning and a smooth round brush blowout with lasting volume and shine.</p></div><div class="pr"><p class="t">About 45 min</p><p class="p">$35</p></div></div><p class="cat">Add to any service</p></article></li>
     <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1595475884562-073c30d45670?auto=format&fit=crop&w=1200&q=80" alt="Hands holding hairbrushes, scissors and a tinting brush on white"></div>
       <div class="row"><div><h3>Color, Highlights &amp; Balayage</h3><p>All over color, foils, balayage and blonding, mixed for your skin tone and the upkeep you want.</p></div><div class="pr"><p class="t">2 to 3 hrs</p><p class="p"><small>from</small>$85</p></div></div><p class="cat">Consultation included</p></article></li>
-    <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1774660810725-fb04e002003d?auto=format&fit=crop&w=1200&q=80" alt="Hairstylist creating an updo for a seated client"></div>
+    <li data-rv><article class="card"><div class="liquid" data-liquid="28" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80" alt="Stylist in a denim apron blow drying a client's hair"></div>
       <div class="row"><div><h3>Special Occasion Styling</h3><p>Updos, soft curls and polished looks for weddings, proms, formals and photo days.</p></div><div class="pr"><p class="t">About 60 min</p><p class="p"><small>from</small>$65</p></div></div><p class="cat">Bridal parties welcome</p></article></li>
   </ul>
   <ul class="prices" data-rv>
@@ -410,7 +416,7 @@ section.pad{padding:var(--section) var(--gutter)}
     <li><span>Deep conditioning treatment</span><i></i><b>$25</b></li><li><span>Smoothing treatment</span><i></i><b>$175+</b></li>
     <li><span>Special occasion updo</span><i></i><b>$65+</b></li><li><span>Bridal trial</span><i></i><b>$55</b></li>
   </ul>
-  <p class="fine">Sample prices for this preview. The salon will confirm current rates, and color is quoted after a quick consultation.</p>
+  <p class="fine">Prices shown are examples. Color is quoted after a quick consultation.</p>
 </section>
 
 <section class="pad">
@@ -426,7 +432,7 @@ section.pad{padding:var(--section) var(--gutter)}
 <section class="pad" id="stylists">
   <div class="hrow"><div><p class="eyebrow">Our Stylists</p><h2 class="disp h2" data-split="lines" data-lines="Specialists,|one warm room.">Specialists, one warm room.</h2></div></div>
   <div class="team">
-    <div class="ph" data-rv><div class="liquid" data-liquid="22" data-f="liq2"><img loading="lazy" src="https://images.unsplash.com/photo-1781450090585-1a511b7066d9?auto=format&fit=crop&w=1100&q=80" alt="Modern hair salon interior with stylish chairs and mirrors"></div></div>
+    <div class="ph" data-rv><div class="liquid" data-liquid="22" data-f="liq2"><img loading="lazy" src="https://images.unsplash.com/photo-1774660810725-fb04e002003d?auto=format&fit=crop&w=1100&q=80" alt="Hairstylist creating an updo for a seated client"></div></div>
     <div>
       <p class="lead" data-rv>The team at Salon on Fourth covers every part of the chair, from a quick trim to a full blonde transformation. Reviewers keep coming back to the same words: friendly, sweet and talented.</p>
       <ul class="spec">
@@ -456,7 +462,7 @@ section.pad{padding:var(--section) var(--gutter)}
 </section>
 
 <section class="pad" id="hours">
-  <div class="hrow"><div><p class="eyebrow">Hours &amp; Booking</p><h2 class="disp h2" data-split="lines" data-lines="Three easy ways|to get in.">Three easy ways to get in.</h2></div><p class="small">Opens 9 AM · Call for full hours</p></div>
+  <div class="hrow"><div><p class="eyebrow">Hours &amp; Booking</p><h2 class="disp h2" data-split="lines" data-lines="Three easy ways|to get in.">Three easy ways to get in.</h2></div><p class="small">Online · Phone · Text</p></div>
   <div class="hours">
     <ul class="days" role="tablist" aria-label="Ways to book">
       <li><button role="tab" data-way="0"><span class="i">01</span><span class="d">Book online<small>Pick a service, stylist and time</small></span><span class="r"></span></button></li>
@@ -464,7 +470,7 @@ section.pad{padding:var(--section) var(--gutter)}
       <li><button role="tab" data-way="2"><span class="i">03</span><span class="d">Text a request<small>The salon texts you back</small></span><span class="r"></span></button></li>
     </ul>
     <div class="panel" data-rv>
-      <p class="tag"><i></i><span>Opens 9 AM · Call for full hours</span></p>
+      <p class="tag"><i></i><span>Three ways to book</span></p>
       <div class="swap" id="swap"><p class="big disp" id="big">Book <span>online</span></p><p id="tip">See open times and book your service on the salon's Vagaro page, any time of day.</p></div>
       <div class="act" id="act"><a class="btn rose" href="https://www.vagaro.com/salononfourthllc" target="_blank" rel="noopener">Book online <span class="ar">→</span></a></div>
     </div>
@@ -472,12 +478,22 @@ section.pad{padding:var(--section) var(--gutter)}
 </section>
 
 <section class="pad" id="area">
-  <p class="eyebrow">Service Area</p>
-  <h2 class="disp h2" data-split="lines" data-lines="Worth the drive|from all around.">Worth the drive from all around.</h2>
-  <ul class="towns" data-rv>
-    <li>Leesville</li><li>Fort Johnson area</li><li>DeRidder</li><li>Many</li><li>Anacoco</li><li>New Llano</li>
-  </ul>
-  <p class="area-note" data-rv>Clients come to South Fourth Street from across west central Louisiana, including military families at Fort Johnson. Book ahead online and your chair is ready when you arrive.</p>
+  <div class="area">
+    <div>
+      <p class="eyebrow">Service Area</p>
+      <h2 class="disp h2" data-split="lines" data-lines="Worth the drive|from all around.">Worth the drive from all around.</h2>
+      <ul class="towns" data-rv>
+        <li>Leesville</li><li>Fort Johnson area</li><li>DeRidder</li><li>Many</li><li>Anacoco</li><li>New Llano</li>
+      </ul>
+      <p class="area-note" data-rv>Clients come to South Fourth Street from across west central Louisiana, including military families at Fort Johnson. Book ahead online and your chair is ready when you arrive.</p>
+    </div>
+    <aside class="panel find" data-rv>
+      <p class="tag"><i></i><span>Find the salon</span></p>
+      <p class="big disp">900 S <span>4th</span> St</p>
+      <p>Leesville, LA 71446. On South Fourth Street, with booking online any time and the team a phone call away at (337) 238-3811.</p>
+      <div class="act"><a class="btn rose" href="https://www.google.com/maps/place/Salon+on+Fourth/@31.1353544,-93.2637768,17z/data=!3m1!4b1!4m6!3m5!1s0x863a44a8ffffffff:0x4fb702cf2f69ce8b!8m2!3d31.1353544!4d-93.2637768!16s%2Fg%2F11g0_21srz" target="_blank" rel="noopener">Get directions <span class="ar">→</span></a> <a class="btn ghost" href="tel:+13372383811">Call</a></div>
+    </aside>
+  </div>
 </section>
 
 <section class="pad" id="faq">
@@ -485,7 +501,7 @@ section.pad{padding:var(--section) var(--gutter)}
     <div>
       <p class="eyebrow">FAQ</p>
       <h2 class="disp h2" data-split="lines" data-lines="Good to|know.">Good to know.</h2>
-      <p class="intro" data-rv>Quick answers before your visit. These are sample answers for this preview; the salon will confirm the details.</p>
+      <p class="intro" data-rv>Quick answers before your visit.</p>
     </div>
     <div data-rv>
       <details open><summary>How do I book an appointment?</summary><p>The fastest way is online through the salon's Vagaro page, where you can pick the service, stylist and time. You can also call (337) 238-3811 or send a text request from this page.</p></details>
@@ -506,7 +522,7 @@ section.pad{padding:var(--section) var(--gutter)}
   <a class="tel" href="tel:+13372383811" data-rv>(337) 238-3811 <em>↗</em></a>
   <div class="visit" data-rv>
     <div><h4>Address</h4><p>900 S 4th St<br>Leesville, LA 71446</p><a href="https://www.google.com/maps/place/Salon+on+Fourth/@31.1353544,-93.2637768,17z/data=!3m1!4b1!4m6!3m5!1s0x863a44a8ffffffff:0x4fb702cf2f69ce8b!8m2!3d31.1353544!4d-93.2637768!16s%2Fg%2F11g0_21srz" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
-    <div><h4>Hours</h4><p>Opens 9 AM.<br>Call for full hours.</p></div>
+    <div><h4>Hours</h4><p>Opens 9 AM. Call for full hours.</p></div>
     <div><h4>Email</h4><a href="mailto:salonon4thstreet@gmail.com">salonon4thstreet@gmail.com</a></div>
     <div><h4>Book</h4><a class="btn rose" href="https://www.vagaro.com/salononfourthllc" target="_blank" rel="noopener">Book online <span class="ar">→</span></a><button class="btn ghost" data-open="book">Request by text</button></div>
   </div>
@@ -718,7 +734,7 @@ document.querySelectorAll('[data-liquid]').forEach((wrap) => {
 const VAG = 'https://www.vagaro.com/salononfourthllc';
 const W = [
   ['Book <span>online</span>', "See open times and book your service on the salon's Vagaro page, any time of day.", `<a class="btn rose" href="${VAG}" target="_blank" rel="noopener">Book online <span class="ar">→</span></a>`],
-  ['Opens <span>9 AM</span>', "Call (337) 238-3811 to book, ask a question or check the full week's hours.", '<a class="btn rose" href="tel:+13372383811">Call the salon <span class="ar">→</span></a>'],
+  ['Call <span>us</span>', 'Call (337) 238-3811 to book a visit or ask a question.', '<a class="btn rose" href="tel:+13372383811">Call the salon <span class="ar">→</span></a>'],
   ['Text <span>us</span>', 'Send a quick request with your service and preferred day, and the salon will text you back with a time.', '<button class="btn rose" data-open="book">Send a request <span class="ar">→</span></button>']
 ];
 const btns = [...document.querySelectorAll('.days button')], swap = document.getElementById('swap'), big = document.getElementById('big'), tip = document.getElementById('tip'), act = document.getElementById('act');

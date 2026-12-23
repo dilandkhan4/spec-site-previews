@@ -78,6 +78,11 @@ nav.mainnav a{transition:opacity .25s}nav.mainnav a:hover{opacity:.6}
 .orb{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--orb);color:#fff;transition:transform .35s var(--ease);flex:none}
 .pill:hover .orb{transform:scale(1.06)}
 .pl-short{display:none}
+.mmenu{position:relative}.mmenu summary{list-style:none;cursor:pointer}.mmenu summary::-webkit-details-marker{display:none}
+.mmenu nav{position:absolute;right:0;top:54px;min-width:200px;display:grid;padding:10px;border-radius:20px;background:rgba(251,244,230,.98);color:var(--ink);box-shadow:0 20px 40px -18px rgba(60,30,10,.45)}
+.mmenu nav a{padding:12px 14px;border-radius:12px;font:600 15px/1 var(--font-raleway)}.mmenu nav a:hover{background:rgba(31,26,20,.06)}
+.solid .mmenu summary{border-color:rgba(31,26,20,.14);background:rgba(255,255,255,.6)}
+@media(min-width:1024px){.mmenu{display:none}}
 @media(min-width:768px){header.top{height:96px;padding:0 48px}header.top.solid{height:76px}.wordmark b{font-size:20px}}
 @media(min-width:1024px){nav.mainnav{display:flex}}
 @media(max-width:479px){header.top{padding:0 16px}.wordmark b{font-size:16px;letter-spacing:.2em}.pill{padding-left:16px;gap:10px}.pl-long{display:none}.pl-short{display:inline}.hright{gap:8px}}
@@ -212,6 +217,7 @@ section{position:relative;z-index:10}
 .duo{display:grid;grid-template-columns:1fr;gap:14px;margin-top:56px;text-align:left}
 @media(min-width:768px){.duo{grid-template-columns:1.15fr .85fr}}
 .duo figure{margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3;max-height:62vh;position:relative}
+@media(min-width:768px){.duo{grid-template-columns:1fr 1fr;align-items:stretch}.duo figure{aspect-ratio:auto;height:clamp(280px,32vw,460px);max-height:none}}
 .duo figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .duo figure:hover img{transform:scale(1.04)}
 
@@ -356,6 +362,8 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
     <a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#reviews">Reviews</a><a href="#catering">Catering</a><a href="#visit">Visit</a>
   </nav>
   <div class="hright">
+    <details class="mmenu"><summary class="roundbtn" aria-label="Open menu"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav aria-label="Mobile"><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#order">Order</a><a href="#reviews">Reviews</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav></details>
     <a class="roundbtn" href="tel:+17692044070" aria-label="Call Uptown Soulfood Diner at (769) 204-4070"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
     <a class="pill" href="https://order.online/business/uptown-soulfood-diner-11475730" target="_blank" rel="noopener"><span class="pl-long">Order online</span><span class="pl-short">Order</span><span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span></a>
   </div>
@@ -405,9 +413,6 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
       <div class="label rv">Plates and portions</div>
       <h2 class="h2 rv d1">Big plates.<br>Small prices.</h2>
       <p class="lede rv d2">Every plate is cooked when you order it, piled high with sides, and priced for an everyday lunch. Dine in at a relaxed table or grab it to go.</p>
-      <figure class="portion-photo rv d2" style="margin-left:0;margin-right:0;margin-bottom:0">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1585703900468-13c7a978ad86?auto=format&fit=crop&w=1400&q=80" alt="Fried chicken on a white plate">
-      </figure>
     </div>
     <div class="cards rv d3">
       <div class="gcard"><div class="gcard-in">
@@ -434,11 +439,11 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
   <div class="wrap">
     <div class="label rv">The menu</div>
     <h2 class="h2 rv d1">Plates, sides and<br>something sweet.</h2>
-    <p class="note-s rv d2">Sample menu and sample prices for this preview. Call or order online for today's real menu and prices.</p>
+    <p class="note-s rv d2">Prices shown are examples. Call or order online for today's menu.</p>
     <div class="menu-grid">
       <figure class="menu-photo rv" style="margin:0">
         <img loading="lazy" src="https://images.unsplash.com/photo-1764018292116-003fd7d1a0ba?auto=format&fit=crop&w=1200&q=80" alt="Crispy fried chicken and dinner rolls on a plate">
-        <figcaption>Every plate comes with two sides and cornbread (sample).</figcaption>
+        <figcaption>Every plate comes with two sides and cornbread.</figcaption>
       </figure>
       <div class="rv d1">
         <div class="tabs" role="tablist" aria-label="Menu sections">
@@ -449,7 +454,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
         </div>
 
         <div class="panel" role="tabpanel" id="p-plates" aria-labelledby="t-plates">
-          <h3>Plates <span class="sample-tag">Sample prices</span></h3>
+          <h3>Plates</h3>
           <p class="sub">Served with two sides and a square of cornbread.</p>
           <div class="mi"><h4>Fried chicken plate</h4><span class="pr">$12.99</span><p>Three pieces, dark or white, fried golden and crisp to order.</p></div>
           <div class="mi"><h4>Smothered pork chops</h4><span class="pr">$13.99</span><p>Two chops simmered under rich onion gravy.</p></div>
@@ -461,7 +466,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
         </div>
 
         <div class="panel" role="tabpanel" id="p-pot" aria-labelledby="t-pot" hidden>
-          <h3>Loaded potatoes and wings <span class="sample-tag">Sample prices</span></h3>
+          <h3>Loaded potatoes and wings</h3>
           <p class="sub">The loaded baked potatoes are what Google reviewers mention most.</p>
           <div class="mi"><h4>Steak and shrimp loaded baked potato</h4><span class="pr">$15.99</span><p>A big baked potato with butter, cheese, sour cream, steak and shrimp.</p></div>
           <div class="mi"><h4>Smoked chicken loaded potato</h4><span class="pr">$11.99</span><p>Chopped smoked chicken, cheese, bacon and green onion.</p></div>
@@ -471,7 +476,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
         </div>
 
         <div class="panel" role="tabpanel" id="p-sides" aria-labelledby="t-sides" hidden>
-          <h3>Sides <span class="sample-tag">Sample prices</span></h3>
+          <h3>Sides</h3>
           <p class="sub">Pick two with any plate, or add one for $3.49.</p>
           <div class="sides">
             <div class="mi"><h4>Mac and cheese</h4><span class="pr">$3.49</span><p>Baked, cheesy, with a golden top.</p></div>
@@ -486,7 +491,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
         </div>
 
         <div class="panel" role="tabpanel" id="p-sweet" aria-labelledby="t-sweet" hidden>
-          <h3>Desserts and drinks <span class="sample-tag">Sample prices</span></h3>
+          <h3>Desserts and drinks</h3>
           <p class="sub">Save room. Or take one home.</p>
           <div class="mi"><h4>Peach cobbler</h4><span class="pr">$4.99</span><p>Warm peaches under a buttery crust.</p></div>
           <div class="mi"><h4>Banana pudding</h4><span class="pr">$4.49</span><p>Vanilla wafers, sliced bananas and creamy pudding.</p></div>
@@ -507,21 +512,21 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
         <div class="label rv">Daily specials</div>
         <h2 class="h2 rv d1">Something new<br>on the stove.</h2>
       </div>
-      <p class="lede rv d2" style="margin-top:0">The daily menu changes and gets posted on Facebook. Here is a sample week to show how specials could look on the site.</p>
+      <p class="lede rv d2" style="margin-top:0">The daily menu changes and gets posted on Facebook. Specials shown are examples.</p>
     </div>
     <div class="spec-row">
       <article class="spec-feature rv">
         <img loading="lazy" src="https://images.unsplash.com/photo-1761315412952-a3a9e3ed06ff?auto=format&fit=crop&w=1400&q=80" alt="Close up of glazed ribs">
         <div class="sf-in">
-          <div class="day">Friday special (sample)</div>
+          <div class="day">Friday special</div>
           <h3>Smoked rib plate</h3>
-          <p>Glazed, slow smoked ribs with two sides and cornbread. Sample price $16.99.</p>
+          <p>Glazed, slow smoked ribs with two sides and cornbread. $16.99.</p>
         </div>
       </article>
-      <article class="spec-card rv d1"><div class="day">Monday (sample)</div><h3>Hamburger steak</h3><p>Grilled onions, brown gravy, rice and two sides.</p><div class="pr">Sample $11.99</div></article>
-      <article class="spec-card rv d2"><div class="day">Tuesday (sample)</div><h3>Smoked chicken</h3><p>Half chicken off the smoker with mac and cheese and greens.</p><div class="pr">Sample $12.49</div></article>
-      <article class="spec-card rv d1"><div class="day">Wednesday (sample)</div><h3>Oxtails over rice</h3><p>Midweek comfort with candied yams and cornbread.</p><div class="pr">Sample $17.99</div></article>
-      <article class="spec-card rv d2"><div class="day">Thursday (sample)</div><h3>Catfish and oysters</h3><p>A fried seafood combo with fries and slaw.</p><div class="pr">Sample $16.49</div></article>
+      <article class="spec-card rv d1"><div class="day">Monday</div><h3>Hamburger steak</h3><p>Grilled onions, brown gravy, rice and two sides.</p><div class="pr">$11.99</div></article>
+      <article class="spec-card rv d2"><div class="day">Tuesday</div><h3>Smoked chicken</h3><p>Half chicken off the smoker with mac and cheese and greens.</p><div class="pr">$12.49</div></article>
+      <article class="spec-card rv d1"><div class="day">Wednesday</div><h3>Oxtails over rice</h3><p>Midweek comfort with candied yams and cornbread.</p><div class="pr">$17.99</div></article>
+      <article class="spec-card rv d2"><div class="day">Thursday</div><h3>Catfish and oysters</h3><p>A fried seafood combo with fries and slaw.</p><div class="pr">$16.49</div></article>
     </div>
   </div>
 </section>
@@ -538,7 +543,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
     </div>
     <div class="duo">
       <figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1740125492753-28394dac8165?auto=format&fit=crop&w=1400&q=80" alt="Two plates of chicken and waffles on a table"></figure>
-      <figure class="rv d1"><img loading="lazy" src="https://images.unsplash.com/photo-1586793783658-261cddf883ef?auto=format&fit=crop&w=1100&q=80" alt="White plate of fried food on a wooden table"></figure>
+      <figure class="rv d1"><img loading="lazy" src="https://images.unsplash.com/photo-1587157987149-57586c595a6b?auto=format&fit=crop&w=1100&q=80" alt="Dish in a black cooking pot"></figure>
     </div>
   </div>
 </section>
@@ -595,9 +600,9 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
   <div class="wrap">
     <div class="cat-box">
       <div class="cat-photo">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1763570645098-371723617ee9?auto=format&fit=crop&w=1400&q=80" alt="People gathered around a table preparing food together">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1710951594159-761505625824?auto=format&fit=crop&w=1400&q=80" alt="Tray of food with corn and macaroni and cheese">
         <div class="tray">
-          <b>Sample pan pricing</b>
+          <b>Pan pricing (examples)</b>
           <ul>
             <li><span>Fried chicken, 25 pieces</span><span>$55</span></li>
             <li><span>Half pan mac and cheese</span><span>$45</span></li>
@@ -641,9 +646,9 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
       <details open><summary>Can I order online?<span class="pm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <p>Yes. Use the <a href="https://order.online/business/uptown-soulfood-diner-11475730" target="_blank" rel="noopener">Order online</a> button to place a pickup order, or call (769) 204-4070.</p></details>
       <details><summary>What are the hours?<span class="pm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <p>The Google listing shows the diner opening at 11 AM. Call for full hours on the day you plan to come.</p></details>
+        <p>See the Visit section below, or call <a href="tel:+17692044070">(769) 204-4070</a> before you head over.</p></details>
       <details><summary>Where can I see today's specials?<span class="pm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <p>The daily menu is posted on the diner's <a href="https://www.facebook.com/UptownSoulfooddinerllc/" target="_blank" rel="noopener">Facebook page</a>. A site like this one could show it right on the home page.</p></details>
+        <p>The daily menu is posted on the diner's <a href="https://www.facebook.com/UptownSoulfooddinerllc/" target="_blank" rel="noopener">Facebook page</a>. </p></details>
       <details><summary>Can I eat in?<span class="pm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <p>Yes. Reviewers mention relaxed seating and friendly service for dine in, and everything can be packed to go.</p></details>
       <details><summary>Is it expensive?<span class="pm"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -663,7 +668,7 @@ footer{position:relative;z-index:10;background:var(--green-ink);color:#fff;borde
       <div class="vcard rv">
         <div class="vrow"><b>Address</b><p>238 Church St<br>Columbia, MS 39429</p></div>
         <div class="vrow"><b>Phone</b><a class="u" href="tel:+17692044070">(769) 204-4070</a></div>
-        <div class="vrow"><b>Hours</b><p>Opens at 11 AM</p><p class="small">Full weekly hours not confirmed for this preview. Call for hours.</p></div>
+        <div class="vrow"><b>Hours</b><p>Opens 11 AM. Call for full hours.</p></div>
         <div class="vrow"><b>Email</b><a class="u" href="mailto:uptownlife444@gmail.com" style="word-break:break-all">uptownlife444@gmail.com</a></div>
         <div class="vbtns">
           <a class="btn btn-green" href="https://www.google.com/maps/place/UPTOWN+%7C+SOUL+FOOD+DINER/@31.2529874,-89.836401,17z/data=!3m1!4b1!4m6!3m5!1s0x889d690a58757a7f:0x57ce89cb8f7b68ed!8m2!3d31.2529874!4d-89.836401!16s%2Fg%2F11fr76z1wk" target="_blank" rel="noopener">Open in Google Maps</a>
@@ -973,5 +978,6 @@ document.getElementById('cateringForm').addEventListener('submit', (e) => {
   window.location.href = 'sms:7692044070?&body=' + encodeURIComponent(lines.join('\n'));
 });
 </script>
+<script>document.querySelectorAll('.mmenu nav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});</script>
 </body>
 </html>
