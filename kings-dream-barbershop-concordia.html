@@ -80,7 +80,7 @@ html:not(.js) #preloader{display:none}
 @media (min-width:640px){#preloader{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem}}
 
 /* header */
-.site-head{position:fixed;inset-inline:0;top:0;z-index:50;width:100%;transition:background-color .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.site-head{position:fixed;inset-inline:0;top:0;z-index:50;width:100%;transition:border-color .3s ease;border-bottom:1px solid transparent}
 .site-head.solid{background:#0b1424;border-bottom-color:var(--line)}
 .site-head nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.25rem var(--gutter)}
 .site-head.solid nav{padding-block:.85rem}
@@ -493,7 +493,7 @@ form.book h3{font-family:var(--font-display);font-weight:400;text-transform:uppe
         <div class="cat">Most booked</div>
       </article></li>
       <li class="rv"><article class="card">
-        <figure class="liquid" data-liquid="28"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=80" alt="Black and white photo of a barber trimming a man's beard with scissors" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+        <figure class="liquid" data-liquid="28"><img src="https://images.unsplash.com/photo-1788328155052-e02abe9ba983?auto=format&fit=crop&w=1200&q=80" alt="Barber in black gloves lining up a client's hairline above a groomed beard" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
         <div class="row"><div><h3>Beard trims and shape ups</h3><p>Beard shaping, cheek and neck lines, and crisp line ups at the forehead and temples.</p></div><div class="meta"><div class="from">From</div><div class="price">$15</div></div></div>
         <div class="cat">Beard work</div>
       </article></li>
@@ -547,10 +547,10 @@ form.book h3{font-family:var(--font-display);font-weight:400;text-transform:uppe
       <div class="side">Stock photos stand in for the shop&rsquo;s own work</div>
     </div>
     <div class="gal">
-      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1717089256239-dc2ed4d9dfc6?auto=format&fit=crop&w=1400&q=80" alt="Barber in gloves giving a client a close haircut" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: a close fade in progress</figcaption></figure>
+      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1717089256239-dc2ed4d9dfc6?auto=format&fit=crop&w=1400&q=80" alt="Barber in gloves lining up a client's beard with a straight razor" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: a razor line up</figcaption></figure>
       <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1576168056582-0a851a87ab8e?auto=format&fit=crop&w=900&q=80" alt="Brown leather barber chairs in a quiet barbershop" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: barber chairs after hours</figcaption></figure>
-      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1705976062088-5433328c2dcd?auto=format&fit=crop&w=900&q=80" alt="Man getting a haircut at a barbershop" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: a clean everyday cut</figcaption></figure>
-      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1672642150228-3fcd5826ec26?auto=format&fit=crop&w=900&q=80" alt="Barber finishing a man's fade" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: finishing a fade</figcaption></figure>
+      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&w=900&q=80" alt="Barber cutting a client's hair over a comb with scissors" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: scissor work up top</figcaption></figure>
+      <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1648221122323-572c13a31663?auto=format&fit=crop&w=900&q=80" alt="Barber blending a short fade with clippers" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: finishing a fade</figcaption></figure>
       <figure class="rv"><div class="liquid" data-liquid="24"><img src="https://images.unsplash.com/photo-1653758265969-b048bb0b328a?auto=format&fit=crop&w=900&q=80" alt="Barber cutting a client's hair in a barbershop" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></div><figcaption>Stand in photo: shaping the top</figcaption></figure>
     </div>
   </section>
@@ -824,8 +824,8 @@ document.querySelectorAll('[data-liquid]').forEach(fig => {
 /* reviews selector with word reveal */
 const voices = [
   { q: "King's is honestly, a great place. When I first moved to Concordia, I didn't really know where to go for a haircut (and I get a simple cut, at that). I got to King's, and its a relaxed place, and he will let you know how much of a wait there is if there's people ahead of you.", who: 'fromolwyoming, Google', img: 'photo-1621645582931-d1d3e6564943', alt: 'Black and silver barber chair' },
-  { q: 'Byron is outstanding. I was greatly impressed with his attention to detail and his ability to listen to my feedback on my haircut and do it exactly as I had requested.', who: 'D Bebber, Google', img: 'photo-1596362601603-b74f6ef166e4', alt: 'Stainless steel barber scissors and a comb' },
-  { q: 'Hands down this man has talent. Highly recommend. Went in for a drop fade, cleaned me up good', who: 'Jordan Knight, Google', img: 'photo-1640301133857-c4bc5789c1bb', alt: 'Man getting a haircut at a barbershop' }
+  { q: 'Byron is outstanding. I was greatly impressed with his attention to detail and his ability to listen to my feedback on my haircut and do it exactly as I had requested.', who: 'D Bebber, Google', img: 'photo-1657105052497-f996284ffff8', alt: 'Barber thinning a client\'s hair over a comb' },
+  { q: 'Hands down this man has talent. Highly recommend. Went in for a drop fade, cleaned me up good', who: 'Jordan Knight, Google', img: 'photo-1675599193990-33d71150902b', alt: 'Black leather barber chair in a brick walled barbershop' }
 ];
 const vq = document.getElementById('vqText'), vWho = document.getElementById('vqWho'), vImg = document.getElementById('vImg');
 voices.forEach(v => { const p = new Image(); p.src = 'https://images.unsplash.com/' + v.img + '?auto=format&fit=crop&w=700&q=80'; });
