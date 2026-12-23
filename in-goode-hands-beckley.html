@@ -50,8 +50,8 @@ html.gl .planet-canvas{opacity:1}
   box-shadow:0 0 120px 40px rgba(242,191,94,.28),0 0 260px 120px rgba(217,150,47,.14);opacity:.9;transition:opacity .8s}
 html.gl .orb-fallback{opacity:0}
 .page{position:relative;z-index:1}
-.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(56px,7vw,96px) 24px}
-.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(44px,4.6vw,62px) 24px}
+.eyebrow{display:inline-block;text-shadow:0 1px 14px rgba(0,0,0,.7);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
 .section-head{max-width:700px;margin:0 auto clamp(36px,4.5vw,56px);text-align:center}
 .section-head h2,.showcase-copy h2,.cta-card h2,.split-copy h2{font-size:clamp(28px,4.2vw,48px);font-weight:800;line-height:1.08;letter-spacing:-.02em;padding-bottom:.06em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
 .section-head p,.split-copy>p{margin-top:16px;color:var(--muted);font-size:clamp(16px,1.6vw,18px);line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
@@ -67,7 +67,7 @@ html.gl .orb-fallback{opacity:0}
 .btn-ghost:hover{background:rgba(255,255,255,.1)}
 
 /* header: transparent at top, solid and full width once scrolled */
-.topbar{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s ease,border-color .25s ease;border-bottom:1px solid transparent}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;transition:border-color .25s ease;border-bottom:1px solid transparent}
 .topbar.scrolled{background:#0c140f;border-bottom-color:rgba(232,200,130,.16)}
 .nav{max-width:var(--maxw);margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;transition:padding .25s}
 .topbar.scrolled .nav{padding:12px 24px}
@@ -219,14 +219,14 @@ form.est>*{min-width:0}
 .form-note{grid-column:1/-1;text-align:center;font-size:13px;color:var(--muted-2)}
 .sent-msg{display:none;grid-column:1/-1;text-align:center;padding:14px;border-radius:12px;background:rgba(242,191,94,.1);border:1px solid var(--line-strong);font-size:14.5px}
 form.est.sent .sent-msg{display:block}
-.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(56px,7vw,88px);padding-top:44px;border-top:1px solid var(--line)}
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(40px,5vw,64px);padding:36px clamp(22px,3vw,36px);background:#0b120e;border:1px solid var(--line);border-radius:22px}
 .footer-brand{max-width:340px}
 .footer-brand p{margin-top:14px;color:var(--muted);font-size:14.5px;line-height:1.6}
 .footer-cols{display:flex;gap:clamp(32px,6vw,72px);flex-wrap:wrap}
 .footer-cols h4{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
 .footer-cols a,.footer-cols span{display:block;font-size:14.5px;color:var(--muted);margin-bottom:10px}
 .footer-cols a:hover{color:var(--ink)}
-.copyright{text-align:center;margin-top:48px;padding-bottom:28px;font-size:13px;color:var(--muted-2);line-height:1.7}
+.copyright{text-align:center;margin:14px 0 0;padding:14px 18px;background:#0b120e;border-radius:14px;font-size:13px;color:var(--muted);line-height:1.7}
 
 /* preview pill */
 .pv-note{position:fixed;left:12px;bottom:12px;z-index:400;display:flex;align-items:center;gap:8px;max-width:min(300px,calc(100vw - 24px));padding:6px 6px 6px 12px;border-radius:999px;background:#151515;color:#f1ede2;font:500 11px/1.3 var(--font);box-shadow:0 8px 24px -8px rgba(0,0,0,.6);transition:opacity .6s,transform .6s}
@@ -251,7 +251,7 @@ form.est.sent .sent-msg{display:block}
   .mnav a{display:block;padding:13px 2px;border-bottom:1px solid var(--line);font-weight:600}
   .mnav a:last-child{border-bottom:0}
   .topbar.menu-open{background:#0c140f}
-  .section{padding:clamp(52px,12vw,80px) 20px}
+  .section{padding:clamp(40px,9vw,56px) 20px}
   .reviews-grid{grid-template-columns:1fr}
   .brand{font-size:15px;letter-spacing:.06em}
   .brand small{display:none}
@@ -347,7 +347,7 @@ form.est.sent .sent-msg{display:block}
         <div class="price"><span>Patch from</span><b>$150</b></div>
       </article>
       <article class="card" data-reveal style="--rd:90ms">
-        <div class="card-media"><img src="https://images.unsplash.com/photo-1789841417999-67a24a247c90?auto=format&fit=crop&w=800&q=80" alt="Person rolling paint onto a pale wall beside a framed picture" loading="lazy"></div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1789841417999-67a24a247c90?auto=format&fit=crop&crop=focalpoint&fp-x=0.45&fp-y=0.5&fp-z=1.35&w=800&h=500&q=80" alt="Person rolling fresh paint onto a pale wall" loading="lazy"></div>
         <span class="card-num">02</span>
         <h3>Interior painting</h3>
         <p>Walls, ceilings and trim with clean lines. Furniture moved and covered, floors protected, two coats standard.</p>
@@ -416,7 +416,7 @@ form.est.sent .sent-msg{display:block}
   <section class="section" id="how">
     <div class="split">
       <figure class="split-photo" data-reveal>
-        <img src="https://images.unsplash.com/photo-1625559424722-7b7d1199ad6e?auto=format&fit=crop&w=900&q=80" alt="Gloved hand painting a wall" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80" alt="Paint roller laying a fresh coat of blue paint on a white wall" style="object-position:30% 50%" loading="lazy">
         <figcaption><b>Leave it in our hands.</b> One team from the first call to the final walkthrough.</figcaption>
       </figure>
       <div class="split-copy">

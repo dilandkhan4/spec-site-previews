@@ -83,7 +83,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacin
 @keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
 
 /* ---------- header ---------- */
-.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;transition:background .3s,border-color .3s}
+.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;transition:border-color .3s}
 .hdr-in{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 @media (min-width:900px){.hdr-in{padding:14px 40px}}
 .hdr.solid{background:var(--navy);border-bottom:1px solid #26384f}
@@ -105,7 +105,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacin
 .flow{position:absolute;left:0;right:0;bottom:0;height:90%;z-index:-2;overflow:hidden}
 .flow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.2;filter:saturate(.9)}
 .hero.no-canvas .flow img{opacity:.55}
-.flow canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.flow canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:.45}
 .top-grad{position:absolute;left:-10%;right:-10%;top:-28vh;height:85vh;z-index:-1;pointer-events:none;background:radial-gradient(60% 60% at 50% 40%,var(--navy) 35%,rgba(15,28,46,.85) 55%,rgba(15,28,46,0) 100%)}
 .hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(68px + 9vh);width:95%;max-width:1100px;margin:0 auto}
 .hero-title{font-size:clamp(2.1rem,5.6vw,3.6rem);color:#fff;line-height:1.14;margin-bottom:30px;text-shadow:0 4px 30px rgba(0,0,0,.5)}
@@ -376,7 +376,7 @@ form.rf{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;background:var
 <section class="sec" id="plumbing">
   <div class="wrap svc">
     <div class="svc-media fade-in">
-      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1611866680964-9bd76dbebb29?auto=format&fit=crop&w=1000&q=80" alt="Hands fitting a stainless steel faucet"><figcaption>Fixtures and faucets</figcaption></figure>
+      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1611866680964-9bd76dbebb29?auto=format&fit=crop&w=1000&q=80" alt="Hands checking the flow from a chrome kitchen faucet"><figcaption>Fixtures and faucets</figcaption></figure>
     </div>
     <div>
       <span class="eyebrow fade-in">01 Plumbing services</span>
@@ -398,7 +398,7 @@ form.rf{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;background:var
 <section class="sec dark" id="electrical">
   <div class="wrap svc rev">
     <div class="svc-media fade-in">
-      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1000&q=80" alt="Open electrical box with circuit breakers and colored wiring"><figcaption>Panels and breakers</figcaption></figure>
+      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1768321913920-d3ac011e0683?auto=format&fit=crop&w=1000&q=80" alt="Open wall with new plumbing and an electrical box roughed in during a remodel"><figcaption>Remodel rough in</figcaption></figure>
     </div>
     <div>
       <span class="eyebrow fade-in">02 Electrical services</span>
@@ -419,7 +419,7 @@ form.rf{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;background:var
 <section class="sec cream2" id="drains">
   <div class="wrap svc">
     <div class="svc-media fade-in">
-      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1694875119129-d79757ef3780?auto=format&fit=crop&w=1000&q=80" alt="Drain pipe connected under a bathroom sink"><figcaption>Drains and traps</figcaption></figure>
+      <figure class="frame tall"><img loading="lazy" src="https://images.unsplash.com/photo-1759950345204-dae34876d9cb?auto=format&fit=crop&w=1000&q=80" alt="Coils of corrugated drain pipe ready to lay in a yard"><figcaption>New drain line</figcaption></figure>
     </div>
     <div>
       <span class="eyebrow fade-in">03 Drains and sewer lines</span>
@@ -440,8 +440,8 @@ form.rf{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;background:var
 <section class="sec dark" id="backhoe">
   <div class="wrap svc rev">
     <div class="svc-media fade-in">
-      <figure class="frame wide"><img loading="lazy" src="https://images.unsplash.com/photo-1759579479871-19dfbc9c39ba?auto=format&fit=crop&w=1200&q=80" alt="Backhoe loader bucket digging into gravel" style="object-position:50% 70%"><figcaption>Backhoe digging</figcaption></figure>
-      <figure class="frame wide"><img loading="lazy" src="https://images.unsplash.com/photo-1785484267836-07b873a4221d?auto=format&fit=crop&w=1200&q=80" alt="Small excavator digging a trench in a garden"><figcaption>Trenching in a yard</figcaption></figure>
+      <figure class="frame wide"><img loading="lazy" src="https://images.unsplash.com/photo-1759579479871-19dfbc9c39ba?auto=format&fit=crop&crop=focalpoint&fp-x=0.56&fp-y=0.55&fp-z=1.45&w=1200&h=750&q=80" alt="Backhoe loader bucket digging into gravel"><figcaption>Backhoe digging</figcaption></figure>
+      <figure class="frame wide"><img loading="lazy" src="https://images.unsplash.com/photo-1785484267836-07b873a4221d?auto=format&fit=crop&crop=focalpoint&fp-x=0.78&fp-y=0.84&fp-z=2.3&w=1200&h=750&q=80" alt="Freshly dug trench through a yard with a shovel on the edge"><figcaption>Trenching in a yard</figcaption></figure>
     </div>
     <div>
       <span class="eyebrow fade-in">04 Backhoe work</span>
