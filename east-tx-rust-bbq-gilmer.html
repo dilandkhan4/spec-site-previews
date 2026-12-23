@@ -133,6 +133,18 @@ body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-s
 .name .l1{font-size:min(12vw,17vh);line-height:.9;color:var(--fg);letter-spacing:.02em}
 .name .l2{font-size:min(20vw,29vh);line-height:.88;color:var(--accent)}
 .name{--st:26ms;--dur:.55s;--from:100%}
+.hero-ctas-m{display:none}
+@media (max-width:639px){
+  .hero{min-height:0}
+  .hero .top::before{display:none}
+  .hero .desc .ctas{display:none}
+  .hero .portrait{position:relative;left:auto;bottom:auto;width:100%;height:46svh;margin-top:1.5rem}
+  .js .hero .portrait{transform:translateY(3%) scale(1.02)}
+  .ready .hero .portrait{transform:none}
+  .hero .base{display:none}
+  .hero .name{position:relative;inset:auto;margin-top:-3rem;padding-bottom:0}
+  .hero-ctas-m{display:flex;justify-content:center;position:relative;z-index:30;margin:1.5rem 0 0;padding:0 var(--gutter) 2.5rem}
+}
 .name .l2{--d:140ms}
 .btn{display:inline-flex;align-items:center;gap:.75rem;border-radius:999px;padding:.95rem 1.5rem;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;white-space:nowrap;transition:background .35s,color .35s,border-color .35s,transform .35s var(--es)}
 .btn.red{background:var(--accent);color:var(--ink)}.btn.red:hover{background:var(--fg);transform:translateY(-2px)}
@@ -147,6 +159,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-s
 @keyframes mq{to{transform:translateX(-50%)}}
 
 section.pad{padding:var(--section) var(--gutter)}
+#smoke{padding-top:1.5rem}
 /* story */
 .story{display:grid;gap:3rem}
 @media (min-width:1024px){.story{grid-template-columns:1fr 1fr;gap:var(--gutter)}}
@@ -374,6 +387,7 @@ section.pad{padding:var(--section) var(--gutter)}
   <div class="portrait" aria-hidden="true"><div class="liquid" data-liquid="26" data-f="liq0"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1400&q=80" alt="Person slicing meat on a wooden board"></div></div>
   <div class="base"></div>
   <h1 class="disp name" aria-label="East TX Rust BBQ"><span class="l1" data-split="letters" data-gate>East TX</span><span class="l2" data-split="letters" data-gate>Rust BBQ</span></h1>
+  <div class="ctas hero-ctas-m"><a class="btn red" href="tel:+19037058937">Call to order <span class="ar">→</span></a><button class="btn ghost" data-open="book">Catering request</button></div>
 </section>
 
 <section class="marquee" aria-label="What we smoke">
@@ -403,17 +417,17 @@ section.pad{padding:var(--section) var(--gutter)}
 <section class="pad" id="menu-list">
   <div class="hrow">
     <div><p class="eyebrow">The Menu</p><h2 class="disp h2" data-split="lines" data-lines="Off the|pit today.">Off the pit today.</h2></div>
-    <p class="small">Sample menu and sample prices for this preview</p>
+    <p class="small">Prices shown are examples</p>
   </div>
   <ul class="cards">
     <li data-rv><article class="card"><div class="liquid" data-liquid="24" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1623174025518-b49000fb653d?auto=format&fit=crop&w=1200&q=80" alt="Sliced meat on a wooden chopping board"></div>
       <div class="row"><div><h3>Sliced Brisket</h3><p>Lean or moist, sliced to order with a peppery bark. Order it by the pound or make it the star of a plate.</p></div><div class="pr"><p class="t">Per pound</p><p class="p">$28</p></div></div><p class="cat">The one everybody orders</p></article></li>
-    <li data-rv><article class="card"><div class="liquid" data-liquid="24" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1761315412952-a3a9e3ed06ff?auto=format&fit=crop&w=1200&q=80" alt="Close up of glazed ribs"></div>
+    <li data-rv><article class="card"><div class="liquid" data-liquid="24" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1200&q=80" alt="Person slicing meat on a wooden board" style="object-position:30% 65%"></div>
       <div class="row"><div><h3>Pork Ribs</h3><p>Smoked until tender with a sticky glaze. Get a few bones on a plate or a whole rack for the table.</p></div><div class="pr"><p class="t">Per pound</p><p class="p">$24</p></div></div><p class="cat">Go early, they move fast</p></article></li>
     <li data-rv><article class="card"><div class="liquid" data-liquid="24" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1680404971036-33eaa1d2d840?auto=format&fit=crop&w=1200&q=80" alt="Pulled pork sandwich with tater tots"></div>
       <div class="row"><div><h3>Pulled Pork Sandwich</h3><p>Smoked pork pulled by hand and piled on a toasted bun, with slaw on top if you like it that way.</p></div><div class="pr"><p class="t">Sandwich</p><p class="p">$11</p></div></div><p class="cat">Easy lunch</p></article></li>
     <li data-rv><article class="card"><div class="liquid" data-liquid="24" data-f="liq1"><img loading="lazy" src="https://images.unsplash.com/photo-1697384875424-b0d520dc0cdd?auto=format&fit=crop&w=1200&q=80" alt="Plate of food on a wooden table"></div>
-      <div class="row"><div><h3>The Semper Fi Plate</h3><p>Three meats and two sides on one plate. A sample build here: brisket, ribs and a hot link with mac and cheese and beans.</p></div><div class="pr"><p class="t">Three meats</p><p class="p">$27</p></div></div><p class="cat">For the big appetite</p></article></li>
+      <div class="row"><div><h3>The Semper Fi Plate</h3><p>Three meats and two sides on one plate. Try brisket, ribs and a hot link with mac and cheese and beans.</p></div><div class="pr"><p class="t">Three meats</p><p class="p">$27</p></div></div><p class="cat">For the big appetite</p></article></li>
   </ul>
   <div class="board" data-rv>
     <div><h4>By the pound</h4><ul>
@@ -426,11 +440,10 @@ section.pad{padding:var(--section) var(--gutter)}
       <li><span>Mac and cheese</span><i></i><b>$4</b></li><li><span>Pinto beans</span><i></i><b>$4</b></li><li><span>Coleslaw</span><i></i><b>$4</b></li><li><span>Potato salad</span><i></i><b>$4</b></li><li><span>Elote corn</span><i></i><b>$5</b></li><li><span>Banana pudding</span><i></i><b>$5</b></li><li><span>Peach cobbler</span><i></i><b>$6</b></li>
     </ul></div>
   </div>
-  <p class="fine">Sample menu and sample prices for this preview, built from what reviewers mention. Sample note: open until sold out, so call ahead to check what is still on the board.</p>
 </section>
 
 <section class="pad" id="smoke">
-  <div class="hrow"><div><p class="eyebrow">How We Smoke It</p><h2 class="disp h2" data-split="lines" data-lines="Patience,|then smoke.">Patience, then smoke.</h2></div><p class="small">Sample process for this preview</p></div>
+  <div class="hrow"><div><p class="eyebrow">How We Smoke It</p><h2 class="disp h2" data-split="lines" data-lines="Patience,|then smoke.">Patience, then smoke.</h2></div><p class="small">How a typical cook goes</p></div>
   <div class="smoke">
     <div class="ph" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1697384874178-3f2afa6bed7b?auto=format&fit=crop&w=1000&q=80" alt="Person cutting a piece of meat with a knife"></div>
     <ol class="steps">
@@ -476,7 +489,7 @@ section.pad{padding:var(--section) var(--gutter)}
 </section>
 
 <section class="pad" id="catering">
-  <div class="hrow"><div><p class="eyebrow">Catering</p><h2 class="disp h2" data-split="lines" data-lines="Feeding a|crowd?">Feeding a crowd?</h2></div><p class="small">Sample packages and prices for this preview</p></div>
+  <div class="hrow"><div><p class="eyebrow">Catering</p><h2 class="disp h2" data-split="lines" data-lines="Feeding a|crowd?">Feeding a crowd?</h2></div><p class="small">Packages and prices shown are examples</p></div>
   <div class="cater">
     <div>
       <p class="lead" data-rv>Office lunches, family reunions, church suppers, game days and weddings. Tell the pit how many folks you are feeding and when, and you will get a text back to plan the spread.</p>
@@ -495,18 +508,17 @@ section.pad{padding:var(--section) var(--gutter)}
 </section>
 
 <section class="pad" id="hours">
-  <div class="hrow"><div><p class="eyebrow">Hours</p><h2 class="disp h2" data-split="lines" data-lines="When the|pit's open.">When the pit's open.</h2></div><p class="small">Call for the full week's hours</p></div>
+  <div class="hrow"><div><p class="eyebrow">Hours</p><h2 class="disp h2" data-split="lines" data-lines="When the|pit's open.">When the pit's open.</h2></div></div>
   <div class="hours">
     <ul class="days">
-      <li><span class="i">01</span><span class="d">Doors open<small>11:00 AM, per Google</small></span></li>
-      <li><span class="i">02</span><span class="d">Closing time<small>Call for hours</small></span></li>
-      <li><span class="i">03</span><span class="d">Sold out?<small>Sample note: open until sold out</small></span></li>
-      <li><span class="i">04</span><span class="d"><a href="tel:+19037058937">(903) 705-8937</a><small>Call ahead to check the board</small></span></li>
+      <li><span class="i">01</span><span class="d">Doors open<small>Opens 11 AM. Call for full hours.</small></span></li>
+      <li><span class="i">02</span><span class="d">Sold out?<small>Often open until sold out. Call ahead.</small></span></li>
+      <li><span class="i">03</span><span class="d"><a href="tel:+19037058937">(903) 705-8937</a><small>Call ahead to check the board</small></span></li>
     </ul>
     <div class="panel" data-rv>
       <p class="tag"><i></i><span>Doors open</span></p>
       <p class="big disp">11 <span>AM</span></p>
-      <p>Good barbecue does not wait around. The brisket and ribs go first, so the earlier you come, the more of the board you get to pick from. Call for today's closing time.</p>
+      <p>Good barbecue does not wait around. The brisket and ribs go first, so the earlier you come, the more of the board you get to pick from.</p>
     </div>
   </div>
 </section>
@@ -516,7 +528,7 @@ section.pad{padding:var(--section) var(--gutter)}
     <div>
       <p class="eyebrow">FAQ</p>
       <h2 class="disp h2" data-split="lines" data-lines="Before you|drive over.">Before you drive over.</h2>
-      <p class="intro" data-rv>Quick answers before your visit. These are sample answers for this preview, and the restaurant will confirm the details.</p>
+      <p class="intro" data-rv>Quick answers before your visit. Call (903) 705-8937 to confirm anything.</p>
     </div>
     <div data-rv>
       <details open><summary>Can I call ahead and order?</summary><p>Yes. Call (903) 705-8937 with your order and pickup time, and it will be wrapped and ready while it lasts.</p></details>

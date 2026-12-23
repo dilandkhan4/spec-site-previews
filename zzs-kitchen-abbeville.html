@@ -58,7 +58,15 @@ a{color:inherit}
 .hdr-call{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;background:var(--cayenne);color:var(--cream);font-weight:500;font-size:.95rem;padding:.7rem 1.2rem;border-radius:999px;white-space:nowrap;transition:background .25s, transform .25s}
 .hdr-call:hover{background:var(--cayenne-d);transform:translateY(-1px)}
 .hdr-call .short{display:none}
-@media (max-width:900px){ .nav{display:none} }
+@media (max-width:900px){
+  .hdr .in-hdr{flex-wrap:wrap;height:auto!important;padding-top:10px;padding-bottom:8px;row-gap:6px}
+  .nav{order:3;width:100%;gap:1.3rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:.88rem;white-space:nowrap}
+  .hdr{background:rgba(11,23,38,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  html{scroll-padding-top:110px}
+  .hero-content{padding-top:calc(116px + 4vh)!important}
+}
 @media (max-width:600px){
   .hdr .in-hdr{height:64px}
   .logo span{display:none}
@@ -284,20 +292,20 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
 .end{position:relative;background:#081120;overflow:hidden;isolation:isolate}
 .end::before{content:'';position:absolute;left:-10%;right:-10%;bottom:-30%;height:80%;z-index:-1;background:radial-gradient(60% 60% at 50% 100%, rgba(201,54,27,.5), rgba(201,54,27,0) 70%), radial-gradient(40% 50% at 20% 100%, rgba(244,185,66,.22), rgba(244,185,66,0) 70%)}
 .end-hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(80px,10vw,130px) 20px clamp(56px,7vw,90px)}
-.end-hero .h2{color:var(--cream);margin-bottom:2rem;text-shadow:0 4px 30px rgba(0,0,0,.5)}
-.footer-container{width:calc(100% - 40px);margin:0 auto;display:flex;flex-direction:column}
-.footer-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding:0 5px}
+.end-hero .h2{color:var(--cream);margin-bottom:2rem}
+.footer-container{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--pad);display:flex;flex-direction:column}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem}
 .footer-title{font-family:var(--display);font-size:1.4rem;font-weight:400;color:var(--cream);letter-spacing:-0.015em}
 .footer-divider{border:none;height:1px;background:rgba(247,238,220,.2);margin:1.6rem 0;width:100%}
-.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;padding:0 5px}
-.footer-socials{display:flex;gap:1.25rem;align-items:center;flex:1}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:1.2rem}
+.footer-socials{display:flex;gap:1.25rem;align-items:center;flex:1;padding-left:10px}
 .social-icon{color:rgba(247,238,220,.6);display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin:-10px;transition:all .3s var(--ease2)}
 .social-icon:hover{color:var(--corn);transform:translateY(-2px)}
 .footer-links{display:flex;gap:2.4rem;justify-content:center;align-items:center;flex:2;flex-wrap:wrap}
 .footer-link{font-size:.95rem;color:var(--cream);text-decoration:none;letter-spacing:.03em;transition:opacity .3s, transform .3s}
 .footer-link:hover{opacity:.75;transform:translateY(-1px)}
 .footer-copyright{font-size:.92rem;color:rgba(247,238,220,.5);text-align:right;flex:1;letter-spacing:.02em}
-.footer-meta{text-align:center;margin-top:1.4rem;font-size:.88rem;color:rgba(247,238,220,.5);padding:0 20px}
+.footer-meta{text-align:left;margin-top:1.4rem;font-size:.88rem;color:rgba(247,238,220,.5)}
 .footer-meta a{color:rgba(247,238,220,.75)}
 .end .hero-logo-wrap{padding:36px 20px 28px}
 
@@ -335,6 +343,8 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
   .mcard.wide .mbody{grid-template-columns:1fr}
   .footer-top,.footer-bottom{flex-direction:column;align-items:center;text-align:center}
   .footer-copyright{text-align:center}
+  .footer-meta{text-align:center}
+  .footer-socials{padding-left:0}
   .footer-socials{justify-content:center}
   .footer-links{gap:1.2rem 1.8rem}
 }
@@ -443,8 +453,8 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
         </div>
       </div>
       <figure class="about-photo rv">
-        <img loading="lazy" src="https://images.unsplash.com/photo-1710951594159-761505625824?auto=format&fit=crop&w=1100&q=80" alt="Tray of food with corn and macaroni and cheese">
-        <figcaption>Plates come with two sides and a roll. Sample photo.</figcaption>
+        <img loading="lazy" src="https://images.unsplash.com/photo-1633504581786-316c8002b1b9?auto=format&fit=crop&w=1100&q=80" alt="Frying pan filled with cooked shrimp">
+        <figcaption>Plates come with two sides and a roll.</figcaption>
       </figure>
     </div>
   </section>
@@ -487,8 +497,8 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
           <h2 class="h2 split" style="margin-top:1rem">Fried, smothered and <em>simmered low</em></h2>
         </div>
         <div>
-          <p class="lead rv">Seafood out of the fryer, po boys dressed the way you like them, and a pot of gumbo or etouffee on the stove. Menu items and prices below are samples for this preview.</p>
-          <p class="rv" style="margin-top:1rem"><span class="sample-tag">Sample menu and prices</span></p>
+          <p class="lead rv">Seafood out of the fryer, po boys dressed the way you like them, and a pot of gumbo or etouffee on the stove.</p>
+          <p class="rv" style="margin-top:1rem"><span class="sample-tag">Prices shown are examples</span></p>
         </div>
       </div>
 
@@ -536,8 +546,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
           </div>
         </article>
 
-        <article class="mcard rv">
-          <div class="mimg"><img loading="lazy" src="https://images.unsplash.com/photo-1633504581786-316c8002b1b9?auto=format&fit=crop&w=1000&q=80" alt="Frying pan filled with cooked shrimp"></div>
+        <article class="mcard text rv">
           <div class="mbody">
             <h3>Plate lunches</h3>
             <p class="mnote">One meat, two sides, a roll. Changes daily</p>
@@ -570,7 +579,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       </div>
 
       <div class="menu-foot rv">
-        <span>Sample items and prices. The plate of the day and real prices change, so call ahead or check Facebook.</span>
+        <span>The plate of the day changes, so call ahead or check Facebook.</span>
         <a href="tel:+13378584386">Call in an order: (337) 858-4386</a>
       </div>
     </div>
@@ -588,7 +597,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       </div>
       <div class="rev-grid">
         <div class="score rv">
-          <img loading="lazy" src="https://images.unsplash.com/photo-1547004786-891dfa05c829?auto=format&fit=crop&w=900&q=80" alt="Cooked shrimp on a white plate">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1634324534668-373566c57a0b?auto=format&fit=crop&w=900&q=80" alt="Blue plate of fried shrimp with lemon wedges">
           <strong>4.6</strong>
           <span class="stars" aria-label="4.6 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.2 6.6.7-4.9 4.5 1.4 6.6L12 17.2l-6 3.3 1.4-6.6L2.5 9.4l6.6-.7z"/></svg></span>
           <p>From 52 Google reviews, 41 of them five star.</p>
@@ -631,7 +640,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
             <li><b>03</b><span><strong>Confirm by phone</strong>Price, timing and setup get settled on a quick call.</span></li>
             <li><b>04</b><span><strong>Eat well</strong>Food shows up hot, packed or served from the window.</span></li>
           </ul>
-          <p style="margin-top:1.2rem;color:rgba(247,238,220,.7);font-size:.9rem">Sample process for this preview. Menus, minimums and travel are set with the kitchen.</p>
+          <p style="margin-top:1.2rem;color:rgba(247,238,220,.7);font-size:.9rem">Menus, minimums and travel are set with the kitchen.</p>
         </div>
 
         <form class="req rv" id="caterForm" novalidate>
@@ -667,7 +676,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       <div class="grid">
         <div class="info rv">
           <div class="info-row"><div class="k">Address on Google</div><div class="v">2100 Charity St, Abbeville, LA 70510</div><small>Take out window. Delivery through the apps.</small></div>
-          <div class="info-row"><div class="k">Hours</div><div class="v">Opens at 11 AM</div><small>Days and hours can change. Call ahead to check.</small></div>
+          <div class="info-row"><div class="k">Hours</div><div class="v">Opens at 11 AM. Call for full hours.</div></div>
           <div class="info-row"><div class="k">Phone</div><div class="v"><a href="tel:+13378584386">(337) 858-4386</a></div><small>Call ahead, or text for catering.</small></div>
           <div class="btns">
             <a class="pill-btn hover-target" href="https://www.facebook.com/zzskitchen0717/" target="_blank" rel="noopener">Follow us on Facebook for today’s spot</a>
@@ -699,7 +708,7 @@ details .ans a{color:var(--cayenne-d);font-weight:500}
       <div>
         <span class="eyebrow rv">Good to know</span>
         <h2 class="h2 split" style="margin-top:1rem">Questions at the <em>window</em></h2>
-        <p class="lead rv">Sample answers for this preview. For anything else, call (337) 858-4386.</p>
+        <p class="lead rv">For anything else, call (337) 858-4386.</p>
       </div>
       <div class="rv">
         <details open><summary>Where is the trailer today?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Google and Facebook list 2100 Charity St in Abbeville. Food trucks move, so follow us on <a href="https://www.facebook.com/zzskitchen0717/" target="_blank" rel="noopener">Facebook for today’s spot</a> and <a href="tel:+13378584386">call ahead</a> if you are driving over.</div></details>

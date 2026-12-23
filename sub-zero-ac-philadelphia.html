@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sub Zero A/C and Appliance Services | HVAC and Appliance Repair in Philadelphia, MS</title>
+<meta name="description" content="Sub Zero A/C and Appliance Services: local AC repair, heating repair, new units, duct cleaning and appliance repair in Philadelphia, Mississippi. Open 24 hours. 4.9 stars on Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add('js');
+/* hard safety: everything visible after 6s even if a script or CDN fails */
+setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in')})},6000);
+</script>
+<style>
+:root{
+  --bg:#050b16; --bg-2:#081427; --ink:#eef6ff; --muted:#a3b6cf; --muted-2:#7389a6;
+  --line:rgba(160,205,255,.13); --line-strong:rgba(160,205,255,.26);
+  --accent:#6fe3ff; --accent-2:#21b6e4; --accent-ink:#021a26;
+  --warm:#ff8a3d; --warm-2:#f26a1b;
+  --ice:#eef7fc; --ice-2:#dcecf6; --navy:#0b1c33;
+  --glass:rgba(10,22,42,.62); --glass-2:rgba(14,30,56,.74);
+  --radius:18px; --radius-lg:26px; --maxw:1180px;
+  --shadow:0 30px 80px -30px rgba(0,0,0,.75);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* fast staggered reveal (only hidden when JS runs) */
+.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .45s cubic-bezier(.22,.7,.2,1),transform .45s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* fixed WebGL cold air swirl behind everything */
+.frost-canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none}
+.no-gl .frost-canvas{display:none}
+.no-gl body{background:
+  radial-gradient(60% 40% at 0% 0%,rgba(111,227,255,.10),transparent 70%),
+  radial-gradient(50% 40% at 100% 100%,rgba(255,138,61,.08),transparent 70%),
+  linear-gradient(180deg,#06101f 0%,#081a30 45%,#050b16 100%) fixed}
+.page{position:relative;z-index:1}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(64px,8vw,110px) 24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+.section-head{max-width:700px;margin:0 auto clamp(36px,5vw,60px);text-align:center}
+h1,h2,h3{padding-bottom:.06em}
+.section-head h2,.showcase-copy h2,.cta-copy h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.65)}
+.section-head p{margin-top:16px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.note{display:inline-block;margin-top:14px;font-size:13px;color:var(--muted-2);letter-spacing:.01em}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-primary{color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px -8px rgba(111,227,255,.55),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(111,227,255,.7)}
+.btn-outline{color:var(--ink);background:rgba(8,20,40,.55);border-color:rgba(200,230,255,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-outline:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:rgba(255,255,255,.06);border-color:var(--line-strong);padding:9px 16px;font-size:14px}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.ico{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s ease,box-shadow .25s ease,border-color .25s ease;border-bottom:1px solid transparent}
+.site-header.solid{background:rgba(6,14,28,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line);box-shadow:0 10px 30px -18px rgba(0,0,0,.8)}
+.nav{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{width:30px;height:30px;flex:none;color:var(--accent)}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand-text b{font-weight:800;font-size:18px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.brand-text small{font-size:11px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+.nav-links{display:flex;gap:28px;font-size:14.5px;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.mobile-menu{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
+  background:radial-gradient(125% 62% at 50% -10%,rgba(5,11,22,.86) 0%,rgba(5,11,22,.32) 44%,transparent 68%)}
+.hero-photo{display:none}
+.no-gl .hero-photo{display:block;position:absolute;inset:0;z-index:-1;overflow:hidden}
+.no-gl .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.no-gl .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,11,22,.86) 0%,rgba(5,11,22,.55) 45%,rgba(5,11,22,.92) 100%)}
+.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 40px;transform:translateY(-6vh)}
+.hero-eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:20px;text-shadow:0 1px 20px rgba(0,0,0,.6)}
+.hero-title{font-size:clamp(36px,6vw,76px);font-weight:800;line-height:1.04;letter-spacing:-.03em;max-width:15ch;text-shadow:0 2px 50px rgba(0,0,0,.6)}
+.hero-title em{font-style:normal;background:linear-gradient(180deg,#e9fbff,var(--accent) 55%,var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero-sub{margin-top:22px;max-width:600px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:#c4d4e8;text-shadow:0 1px 24px rgba(0,0,0,.7)}
+.hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-facts{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;font-size:14px;color:#c4d4e8}
+.hero-facts span{display:inline-flex;align-items:center;gap:8px;padding:0 16px}
+.hero-facts span+span{border-left:1px solid var(--line-strong)}
+.stars{display:inline-flex;gap:2px;color:#ffc861}
+.stars svg{width:14px;height:14px;fill:currentColor}
+.hero-facts b{color:var(--ink);font-weight:700}
+.towns{text-align:center;padding:0 24px clamp(32px,5vw,56px)}
+.towns-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.towns-row{margin-top:14px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px clamp(20px,4vw,48px)}
+.town{font-size:17px;font-weight:700;color:#8ea4c0}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{position:relative;display:flex;flex-direction:column;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;transition:transform .25s ease,border-color .25s ease,background .25s ease;min-width:0}
+.svc:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
+.svc-media{aspect-ratio:16/10;overflow:hidden;background:#0d2038}
+.svc-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.svc:hover .svc-media img{transform:scale(1.04)}
+.svc-type{aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:center;padding:22px 26px;
+  background:radial-gradient(90% 120% at 0% 0%,rgba(111,227,255,.22),transparent 60%),linear-gradient(160deg,#16304f,#0b1a2f);position:relative;overflow:hidden}
+.svc-type::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(210,240,255,.05) 0 1px,transparent 1px 22px)}
+.svc-type span{position:relative;display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.15;color:#e3f6ff}
+.svc-type span:nth-child(2){color:var(--accent)}
+.svc-type span:nth-child(3){color:#9bb7d4}
+.svc-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.svc-num{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent)}
+.svc.warm .svc-num{color:var(--warm)}
+.svc h3{margin-top:8px;font-size:20px;font-weight:700;letter-spacing:-.01em}
+.svc p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted);flex:1}
+.svc-price{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}
+.svc-price b{font-size:20px;color:var(--ink);font-weight:800;white-space:nowrap}
+.svc.warm .svc-price b{color:#ffb27f}
+
+/* showcase */
+.showcase-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,72px);align-items:center}
+.showcase-copy p{margin-top:16px;color:var(--muted);font-size:17px;line-height:1.7;text-shadow:0 1px 20px rgba(0,0,0,.6)}
+.post{margin-top:24px;padding:18px 20px;border-left:3px solid var(--warm);background:rgba(10,22,42,.6);border-radius:0 14px 14px 0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.post blockquote{font-size:16px;line-height:1.6;color:#e3eefa}
+.post cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted-2)}
+.showcase-copy .btn{margin-top:26px}
+.visit{position:relative;min-width:0}
+.visit-photo{border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/3.4;border:1px solid var(--line-strong);box-shadow:var(--shadow)}
+.visit-photo img{width:100%;height:100%;object-fit:cover}
+.check{position:absolute;right:-14px;bottom:-26px;width:min(320px,82%);padding:20px 20px 16px;border-radius:var(--radius);background:rgba(8,20,40,.9);border:1px solid var(--line-strong);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--shadow)}
+.check-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.check-top small{font-size:11px;font-weight:600;color:var(--muted-2);letter-spacing:.08em}
+.check ul{list-style:none;margin-top:12px;display:grid;gap:9px}
+.check li{display:flex;align-items:center;gap:10px;font-size:14px;color:#d3e2f2}
+.check li svg{width:18px;height:18px;flex:none;color:var(--accent)}
+.stats{margin-top:clamp(64px,8vw,96px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stat{text-align:center;padding:28px 14px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);min-width:0}
+.stat-value{font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.1;background:linear-gradient(180deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em;white-space:nowrap}
+.stat-label{margin-top:6px;font-size:14px;line-height:1.45;color:var(--muted)}
+
+/* reviews: icy white panel */
+.reviews-wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.reviews{background:linear-gradient(180deg,var(--ice),var(--ice-2));color:var(--navy);border-radius:32px;padding:clamp(40px,6vw,80px) clamp(22px,5vw,64px);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.reviews .eyebrow{color:#0f7fa6}
+.reviews .section-head h2{text-shadow:none;color:var(--navy)}
+.reviews .section-head p{color:#47607c;text-shadow:none}
+.rev-big{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+.rev-big b{font-size:44px;font-weight:800;letter-spacing:-.02em}
+.rev-big .stars svg{width:20px;height:20px}
+.rev-big .stars{color:#f5a623}
+.rev-big span.muted{font-size:15px;color:#47607c}
+.rev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rev{background:#fff;border:1px solid #d4e4ef;border-radius:var(--radius);padding:28px;min-width:0;display:flex;flex-direction:column}
+.rev .stars{color:#f5a623}
+.rev blockquote{margin-top:14px;font-size:17px;line-height:1.65;color:#1b2f47}
+.rev-meta{margin-top:18px;font-size:14px;color:#5a7290}
+.rev-meta b{color:var(--navy)}
+.reply{margin-top:18px;padding:14px 16px;border-radius:12px;background:#eef6fb;border:1px solid #d9e8f2}
+.reply small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0f7fa6}
+.reply blockquote{margin-top:6px;font-size:15px;color:#2c4562}
+.rev-link{margin-top:28px;text-align:center}
+.rev-link a{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#0b6f93;border-bottom:1px solid currentColor;padding-bottom:2px}
+.rev-link svg{width:16px;height:16px}
+
+/* area */
+.area-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+.map{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line-strong);min-height:380px;background:#0d2038;min-width:0}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:saturate(.85)}
+.info{border-radius:var(--radius-lg);padding:28px;background:var(--glass-2);border:1px solid var(--line-strong);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);min-width:0}
+.info h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);font-weight:700}
+.info .row{padding:16px 0;border-bottom:1px solid var(--line)}
+.info .row:first-child{padding-top:0}
+.info .row:last-child{border-bottom:0;padding-bottom:0}
+.info p{margin-top:6px;font-size:16px;line-height:1.55}
+.info a.lnk{color:var(--accent);word-break:break-all}
+.town-list{margin-top:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;list-style:none;font-size:15px;color:#d3e2f2}
+.town-list li{display:flex;align-items:center;gap:8px}
+.town-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{border-radius:16px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 22px;font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{width:22px;height:22px;flex:none;color:var(--accent);transition:transform .25s ease}
+.faq details[open] summary .plus{transform:rotate(45deg)}
+.faq details p{padding:0 22px 20px;color:var(--muted);font-size:16px;line-height:1.65}
+
+/* cta + form */
+.cta-card{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:var(--radius-lg);overflow:hidden;
+  background:radial-gradient(120% 140% at 50% 0%,rgba(111,227,255,.12),transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.cta-photo{position:relative;min-height:320px;min-width:0}
+.cta-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.cta-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,11,22,.85))}
+.cta-photo .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:1;font-size:14px;color:#dbe8f5;line-height:1.5}
+.cta-photo .cap b{display:block;font-size:22px;color:#fff;margin-bottom:2px}
+.cta-copy{padding:clamp(32px,5vw,56px) clamp(22px,4vw,48px);min-width:0}
+.cta-copy p.lead{margin-top:14px;color:var(--muted);font-size:16.5px;line-height:1.65}
+.form{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form .full{grid-column:1/-1}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#c6d6e8;min-width:0}
+.form input,.form select,.form textarea{width:100%;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid var(--line-strong);background:rgba(4,12,26,.7);font-size:16px;outline:none;transition:border-color .2s}
+.form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9fb3cc 50%),linear-gradient(135deg,#9fb3cc 50%,transparent 50%);background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.form select option{background:#0b1a2f;color:#eef6ff}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--accent)}
+.form-actions{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+.form-note{grid-column:1/-1;font-size:13px;color:var(--muted-2);line-height:1.5}
+
+/* footer */
+.footer{max-width:var(--maxw);margin:clamp(56px,8vw,96px) auto 0;padding:44px 24px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.footer-brand p{margin-top:14px;max-width:320px;color:var(--muted);font-size:15px;line-height:1.6}
+.footer-cols{display:flex;gap:clamp(32px,6vw,72px);flex-wrap:wrap}
+.footer-cols h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);font-weight:700}
+.footer-cols ul{list-style:none;margin-top:14px;display:grid;gap:10px;font-size:15px;color:#c6d6e8}
+.footer-cols a:hover{color:var(--accent)}
+.footer-cols .mail{word-break:break-all}
+.copyright{text-align:center;padding:48px 24px 96px;font-size:13px;color:var(--muted-2);line-height:1.6}
+
+/* preview pill */
+.pill{position:fixed;left:12px;bottom:12px;z-index:70;display:flex;align-items:center;gap:8px;max-width:min(300px,calc(100vw - 24px));background:rgba(8,20,40,.92);color:#e6f1fb;font:500 11.5px/1.35 var(--font);padding:7px 8px 7px 12px;border-radius:14px;border:1px solid var(--line-strong);box-shadow:0 6px 20px rgba(0,0,0,.3);transition:opacity .6s,transform .6s}
+.pill.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+.pill button{flex:none;width:24px;height:24px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font-size:14px;line-height:1}
+
+/* responsive */
+@media (max-width:980px){
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .showcase-grid{grid-template-columns:minmax(0,1fr)}
+  .showcase-copy{text-align:center}
+  .post{text-align:left}
+  .visit{max-width:640px;margin:0 auto 26px;width:100%}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .area-grid{grid-template-columns:minmax(0,1fr)}
+  .cta-card{grid-template-columns:minmax(0,1fr)}
+  .cta-photo{min-height:240px}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+}
+@media (max-width:720px){
+  .nav{padding:12px 16px}
+  .brand-text small{display:none}
+  .brand-text b{font-size:16px}
+  .brand-mark{width:26px;height:26px}
+  .nav-right .btn-ghost .long{display:none}
+  .menu-btn{display:inline-flex}
+  .mobile-menu{display:block;position:absolute;top:100%;left:12px;right:12px;margin-top:6px;padding:8px;border-radius:16px;background:rgba(6,14,28,.97);border:1px solid var(--line-strong);box-shadow:var(--shadow);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .2s,transform .2s}
+  .mobile-menu.open{opacity:1;transform:none;pointer-events:auto}
+  .mobile-menu a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:600}
+  .mobile-menu a:hover{background:rgba(255,255,255,.06)}
+  .section{padding:clamp(56px,14vw,90px) 20px}
+  .hero-inner{padding:100px 20px 32px;transform:none}
+  .rev-grid{grid-template-columns:minmax(0,1fr)}
+  .reviews-wrap{padding:0 14px}
+}
+@media (max-width:560px){
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-actions{width:100%}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-facts{flex-direction:column;align-items:center;gap:8px}
+  .hero-facts span+span{border-left:0}
+  .form{grid-template-columns:minmax(0,1fr)}
+  .form-actions .btn{flex:1 1 100%}
+  .footer{flex-direction:column;gap:32px}
+  .check{position:relative;right:auto;bottom:auto;width:auto;margin:-40px 14px 0}
+  .visit{margin-bottom:0}
+  .stat{padding:22px 10px}
+  .stat-value{font-size:clamp(28px,8vw,36px)}
+  .stat-label{font-size:13px}
+  .town{font-size:15px}
+}
+@media (max-width:340px){
+  .stats{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<canvas class="frost-canvas" id="frost" aria-hidden="true"></canvas>
+
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Sub Zero A/C and Appliance Services, back to top">
+      <svg class="brand-mark ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke-opacity=".35"/><path d="M16 6v20M7.3 11l17.4 10M7.3 21l17.4-10"/><path d="m13 7.6 3 2.2 3-2.2M13 24.4l3-2.2 3 2.2"/></svg>
+      <span class="brand-text"><b>Sub Zero</b><small>A/C and Appliance Services</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <a class="btn btn-ghost" href="tel:+16013898552"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span><span class="long">&nbsp;(601) 389-8552</span></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a><a href="#request">Request service</a>
+  </div>
+</header>
+
+<div class="page" id="top">
+
+  <header class="hero">
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1800&q=80" alt="House exterior with a heat pump unit" fetchpriority="high"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow" data-reveal style="--rd:0ms">HVAC and appliance specialists, Philadelphia MS</p>
+      <h1 class="hero-title" data-reveal style="--rd:60ms">Stay cool, stay warm, call <em>Sub Zero.</em></h1>
+      <p class="hero-sub" data-reveal style="--rd:140ms">A local heating, air and appliance repair company serving Philadelphia, Mississippi and the towns around it. AC and heating repair, new units, duct cleaning and appliance repair, open 24 hours.</p>
+      <div class="hero-actions" data-reveal style="--rd:220ms">
+        <a class="btn btn-primary" href="tel:+16013898552"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (601) 389-8552</a>
+        <a class="btn btn-outline" href="#request">Request service<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="hero-facts" data-reveal style="--rd:300ms">
+        <span><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><b>4.9</b> on Google, 102 reviews</span>
+        <span><b>Open 24 hours</b></span>
+        <span><b>100%</b> recommend on Facebook</span>
+      </div>
+    </div>
+    <div class="towns" data-reveal style="--rd:380ms">
+      <p class="towns-label">Serving Philadelphia and nearby towns</p>
+      <div class="towns-row"><span class="town">Philadelphia</span><span class="town">Union</span><span class="town">Carthage</span><span class="town">Louisville</span><span class="town">Kosciusko</span><span class="town">Decatur</span><span class="town">Neshoba County</span></div>
+    </div>
+  </header>
+
+  <section class="section" id="services">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>What we fix</span>
+      <h2 data-reveal style="--rd:60ms">Heating, cooling and appliances, one local call</h2>
+      <p data-reveal style="--rd:120ms">From an AC blowing warm in July to a dryer that quits mid load, one team handles the house. Prices shown are sample figures for this preview.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc" data-reveal style="--rd:0ms">
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1718203862467-c33159fdc504?auto=format&fit=crop&w=800&q=80" alt="Outdoor air conditioning unit"></div>
+        <div class="svc-body"><span class="svc-num">01</span><h3>AC repair</h3><p>Warm air, short cycling, iced lines or a unit that will not start. Capacitors, motors, refrigerant and controls diagnosed and fixed.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
+      </article>
+      <article class="svc warm" data-reveal style="--rd:60ms">
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1776860150305-108ed577d7d4?auto=format&fit=crop&w=800&q=80" alt="Heat pump next to a brick building"></div>
+        <div class="svc-body"><span class="svc-num">02</span><h3>Heating repair</h3><p>Heat pumps and furnaces that blow cold, trip breakers or run nonstop, brought back before the cold nights settle in.</p><div class="svc-price"><span>Service call</span><b>From $89</b></div></div>
+      </article>
+      <article class="svc" data-reveal style="--rd:120ms">
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1761330440311-16e160cad236?auto=format&fit=crop&w=800&q=80" alt="Living room with a wall air conditioner"></div>
+        <div class="svc-body"><span class="svc-num">03</span><h3>System replacement</h3><p>New units sized for the house, including heat pumps and ductless wall units, with clear options laid out before anything is ordered.</p><div class="svc-price"><span>New units</span><b>From $4,200</b></div></div>
+      </article>
+      <article class="svc" data-reveal style="--rd:0ms">
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Technician in a hard hat working at a wall box"></div>
+        <div class="svc-body"><span class="svc-num">04</span><h3>Maintenance plans</h3><p>Two tune ups a year, spring for cooling and fall for heating, with coils, drains, filters and electrical checked every time.</p><div class="svc-price"><span>Yearly plan</span><b>$149 / year</b></div></div>
+      </article>
+      <article class="svc" data-reveal style="--rd:60ms">
+        <div class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1615309662243-70f6df917b59?auto=format&fit=crop&w=800&q=80" alt="Metal ductwork pipe"></div>
+        <div class="svc-body"><span class="svc-num">05</span><h3>Duct cleaning and vents</h3><p>Duct and vent cleaning for better airflow and fresher air, plus new duct and vent installation when the old runs are done.</p><div class="svc-price"><span>Whole house</span><b>From $299</b></div></div>
+      </article>
+      <article class="svc" data-reveal style="--rd:120ms">
+        <div class="svc-type" aria-hidden="true"><span>Refrigerators.</span><span>Washers.</span><span>Dryers.</span></div>
+        <div class="svc-body"><span class="svc-num">06</span><h3>Appliance repair</h3><p>Refrigerators that will not cool, washers that will not drain and dryers that will not heat, repaired at home so the kitchen and laundry get back to normal.</p><div class="svc-price"><span>Diagnostic</span><b>From $79</b></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="showcase-grid">
+      <div class="showcase-copy">
+        <span class="eyebrow" data-reveal>Why neighbors call</span>
+        <h2 data-reveal style="--rd:60ms">Clear answers before any work starts</h2>
+        <p data-reveal style="--rd:120ms">Google reviewers bring up new units, duct cleaning, informative staff and AC problems solved. A visit starts with a full system check and a plain explanation of what is wrong and what the fix takes.</p>
+        <div class="post" data-reveal style="--rd:180ms">
+          <blockquote>These old Fedders units were actually pretty good units! This dinosaur made it almost 26 years before finally giving up!</blockquote>
+          <cite>From the Sub Zero Facebook page, September 2026</cite>
+        </div>
+        <a class="btn btn-primary" href="#request" data-reveal style="--rd:240ms">Request service<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="visit" data-reveal style="--rd:120ms">
+        <div class="visit-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1100&q=80" alt="Gloved technician testing an electrical panel with a meter"></div>
+        <div class="check">
+          <div class="check-top"><span>Visit checklist</span><small>Sample</small></div>
+          <ul>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Thermostat and controls</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Capacitor and contactor</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Refrigerant pressures</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Coils and drain line</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Findings explained first</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">4.9</div><div class="stat-label">Google rating</div></div>
+      <div class="stat" data-reveal style="--rd:60ms"><div class="stat-value">102</div><div class="stat-label">Google reviews</div></div>
+      <div class="stat" data-reveal style="--rd:120ms"><div class="stat-value">97</div><div class="stat-label">Five star reviews on Google</div></div>
+      <div class="stat" data-reveal style="--rd:180ms"><div class="stat-value">24 hr</div><div class="stat-label">Open 24 hours, per Google</div></div>
+    </div>
+  </section>
+
+  <section class="section reviews-section" id="reviews" style="padding-left:0;padding-right:0">
+    <div class="reviews-wrap">
+      <div class="reviews">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>Reviews</span>
+          <h2 data-reveal style="--rd:60ms">What customers say on Google</h2>
+          <div class="rev-big" data-reveal style="--rd:120ms"><b>4.9</b><span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><span class="muted">from 102 Google reviews</span></div>
+        </div>
+        <div class="rev-grid">
+          <figure class="rev" data-reveal style="--rd:0ms">
+            <span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span>
+            <blockquote>Matthew responded so quickly when we called and was very professional . Brad came early and was here all day constantly working and did a fabulous job at cleaning up!! Kudos to your company for the service we received 👏</blockquote>
+            <figcaption class="rev-meta"><b>Denice Christie</b>, Google review, HVAC duct &amp; vent installation</figcaption>
+            <div class="reply"><small>Reply from the business</small><blockquote>That is what we strive to deliver to our customers! Thanks for letting everyone know!</blockquote></div>
+          </figure>
+          <figure class="rev" data-reveal style="--rd:80ms">
+            <span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span>
+            <blockquote>I’m going on my second year doing business with sub-zero/Nick and I wouldn’t think of taking my business anywhere else. He is a decent and honest person and does a great job, so keep up the great work you do. I’m so happy I took a chance on choosing your business</blockquote>
+            <figcaption class="rev-meta"><b>Maria Curtis</b>, Google review</figcaption>
+          </figure>
+        </div>
+        <p class="rev-link" data-reveal><a href="https://www.google.com/maps/place/Sub+Zero+A%2FC+and+Appliance+Services/data=!4m7!3m6!1s0x8883bcfede676915:0xa02b345567be2053!8m2!3d32.8167731!4d-91.4884594!16s%2Fg%2F11f03q_h59" target="_blank" rel="noopener">Read all 102 reviews on Google Maps<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke-width:2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="area">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Service area</span>
+      <h2 data-reveal style="--rd:60ms">Based in Philadelphia, out across Neshoba County</h2>
+      <p data-reveal style="--rd:120ms">Calls come from Philadelphia and the towns around it. Not sure your road is covered? Call and ask.</p>
+    </div>
+    <div class="area-grid">
+      <div class="map" data-reveal>
+        <iframe title="Map of Philadelphia, Mississippi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Philadelphia%2C%20MS&amp;z=13&amp;output=embed"></iframe>
+      </div>
+      <div class="info" data-reveal style="--rd:80ms">
+        <div class="row"><h3>Hours</h3><p>Open 24 hours, as listed on Google.</p></div>
+        <div class="row"><h3>Call or text</h3><p><a class="lnk" href="tel:+16013898552">(601) 389-8552</a></p></div>
+        <div class="row"><h3>Email</h3><p><a class="lnk" href="mailto:philadelphiahvac39350@gmail.com">philadelphiahvac39350@gmail.com</a></p></div>
+        <div class="row"><h3>Towns served</h3>
+          <ul class="town-list"><li>Philadelphia</li><li>Union</li><li>Carthage</li><li>Louisville</li><li>Kosciusko</li><li>Decatur</li><li>Neshoba County</li></ul>
+        </div>
+        <div class="row"><h3>Find us online</h3><p><a class="lnk" href="https://www.google.com/maps/place/Sub+Zero+A%2FC+and+Appliance+Services/data=!4m7!3m6!1s0x8883bcfede676915:0xa02b345567be2053!8m2!3d32.8167731!4d-91.4884594!16s%2Fg%2F11f03q_h59" target="_blank" rel="noopener">Google Maps listing</a><br><a class="lnk" href="https://www.facebook.com/phillyHVAC/" target="_blank" rel="noopener">Facebook page</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>FAQ</span>
+      <h2 data-reveal style="--rd:60ms">Good questions, straight answers</h2>
+      <span class="note" data-reveal style="--rd:120ms">Answers are sample wording for this preview.</span>
+    </div>
+    <div class="faq">
+      <details data-reveal><summary>Is this the Sub-Zero appliance company?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Sub Zero A/C and Appliance Services is a local heating, air and appliance repair company in Philadelphia, Mississippi.</p></details>
+      <details data-reveal><summary>Are you really open 24 hours?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Google lists the business as open 24 hours. For a breakdown at night or on a weekend, call (601) 389-8552.</p></details>
+      <details data-reveal><summary>Do you repair appliances as well as AC?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes. Refrigerators, washers and dryers, along with heating and cooling systems.</p></details>
+      <details data-reveal><summary>Can you replace an old unit?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes. New units are the most mentioned topic in Google reviews. Expect options sized for the home and a clear price before the install is scheduled.</p></details>
+      <details data-reveal><summary>Do you clean ducts?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes. Duct cleaning, plus duct and vent installation.</p></details>
+      <details data-reveal><summary>Which towns do you cover?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Philadelphia, Union, Carthage, Louisville, Kosciusko, Decatur and the rest of Neshoba County. Call to check an address nearby.</p></details>
+      <details data-reveal><summary>How do I book a visit?<svg class="plus ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Call (601) 389-8552, or fill out the request form below. It opens a text on your phone to the business number with your details filled in, ready for you to send.</p></details>
+    </div>
+  </section>
+
+  <section class="section cta" id="request">
+    <div class="cta-card" data-reveal>
+      <div class="cta-photo">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1776860155275-eee24bfb1dee?auto=format&fit=crop&w=1000&q=80" alt="House exterior with a heat pump unit">
+        <p class="cap"><b>Open 24 hours</b>Heating, air and appliance repair in Philadelphia, MS.</p>
+      </div>
+      <div class="cta-copy">
+        <span class="eyebrow">Request service</span>
+        <h2>Tell us what is not working</h2>
+        <p class="lead">Fill this in and your phone opens a text to (601) 389-8552 with the details. Prefer to talk? Call any time.</p>
+        <form class="form" id="reqForm" novalidate>
+          <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="Best number" required></label>
+          <label>Town<select name="town"><option>Philadelphia</option><option>Union</option><option>Carthage</option><option>Louisville</option><option>Kosciusko</option><option>Decatur</option><option>Elsewhere in Neshoba County</option><option>Other</option></select></label>
+          <label>Service<select name="service"><option>AC repair</option><option>Heating repair</option><option>New unit or replacement</option><option>Maintenance plan</option><option>Duct cleaning or vents</option><option>Refrigerator repair</option><option>Washer repair</option><option>Dryer repair</option><option>Something else</option></select></label>
+          <label class="full">What is happening?<textarea name="details" placeholder="Example: upstairs AC running but blowing warm since last night"></textarea></label>
+          <label class="full">Best time to reach you<select name="when"><option>As soon as possible</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Open text message</button>
+            <a class="btn btn-outline" href="tel:+16013898552">Call (601) 389-8552</a>
+          </div>
+          <p class="form-note">Nothing is sent from this page. Your text app opens with the message so you can check it and press send.</p>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <svg class="brand-mark ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" stroke-opacity=".35"/><path d="M16 6v20M7.3 11l17.4 10M7.3 21l17.4-10"/><path d="m13 7.6 3 2.2 3-2.2M13 24.4l3-2.2 3 2.2"/></svg>
+          <span class="brand-text"><b>Sub Zero</b><small>A/C and Appliance Services</small></span>
+        </a>
+        <p>Heating, air and appliance repair for Philadelphia, Mississippi and Neshoba County. Open 24 hours.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Services</h4><ul><li><a href="#services">AC and heating repair</a></li><li><a href="#services">New units</a></li><li><a href="#services">Duct cleaning</a></li><li><a href="#services">Appliance repair</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="#why">Why us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Service area</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="tel:+16013898552">(601) 389-8552</a></li><li><a class="mail" href="mailto:philadelphiahvac39350@gmail.com">philadelphiahvac39350@gmail.com</a></li><li><a href="https://www.facebook.com/phillyHVAC/" target="_blank" rel="noopener">Facebook</a></li><li><a href="#request">Request service</a></li></ul></div>
+      </div>
+    </footer>
+    <p class="copyright">© <span id="yr">2026</span> Sub Zero A/C and Appliance Services, Philadelphia, Mississippi.</p>
+  </section>
+</div>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Sub Zero A/C and Appliance Services. Some details are sample content.</span>
+  <button type="button" id="pillX" aria-label="Close preview note">&times;</button>
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement;
+  /* preview pill: close and auto hide */
+  var pill=document.getElementById('pill');
+  document.getElementById('pillX').addEventListener('click',function(){pill.classList.add('hide')});
+  setTimeout(function(){pill.classList.add('hide')},6000);
+  /* solid header once scrolled */
+  var header=document.getElementById('siteHeader');
+  function onScroll(){header.classList.toggle('solid',(window.scrollY||0)>4)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  /* compact mobile menu */
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu');
+  btn.addEventListener('click',function(){var o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');btn.textContent=o?'Close':'Menu'});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu'}});
+  /* anchors: use Lenis when it is running */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href');if(id.length<2&&id!=='#')return;
+    var el=id==='#top'||id==='#'?document.body:document.querySelector(id);if(!el)return;
+    if(window.__lenis){e.preventDefault();window.__lenis.scrollTo(id==='#top'?0:el,{offset:-76});}
+  });
+  /* fast reveal */
+  var els=[].slice.call(document.querySelectorAll('[data-reveal]'));
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+  else{
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:0.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  }
+  /* year */
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  /* request form opens an sms to the business */
+  document.getElementById('reqForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target,v=function(n){return (f.elements[n].value||'').trim()};
+    var body='Hi Sub Zero, service request from your website.\n'+
+      'Name: '+(v('name')||'(not given)')+'\n'+
+      'Phone: '+(v('phone')||'(not given)')+'\n'+
+      'Town: '+v('town')+'\n'+
+      'Service: '+v('service')+'\n'+
+      (v('details')?'Details: '+v('details')+'\n':'')+
+      'Best time: '+v('when');
+    var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+    window.location.href='sms:+16013898552'+(ios?'&':'?')+'body='+encodeURIComponent(body);
+  });
+})();
+</script>
+
+<script type="module">
+/* Signature effect, adapted from the Ascend planet: a slow frosty cold air swirl.
+   A frosted "cold core" orb rises from below the fold on load, then zooms out and
+   swings left and right with scroll, turning as it goes, while cool air streams,
+   drifting ice motes and a small warm corner glow (heating) move behind the page. */
+const html = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const canvas = document.getElementById('frost');
+
+// Lenis smooth scroll (optional; the page works without it)
+if (!reduce) {
+  import('https://unpkg.com/lenis@1.3.23/dist/lenis.mjs').then(({ default: Lenis }) => {
+    const lenis = new Lenis({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.5 });
+    window.__lenis = lenis;
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }).catch(() => {});
+}
+
+const fail = () => html.classList.add('no-gl');
+
+const VERT = `attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }`;
+const FRAG = `
+#ifdef GL_FRAGMENT_PRECISION_HIGH
+precision highp float;
+#else
+precision mediump float;
+#endif
+uniform vec2 uRes; uniform float uTime; uniform vec2 uOrb; uniform float uR; uniform float uRot;
+float hash(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float noise(vec3 x){
+  vec3 i = floor(x); vec3 f = fract(x); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(mix(hash(i), hash(i + vec3(1,0,0)), f.x), mix(hash(i + vec3(0,1,0)), hash(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(hash(i + vec3(0,0,1)), hash(i + vec3(1,0,1)), f.x), mix(hash(i + vec3(0,1,1)), hash(i + vec3(1,1,1)), f.x), f.y), f.z);
+}
+float fbm(vec3 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 5; i++){ s += a * noise(p); p = p * 2.02 + vec3(1.7, 9.2, 3.1); a *= 0.5; } return s; }
+void main(){
+  vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;
+  float t = uTime;
+  vec3 col = mix(vec3(0.018, 0.040, 0.082), vec3(0.034, 0.074, 0.135), smoothstep(-0.6, 0.6, uv.y));
+  // cool air streams
+  vec2 q = uv * vec2(1.3, 1.8);
+  float w = fbm(vec3(q * 1.2 + vec2(-t * 0.025, 0.0), t * 0.015));
+  float w2 = fbm(vec3(q * 2.0 + vec2(w * 1.4 - t * 0.04, w), t * 0.02 + 3.0));
+  float lines = sin((uv.y + w2 * 0.55 + uv.x * 0.12) * 46.0);
+  float streak = pow(0.5 + 0.5 * lines, 14.0) * smoothstep(0.35, 0.75, w2);
+  col += vec3(0.45, 0.85, 1.0) * streak * 0.11;
+  col += vec3(0.20, 0.45, 0.72) * pow(w2, 3.0) * 0.22;
+  // corner glows: cool top left, small warm bottom right
+  vec2 a = uv / vec2(uRes.x / uRes.y * 0.5, 0.5);
+  float tl = smoothstep(1.6, 0.0, length(a - vec2(-1.0, 1.0)));
+  float br = smoothstep(1.3, 0.0, length(a - vec2(1.0, -1.0)));
+  col += vec3(0.25, 0.75, 1.0) * tl * tl * 0.10;
+  col += vec3(1.0, 0.46, 0.16) * br * br * 0.10 * (0.85 + 0.15 * sin(t * 0.6));
+  // frosted cold core orb + halo
+  vec2 d = (uv - uOrb) / uR;
+  float r2 = dot(d, d);
+  float dist = sqrt(r2);
+  float halo = pow(clamp(1.0 - (dist - 0.96) / 0.5, 0.0, 1.0), 2.4) * step(0.96, dist);
+  col += vec3(0.24, 0.70, 1.0) * halo * 0.42;
+  if (r2 < 1.0){
+    float z = sqrt(1.0 - r2);
+    vec3 n = vec3(d, z);
+    float ct = cos(0.37), st = sin(0.37);
+    vec3 m = vec3(ct * n.x + st * n.y, -st * n.x + ct * n.y, n.z);
+    float cr = cos(uRot), sr = sin(uRot);
+    m = vec3(cr * m.x + sr * m.z, m.y, -sr * m.x + cr * m.z);
+    vec3 p = m * 2.2;
+    vec3 wv = vec3(fbm(p + vec3(0.0, t * 0.05, 0.0)), fbm(p + vec3(5.2, 1.3, t * 0.04)), 0.0);
+    float f = fbm(p * 1.3 + wv * 2.2 + vec3(t * 0.03, 0.0, 0.0));
+    float ridge = 1.0 - abs(2.0 * fbm(p * 3.4 + wv * 1.5) - 1.0);
+    ridge = pow(ridge, 6.0);
+    vec3 base = mix(vec3(0.05, 0.12, 0.23), vec3(0.36, 0.58, 0.78), smoothstep(0.35, 0.75, f));
+    base = mix(base, vec3(0.80, 0.93, 1.0), smoothstep(0.63, 0.86, f) * 0.6);
+    base += vec3(0.65, 0.92, 1.0) * ridge * 0.30;
+    vec3 L = normalize(vec3(-0.6, 0.55, 0.6));
+    float ndl = dot(n, L);
+    base *= 0.25 + 0.75 * smoothstep(-0.3, 0.65, ndl);
+    float rim = pow(1.0 - z, 2.4);
+    base = mix(base, vec3(0.74, 0.96, 1.0), rim * 0.7);
+    vec3 H = normalize(L + vec3(0.0, 0.0, 1.0));
+    base += pow(max(dot(n, H), 0.0), 60.0) * 0.25;
+    base *= 0.85;
+    col = mix(col, base, smoothstep(1.0, 0.985, dist));
+  }
+  // drifting ice motes
+  vec2 g = uv * 15.0 + vec2(t * 0.22, t * 0.10);
+  vec2 id = floor(g); vec2 fp = fract(g) - 0.5;
+  float h = hash(vec3(id, 1.0));
+  vec2 off = vec2(hash(vec3(id, 2.0)), hash(vec3(id, 3.0))) - 0.5;
+  float s = length(fp - off * 0.7);
+  float tw = 0.5 + 0.5 * sin(t * 1.4 + h * 40.0);
+  col += vec3(0.75, 0.93, 1.0) * smoothstep(0.07, 0.0, s) * step(0.84, h) * tw * 0.55;
+  col *= 1.0 - 0.32 * length(uv * vec2(0.7, 1.0));
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+function startGL() {
+  let gl = null;
+  try { gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' }) || canvas.getContext('experimental-webgl'); } catch (e) { gl = null; }
+  if (!gl) return fail();
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { throw new Error(gl.getShaderInfoLog(s) || 'shader'); } return s; };
+  let prog;
+  try {
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, VERT));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FRAG));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error('link');
+  } catch (e) { return fail(); }
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(prog, 'p');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const U = (n) => gl.getUniformLocation(prog, n);
+  const uRes = U('uRes'), uTime = U('uTime'), uOrb = U('uOrb'), uR = U('uR'), uRot = U('uRot');
+
+  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); fail(); }, false);
+
+  const resize = () => {
+    const small = innerWidth < 720;
+    const scale = Math.min(devicePixelRatio || 1, 1.5) * (small ? 0.6 : 0.7);
+    canvas.width = Math.max(2, Math.round(innerWidth * scale));
+    canvas.height = Math.max(2, Math.round(innerHeight * scale));
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.uniform2f(uRes, canvas.width, canvas.height);
+  };
+  resize();
+  addEventListener('resize', resize);
+
+  // Ascend scroll choreography (world units), mapped to screen units (camera fov 40 at z 8)
+  const STOPS_X = [{ p: 0, v: 0 }, { p: 0.32, v: -3.1 }, { p: 0.64, v: 3.2 }, { p: 1, v: 0 }];
+  const STOPS_Y = [{ p: 0, v: -4.5 }, { p: 0.32, v: 0.55 }, { p: 0.64, v: 0.45 }, { p: 1, v: 0.15 }];
+  const STOPS_S = [{ p: 0, v: 2.15 }, { p: 0.32, v: 1.0 }, { p: 0.64, v: 0.92 }, { p: 1, v: 1.12 }];
+  const K = 0.5 / (8 * Math.tan(20 * Math.PI / 180));
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const sample = (stops, p) => {
+    if (p <= stops[0].p) return stops[0].v;
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i], b = stops[i + 1];
+      if (p <= b.p) { let t = (p - a.p) / (b.p - a.p); t = t * t * (3 - 2 * t); return a.v + (b.v - a.v) * t; }
+    }
+    return stops[stops.length - 1].v;
+  };
+  const progress = () => { const max = document.documentElement.scrollHeight - innerHeight; return max > 0 ? clamp(scrollY / max, 0, 1) : 0; };
+
+  let curP = progress(), curX = sample(STOPS_X, curP), curY = sample(STOPS_Y, curP), curS = sample(STOPS_S, curP);
+  let spin = 0, time = 0, last = performance.now();
+  const ENTRY_DUR = 1.9, ENTRY_START_Y = -6.5;
+  let entryT = reduce ? ENTRY_DUR : 0;
+
+  const frame = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (!reduce) { time += dt; spin += dt * 0.03; entryT = Math.min(ENTRY_DUR, entryT + dt); }
+    const pT = progress();
+    curP += (pT - curP) * Math.min(1, dt * 4.5);
+    const side = clamp(innerWidth / 1200, 0.5, 1);
+    const k = reduce ? 1 : Math.min(1, dt * 3.2);
+    curX += (sample(STOPS_X, curP) * side - curX) * k;
+    curY += (sample(STOPS_Y, curP) - curY) * k;
+    curS += (sample(STOPS_S, curP) - curS) * k;
+    const e = entryT / ENTRY_DUR, entryY = ENTRY_START_Y * Math.pow(1 - e, 3);
+    const portrait = innerWidth < innerHeight;
+    const sMul = portrait ? 0.82 : 1;
+    gl.uniform1f(uTime, time);
+    gl.uniform2f(uOrb, curX * K, (curY + entryY) * K - (portrait && curP < 0.15 ? 0.06 : 0));
+    gl.uniform1f(uR, 1.95 * curS * K * sMul);
+    gl.uniform1f(uRot, 2.07 + spin + curP * Math.PI * 1.6);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    if (!html.classList.contains('no-gl')) requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+}
+startGL();
+</script>
+</body>
+</html>

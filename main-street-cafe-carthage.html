@@ -143,10 +143,9 @@ header.top{display:flex;align-items:center;gap:1rem;padding:1.5rem 1.5rem 0;font
 .bcard h3{font-size:1.15rem;font-weight:500;margin-top:.5rem}.bcard p{margin-top:.5rem;font-size:.8rem;line-height:1.6;color:var(--soft)}
 .ghost{position:relative;z-index:0;pointer-events:none;user-select:none;max-width:88rem;margin:3rem auto 0;font-size:8.6vw;font-weight:500;text-transform:uppercase;line-height:1.02;letter-spacing:-.02em}
 .ghost .rw{display:flex;justify-content:space-between;gap:.3em}
-.gw{display:inline-block;overflow:hidden;padding-bottom:.18em;margin-bottom:-.18em;color:var(--ghost)}
-.gw.ink{color:var(--deep)}
-.gw span{display:inline-block}.js .gw span{transform:translateY(110%);opacity:0}
-.js .gw.go span{transform:none;opacity:1;transition:transform .55s var(--eo),opacity .55s var(--eo)}
+.gw{display:inline-block;padding-bottom:.18em;margin-bottom:-.18em;color:var(--deep)}
+.gw.ink{color:var(--brand)}
+.gw span{display:inline-block;opacity:1;transform:none}
 .coach{position:relative;z-index:10;width:13rem;margin:2rem auto 0;--y:50px;--s:.94;--dur:.6s}
 @media (min-width:640px){.coach{position:absolute;left:50%;top:50%;width:16rem;margin:0;translate:-50% -45%}}
 .coach figure{position:relative;transform:rotate(-5deg);aspect-ratio:3/4;border-radius:var(--rc);background:var(--deep);overflow:hidden;box-shadow:0 30px 60px -20px rgba(15,74,74,.45)}
@@ -222,7 +221,7 @@ header.top{display:flex;align-items:center;gap:1rem;padding:1.5rem 1.5rem 0;font
 .stats{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75rem;padding:4.5rem 1.5rem}
 @media (min-width:640px){.stats{padding:5rem 2.5rem}}
 .stats dl{margin-top:3.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 1.5rem}
-@media (min-width:1024px){.stats dl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:768px){.stats dl{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .stats dl>div{min-width:0;border-top:1px solid rgba(255,255,255,.22);padding-top:1.25rem;--y:24px;--d:calc(var(--i)*60ms);--dur:.5s}
 .stats .v{font-size:2.6rem;font-weight:500;letter-spacing:-.02em;line-height:1;white-space:nowrap}
 @media (min-width:640px){.stats .v{font-size:4.5rem}}
@@ -379,7 +378,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1771471648853-ad7635b97d26?auto=format&fit=crop&w=2000&q=80" alt="Diner booth and counter with framed pictures on the wall"></div></div>
+  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1710533820700-dd6f6623cc97?auto=format&fit=crop&w=2000&q=80" alt="Stack of pancakes with syrup being drizzled on top"></div></div>
   <header class="top">
     <nav class="l" aria-label="Sections"><a href="#food">Menu</a><a href="#special">Today's Special</a><a href="#visit">Hours &amp; Visit</a></nav>
     <a class="brand" href="#top"><svg class="mark"><use href="#mk"/></svg>Main Street Cafe</a>
@@ -410,7 +409,6 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <section class="trust" id="trust">
   <div class="badges">
-    <div class="pct" data-rv><b>4.5★</b><small>From 373 reviews on Google</small></div>
     <article class="bcard" data-rv><p class="k">Women owned, Carthage TX</p><h3>A small town cafe that feeds you well</h3><p>Main Street Cafe serves breakfast and lunch at 433 W Panola St, with a different lunch special every day and a salad bar. Reviewers keep coming back to the same things: big portions for the price, friendly staff and real home cooking.</p></article>
   </div>
   <h2 class="ghost" id="ghost" aria-live="polite">
@@ -427,7 +425,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <section class="services" id="food">
   <div class="shead">
-    <div><p class="eb">Sample menu</p>
+    <div><p class="eb">The menu</p>
     <h2 class="h2" data-split="lines" data-lines="Plates worth|the drive">Plates worth the drive</h2></div>
     <p class="side" data-rv>Breakfast plates, a lunch special that changes every day, a salad bar and something sweet to finish. Call ahead and your order will be ready when you get here.</p>
   </div>
@@ -442,17 +440,17 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
     <li data-rv style="--i:7"><div class="row"><span class="ix">08</span><span class="nm"><h3>Salad Bar</h3><p>Fresh greens and fixings on their own, or add it to any plate.</p><span class="pr m">$7.95</span></span><span class="pr">$7.95</span></div></li>
     <li data-rv style="--i:8"><div class="row"><span class="ix">09</span><span class="nm"><h3>Pies &amp; Cobbler</h3><p>By the slice. Ask what is in the case today.</p><span class="pr m">$3.95</span></span><span class="pr">$3.95</span></div></li>
   </ul>
-  <p class="fine">Menu items and prices are sample content for this preview. Call the cafe for today's menu and prices.</p>
+  <p class="fine">Prices shown are examples. Call the cafe for today's menu and prices.</p>
   <div class="sorder"><a class="pill cherry" href="tel:+19036949955"><svg><use href="#ph"/></svg>Call to order: (903) 694-9955</a><button class="pill ink-line" data-open="est">Catering &amp; large groups <svg><use href="#ar"/></svg></button></div>
 </section>
 
 <section class="work" id="special">
   <div class="g">
     <div class="intro">
-      <p class="eb">Today's special (sample)</p>
+      <p class="eb">Today's special</p>
       <h2 class="h2" data-split="lines" data-lines="Something new|every day">Something new every day</h2>
-      <p class="body" data-split="words">There is a different lunch special every day, so regulars call ahead to hear what is on the stove. Here is how a day's special could look on the new site.</p>
-      <article class="spec" data-rv><p class="k">Sample special</p><div class="nm"><h3>Smothered pork chop plate</h3><span class="p">$9.95</span></div><p class="d">Pork chop in onion gravy with mashed potatoes, green beans and a roll. Salad bar on the side for a little more.</p><a class="pill light" href="tel:+19036949955"><svg><use href="#ph"/></svg>Call to order</a></article>
+      <p class="body" data-split="words">There is a different lunch special every day, so regulars call ahead to hear what is on the stove.</p>
+      <article class="spec" data-rv><p class="k">Plate of the day</p><div class="nm"><h3>Smothered pork chop plate</h3><span class="p">$9.95</span></div><p class="d">Pork chop in onion gravy with mashed potatoes, green beans and a roll. Salad bar on the side for a little more.</p><a class="pill light" href="tel:+19036949955"><svg><use href="#ph"/></svg>Call to order</a></article>
     </div>
     <div class="tiles">
       <figure data-rv style="--i:0"><img loading="lazy" src="https://images.unsplash.com/photo-1764018292116-003fd7d1a0ba?auto=format&fit=crop&w=800&h=1070&q=75" alt="Crispy fried chicken and dinner rolls on a plate"><figcaption><b>Lunch plates</b><small>Comfort food with the sides you grew up on.</small></figcaption></figure>
@@ -460,7 +458,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
     </div>
   </div>
   <div class="week">
-    <h3>This week's lunch specials (sample)</h3>
+    <h3>This week's lunch specials</h3>
     <ol>
       <li data-rv style="--i:0"><b>Monday</b><span>Meatloaf plate</span><small>Mashed potatoes, green beans</small></li>
       <li data-rv style="--i:1"><b>Tuesday</b><span>Chicken and dumplings</span><small>Cornbread, side salad</small></li>
@@ -468,7 +466,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
       <li data-rv style="--i:3"><b>Thursday</b><span>Chicken spaghetti</span><small>Garlic toast, salad bar</small></li>
       <li data-rv style="--i:4"><b>Friday</b><span>Fried catfish</span><small>Fries, hush puppies, slaw</small></li>
     </ol>
-    <p class="fine">Sample lineup for this preview. The cafe shares its specials on its Facebook page.</p>
+    <p class="fine">Specials and prices shown are examples. The cafe shares its specials on its Facebook page.</p>
   </div>
 </section>
 
@@ -476,10 +474,9 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
   <p class="eb l">By the numbers</p>
   <h2 class="h2" data-split="lines" data-lines="Carthage keeps|coming back">Carthage keeps coming back</h2>
   <dl>
-    <div data-rv style="--i:0"><dt class="sr">Google rating</dt><dd><p class="v">4.5<small>★</small></p><p class="lb">Star rating on Google</p></dd></div>
-    <div data-rv style="--i:1"><dt class="sr">Reviews</dt><dd><p class="v">373</p><p class="lb">Reviews on Google</p></dd></div>
-    <div data-rv style="--i:2"><dt class="sr">Five star reviews</dt><dd><p class="v">269</p><p class="lb">Of those are five stars</p></dd></div>
-    <div data-rv style="--i:3"><dt class="sr">Specials</dt><dd><p class="v">Daily</p><p class="lb">A different lunch special every day</p></dd></div>
+    <div data-rv style="--i:0"><dt class="sr">Reviews</dt><dd><p class="v">373</p><p class="lb">Reviews on Google</p></dd></div>
+    <div data-rv style="--i:1"><dt class="sr">Five star reviews</dt><dd><p class="v">269</p><p class="lb">Of those are five stars</p></dd></div>
+    <div data-rv style="--i:2"><dt class="sr">Specials</dt><dd><p class="v">Daily</p><p class="lb">A different lunch special every day</p></dd></div>
   </dl>
 </section>
 
@@ -499,7 +496,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
   <div class="g">
     <div class="vcard" data-rv>
       <div><h3>Find us</h3><p class="ad">433 W Panola St<br>Carthage, TX 75633</p><a class="ph" href="tel:+19036949955">(903) 694-9955</a></div>
-      <div><h3>Hours</h3><ul class="hours"><li><span>Wednesday</span><span>Open, closes 8 PM</span></li><li><span>Other days</span><span>Call for hours</span></li></ul></div>
+      <div><h3>Hours</h3><ul class="hours"><li><span>Call for today's hours</span><span><a href="tel:+19036949955">(903) 694-9955</a></span></li></ul></div>
       <div><h3>Close to home for</h3><ul class="area"><li>Carthage</li><li>Beckville</li><li>Tatum</li><li>Gary</li><li>Center</li><li>Longview</li></ul></div>
       <div class="vbtns"><a class="pill cherry" href="tel:+19036949955"><svg><use href="#ph"/></svg>Call to order</a><a class="pill ink-line" href="https://www.google.com/maps/place/Main+Street+Cafe/@32.1562488,-94.3448901,17z/data=!3m1!4b1!4m6!3m5!1s0x863706f018202465:0x559ecb376065d575!8m2!3d32.1562488!4d-94.3448901!16s%2Fg%2F1tj5r354" target="_blank" rel="noopener">Directions ↗</a></div>
     </div>
@@ -509,13 +506,13 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <section class="faq" id="faq">
   <div class="g">
-    <div><p class="eb">Good to know</p><h2 class="h2" data-split="lines" data-lines="Questions,|answered">Questions, answered</h2><p class="lead" data-rv>Answers are sample content for this preview. Call the cafe at (903) 694-9955 to confirm anything before you come.</p></div>
+    <div><p class="eb">Good to know</p><h2 class="h2" data-split="lines" data-lines="Questions,|answered">Questions, answered</h2><p class="lead" data-rv>Call the cafe at (903) 694-9955 to confirm anything before you come.</p></div>
     <div>
       <details data-rv><summary>Can I call in an order?<i aria-hidden="true"></i></summary><p>Yes. Call (903) 694-9955, place your order, and it will be ready for pickup when you get here.</p></details>
       <details data-rv><summary>What is today's lunch special?<i aria-hidden="true"></i></summary><p>The special changes every day. Call the cafe or check its Facebook page to hear what is cooking today.</p></details>
       <details data-rv><summary>Is there a salad bar?<i aria-hidden="true"></i></summary><p>Yes. The salad bar is on offer along with the daily special, on its own or with any plate.</p></details>
       <details data-rv><summary>Do you cater or seat large groups?<i aria-hidden="true"></i></summary><p>Ask about it. Use the catering form to send your date, headcount and what you have in mind, and the cafe will get back to you.</p></details>
-      <details data-rv><summary>What are your hours?<i aria-hidden="true"></i></summary><p>Google shows the cafe open until 8 PM on a recent Wednesday. Call for the full week's hours.</p></details>
+      <details data-rv><summary>What are your hours?<i aria-hidden="true"></i></summary><p>See Hours &amp; visit above, or call (903) 694-9955.</p></details>
       <details data-rv><summary>Where are you?<i aria-hidden="true"></i></summary><p>433 W Panola St in Carthage, an easy drive from Beckville, Tatum, Gary, Center and Longview.</p></details>
     </div>
   </div>
@@ -531,7 +528,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
       <address><a href="tel:+19036949955">(903) 694-9955</a><span>433 W Panola St, Carthage, TX 75633</span></address></div>
     <nav><h4>Menu</h4><ul><li><a href="#food">Breakfast</a></li><li><a href="#food">Lunch plates</a></li><li><a href="#special">Daily special</a></li><li><a href="#food">Pies &amp; cobbler</a></li></ul></nav>
     <nav><h4>Cafe</h4><ul><li><a href="#reviews">Reviews</a></li><li><a href="#faq">Questions</a></li><li><a href="https://www.google.com/maps/place/Main+Street+Cafe/@32.1562488,-94.3448901,17z/data=!3m1!4b1!4m6!3m5!1s0x863706f018202465:0x559ecb376065d575!8m2!3d32.1562488!4d-94.3448901!16s%2Fg%2F1tj5r354" target="_blank" rel="noopener">Google profile</a></li><li><a href="https://www.facebook.com/mainstreetcafecarthage/" target="_blank" rel="noopener">Facebook page</a></li></ul></nav>
-    <div><h4>Hours</h4><ul><li>Wednesday: closes 8 PM</li><li>Other days: call for hours</li><li><a href="tel:+19036949955">Call (903) 694-9955</a></li></ul></div>
+    <div><h4>Visit</h4><ul><li>433 W Panola St</li><li><a href="#visit">Hours &amp; directions</a></li><li><a href="tel:+19036949955">Call (903) 694-9955</a></li></ul></div>
   </div>
   <div class="legal"><p>© <span data-year>2026</span> Main Street Cafe. Carthage, Texas.</p><a href="tel:+19036949955">Call (903) 694-9955</a></div>
 </footer>
@@ -744,10 +741,6 @@ document.getElementById('tnext').addEventListener('click', () => showT(ti + 1));
 document.getElementById('tprev').addEventListener('click', () => showT(ti - 1));
 td.forEach((d, k) => d.addEventListener('click', () => showT(k)));
 const gio = new IntersectionObserver((es) => { if (es[0].isIntersecting) { gio.disconnect(); playGhost(); } }); gio.observe(document.getElementById('ghost'));
-/* ghost word scroll parallax on X */
-const trust = document.getElementById('trust'); const GX = [[-3, 3], [3, -3], [-2, 4], [4, -3]];
-const gpar = () => { const p = progressOf(trust); gws.forEach((g, k) => { g.style.transform = `translateX(${GX[k][0] + (GX[k][1] - GX[k][0]) * p}%)`; }); requestAnimationFrame(gpar); };
-if (!reduce) requestAnimationFrame(gpar);
 
 /* preview pill: hides about 6s after the intro */
 const pv = document.querySelector('.pv-note');
