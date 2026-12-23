@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair Central | Hair and Nail Salon in Great Bend, KS</title>
+<meta name="description" content="Hair Central is a family friendly hair and nail salon at 3800 Forest Ave in Great Bend, Kansas. Cuts, color, perms, event styling, manicures and pedicures. Call (620) 792-6838.">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap');
+
+:root{
+  --char:#1c1e1b; --char2:#252823; --char3:#30342e;
+  --sage:#8ea58b; --sage-l:#b9c8b5; --sage-deep:#465a47; --sage-dd:#3a4b3b;
+  --sand:#ebdfca; --sand2:#f5eee2; --sand3:#dccdb3;
+  --copper:#c27a45; --copper-l:#dd9a64; --copper-d:#9c5b2d;
+  --ink:#22251f; --muted:#5d6158;
+  --serif:'Playfair Display', Georgia, serif;
+  --sans:'Outfit', system-ui, -apple-system, sans-serif;
+  --gs:'General Sans', 'Outfit', -apple-system, sans-serif;
+  --ease:cubic-bezier(0.05, 0.9, 0.1, 1);
+  --soft:cubic-bezier(0.16, 1, 0.3, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--char);color:#fff;font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+.wrap{width:min(1240px, calc(100% - 40px));margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{overflow-wrap:anywhere}
+
+/* ---------- pill button + pulsing dot (spec) ---------- */
+.btn{font-family:var(--sans);font-size:1.05rem;font-weight:500;letter-spacing:.02em;color:#fff;background:#141613;border:1px solid rgba(255,255,255,.18);padding:1.1rem 2.1rem;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;gap:.9rem;cursor:pointer;text-decoration:none;transition:all .3s var(--soft);box-shadow:0 4px 25px rgba(0,0,0,.4);min-height:48px}
+.btn:hover{background:var(--sand2);color:var(--char);border-color:var(--sand2);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.copper{background:var(--copper);border-color:var(--copper);color:#fff}
+.btn.copper:hover{background:var(--copper-l);border-color:var(--copper-l);color:var(--char)}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.ghost:hover{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn.dark{background:var(--char);border-color:var(--char);color:#fff;box-shadow:none}
+.btn.dark:hover{background:var(--sage-deep);border-color:var(--sage-deep);color:#fff}
+.dot{width:10px;height:10px;background:var(--copper-l);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.dot::after{content:'';position:absolute;inset:-5px;background:rgba(221,154,100,.45);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+.btn.copper .dot{background:#fff}
+.btn.copper .dot::after{background:rgba(255,255,255,.45)}
+@keyframes pulse-glow{0%,100%{opacity:.5;transform:scale(.85);box-shadow:0 0 4px rgba(221,154,100,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(221,154,100,.9)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* ---------- sticky header (solid once scrolled) ---------- */
+.bar{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;background:#1c1e1b;border-bottom:1px solid #353a33;transform:translateY(-105%);transition:transform .35s var(--soft)}
+.bar.on{transform:translateY(0)}
+.bar-in{width:min(1240px, calc(100% - 32px));margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-family:var(--gs);font-weight:500;font-size:1.3rem;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--copper-l);font-weight:500}
+.bar nav{display:flex;gap:1.8rem}
+.bar nav a{font-size:.92rem;text-decoration:none;color:rgba(255,255,255,.78);letter-spacing:.03em}
+.bar nav a:hover{color:#fff}
+.bar-cta{display:flex;gap:.6rem;align-items:center}
+.bar .btn{padding:.6rem 1.15rem;font-size:.9rem;min-height:42px;box-shadow:none;gap:.6rem}
+@media (max-width:980px){.bar nav{display:none}}
+@media (max-width:420px){.bar .btn.ghost{display:none}.bar .btn{padding:.55rem 1rem}}
+
+/* ---------- HERO (footer hero moment, adapted) ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate;background:radial-gradient(120% 80% at 70% 90%, #5a6e57 0%, #2c322a 45%, var(--char) 75%)}
+.stage{position:absolute;left:0;right:0;bottom:0;height:90%;overflow:hidden;z-index:-2}
+.stage img{width:100%;height:110%;object-fit:cover;object-position:center 40%;transform-origin:60% 55%;animation:drift 26s ease-in-out infinite alternate;filter:saturate(.82) contrast(1.02)}
+@keyframes drift{0%{transform:scale(1.04) translate3d(0,0,0)}100%{transform:scale(1.16) translate3d(-2.5%,-3%,0)}}
+.stage::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg, rgba(28,30,27,.0) 35%, rgba(28,30,27,.55) 72%, rgba(28,30,27,.92) 100%), linear-gradient(90deg, rgba(70,90,71,.35), rgba(194,122,69,.12));mix-blend-mode:normal}
+.top-grad{position:absolute;top:-30vh;left:-10vw;width:120vw;height:95vh;z-index:-1;pointer-events:none;background:radial-gradient(60% 62% at 50% 46%, var(--char) 0%, rgba(28,30,27,.96) 38%, rgba(28,30,27,.6) 62%, rgba(28,30,27,0) 100%);filter:blur(10px)}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:max(6vh, 44px);width:95%;max-width:1100px;margin:0 auto}
+.eyebrow{font-family:var(--gs);font-size:.85rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-l);margin-bottom:1.1rem;display:inline-flex;align-items:center;gap:.7rem}
+.eyebrow::before,.eyebrow::after{content:'';width:28px;height:1px;background:rgba(185,200,181,.5)}
+.hero-title{font-family:var(--serif);font-size:clamp(2.3rem, 4.6vw, 4.1rem);font-weight:400;color:#fff;line-height:1.12;margin-bottom:1.1rem;letter-spacing:-.015em;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero-title em{font-style:italic;color:var(--sand)}
+.hero-sub{max-width:36rem;color:rgba(255,255,255,.82);font-size:1.06rem;margin-bottom:1.8rem;text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.16em;margin-bottom:-.16em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(20px);animation:word-reveal-mask .8s var(--ease) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(20px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+
+/* centered band (the spec's fixed footer block, now in the hero flow) */
+.band{position:relative;z-index:3;width:calc(100% - 40px);margin:2.2rem auto 1.6rem;display:flex;flex-direction:column}
+.band-top{display:flex;justify-content:space-between;align-items:flex-end;padding:0 5px;gap:1rem}
+.band-title{font-family:var(--gs);font-size:1.4rem;font-weight:400;letter-spacing:-.015em;color:#fff}
+.band-title.quote{color:var(--sand)}
+.band hr{border:none;height:1px;background:rgba(255,255,255,.22);margin:1.3rem 0;width:100%}
+.band-bottom{display:flex;justify-content:space-between;align-items:center;padding:0 5px;gap:1rem}
+.band-rating{flex:1;font-size:.95rem;color:rgba(255,255,255,.8);text-decoration:none;white-space:nowrap}
+.band-rating strong{font-family:var(--gs);font-weight:500;color:#fff;font-size:1.05rem}
+.band-links{display:flex;gap:2.4rem;justify-content:center;flex:2}
+.band-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em;transition:opacity .3s ease, transform .3s ease}
+.band-links a:hover{opacity:.75;transform:translateY(-1px)}
+.band-phone{flex:1;text-align:right;font-size:.95rem;color:rgba(255,255,255,.7);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.band-phone:hover{color:#fff}
+
+/* giant wordmark pinned to the hero bottom */
+.mark-wrap{position:relative;z-index:3;width:100%;padding:0 20px 20px;display:flex;justify-content:center}
+.mark{display:inline-block;font-family:var(--gs);font-size:16.5vw;font-weight:400;color:#fff;letter-spacing:-.03em;line-height:.92;white-space:nowrap;opacity:.95;pointer-events:none;text-align:center}
+.mark .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.92;padding-top:.04em}
+.mark .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(20px);animation:letter-reveal-mask .8s var(--ease) forwards}
+.mark .accent{color:var(--sand)}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(20px)}25%{opacity:1}100%{opacity:.95;transform:translateX(0);filter:blur(0)}}
+
+/* custom cursor (hero only, fine pointers) */
+.cursor-ring{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(255,255,255,.45);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft), border-color .4s ease}
+.cursor-ring.active{opacity:1}
+.cursor-ring.expanded{border-color:rgba(255,255,255,.15)}
+.glass{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.15);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft)}
+.glass.active{opacity:1}
+.glass span{font-family:var(--gs);font-size:.85rem;font-weight:500;letter-spacing:.06em;color:var(--copper-l);text-transform:uppercase;white-space:nowrap;text-shadow:0 0 8px rgba(221,154,100,.45)}
+.glass span b{color:#fff;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+@media (hover:none), (pointer:coarse){.cursor-ring,.glass{display:none}}
+
+/* ---------- shared section bits ---------- */
+section{position:relative}
+.sec{padding:clamp(4rem, 8vw, 6.5rem) 0}
+.light{background:var(--sand2);color:var(--ink)}
+.sand{background:var(--sand);color:var(--ink)}
+.sage{background:var(--sage-dd);color:#fff}
+.dark2{background:var(--char2)}
+.kicker{font-family:var(--gs);font-size:.8rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);margin-bottom:.9rem}
+.dark2 .kicker,.sage .kicker,.hero .kicker,.dark .kicker{color:var(--copper-l)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem, 4.2vw, 3.4rem);line-height:1.12;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:var(--copper)}
+.dark2 .h2 em,.sage .h2 em{color:var(--copper-l)}
+.light .h2 em,.sand .h2 em{color:var(--copper-d)}
+.light .kicker,.sand .kicker{color:var(--copper-d)}
+.lead{font-size:1.08rem;color:var(--muted);max-width:36rem;margin-top:1rem}
+.dark2 .lead,.sage .lead{color:rgba(255,255,255,.72)}
+.note{font-size:.84rem;color:var(--muted);margin-top:.9rem}
+.dark2 .note,.sage .note{color:rgba(255,255,255,.55)}
+.rule{border:none;height:1px;background:currentColor;opacity:.18;margin:1.6rem 0}
+.split-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}
+.split-head > *{min-width:0}
+
+/* scroll reveal (fast, never stuck) */
+html.js .rv{opacity:0;transform:translateY(18px);transition:opacity .55s var(--soft), transform .55s var(--soft)}
+html.js .rv.in{opacity:1;transform:none}
+html.js .sw .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.16em;margin-bottom:-.16em}
+html.js .sw .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(12px);transition:opacity .6s var(--ease), transform .7s var(--ease), filter .7s var(--ease)}
+html.js .sw.in .word-inner{opacity:1;transform:none;filter:blur(0)}
+
+/* ---------- proof ---------- */
+.proof{background:var(--char);padding:clamp(3.5rem, 7vw, 5.5rem) 0;border-top:1px solid #2f332d}
+.proof-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(2rem, 6vw, 5rem);align-items:center}
+.proof-grid > *{min-width:0}
+.big-num{font-family:var(--gs);font-weight:400;font-size:clamp(6rem, 16vw, 13rem);line-height:.85;letter-spacing:-.05em;color:var(--sand)}
+.big-num small{font-size:.3em;color:var(--copper-l);letter-spacing:0;margin-left:.1em;vertical-align:top;position:relative;top:.35em}
+.proof-copy .h2{font-size:clamp(1.7rem, 3.2vw, 2.6rem)}
+.proof-copy p.sub{color:rgba(255,255,255,.72);margin-top:.8rem;max-width:38rem}
+.topics{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));margin-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
+.topics div{padding:1rem 1rem 0 0;min-width:0}
+.topics b{display:block;font-family:var(--gs);font-weight:500;font-size:1.05rem}
+.topics span{font-size:.85rem;color:rgba(255,255,255,.6)}
+.topics-label{font-size:.82rem;color:rgba(255,255,255,.5);margin-top:1.2rem}
+
+/* ---------- services: typographic menu board ---------- */
+.menu{margin-top:2.6rem;border-top:1px solid rgba(255,255,255,.18)}
+.group{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(1.5rem, 4vw, 4rem);padding:2.4rem 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.group > *{min-width:0}
+.g-head{display:flex;flex-direction:column;gap:1rem}
+.g-num{font-family:var(--gs);font-size:.85rem;letter-spacing:.14em;color:var(--copper-l)}
+.g-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem, 2.6vw, 2.3rem);line-height:1.1}
+.g-photo{border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--char3)}
+.g-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--soft)}
+.group:hover .g-photo img{transform:scale(1.05)}
+.rows{list-style:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:baseline;padding:1rem 0;border-bottom:1px dashed rgba(255,255,255,.14);position:relative;transition:padding .35s var(--soft)}
+.row:last-child{border-bottom:none}
+.row:hover{padding-left:1.1rem}
+.row::before{content:'';position:absolute;left:0;top:1.55rem;width:7px;height:7px;border-radius:50%;background:var(--copper-l);opacity:0;transform:scale(.4);transition:all .35s var(--soft)}
+.row:hover::before{opacity:1;transform:scale(1)}
+.row h3{font-family:var(--gs);font-weight:500;font-size:1.2rem;letter-spacing:-.01em}
+.row p{font-size:.92rem;color:rgba(255,255,255,.62);margin-top:.15rem}
+.price{font-family:var(--gs);font-size:1.15rem;color:var(--sand);white-space:nowrap}
+.price small{font-size:.75rem;color:rgba(255,255,255,.5);margin-right:.25rem}
+
+/* ---------- what to expect ---------- */
+.steps{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:0;margin-top:.4rem}
+.step{padding:1.4rem 1.6rem 0 0;min-width:0}
+.step + .step{padding-left:1.6rem;border-left:1px solid rgba(34,37,31,.16)}
+.step-n{font-family:var(--gs);font-size:clamp(3rem, 5vw, 4.4rem);line-height:1;letter-spacing:-.04em;color:var(--sage-deep)}
+.step h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;margin:.9rem 0 .5rem;line-height:1.2}
+.step p{color:var(--muted);font-size:.98rem}
+.expect-band{margin-top:3rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem;background:var(--char);color:#fff;border-radius:9999px;padding:1rem 1rem 1rem 2rem}
+.expect-band p{font-family:var(--gs);font-size:1.1rem;min-width:0}
+.expect-band p span{color:var(--copper-l)}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(12, minmax(0,1fr));grid-auto-rows:clamp(150px, 17vw, 230px);gap:14px;margin-top:2.4rem}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;background:var(--char3);min-width:0}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--soft)}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:#1c1e1b;color:#fff;font-size:.8rem;padding:.35rem .8rem;border-radius:9999px;letter-spacing:.02em}
+.gal .a{grid-column:span 7;grid-row:span 2}
+.gal .b{grid-column:span 5}
+.gal .c{grid-column:span 5}
+.gal .d{grid-column:span 4}
+.gal .e{grid-column:span 4}
+.gal .f{grid-column:span 4}
+.gal .t{grid-column:span 4;background:var(--sage-deep);display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem}
+.gal .t p{font-family:var(--serif);font-size:clamp(1.3rem, 2vw, 1.7rem);line-height:1.2}
+.gal .t span{font-size:.82rem;color:rgba(255,255,255,.65);margin-top:.6rem}
+
+/* ---------- reviews ---------- */
+.quotes{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:clamp(1.5rem, 4vw, 3.5rem);margin-top:2.6rem}
+.quotes > *{min-width:0}
+blockquote{border-top:1px solid rgba(255,255,255,.25);padding-top:1.6rem}
+blockquote p{font-family:var(--serif);font-size:clamp(1.45rem, 2.4vw, 2rem);line-height:1.3;font-weight:400}
+blockquote footer{margin-top:1.2rem;font-size:.92rem;color:rgba(255,255,255,.7)}
+blockquote footer b{font-family:var(--gs);font-weight:500;color:#fff;margin-right:.4rem}
+.rev-foot{margin-top:2.6rem;display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem}
+.rev-foot p{color:rgba(255,255,255,.7);font-size:.95rem}
+
+/* ---------- visit ---------- */
+.visit-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem, 5vw, 4rem);align-items:stretch}
+.visit-grid > *{min-width:0}
+.facts{list-style:none;margin-top:1.8rem;border-top:1px solid rgba(34,37,31,.16)}
+.facts li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(34,37,31,.16)}
+.facts span{font-family:var(--gs);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:.2rem}
+.facts a{text-decoration:none;border-bottom:1px solid rgba(156,91,45,.45)}
+.facts a:hover{color:var(--copper-d)}
+.visit-ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.map{border-radius:22px;overflow:hidden;min-height:420px;background:var(--sand3)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:saturate(.7)}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem, 5vw, 4rem)}
+.faq-grid > *{min-width:0}
+details{border-bottom:1px solid rgba(34,37,31,.18)}
+details:first-child{border-top:1px solid rgba(34,37,31,.18)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 0;font-family:var(--gs);font-weight:500;font-size:1.15rem}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid rgba(34,37,31,.3);position:relative;transition:transform .3s var(--soft), background .3s}
+summary i::before,summary i::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
+summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s var(--soft)}
+details[open] summary i{background:var(--copper);border-color:var(--copper)}
+details[open] summary i::before,details[open] summary i::after{background:#fff}
+details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+details p{padding:0 2.5rem 1.3rem 0;color:var(--muted)}
+
+/* ---------- booking ---------- */
+.book-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem, 5vw, 4.5rem);align-items:start}
+.book-grid > *{min-width:0}
+form.req{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1rem;background:var(--char3);border:1px solid #3d423a;border-radius:24px;padding:clamp(1.3rem, 3vw, 2.2rem)}
+form.req > *{min-width:0}
+form.req .full{grid-column:1 / -1}
+label{display:block;font-size:.82rem;letter-spacing:.06em;color:rgba(255,255,255,.7);margin-bottom:.4rem}
+input,select,textarea{width:100%;background:#1c1e1b;color:#fff;border:1px solid #474d44;border-radius:12px;padding:.85rem .95rem;font-size:1rem;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper-l);box-shadow:0 0 0 3px rgba(221,154,100,.25)}
+form.req .btn{width:100%}
+.form-note{font-size:.82rem;color:rgba(255,255,255,.55)}
+.book-points{list-style:none;margin-top:1.8rem}
+.book-points li{display:flex;gap:.9rem;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.8)}
+.book-points li b{font-family:var(--gs);font-weight:500;color:var(--copper-l);min-width:2rem}
+
+/* ---------- footer (spec band) ---------- */
+.site-foot{background:var(--char);padding:4rem 0 2.2rem;border-top:1px solid #2f332d}
+.site-foot .band{width:min(1240px, calc(100% - 40px));margin:0 auto}
+.foot-links{display:flex;gap:2rem;justify-content:center;flex:2;flex-wrap:wrap}
+.foot-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em}
+.foot-links a:hover{opacity:.75}
+.foot-contact{flex:1;display:flex;flex-direction:column;gap:.2rem;font-size:.92rem}
+.foot-contact a{color:rgba(255,255,255,.75);text-decoration:none}
+.foot-contact a:hover{color:#fff}
+.copy{flex:1;text-align:right;font-size:.92rem;color:rgba(255,255,255,.45)}
+.foot-note{width:min(1240px, calc(100% - 40px));margin:2rem auto 0;font-size:.8rem;color:rgba(255,255,255,.45)}
+
+/* preview pill */
+.pv{position:fixed;left:.75rem;bottom:.75rem;z-index:80;display:flex;align-items:center;gap:.5rem;max-width:min(23rem, calc(100vw - 1.5rem));background:#151714;color:#f3ecdf;font-size:.72rem;line-height:1.35;padding:.4rem .45rem .4rem .8rem;border-radius:9999px;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:opacity .5s ease, transform .5s ease}
+.pv.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+.pv button{width:1.5rem;height:1.5rem;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:.9rem;line-height:1;flex:none;border:none;cursor:pointer}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .band-links{gap:1.4rem}
+  .group{grid-template-columns:minmax(0,1fr)}
+  .g-photo{aspect-ratio:16/9}
+  .steps{grid-template-columns:repeat(2, minmax(0,1fr));row-gap:2rem}
+  .step:nth-child(3){padding-left:0;border-left:none}
+  .visit-grid,.faq-grid,.book-grid{grid-template-columns:minmax(0,1fr)}
+  .topics{grid-template-columns:repeat(2, minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .band-top{flex-direction:column;align-items:flex-start;gap:.2rem}
+  .band-bottom{flex-direction:column;align-items:flex-start;gap:.9rem}
+  .band-links{flex-wrap:wrap;justify-content:flex-start;gap:.6rem 1.3rem}
+  .band-phone,.copy{text-align:left}
+  .band-title{font-size:1.2rem}
+  .proof-grid{grid-template-columns:minmax(0,1fr);gap:1.2rem}
+  .gal{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+  .gal figure,.gal .a,.gal .b,.gal .c,.gal .d,.gal .e,.gal .f,.gal .t{grid-column:auto;grid-row:auto}
+  .gal figure{aspect-ratio:4/3}
+  .gal .t{aspect-ratio:auto;min-height:180px}
+  .quotes{grid-template-columns:minmax(0,1fr)}
+  .site-foot .band-bottom{align-items:flex-start}
+  .foot-links{justify-content:flex-start}
+}
+@media (max-width:600px){
+  .hero-ctas{flex-direction:column;width:100%;max-width:340px}
+  .hero-ctas .btn{width:100%}
+  .hero-sub{font-size:1rem}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .step,.step + .step{padding:1.2rem 0 0;border-left:none;border-top:1px solid rgba(34,37,31,.16)}
+  form.req{grid-template-columns:minmax(0,1fr)}
+  .facts li{grid-template-columns:minmax(0,1fr);gap:.2rem}
+  .expect-band{border-radius:22px;padding:1.2rem}
+  .expect-band .btn{width:100%}
+  .row h3{font-size:1.08rem}
+  .map,.map iframe{min-height:320px}
+  .pv{font-size:.66rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .stage img{animation:none}
+  .hero-title .word-inner,.mark .letter-inner{animation-duration:.01s !important;animation-delay:0s !important}
+  html.js .rv,html.js .sw .word-inner{transition-duration:.01s !important}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="bar" id="bar" aria-label="Site header">
+  <div class="bar-in">
+    <a class="brand" href="#top">Hair <b>Central</b></a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#expect">What to expect</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="bar-cta">
+      <a class="btn ghost" href="#book">Request</a>
+      <a class="btn copper" href="tel:+16207926838">Call to book</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO: the spec's footer hero moment, re-themed -->
+<section class="hero" id="hero" aria-label="Hair Central, hair and nail salon in Great Bend">
+  <div class="stage" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=2000&q=80" alt="" fetchpriority="high" onerror="this.style.display='none'">
+  </div>
+  <div class="top-grad" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow">Hair and nails, Great Bend, Kansas</p>
+    <h1 class="hero-title">A friendly chair <br> for the <em>whole family</em></h1>
+    <p class="hero-sub">Cuts, color, perms, event styling and nail care at 3800 Forest Ave. Call to book, or ask about a short notice opening.</p>
+    <div class="hero-ctas">
+      <a class="btn copper" href="tel:+16207926838"><span>Call to book</span><span class="dot" aria-hidden="true"></span></a>
+      <a class="btn ghost" href="#book">Request a time</a>
+    </div>
+  </div>
+
+  <div class="band" role="navigation" aria-label="Quick links">
+    <div class="band-top">
+      <h2 class="band-title">Stay in touch</h2>
+      <h2 class="band-title quote">Cut. Color. Nails.</h2>
+    </div>
+    <hr>
+    <div class="band-bottom">
+      <a class="band-rating" href="#reviews"><strong>4.8</strong> on Google from 59 reviews</a>
+      <nav class="band-links">
+        <a href="#services">Services</a>
+        <a href="#expect">What to expect</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="band-phone" href="tel:+16207926838">(620) 792-6838</a>
+    </div>
+  </div>
+
+  <div class="mark-wrap" aria-hidden="true">
+    <div class="mark" id="mark">Hair Central</div>
+  </div>
+</section>
+
+<div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+<div id="glass" class="glass" aria-hidden="true"><span><b>Say</b> hello!</span></div>
+
+<!-- PROOF -->
+<section class="proof" aria-label="Google rating">
+  <div class="wrap proof-grid">
+    <div class="big-num rv">4.8<small>/5</small></div>
+    <div class="proof-copy">
+      <p class="kicker">From 59 Google reviews</p>
+      <h2 class="h2 sw">54 of 59 reviewers gave five stars.</h2>
+      <p class="sub rv">On Facebook the salon introduces itself in its own words: "Welcome to Hair Central! We are a family friendly salon". The reviews agree.</p>
+      <div class="topics rv">
+        <div><b>Friendly staff</b><span>7 reviews</span></div>
+        <div><b>Short notice visits</b><span>3 reviews</span></div>
+        <div><b>Nail techs</b><span>3 reviews</span></div>
+        <div><b>Kid friendly</b><span>3 reviews</span></div>
+      </div>
+      <p class="topics-label">Topics Google pulls from the reviews.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec dark2" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="split-head">
+      <div>
+        <p class="kicker">The menu</p>
+        <h2 class="h2 sw" id="svc-h">From a quick trim to a <em>fresh set</em> of nails.</h2>
+      </div>
+      <p class="lead rv">Hair and nails under one roof, for women, men and kids. Prices below are sample prices to show the layout; call for current prices.</p>
+    </div>
+
+    <div class="menu">
+      <article class="group rv">
+        <div class="g-head">
+          <span class="g-num">01</span>
+          <h3 class="g-title">Cuts</h3>
+          <div class="g-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1707812343087-c9ff9e5abb43?auto=format&fit=crop&w=900&q=80" alt="Stylist cutting a woman's hair in a salon chair"></div>
+        </div>
+        <ul class="rows">
+          <li class="row"><div><h3>Women's cut and style</h3><p>Shampoo, cut and blow dry, shaped to how you wear it.</p></div><span class="price"><small>from</small>$32</span></li>
+          <li class="row"><div><h3>Men's cut</h3><p>Clipper or scissor cut, neck cleanup included.</p></div><span class="price"><small>from</small>$18</span></li>
+          <li class="row"><div><h3>Kids cut, 12 and under</h3><p>Patient, quick and friendly for first haircuts too.</p></div><span class="price"><small>from</small>$14</span></li>
+          <li class="row"><div><h3>Bang or neck trim</h3><p>A quick tidy between full cuts.</p></div><span class="price"><small>from</small>$8</span></li>
+        </ul>
+      </article>
+
+      <article class="group rv">
+        <div class="g-head">
+          <span class="g-num">02</span>
+          <h3 class="g-title">Color and perms</h3>
+          <div class="g-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1779350676620-fde279b1d023?auto=format&fit=crop&w=900&q=80" alt="Sleek brown bob haircut seen from behind"></div>
+        </div>
+        <ul class="rows">
+          <li class="row"><div><h3>All over color</h3><p>Root touch ups or a full new shade, with gray coverage.</p></div><span class="price"><small>from</small>$65</span></li>
+          <li class="row"><div><h3>Partial highlights</h3><p>Brightness around the face and part line.</p></div><span class="price"><small>from</small>$70</span></li>
+          <li class="row"><div><h3>Full highlights</h3><p>Dimension from roots to ends, toner included.</p></div><span class="price"><small>from</small>$95</span></li>
+          <li class="row"><div><h3>Perm</h3><p>Soft body waves or classic curls, cut included.</p></div><span class="price"><small>from</small>$75</span></li>
+        </ul>
+      </article>
+
+      <article class="group rv">
+        <div class="g-head">
+          <span class="g-num">03</span>
+          <h3 class="g-title">Styling for events</h3>
+          <div class="g-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&fit=crop&w=900&q=80" alt="Hairstylist curling a client's hair with a curling iron"></div>
+        </div>
+        <ul class="rows">
+          <li class="row"><div><h3>Formal updo</h3><p>Weddings, proms, homecoming and big nights out.</p></div><span class="price"><small>from</small>$55</span></li>
+          <li class="row"><div><h3>Curls or blowout</h3><p>Smooth, full style that lasts through the evening.</p></div><span class="price"><small>from</small>$40</span></li>
+          <li class="row"><div><h3>Wedding party, per person</h3><p>Plan the timing for the whole group in one call.</p></div><span class="price"><small>from</small>$50</span></li>
+        </ul>
+      </article>
+
+      <article class="group rv">
+        <div class="g-head">
+          <span class="g-num">04</span>
+          <h3 class="g-title">Nails</h3>
+          <div class="g-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80" alt="Woman getting her nails done at a nail salon table"></div>
+        </div>
+        <ul class="rows">
+          <li class="row"><div><h3>Manicure</h3><p>Shape, cuticle care, hand massage and polish.</p></div><span class="price"><small>from</small>$22</span></li>
+          <li class="row"><div><h3>Gel manicure</h3><p>Chip resistant shine that holds for weeks.</p></div><span class="price"><small>from</small>$32</span></li>
+          <li class="row"><div><h3>Pedicure</h3><p>Warm soak, scrub, nail care and polish.</p></div><span class="price"><small>from</small>$35</span></li>
+          <li class="row"><div><h3>Nail fill</h3><p>Keep your set fresh between full sets.</p></div><span class="price"><small>from</small>$28</span></li>
+          <li class="row"><div><h3>Full set</h3><p>New nails in the length and shape you like.</p></div><span class="price"><small>from</small>$40</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO EXPECT -->
+<section class="sec sand" id="expect" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="split-head">
+      <div>
+        <p class="kicker">What to expect</p>
+        <h2 class="h2 sw" id="exp-h">Easy from the first <em>phone call.</em></h2>
+      </div>
+      <p class="lead rv" style="margin-top:0">No apps and no runaround. A quick call, a chat in the chair, and you leave looking like yourself on a good day.</p>
+    </div>
+    <hr class="rule">
+    <div class="steps">
+      <div class="step rv"><div class="step-n">01</div><h3>Call or text</h3><p>Ring (620) 792-6838 or send the request form below. Short notice openings are worth asking about.</p></div>
+      <div class="step rv"><div class="step-n">02</div><h3>Talk it over</h3><p>Your stylist or nail tech asks what you want, how you wear it day to day and how much upkeep suits you.</p></div>
+      <div class="step rv"><div class="step-n">03</div><h3>Relax in the chair</h3><p>Take your time. Kids are welcome, and parents can stay close by during a child's cut.</p></div>
+      <div class="step rv"><div class="step-n">04</div><h3>Book the next one</h3><p>Leave with a look you like and, if you want, your next visit already on the calendar.</p></div>
+    </div>
+    <div class="expect-band rv">
+      <p>Hair and nails on the same day? <span>Mention both when you call.</span></p>
+      <a class="btn dark" href="tel:+16207926838"><span>Call (620) 792-6838</span><span class="dot" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery" aria-labelledby="gal-h" style="background:var(--char)">
+  <div class="wrap">
+    <div class="split-head">
+      <div>
+        <p class="kicker">Around the salon</p>
+        <h2 class="h2 sw" id="gal-h">Chairs, stations and <em>fresh nails.</em></h2>
+      </div>
+      <p class="lead rv" style="color:rgba(255,255,255,.7)">Stand in stock photos for this preview, ready to be swapped for the salon's own pictures.</p>
+    </div>
+    <div class="gal">
+      <figure class="a rv"><img loading="lazy" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1400&q=80" alt="Three salon chairs facing a long white counter and a large mirror"><figcaption>Styling stations (stand in)</figcaption></figure>
+      <figure class="b rv"><img loading="lazy" src="https://images.unsplash.com/photo-1783908688260-0c47404926f3?auto=format&fit=crop&w=1000&q=80" alt="Gloved stylist cutting a man's hair"><figcaption>Men's cuts (stand in)</figcaption></figure>
+      <figure class="c rv"><img loading="lazy" src="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&w=1000&q=80" alt="Close up of a hand with light pink manicured nails"><figcaption>Manicure finish (stand in)</figcaption></figure>
+      <figure class="d rv"><img loading="lazy" src="https://images.unsplash.com/photo-1704072650662-76df3af134a7?auto=format&fit=crop&w=900&q=80" alt="Young boy getting a haircut"><figcaption>Kids cuts (stand in)</figcaption></figure>
+      <figure class="e rv"><img loading="lazy" src="https://images.unsplash.com/photo-1787651344170-c2f81514934d?auto=format&fit=crop&w=900&q=80" alt="Black leather chair beside a white foot bath for pedicures"><figcaption>Pedicure station (stand in)</figcaption></figure>
+      <div class="t rv"><p>Family friendly, with friendly staff named again and again in the reviews.</p><span>4.8 on Google from 59 reviews</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec sage" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <p class="kicker">Reviews</p>
+    <h2 class="h2 sw" id="rev-h">In their <em>own words.</em></h2>
+    <div class="quotes">
+      <blockquote class="rv">
+        <p>"After an incredibly terrible haircut elsewhere, Teresa saved the day! And the month. And possibly the year."</p>
+        <footer><b>Stevi Johnson</b> Google review, 5 stars</footer>
+      </blockquote>
+      <blockquote class="rv">
+        <p>"I walked un to my first appointment at HC and found my stylist, Teresa, waiting for me."</p>
+        <footer><b>Melanie Johnson</b> Google review, 5 stars</footer>
+      </blockquote>
+    </div>
+    <div class="rev-foot rv">
+      <a class="btn" href="https://www.google.com/maps/place/Hair+Central/data=!4m7!3m6!1s0x87a38baac9070991:0x6ffed9bd05c2e508!8m2!3d38.3654775!4d-98.7906587!16s%2Fg%2F1tm2b54h!19sChIJkQkHyaqLo4cRCOXCBb3Z_m8" target="_blank" rel="noopener">Read all 59 on Google</a>
+      <p>Quoted word for word from Google reviews.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec light" id="visit" aria-labelledby="vis-h">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="kicker">Visit</p>
+      <h2 class="h2 sw" id="vis-h">On Forest Ave in <em>Great Bend.</em></h2>
+      <ul class="facts">
+        <li><span>Address</span><div>3800 Forest Ave<br>Great Bend, KS 67530</div></li>
+        <li><span>Phone</span><div><a href="tel:+16207926838">(620) 792-6838</a></div></li>
+        <li><span>Hours</span><div>Google lists a 5:30 PM closing time. Call for full hours.</div></li>
+        <li><span>Booking</span><div>By phone or text, plus short notice openings when a chair is free.</div></li>
+      </ul>
+      <div class="visit-ctas">
+        <a class="btn copper" href="tel:+16207926838"><span>Call to book</span><span class="dot" aria-hidden="true"></span></a>
+        <a class="btn dark" href="https://www.google.com/maps/place/Hair+Central/data=!4m7!3m6!1s0x87a38baac9070991:0x6ffed9bd05c2e508!8m2!3d38.3654775!4d-98.7906587!16s%2Fg%2F1tm2b54h!19sChIJkQkHyaqLo4cRCOXCBb3Z_m8" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="map rv">
+      <iframe title="Map of Hair Central, 3800 Forest Ave, Great Bend, KS" src="https://maps.google.com/maps?q=3800%20Forest%20Ave%2C%20Great%20Bend%2C%20KS%2067530&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sand" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="kicker">FAQ</p>
+      <h2 class="h2 sw" id="faq-h">Good to <em>know.</em></h2>
+      <p class="note">Sample answers for this preview. Call to confirm the details.</p>
+    </div>
+    <div class="rv">
+      <details open><summary>Can I get in on short notice?<i aria-hidden="true"></i></summary><p>Often, yes. Call and the team will check who has an opening. Several Google reviewers mention getting in on short notice.</p></details>
+      <details><summary>Do you cut kids' hair?<i aria-hidden="true"></i></summary><p>Yes. Kids cuts are on the menu, and reviewers describe the salon as kid friendly. First haircuts are welcome.</p></details>
+      <details><summary>Can I book hair and nails on the same visit?<i aria-hidden="true"></i></summary><p>Usually. Mention both services when you call so the times can be lined up back to back.</p></details>
+      <details><summary>Do you do hair for weddings and proms?<i aria-hidden="true"></i></summary><p>Yes. Call early for event dates, especially for a group, so everyone is ready on time.</p></details>
+      <details><summary>What are your hours?<i aria-hidden="true"></i></summary><p>Google lists a 5:30 PM closing time. Call (620) 792-6838 for the full week.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING REQUEST -->
+<section class="sec dark2" id="book" aria-labelledby="book-h">
+  <div class="wrap book-grid">
+    <div>
+      <p class="kicker">Book</p>
+      <h2 class="h2 sw" id="book-h">Ask for a time that <em>suits you.</em></h2>
+      <p class="lead rv">Fill this in and it opens a text to (620) 792-6838 with your details. Nothing is sent until you press send in your messages app.</p>
+      <ul class="book-points rv">
+        <li><b>01</b>Pick the service and a day that works.</li>
+        <li><b>02</b>Your phone opens a ready to send text.</li>
+        <li><b>03</b>The salon replies to confirm a time.</li>
+      </ul>
+    </div>
+    <form class="req rv" id="req" novalidate>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="First and last name"></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(620) 555 0100"></div>
+      <div class="full"><label for="f-svc">Service</label>
+        <select id="f-svc" name="service">
+          <option>Women's cut and style</option>
+          <option>Men's cut</option>
+          <option>Kids cut</option>
+          <option>Color</option>
+          <option>Highlights</option>
+          <option>Perm</option>
+          <option>Styling for an event</option>
+          <option>Manicure</option>
+          <option>Pedicure</option>
+          <option>Nail fill</option>
+          <option>Hair and nails, same visit</option>
+        </select>
+      </div>
+      <div><label for="f-day">Preferred day</label><input id="f-day" name="day" type="date"></div>
+      <div><label for="f-time">Time of day</label>
+        <select id="f-time" name="time"><option>Morning</option><option>Midday</option><option>Afternoon</option><option>Any time</option></select>
+      </div>
+      <div class="full"><label for="f-notes">Anything we should know?</label><textarea id="f-notes" name="notes" placeholder="Length, color ideas, how many people for an event..."></textarea></div>
+      <div class="full"><button class="btn copper" type="submit"><span>Send by text</span><span class="dot" aria-hidden="true"></span></button></div>
+      <p class="form-note full">Prefer to talk? <a href="tel:+16207926838">Call (620) 792-6838</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER: the spec's band -->
+<footer class="site-foot">
+  <div class="band">
+    <div class="band-top">
+      <h2 class="band-title">Stay in touch</h2>
+      <h2 class="band-title quote">Cut. Color. Nails.</h2>
+    </div>
+    <hr>
+    <div class="band-bottom">
+      <div class="foot-contact">
+        <a href="tel:+16207926838">(620) 792-6838</a>
+        <a href="mailto:wayne-michelle@hotmail.com">wayne-michelle@hotmail.com</a>
+        <a href="https://www.facebook.com/p/Hair-Central-100037423071080/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#expect">What to expect</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+        <a href="#book">Book</a>
+      </nav>
+      <div class="copy">&copy; 2026 Hair Central<br>3800 Forest Ave, Great Bend, KS</div>
+    </div>
+  </div>
+  <p class="foot-note">Preview built by Diland for Hair Central. Some details are sample content.</p>
+</footer>
+
+<div class="pv" id="pv" role="note"><span>Preview built by Diland for Hair Central. Some details are sample content.</span><button type="button" aria-label="Close preview note" id="pvClose">&times;</button></div>
+
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+/* word split helper (spec: masked slide up + un-blur) */
+function splitWords(el, animate) {
+  const parts = el.innerHTML.split(/(<em>.*?<\/em>|\s+|<br\s*\/?>)/i).filter(p => p !== '');
+  el.innerHTML = '';
+  let i = 0;
+  const addWord = (text, parent) => {
+    const w = document.createElement('span');
+    w.className = 'word-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'word-inner';
+    inner.textContent = text;
+    if (animate) inner.style.animationDelay = `${i * 0.06}s`;
+    else inner.style.transitionDelay = `${i * 0.05}s`;
+    i++;
+    w.appendChild(inner);
+    parent.appendChild(w);
+  };
+  parts.forEach(part => {
+    if (part.trim() === '') el.appendChild(document.createTextNode(' '));
+    else if (/^<br/i.test(part)) el.appendChild(document.createElement('br'));
+    else if (/^<em>/i.test(part)) {
+      const em = document.createElement('em');
+      const words = part.replace(/<\/?em>/gi, '').split(/\s+/).filter(Boolean);
+      words.forEach((wd, k) => { addWord(wd, em); if (k < words.length - 1) em.appendChild(document.createTextNode(' ')); });
+      el.appendChild(em);
+    } else addWord(part, el);
+  });
+}
+
+/* hero headline */
+const heroTitle = $('.hero-title');
+if (heroTitle) splitWords(heroTitle, true);
+
+/* giant wordmark, letter by letter from the left */
+const mark = $('#mark');
+if (mark) {
+  const text = mark.textContent.trim();
+  mark.innerHTML = '';
+  [...text].forEach((ch, idx) => {
+    const w = document.createElement('span');
+    w.className = 'letter-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'letter-inner' + (idx >= 5 ? ' accent' : '');
+    inner.textContent = ch === ' ' ? '\u00a0' : ch;
+    inner.style.animationDelay = `${0.25 + idx * 0.05}s`;
+    w.appendChild(inner);
+    mark.appendChild(w);
+  });
+  const fit = () => {
+    const avail = mark.parentElement.clientWidth - 40;
+    mark.style.fontSize = '100px';
+    const w = mark.scrollWidth;
+    if (w > 0) mark.style.fontSize = Math.min(avail / w * 100, 330) + 'px';
+  };
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit).catch(() => {});
+  let rt;
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fit, 120); });
+}
+
+/* section headings + reveals */
+const swEls = $$('.sw');
+swEls.forEach(el => splitWords(el, false));
+const revealEls = [...$$('.rv'), ...swEls];
+const revealAll = () => revealEls.forEach(el => el.classList.add('in'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+  revealEls.forEach(el => io.observe(el));
+} else revealAll();
+/* hard safety: never leave anything hidden */
+setTimeout(() => {
+  revealEls.forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight * 1.5) el.classList.add('in');
+  });
+}, 2500);
+setTimeout(revealAll, 6000);
+
+/* solid header once scrolled past most of the hero */
+const bar = $('#bar');
+const hero = $('#hero');
+const onScroll = () => {
+  const limit = hero ? hero.offsetHeight * 0.55 : 300;
+  bar.classList.toggle('on', window.scrollY > limit);
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* custom cursor in the hero: instant ring + lagging glass pill (LERP 0.08) */
+const glass = $('#glass');
+const ring = $('#cursor-ring');
+const fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+if (glass && ring && hero && fine) {
+  let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, scale = 0, target = 0;
+  let first = true, inHero = false, overBtn = false;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    if (first) { cx = mx; cy = my; first = false; glass.classList.add('active'); ring.classList.add('active'); }
+    const r = hero.getBoundingClientRect();
+    inHero = my >= r.top && my <= r.bottom;
+    overBtn = !!e.target.closest('a, button');
+    ring.classList.toggle('expanded', overBtn && inHero);
+    target = inHero ? (overBtn ? 0 : 1) : 0;
+  });
+  document.addEventListener('mouseleave', () => { target = 0; });
+  window.addEventListener('scroll', () => {
+    const r = hero.getBoundingClientRect();
+    if (my < r.top || my > r.bottom) target = 0;
+  }, { passive: true });
+  const tick = () => {
+    cx += (mx - cx) * 0.08;
+    cy += (my - cy) * 0.08;
+    scale += (target - scale) * 0.15;
+    const ringTarget = inHero ? 1 : 0;
+    const rs = ring.classList.contains('expanded') ? 1.6 * Math.max(scale, ringTarget) : scale;
+    glass.style.transform = `translate3d(${cx}px, ${cy}px, 0) translate(-50%, -50%) scale(${scale})`;
+    ring.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%) scale(${rs})`;
+    requestAnimationFrame(tick);
+  };
+  tick();
+}
+
+/* booking request opens an SMS to the salon */
+const form = $('#req');
+if (form) {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = n => (form.elements[n].value || '').trim();
+    const name = v('name');
+    if (!name) { form.elements.name.focus(); form.elements.name.setAttribute('aria-invalid', 'true'); return; }
+    let day = v('day');
+    if (day) {
+      const d = new Date(day + 'T12:00:00');
+      if (!isNaN(d)) day = d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    }
+    const lines = [
+      'Hi Hair Central, I would like to book an appointment.',
+      `Name: ${name}`,
+      v('phone') ? `Phone: ${v('phone')}` : '',
+      `Service: ${v('service')}`,
+      day ? `Preferred day: ${day}` : '',
+      `Time of day: ${v('time')}`,
+      v('notes') ? `Notes: ${v('notes')}` : ''
+    ].filter(Boolean);
+    window.location.href = 'sms:+16207926838?&body=' + encodeURIComponent(lines.join('\n'));
+  });
+}
+
+/* preview pill: close button + auto hide after about 6 seconds */
+const pv = $('#pv');
+if (pv) {
+  $('#pvClose').addEventListener('click', () => pv.classList.add('hide'));
+  setTimeout(() => pv.classList.add('hide'), 6000);
+}
+</script>
+</body>
+</html>
