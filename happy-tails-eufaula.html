@@ -46,6 +46,7 @@
   --radius:1.25rem;
 }
 *{margin:0;box-sizing:border-box}
+html,body{margin:0;padding:0}
 html{font-size:16px;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
 @media (max-width:1920px){html{font-size:0.833333vw}}
 @media (max-width:1440px){html{font-size:1.111111vw}}
@@ -74,7 +75,8 @@ input,select,textarea{font:inherit;color:inherit}
 /* ---------- header ---------- */
 .site-head{position:fixed;inset-inline:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 1.25rem;transition:background .3s var(--ease-entrance),padding .3s var(--ease-entrance),box-shadow .3s}
 @media (min-width:640px){.site-head{padding:1.5rem 2.5rem}}
-.site-head.scrolled{background:rgba(6,26,46,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.08);padding-top:.8rem;padding-bottom:.8rem}
+.site-head.scrolled::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:80px;background:#061a2e;pointer-events:none}
+.site-head.scrolled{margin:0;top:0;transform:none!important;background:rgba(6,26,46,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.08);padding-top:.8rem;padding-bottom:.8rem}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:500;font-size:1.15rem;color:var(--on-media);letter-spacing:-0.01em;white-space:nowrap}
 .brand svg{width:1.35rem;height:1.35rem;color:var(--gold)}
 @media (min-width:640px){.brand{font-size:1.375rem}.brand svg{width:1.5rem;height:1.5rem}}
@@ -272,11 +274,12 @@ input,select,textarea{font:inherit;color:inherit}
 @media (min-width:960px){.rev-grid{grid-template-columns:1.25fr 1fr;align-items:stretch}}
 .rev-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem}
 .rev-card blockquote{font-size:1.2rem;line-height:1.5;color:var(--ink)}
+.rev-card.big{align-self:start}
 .rev-card.big blockquote{font-size:1.45rem;line-height:1.45;font-weight:500;letter-spacing:-0.01em}
 .rev-card .who{margin-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
 .rev-card .who b{color:var(--ink);font-weight:500}
 .rev-side{display:grid;gap:1.5rem}
-.rev-side .photo{min-height:16rem;max-height:22rem}
+.rev-side .photo{min-height:14rem;max-height:18rem}
 .hl{margin-top:1.5rem;display:grid;gap:1rem}
 @media (min-width:960px){.hl{grid-template-columns:repeat(3,1fr)}}
 .hl figure{border-top:2px solid var(--gold);padding-top:1rem}
@@ -287,9 +290,9 @@ input,select,textarea{font:inherit;color:inherit}
 .gal{padding:0 0 6rem}
 @media (max-width:640px){.gal{padding:0 0 4rem}}
 .gal .row{display:grid;gap:1.25rem}
-@media (min-width:900px){.gal .row{grid-template-columns:1.3fr 1fr}}
-.gal .photo{height:24rem}
-@media (max-width:640px){.gal .photo{height:15rem}}
+@media (min-width:700px){.gal .row{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gal .photo{height:20rem}
+@media (max-width:640px){.gal .photo{height:13rem}}
 .gal .photo figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(6,26,46,.88);color:var(--heading);padding:.5rem .85rem;border-radius:9999px;font-size:.8rem}
 .gal .note{margin-top:.9rem}
 
@@ -349,7 +352,8 @@ input,select,textarea{font:inherit;color:inherit}
 .foot p,.foot li{font-size:.92rem;line-height:1.7}
 .foot ul{list-style:none;padding:0}
 .foot a:hover{color:var(--heading)}
-.foot .mail{word-break:break-all}
+.foot .mail{word-break:normal;overflow-wrap:normal;font-size:.82rem;letter-spacing:-0.005em}
+.mail .dom,.facts .dom{white-space:nowrap}
 .foot .brand{margin-bottom:1rem}
 .foot .base{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.8rem}
 
@@ -443,9 +447,8 @@ input,select,textarea{font:inherit;color:inherit}
       </div>
       <ul class="themes rv" aria-label="What Google reviewers mention most">
         <li><span class="n">01</span><span class="t">Atmosphere</span><span class="c">3 reviews</span></li>
-        <li><span class="n">02</span><span class="t">Dog play</span><span class="c">2 reviews</span></li>
-        <li><span class="n">03</span><span class="t">Playtime</span><span class="c">2 reviews</span></li>
-        <li><span class="n">04</span><span class="t">Cleanliness</span><span class="c">2 reviews</span></li>
+        <li><span class="n">02</span><span class="t">Dog play and playtime</span><span class="c">2 reviews each</span></li>
+        <li><span class="n">03</span><span class="t">Cleanliness</span><span class="c">2 reviews</span></li>
       </ul>
       <p class="note rv" style="margin-top:.8rem">Topics Google pulls from Happy Tails reviews.</p>
     </div>
@@ -563,7 +566,7 @@ input,select,textarea{font:inherit;color:inherit}
           <blockquote>"Traveling from Florida. This was our first time bringing our Kennedy to a daycare. Julie and her staff are truly wonderful and we felt comfortable leaving our girl with them. Thanks Happy Tails"</blockquote>
           <figcaption class="who"><b>boxjaw warhead</b><span>Google review, 5 stars</span></figcaption>
         </figure>
-        <div class="photo rv"><img src="https://images.unsplash.com/photo-1782022491533-267c13b410bf?auto=format&fit=crop&w=900&q=80" alt="Two happy dogs sitting in front of yellow flowers" loading="lazy" width="900" height="600"></div>
+        <div class="photo rv"><img src="https://images.unsplash.com/photo-1553322378-eb94e5966b0c?auto=format&fit=crop&w=900&q=80" alt="Woman playing with a dog" loading="lazy" width="900" height="600"></div>
       </div>
     </div>
 
@@ -578,10 +581,11 @@ input,select,textarea{font:inherit;color:inherit}
 <section class="gal" aria-label="Photo gallery">
   <div class="wrap">
     <div class="row">
-      <figure class="photo rv"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1300&q=80" alt="Two brown and white dogs running on a dirt road" loading="lazy" width="1300" height="760"><figcaption>Energy to burn</figcaption></figure>
-      <figure class="photo rv"><img src="https://images.unsplash.com/photo-1758426156451-0d05400ecd8e?auto=format&fit=crop&w=1000&q=80" alt="Dogs playing in a shallow water park" loading="lazy" width="1000" height="760"><figcaption>Friends to play with</figcaption></figure>
+      <figure class="photo rv"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1000&q=80" alt="Two brown and white dogs running on a dirt road" loading="lazy" width="1000" height="760"><figcaption>Energy to burn</figcaption></figure>
+      <figure class="photo rv"><img src="https://images.unsplash.com/photo-1787006939185-898d71f56274?auto=format&fit=crop&w=1000&q=80" alt="Two golden dogs playing with an orange ball on a patio" loading="lazy" width="1000" height="760"><figcaption>Friends to play with</figcaption></figure>
+      <figure class="photo rv"><img src="https://images.unsplash.com/photo-1743763959056-41bbb557272d?auto=format&fit=crop&w=1000&q=80" alt="Two brown dogs snuggled together in a bed" loading="lazy" width="1000" height="760"><figcaption>Naps after play</figcaption></figure>
     </div>
-    <p class="note rv">Photos on this preview are stock images, ready to swap for real Happy Tails photos.</p>
+    <p class="note rv">A few happy faces.</p>
   </div>
 </section>
 
@@ -641,7 +645,7 @@ input,select,textarea{font:inherit;color:inherit}
       <p class="lede rv">Fill this in and it opens a text to Happy Tails with everything filled out. Prefer to talk? Call any time the doors are open.</p>
       <dl class="facts rv">
         <div><dt>Call or text</dt><dd><a href="tel:+13346953184">(334) 695-3184</a></dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:HappyTails4HappyDogs@gmail.com" style="word-break:break-all">HappyTails4HappyDogs@gmail.com</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:HappyTails4HappyDogs@gmail.com">HappyTails4HappyDogs<wbr><span class="dom">@gmail.com</span></a></dd></div>
         <div><dt>Address</dt><dd>917 S Randolph Ave, Eufaula, AL 36027</dd></div>
       </dl>
     </div>
@@ -692,7 +696,7 @@ input,select,textarea{font:inherit;color:inherit}
         <h4>Contact</h4>
         <ul>
           <li><a href="tel:+13346953184">(334) 695-3184</a></li>
-          <li><a class="mail" href="mailto:HappyTails4HappyDogs@gmail.com">HappyTails4HappyDogs@gmail.com</a></li>
+          <li><a class="mail" href="mailto:HappyTails4HappyDogs@gmail.com">HappyTails4HappyDogs<wbr><span class="dom">@gmail.com</span></a></li>
           <li><a href="https://www.facebook.com/HappyTailsHappyDogs/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>

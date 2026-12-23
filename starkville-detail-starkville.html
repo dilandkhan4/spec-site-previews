@@ -91,7 +91,12 @@ h1,h2,h3{padding-bottom:.06em}
 /* HERO */
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;z-index:1;
   background:radial-gradient(125% 62% at 50% -10%,rgba(10,7,8,.86) 0%,rgba(10,7,8,.3) 44%,transparent 68%)}
-.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 40px;transform:translateY(-8vh)}
+.hero{justify-content:center;isolation:isolate;overflow:hidden}
+.hero-inner{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:132px 24px 0}
+.hero-photo{position:absolute;inset:0;z-index:-1;pointer-events:none;transition:opacity 1.2s ease}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 55% at 50% 42%,rgba(10,7,8,.5),rgba(10,7,8,0) 75%),linear-gradient(180deg,rgba(10,7,8,.78) 0%,rgba(74,14,30,.6) 42%,rgba(40,8,17,.78) 72%,#0a0708 100%)}
+.gl-on .hero-photo{opacity:0}
 .hero-kicker{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:22px;display:inline-flex;align-items:center;gap:10px}
 .hero-kicker .stars{display:inline-flex;gap:2px;color:var(--accent-hi)}
 .hero-kicker .stars svg{width:13px;height:13px;fill:currentColor}
@@ -103,7 +108,7 @@ h1,h2,h3{padding-bottom:.06em}
 .gl-on .scroll-cue{margin-top:34px;display:inline-flex;flex-direction:column;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
 .scroll-cue i{display:block;width:1px;height:38px;background:linear-gradient(var(--accent-hi),transparent);transform-origin:top;animation:cue 2.2s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-.logos{text-align:center;padding:0 24px clamp(36px,6vw,64px);position:relative;z-index:1}
+.logos{text-align:center;padding:clamp(40px,5vw,56px) 24px clamp(40px,6vw,64px);position:relative;z-index:1}
 .logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:18px}
 .logos-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(24px,4.5vw,52px)}
 .logo{font-size:17px;font-weight:700;color:var(--muted);opacity:.85;transition:color .2s,opacity .2s;letter-spacing:-.01em}
@@ -299,7 +304,7 @@ h1,h2,h3{padding-bottom:.06em}
   .nav{padding:14px 18px}
   .brand{font-size:13.5px;letter-spacing:.12em}
   .section{padding:clamp(64px,16vw,104px) 20px}
-  .hero-inner{transform:translateY(-4vh);padding-top:110px}
+  .hero-inner{padding-top:112px}
 }
 @media (max-width:560px){
   .pkg-grid,.review-grid,.steps{grid-template-columns:1fr}
@@ -354,6 +359,7 @@ h1,h2,h3{padding-bottom:.06em}
 
 <div class="page" id="top">
   <header class="hero">
+    <div class="hero-photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1647844834624-f1d3b14d0c2a?auto=format&fit=crop&w=2000&q=80" alt="" fetchpriority="high"></div>
     <div class="hero-inner">
       <div class="hero-kicker" data-reveal style="--rd:0ms">
         <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></span>
@@ -370,7 +376,7 @@ h1,h2,h3{padding-bottom:.06em}
     <div class="logos" data-reveal style="--rd:420ms">
       <p class="logos-label">Everything your vehicle needs at 98 Boyd Rd</p>
       <div class="logos-row">
-        <span class="logo">Hand Washes</span><span class="logo">Interior Detail</span><span class="logo">Full Details</span><span class="logo">SUVs <span>&amp;</span> Trucks</span><span class="logo">Supplies Shop</span><span class="logo">Tint <span>soon</span></span>
+        <span class="logo">Hand Washes</span><span class="logo">Interior Detail</span><span class="logo">Full Details</span><span class="logo">SUVs <span>&amp;</span> Trucks</span><span class="logo">Supplies Shop</span><span class="logo">Window tint coming soon</span>
       </div>
     </div>
   </header>
