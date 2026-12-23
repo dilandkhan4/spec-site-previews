@@ -123,7 +123,8 @@ html.lenis, html.lenis body { height: auto; }
   box-shadow: inset 0 0 0 1px rgba(43,18,54,.15);
 }
 .brand .short { display: none; }
-@media (max-width: 400px) { .brand .full { display: none; } .brand .short { display: inline; } }
+@media (max-width: 560px) { .brand .full { display: none; } .brand .short { display: inline; } }
+.hero-top .brand { min-width: 0; } .hero-top .top-cta { flex: none; margin-left: .75rem; }
 .glass-nav {
   display: none; position: absolute; left: 50%; transform: translateX(-50%); height: 3rem; align-items: center; gap: 2.25rem;
   border-radius: 9999px; border: 1px solid var(--glass-border); background: var(--glass-fill); padding: 0 1.75rem;
@@ -247,7 +248,7 @@ html.js .rv.in, html.force-in .rv { opacity: 1; transform: none; }
 .size-toggle button[aria-pressed="true"] { background: var(--plum); color: #fff; border-color: var(--plum); }
 .svc-body { margin-top: 2.5rem; display: grid; gap: 2rem; }
 .svc-body > * { min-width: 0; }
-@media (min-width: 1024px) { .svc-body { grid-template-columns: 1.35fr 1fr; gap: 3rem; } }
+@media (min-width: 1024px) { .svc-body { grid-template-columns: 1.35fr 1fr; gap: 3rem; } .svc-photos { position: sticky; top: 6rem; align-self: start; } }
 .svc-list { border-top: 1px solid var(--line); }
 .svc-row { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: .25rem 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .svc-row > * { min-width: 0; }
@@ -519,7 +520,7 @@ footer .mail { word-break: break-all; }
       </div>
       <div class="svc-photos">
         <figure class="ph rv"><img src="https://images.unsplash.com/photo-1758273705627-937374bfa978?auto=format&fit=crop&w=1100&q=80" alt="Cleaner happily vacuuming a bright, modern living room" loading="lazy"><figcaption>Standard clean</figcaption></figure>
-        <figure class="ph rv"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=80" alt="Hands in blue gloves wiping a white surface clean" loading="lazy"><figcaption>Detail work</figcaption></figure>
+        <figure class="ph rv"><img src="https://images.unsplash.com/photo-1776585617123-84cb50100bd0?auto=format&fit=crop&w=700&q=80" alt="Steam cleaner lifting grime from bathroom tile grout" loading="lazy"><figcaption>Detail work</figcaption></figure>
         <figure class="ph rv"><img src="https://images.unsplash.com/photo-1556910638-6cdac31d44dc?auto=format&fit=crop&w=700&q=80" alt="Woman standing at a kitchen sink in a bright home" loading="lazy"><figcaption>Kitchens</figcaption></figure>
       </div>
     </div>
@@ -603,9 +604,9 @@ footer .mail { word-break: break-all; }
       <figure class="ph rv"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=80" alt="Cleaner wiping a white framed glass door in a home" loading="lazy"><figcaption>Glass and mirrors, streak free</figcaption></figure>
     </div>
     <div class="strip">
-      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1632829882891-5047ccc421bc?auto=format&fit=crop&w=1100&q=80" alt="Tidy living room with a sofa and a fireplace" loading="lazy"><figcaption>Living rooms</figcaption></figure>
-      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1597665863042-47e00964d899?auto=format&fit=crop&w=800&q=80" alt="Freshly made bed with white and black linen" loading="lazy"><figcaption>Bedrooms</figcaption></figure>
-      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=800&q=80" alt="Clean dining table and chairs in a bright room" loading="lazy"><figcaption>Dining areas</figcaption></figure>
+      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1632829882891-5047ccc421bc?auto=format&fit=crop&w=1100&q=80" alt="Tidy living room with a white sofa and a wooden coffee table" loading="lazy"><figcaption>Living rooms</figcaption></figure>
+      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1688384452844-8364c3e2fc28?auto=format&fit=crop&w=800&q=80" alt="Made bed with a quilted blanket in a bright bedroom" loading="lazy"><figcaption>Bedrooms</figcaption></figure>
+      <figure class="ph rv"><img src="https://images.unsplash.com/photo-1602872030490-4a484a7b3ba6?auto=format&fit=crop&w=800&q=80" alt="Bright dining room with a cream table and upholstered chairs" loading="lazy"><figcaption>Dining areas</figcaption></figure>
     </div>
     <p class="note rv" style="margin-top:1rem">Sample stock photos. The real before and after shots are on our Google listing (68 photos).</p>
   </div>
