@@ -225,6 +225,7 @@ html.no-gl #shape{gap:20px}
 .svc-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
 .svc-photos figure{margin:0;border-radius:26px;overflow:hidden;position:relative;background:var(--paper2);aspect-ratio:3/4}
 .svc-photos figure.wide{grid-column:1/-1;aspect-ratio:16/10}
+@media(max-width:999px){.svc-photos figure:last-child:nth-child(even){grid-column:1/-1;aspect-ratio:16/10}}
 @media(min-width:1000px){.svc-photos{grid-template-columns:1fr}.svc-photos figure{aspect-ratio:4/3}.svc-photos figure.wide{aspect-ratio:4/3}}
 .svc-photos img{width:100%;height:100%;object-fit:cover}
 .cap{position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);padding:8px 12px;border-radius:14px;background:#1f1c18;color:#fff;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;line-height:1.4}
@@ -276,7 +277,7 @@ html.no-gl #shape{gap:20px}
 .towns span em{font-style:normal;font-family:var(--font-mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink4)}
 .towns span.home em{color:rgba(255,255,255,.7)}
 .info{border-radius:26px;padding:24px;background:var(--card);border:1px solid rgba(31,28,24,.07);display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
-@media(min-width:560px){.info{grid-template-columns:1fr 1fr}}
+@media(min-width:560px){.info{grid-template-columns:1fr 1fr}.info .em{grid-column:1/-1}}
 .info h4{margin:0 0 6px;font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink4);font-weight:500}
 .info p,.info a{margin:0;font-family:var(--font-raleway);font-weight:600;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
 .info a{display:inline-flex;align-items:center;gap:6px;min-height:32px}
@@ -328,6 +329,8 @@ html.no-gl #shape{gap:20px}
 .cbtn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;background:#fff;color:var(--ink);font-family:var(--font-raleway);font-weight:700;font-size:14px}
 .cbtn.ol{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3)}
 .cbtn.ol:hover{background:rgba(255,255,255,.08)}
+.cc-ph{position:relative;margin:4px 0 0;flex:1 1 auto;min-height:200px;border-radius:22px;overflow:hidden;background:#3a2c20}
+.cc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .vet{margin-top:auto;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--wood-l);line-height:1.6}
 
 /* ---------- footer ---------- */
@@ -566,11 +569,11 @@ footer{position:relative;z-index:10;background:#1c1916;color:#fff;border-radius:
       </div>
     </div>
     <div class="gal">
-      <figure class="big rv"><img src="https://images.unsplash.com/photo-1785867728180-be3167ca4e9d?auto=format&fit=crop&w=1400&q=80" alt="Rustic wooden fence stretching across a bright green field" loading="lazy"><figcaption class="cap">Board fence on a pasture line</figcaption></figure>
+      <figure class="big rv"><img src="https://images.unsplash.com/photo-1596303869795-506e915e362e?auto=format&fit=crop&w=1400&q=80" alt="Black board fences running across a rolling green pasture with a barn behind" loading="lazy"><figcaption class="cap">Board fence on a pasture line</figcaption></figure>
       <figure class="rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1775482080700-bf9c5ef27dd7?auto=format&fit=crop&w=800&q=80" alt="Open metal farm gate with a chain" loading="lazy"><figcaption class="cap">Farm gate with chain latch</figcaption></figure>
-      <figure class="rv" style="--d:.12s"><img src="https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=800&q=80" alt="Construction worker smoothing a wet concrete slab with hand tools" loading="lazy"><figcaption class="cap">Finishing a fresh slab</figcaption></figure>
-      <figure class="wide rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1766027353101-ce629134a2b6?auto=format&fit=crop&w=1200&q=80" alt="Excavator working in a rural field at sunset, seen from a distance" loading="lazy"><figcaption class="cap">Dirt work at sundown</figcaption></figure>
-      <figure class="wide rv"><img src="https://images.unsplash.com/photo-1595887582937-40887be1075c?auto=format&fit=crop&w=1200&q=80" alt="Brown wooden barn near green trees under a blue sky" loading="lazy"><figcaption class="cap">Wood barn by the tree line</figcaption></figure>
+      <figure class="rv" style="--d:.12s"><img src="https://images.unsplash.com/photo-1773432114474-c1afba22a339?auto=format&fit=crop&w=800&q=80" style="object-position:50% 45%" alt="Construction worker smoothing a wet concrete slab with hand tools" loading="lazy"><figcaption class="cap">Finishing a fresh slab</figcaption></figure>
+      <figure class="wide rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1668036268059-759191a9891f?auto=format&fit=crop&w=1200&q=80" alt="Gravel farm drive running beside a four board wood fence and green pasture" loading="lazy"><figcaption class="cap">Gravel drive by a board fence</figcaption></figure>
+      <figure class="wide rv"><img src="https://images.unsplash.com/photo-1595887582937-40887be1075c?auto=format&fit=crop&w=1200&q=80" alt="Red wooden barn with a metal roof beside green trees under a blue sky" loading="lazy"><figcaption class="cap">Wood barn by the tree line</figcaption></figure>
       <figure class="wide rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1768573488981-2f11c7a5314d?auto=format&fit=crop&w=1200&q=80" alt="Misty morning field with a wooden fence and trees" loading="lazy"><figcaption class="cap">Fence line on a misty morning</figcaption></figure>
     </div>
   </section>
@@ -642,8 +645,8 @@ footer{position:relative;z-index:10;background:#1c1916;color:#fff;border-radius:
         <div class="info rv">
           <div><h4>Address</h4><p>29435 Hwy Aa<br>Lebanon, MO 65536</p></div>
           <div><h4>Call or text</h4><a href="tel:+14177182301">(417) 718-2301</a></div>
-          <div><h4>Email</h4><a href="mailto:southerncontracting2019@yahoo.com">southerncontracting2019@yahoo.com</a></div>
           <div><h4>Hours</h4><p>Call for full hours.</p></div>
+          <div class="em"><h4>Email</h4><a href="mailto:southerncontracting2019@yahoo.com">southerncontracting2019@yahoo.com</a></div>
         </div>
       </div>
       <div class="mapcard rv" style="--d:.1s">
@@ -720,6 +723,7 @@ footer{position:relative;z-index:10;background:#1c1916;color:#fff;border-radius:
           <a class="cbtn ol" href="sms:+14177182301">Send a text</a>
           <a class="cbtn ol" href="mailto:southerncontracting2019@yahoo.com">Email</a>
         </div>
+        <figure class="cc-ph"><img src="https://images.unsplash.com/photo-1637100393113-643ceb25b62c?auto=format&fit=crop&w=1000&q=80" alt="Cattle standing behind a steel pipe gate in front of a barn" loading="lazy"><figcaption class="cap">Pipe gate holding cattle</figcaption></figure>
         <div class="vet">Veteran owned, per the Google profile<br>29435 Hwy Aa, Lebanon, MO 65536</div>
       </div>
     </div>
