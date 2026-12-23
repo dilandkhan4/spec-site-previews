@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Original Squeaky Clean LLC | Window Cleaning and Soft Washing in Jasper, GA</title>
+<meta name="description" content="Window cleaning inside and out, screens and tracks, hot water low pressure house washing, gutter cleaning and garage floor epoxy in Jasper, GA. Family, veteran and women owned. Rated 5.0 from 20 Google reviews.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap');
+
+:root{
+  --white:#FFFFFF;
+  --ice:#EEF7FB;
+  --frost:#DCEFF7;
+  --glacier:#9FD3EA;
+  --blue:#2B86B5;
+  --deep:#0B2E42;
+  --ink:#071C29;
+  --lemon:#F6E62F;
+  --lemon-soft:#FBF4A8;
+  --muted:#4F6B7B;
+  --line:#D3E6EF;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --reveal:cubic-bezier(0.05,0.9,0.1,1);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Outfit',system-ui,-apple-system,sans-serif;
+  --gs:'General Sans',-apple-system,system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--white);color:var(--deep);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,calc(100% - 48px));margin:0 auto}
+h1,h2,h3{overflow-wrap:break-word}
+.eyebrow{font-family:var(--gs);font-size:.8rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.sec-title{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.12;letter-spacing:-.015em;color:var(--ink);padding-bottom:.08em}
+.sec-title em{font-style:italic;color:var(--blue)}
+.sec-lead{color:var(--muted);max-width:620px;margin-top:14px}
+.note{font-size:.82rem;color:var(--muted)}
+
+/* ---------- Header ---------- */
+.site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background .3s ease,box-shadow .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.site-header.scrolled{background:#FFFFFF;border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(7,28,41,.08)}
+.head-in{width:min(1320px,calc(100% - 40px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{font-family:var(--serif);font-weight:500;font-size:1.35rem;letter-spacing:-.01em}
+.brand span{font-family:var(--gs);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:.95rem;text-decoration:none;letter-spacing:.02em;transition:opacity .3s ease}
+.nav a:hover{opacity:.65}
+.head-cta{display:flex;gap:10px;align-items:center}
+.btn{font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.02em;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;gap:.8rem;text-decoration:none;cursor:pointer;transition:all .3s var(--ease);border:1px solid transparent;white-space:nowrap;min-height:48px}
+.btn-sm{padding:.65rem 1.25rem;font-size:.92rem;min-height:44px}
+.btn-dark{background:var(--ink);color:#fff;border-color:rgba(255,255,255,.18);box-shadow:0 4px 25px rgba(7,28,41,.25)}
+.btn-dark:hover{background:var(--lemon);color:var(--ink);border-color:var(--lemon);transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--deep)}
+.btn-line:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn-lemon{background:var(--lemon);color:var(--ink)}
+.btn-lemon:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.hero-btn{padding:1.15rem 2.2rem;font-size:1.06rem}
+.mob-call{display:none}
+
+/* blinking lemon dot (spec neon dot, re-themed) */
+.blinking-dot{width:10px;height:10px;background:var(--lemon);border-radius:50%;position:relative;display:inline-block;animation:pulse-glow 2s infinite ease-in-out;flex:none}
+.blinking-dot::after{content:'';position:absolute;inset:-5px;background:rgba(246,230,47,.45);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.55;transform:scale(.85);box-shadow:0 0 4px rgba(246,230,47,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(246,230,47,.9)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* ---------- Hero (full screen footer hero layout) ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--white);overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;left:0;right:0;bottom:0;height:90%;overflow:hidden;z-index:-2;background:linear-gradient(180deg,#DCEFF7 0%,#9FD3EA 55%,#2B86B5 100%)}
+.hero-media img{width:100%;height:110%;object-fit:cover;object-position:center 40%;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.08) translateY(-3%)}}
+#shine{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-fade{position:absolute;left:0;right:0;top:0;height:72%;z-index:-1;pointer-events:none;
+  background:radial-gradient(130% 78% at 50% 0%,#FFFFFF 46%,rgba(255,255,255,.9) 58%,rgba(255,255,255,.45) 72%,rgba(255,255,255,0) 88%)}
+.hero-shade{position:absolute;left:0;right:0;bottom:0;height:46%;z-index:-1;pointer-events:none;background:linear-gradient(to top,rgba(7,28,41,.82) 0%,rgba(7,28,41,.45) 45%,rgba(7,28,41,0) 100%)}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(72px + 4.5vh);width:min(1100px,92%);margin:0 auto}
+.hero-content .eyebrow{margin-bottom:18px;color:var(--blue)}
+.hero-title{font-family:var(--serif);font-size:clamp(2.15rem,4.6vw,3.7rem);font-weight:400;color:var(--ink);line-height:1.12;margin-bottom:2rem;letter-spacing:-.015em}
+.hero-title em{font-style:italic;color:var(--blue)}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.18em;margin-bottom:-.18em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(14px);animation:word-reveal-mask .75s var(--reveal) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(14px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* centered info band (spec footer block, kept in the middle of the screen) */
+.hero-band{position:relative;z-index:3;width:calc(100% - 40px);max-width:1320px;margin:auto auto 0;padding:26px 28px 22px;background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.7);border-radius:22px;box-shadow:0 20px 60px rgba(7,28,41,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.band-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 5px}
+.band-title{font-family:var(--gs);font-size:1.3rem;font-weight:400;color:var(--ink);letter-spacing:-.015em}
+.band-title.quote{font-family:var(--serif);font-style:italic}
+.band-divider{border:none;height:1px;background:rgba(11,46,66,.16);margin:1.2rem 0}
+.band-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:0 5px}
+.band-rating{flex:1;display:flex;align-items:center;gap:10px;font-size:.95rem;color:var(--deep)}
+.stars{color:#E2B400;letter-spacing:2px;font-size:1rem}
+.band-links{flex:2;display:flex;gap:2.4rem;justify-content:center}
+.band-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em;transition:opacity .3s ease}
+.band-links a:hover{opacity:.6}
+.band-tags{flex:1;text-align:right;font-size:.95rem;color:var(--muted)}
+
+/* giant wordmark pinned to the bottom of the hero */
+.logo-wrap{position:relative;z-index:2;width:100%;padding:28px 20px 18px;display:flex;justify-content:center;overflow:hidden}
+.logo-text{font-family:var(--gs);font-size:13.1vw;font-weight:400;color:#fff;letter-spacing:-.03em;line-height:.86;white-space:nowrap;text-align:center;opacity:.96;pointer-events:none;padding-bottom:.06em}
+.logo-text .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.86;padding-bottom:.08em;margin-bottom:-.08em}
+.logo-text .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(14px);animation:letter-reveal-mask .8s var(--reveal) forwards}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(14px)}25%{opacity:1}100%{opacity:.96;transform:translateX(0);filter:blur(0)}}
+
+/* ---------- Services ---------- */
+.section{padding:clamp(64px,8.5vw,108px) 0}
+.services{background:var(--white)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.sec-head > *{min-width:0}
+.svc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.svc{grid-column:span 2;background:var(--ice);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(7,28,41,.10)}
+.svc.big{grid-column:span 3}
+.svc-photo{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--frost)}
+.svc.big .svc-photo{aspect-ratio:16/9}
+.svc-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.svc:hover .svc-photo img{transform:scale(1.04)}
+.svc-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc-num{font-family:var(--gs);font-size:.8rem;letter-spacing:.12em;color:var(--blue)}
+.svc h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.2;color:var(--ink)}
+.svc p{color:var(--muted);font-size:.98rem}
+.price{margin-top:auto;padding-top:10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-family:var(--gs);font-weight:500;font-size:1.25rem;color:var(--ink);background:var(--lemon);padding:2px 10px;border-radius:8px}
+.price span{font-size:.9rem;color:var(--muted)}
+.svc-foot{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+/* ---------- How it works ---------- */
+.how{background:var(--ice)}
+.how-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.steps{list-style:none;margin-top:30px;display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step-n{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--blue)}
+.step h3{font-family:var(--gs);font-weight:500;font-size:1.2rem;color:var(--ink);margin-bottom:4px}
+.step p{color:var(--muted);font-size:.98rem}
+.compare{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 24px 60px rgba(7,28,41,.16);background:var(--frost);user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .hazy{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.compare .hazy img{filter:blur(1.6px) saturate(.6) contrast(.82) brightness(1.03) sepia(.22)}
+.compare .film{position:absolute;inset:0;background:
+  radial-gradient(40% 30% at 30% 40%,rgba(255,250,225,.35),transparent 70%),
+  radial-gradient(30% 22% at 18% 75%,rgba(210,200,160,.30),transparent 70%),
+  radial-gradient(35% 25% at 45% 20%,rgba(235,230,205,.28),transparent 70%),
+  linear-gradient(115deg,rgba(214,205,165,.34),rgba(196,190,160,.26) 50%,rgba(222,214,180,.32))}
+.compare .film::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(255,255,255,0) 0 22px,rgba(255,255,255,.08) 24px,rgba(255,255,255,0) 28px);mix-blend-mode:screen}
+.handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px);box-shadow:0 0 0 1px rgba(7,28,41,.15)}
+.handle::after{content:'';position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:var(--lemon);border:3px solid #fff;transform:translate(-50%,-50%);box-shadow:0 6px 18px rgba(7,28,41,.3)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:16px;font-family:var(--gs);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:6px 12px;border-radius:999px;pointer-events:none}
+.tag.l{left:16px}.tag.r{right:16px;background:#fff;color:var(--ink)}
+.compare-cap{margin-top:12px}
+
+/* ---------- Reviews ---------- */
+.reviews{background:var(--white)}
+.rev-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:56px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(5rem,11vw,8.5rem);line-height:.95;color:var(--ink);padding-bottom:.06em}
+.score-sub{font-family:var(--gs);font-size:1.05rem;color:var(--deep);margin-top:8px}
+.score .stars{display:block;font-size:1.5rem;margin-top:10px}
+.themes{margin-top:28px;border-top:1px solid var(--line)}
+.theme{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+.theme b{font-family:var(--gs);font-weight:500;color:var(--blue)}
+.quotes{display:flex;flex-direction:column;gap:20px}
+.q{margin:0;background:var(--ice);border:1px solid var(--line);border-radius:22px;padding:28px 30px}
+.q.lead{background:var(--ink);color:#fff;border-color:var(--ink)}
+.q p{font-family:var(--serif);font-size:1.22rem;line-height:1.5;color:var(--ink)}
+.q.lead p{font-size:clamp(1.3rem,2vw,1.6rem);color:#fff}
+.q footer{margin-top:14px;font-family:var(--gs);font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.q.lead footer{color:var(--lemon)}
+.q-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+
+/* ---------- Service area ---------- */
+.area{position:relative;background:var(--ink);color:#fff;overflow:hidden;isolation:isolate}
+.area-bg{position:absolute;inset:0;z-index:-1}
+.area-bg img{width:100%;height:100%;object-fit:cover;opacity:.42}
+.area-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,28,41,.94) 0%,rgba(7,28,41,.75) 50%,rgba(7,28,41,.55) 100%)}
+.area .eyebrow{color:var(--glacier)}
+.area .sec-title{color:#fff}
+.area .sec-title em{color:var(--lemon)}
+.area-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.towns{list-style:none;margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.towns li{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:10px;font-size:1.02rem}
+.towns li span{font-size:.82rem;color:var(--glacier)}
+.area-info{margin-top:24px;color:rgba(255,255,255,.82);font-size:.98rem}
+.area-info a{color:var(--lemon)}
+.map{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.2);background:#0E3247;aspect-ratio:4/3.2}
+.map iframe{width:100%;height:100%;border:0;display:block}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--white)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:56px;align-items:start}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list details:first-child{border-top:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;position:relative;font-family:var(--gs);font-weight:500;font-size:1.1rem;color:var(--ink)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:'+';position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:300;color:var(--blue);transition:transform .3s var(--ease)}
+.faq-list details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-list details p{padding:0 0 20px;color:var(--muted);max-width:660px}
+
+/* ---------- Quote form ---------- */
+.quote{background:var(--frost)}
+.quote-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:56px;align-items:start}
+.contact-list{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.contact-list a,.contact-list div{display:flex;flex-direction:column;text-decoration:none;padding:16px 20px;background:#fff;border-radius:16px;border:1px solid var(--line)}
+.contact-list small{font-family:var(--gs);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.contact-list b{font-weight:500;font-size:1.08rem;color:var(--ink)}
+form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(7,28,41,.08);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.qf .full{grid-column:1/-1}
+.qf label{display:flex;flex-direction:column;gap:6px;font-size:.88rem;font-weight:500;color:var(--deep);min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:1rem;color:var(--ink);padding:13px 14px;border:1px solid #BFD8E4;border-radius:12px;background:var(--ice);width:100%;min-width:0;min-height:48px}
+.qf textarea{min-height:96px;resize:vertical}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--blue);outline-offset:1px;background:#fff}
+.qf fieldset{border:none;grid-column:1/-1;min-width:0}
+.qf legend{font-size:.88rem;font-weight:500;margin-bottom:8px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{flex-direction:row;align-items:center;gap:8px;background:var(--ice);border:1px solid #BFD8E4;border-radius:999px;padding:9px 14px;font-weight:400;cursor:pointer;white-space:nowrap;min-height:44px}
+.checks input{width:18px;height:18px;min-height:0;padding:0;accent-color:var(--blue)}
+.qf .btn{justify-self:start}
+.form-note{font-size:.82rem;color:var(--muted);align-self:center}
+
+/* ---------- Footer (spec footer block) ---------- */
+.site-footer{background:var(--ink);color:#fff;padding:64px 0 34px}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 5px}
+.foot-title{font-family:var(--gs);font-size:1.4rem;font-weight:400;letter-spacing:-.015em}
+.foot-title.quote{font-family:var(--serif);font-style:italic;color:var(--lemon)}
+.foot-divider{border:none;height:1px;background:rgba(255,255,255,.2);margin:1.6rem 0}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 5px;flex-wrap:wrap}
+.foot-contact{flex:1;display:flex;flex-direction:column;gap:4px;font-size:.95rem;min-width:0}
+.foot-contact a{text-decoration:none;color:rgba(255,255,255,.75);overflow-wrap:anywhere}
+.foot-contact a:hover{color:#fff}
+.foot-links{flex:2;display:flex;gap:2.4rem;justify-content:center;flex-wrap:wrap}
+.foot-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em}
+.foot-links a:hover{opacity:.7}
+.foot-copy{flex:1;text-align:right;font-size:.92rem;color:rgba(255,255,255,.5)}
+.foot-note{margin-top:28px;padding:0 5px;font-size:.82rem;color:rgba(255,255,255,.5)}
+
+/* ---------- Preview pill ---------- */
+.pv-pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:8px;background:#0B1A24;color:#EEF5F9;border:1px solid #23394A;border-radius:999px;padding:6px 6px 6px 14px;font-size:.74rem;line-height:1.3;max-width:min(330px,calc(100% - 28px));box-shadow:0 6px 20px rgba(0,0,0,.3);transition:opacity .5s ease,transform .5s ease}
+.pv-pill.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+.pv-pill button{flex:none;width:26px;height:26px;border-radius:50%;border:none;background:#23394A;color:#fff;cursor:pointer;font-size:.9rem;line-height:1}
+.pv-pill button:hover{background:var(--blue)}
+
+/* ---------- Custom cursor (spec ring + lagging glass pill) ---------- */
+.cursor-ring{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(11,46,66,.55);box-shadow:0 0 0 1px rgba(255,255,255,.35);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),border-color .4s ease}
+.cursor-ring.active{opacity:1}
+.cursor-ring.expanded{border-color:rgba(43,134,181,.35)}
+.glass-card{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(7,28,41,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.12);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease)}
+.glass-card.active{opacity:1}
+.cursor-text{font-family:var(--gs);font-size:.82rem;font-weight:500;letter-spacing:.06em;color:var(--lemon);text-transform:uppercase;white-space:nowrap}
+.cursor-text .w{color:#fff}
+@media (hover:none),(pointer:coarse){.cursor-ring,.glass-card{display:none}}
+
+/* ---------- Reveal on scroll ---------- */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .nav{gap:20px}
+  .band-links{gap:1.4rem}
+}
+@media (max-width:960px){
+  .nav{display:none}
+  .svc,.svc.big{grid-column:span 3}
+  .svc:last-child{grid-column:1/-1}
+  .how-grid,.rev-grid,.area-grid,.faq-grid,.quote-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .band-links{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .head-in{height:64px;width:calc(100% - 28px)}
+  .brand span{display:none}
+  .brand b{font-size:1.2rem}
+  .head-cta .btn-dark{display:none}
+  .mob-call{display:inline-flex}
+  html{scroll-padding-top:74px}
+  .hero-content{padding-top:calc(64px + 28px)}
+  .hero-actions{flex-direction:column;width:100%;max-width:340px}
+  .hero-actions .btn{width:100%}
+  .hero-band{width:calc(100% - 28px);padding:20px 18px 18px;margin-top:36px}
+  .band-top,.band-bottom{flex-direction:column;align-items:flex-start;gap:8px}
+  .band-title{font-size:1.1rem}
+  .band-tags{text-align:left}
+  .band-divider{margin:.9rem 0}
+  .logo-wrap{padding:22px 12px 16px}
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .svc,.svc.big,.svc:last-child{grid-column:auto}
+  .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:28px}
+  .q-row{grid-template-columns:minmax(0,1fr)}
+  .q{padding:22px}
+  .towns{grid-template-columns:minmax(0,1fr)}
+  form.qf{grid-template-columns:minmax(0,1fr);padding:22px}
+  .qf .full{grid-column:auto}
+  .foot-top,.foot-bottom{flex-direction:column;align-items:flex-start}
+  .foot-links{justify-content:flex-start;gap:1.2rem}
+  .foot-copy{text-align:left}
+  .step{grid-template-columns:52px minmax(0,1fr)}
+  .step-n{font-size:2.1rem}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="The Original Squeaky Clean LLC, back to top"><b>Squeaky Clean</b><span>The Original, Jasper GA</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service area</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-line btn-sm mob-call" href="tel:+17066929013">Call</a>
+      <a class="btn btn-dark btn-sm" href="#quote">Free quote <span class="blinking-dot" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1774597998353-2b8be5199a01?auto=format&fit=crop&w=2000&q=80" alt="Modern wooden house with large windows and a deck, surrounded by trees" fetchpriority="high">
+    <canvas id="shine" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow">Window cleaning and soft washing in Jasper, GA</p>
+    <h1 class="hero-title">Glass this clear <br> lets the mountains in</h1>
+    <div class="hero-actions">
+      <a class="btn btn-dark hero-btn" href="#quote"><span>Get a free quote</span><span class="blinking-dot" aria-hidden="true"></span></a>
+      <a class="btn btn-line hero-btn" href="tel:+17066929013">Call (706) 692-9013</a>
+    </div>
+  </div>
+
+  <div class="hero-band">
+    <div class="band-top">
+      <h2 class="band-title">Family owned. Veteran owned. Women owned.</h2>
+      <p class="band-title quote">Clear glass. Mountain air.</p>
+    </div>
+    <hr class="band-divider">
+    <div class="band-bottom">
+      <div class="band-rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5.0</b> from 20 Google reviews</span></div>
+      <nav class="band-links" aria-label="Sections">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="band-tags">Serving Cherokee and Pickens counties</div>
+    </div>
+  </div>
+
+  <div class="logo-wrap" aria-hidden="true">
+    <p class="logo-text">Squeaky Clean</p>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2 class="sec-title">Every pane, screen and <em>gutter line</em></h2>
+      </div>
+      <p class="sec-lead">Windows inside and out, screens and tracks, hot water house washing at high volume and low pressure, gutters, driveways and garage floor epoxy. One crew, one visit.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc big rv">
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1761798607954-5ca1646afebe?auto=format&fit=crop&w=1200&q=80" alt="Bright cabin living room with a tall geometric wall of clean windows" loading="lazy"></div>
+        <div class="svc-body">
+          <span class="svc-num">01</span>
+          <h3>Window cleaning, inside and out</h3>
+          <p>Hand detailed glass, frames and sills on both sides, plus sliding glass doors and sunroom panels. Streak free, no residue.</p>
+          <div class="price"><b>from $189</b><span>up to 20 panes, both sides</span></div>
+        </div>
+      </article>
+      <article class="svc big rv">
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1792119729885-651f6f2e7c84?auto=format&fit=crop&w=1200&q=80" alt="Person wiping a window with a yellow cloth from inside a building" loading="lazy"></div>
+        <div class="svc-body">
+          <span class="svc-num">02</span>
+          <h3>Screens and tracks</h3>
+          <p>Screens washed and dried, tracks vacuumed and wiped so windows slide easy again. Pollen season loves to hide in there.</p>
+          <div class="price"><b>$6 per screen</b><span>tracks from $4 each</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1728721529009-bfaab6fcc8e6?auto=format&fit=crop&w=900&q=80" alt="House with many windows surrounded by trees" loading="lazy"></div>
+        <div class="svc-body">
+          <span class="svc-num">03</span>
+          <h3>Soft wash house washing</h3>
+          <p>Hot water at high volume and low pressure lifts mildew and grime without blasting siding.</p>
+          <div class="price"><b>from $329</b><span>two story home</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1792512519713-2acdf8710996?auto=format&fit=crop&w=900&q=80" alt="Water running freely from a dark metal gutter against a pale sky" loading="lazy"></div>
+        <div class="svc-body">
+          <span class="svc-num">04</span>
+          <h3>Gutter cleaning</h3>
+          <p>Leaves and pine needles cleared by hand, downspouts flushed and checked for flow.</p>
+          <div class="price"><b>from $149</b><span>single story</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1771531072574-af6ed6b954c0?auto=format&fit=crop&w=900&q=80" alt="High gloss floor reflecting rows of overhead lights" loading="lazy"></div>
+        <div class="svc-body">
+          <span class="svc-num">05</span>
+          <h3>Garage floor epoxy</h3>
+          <p>A glossy, easy to clean coating that shrugs off red clay, salt and oil drips.</p>
+          <div class="price"><b>from $1,850</b><span>two car garage</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="svc-foot rv">
+      <p class="note">Example prices for this preview. Driveway cleaning is available too. Every home gets a free quote first.</p>
+      <a class="btn btn-lemon btn-sm" href="#quote">Price my home</a>
+    </div>
+  </div>
+</section>
+
+<section class="section how" id="how">
+  <div class="wrap how-grid">
+    <div class="rv">
+      <p class="eyebrow">How it works</p>
+      <h2 class="sec-title">Three steps to <em>see clearly</em> again</h2>
+      <ol class="steps">
+        <li class="step"><span class="step-n">1</span><div><h3>Send a few details</h3><p>Call, or use the quote form below. Tell us the windows, screens or surfaces you want done.</p></div></li>
+        <li class="step"><span class="step-n">2</span><div><h3>Get a free quote</h3><p>A clear, written price before any work starts, with no pressure to book.</p></div></li>
+        <li class="step"><span class="step-n">3</span><div><h3>We clean, you look out</h3><p>Our team arrives on time, works top to bottom, and walks the job with you before leaving.</p></div></li>
+      </ol>
+    </div>
+    <div class="rv">
+      <div class="compare" id="compare" style="--x:50%">
+        <img src="https://images.unsplash.com/photo-1710883734891-93709398496d?auto=format&fit=crop&w=1400&q=80" alt="Bedroom with a large clean window looking out at the mountains" loading="lazy">
+        <div class="hazy" aria-hidden="true"><img src="https://images.unsplash.com/photo-1710883734891-93709398496d?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"><div class="film"></div></div>
+        <div class="handle" aria-hidden="true"></div>
+        <span class="tag l">Before</span><span class="tag r">After</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare hazy glass and clean glass">
+      </div>
+      <p class="note compare-cap">Drag across the photo. The hazy side is an illustration of pollen film on glass.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" id="reviews">
+  <div class="wrap rev-grid">
+    <div class="rv">
+      <p class="eyebrow">Reviews</p>
+      <div class="score">5.0<span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+      <p class="score-sub">20 Google reviews, every one five stars</p>
+      <div class="themes" aria-label="What reviewers mention most">
+        <div class="theme"><span>Personable staff</span><b>4 mentions</b></div>
+        <div class="theme"><span>Attention to detail</span><b>4 mentions</b></div>
+        <div class="theme"><span>Responsiveness</span><b>2 mentions</b></div>
+        <div class="theme"><span>Driveway cleaning</span><b>2 mentions</b></div>
+      </div>
+      <p class="note" style="margin-top:12px">Topics as Google groups them from reviews.</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="q lead rv">
+        <p>&ldquo;Jeff, the owner, and his crew are consummate professionals. They cleaned our windows, screens and sliding glass doors and power washed our 5,000 sqft, two story house today and everything is like brand new. They arrived on time and were finished as estimated. Polite and personable. Call Jeff. You will be glad you did.&rdquo;</p>
+        <footer>Mike Baker, Google review</footer>
+      </blockquote>
+      <div class="q-row">
+        <blockquote class="q rv">
+          <p>&ldquo;I thought my sunroom windows were clean… turns out I was just accustomed to looking through a light layer of the Georgia atmosphere.&rdquo;</p>
+          <footer>Kendall St Phillips, Google review</footer>
+        </blockquote>
+        <blockquote class="q rv">
+          <p>&ldquo;We are incredibly satisfied with the outstanding work Jeff did on our home's windows and driveway. From start to finish, Squeaky Clean exceeded our expectations.&rdquo;</p>
+          <footer>michele murray, Google review</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section area" id="area">
+  <div class="area-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1765639729476-615eb563d2dd?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy"></div>
+  <div class="wrap area-grid">
+    <div class="rv">
+      <p class="eyebrow">Service area</p>
+      <h2 class="sec-title">Based in Jasper, working <em>across the foothills</em></h2>
+      <ul class="towns">
+        <li>Jasper <span>home base</span></li>
+        <li>Pickens County</li>
+        <li>Cherokee County</li>
+        <li>Ellijay</li>
+        <li>Big Canoe</li>
+        <li>Talking Rock</li>
+        <li>Ball Ground</li>
+        <li>Surrounding counties</li>
+      </ul>
+      <p class="area-info">Ellijay, Big Canoe, Talking Rock and Ball Ground are sample towns for this preview. 664 Canton Rd Suite 19, Jasper, GA 30143. Google shows closing at 5 PM; call for full hours. <a href="https://www.google.com/maps/search/The+Original+Squeaky+Clean+LLC+664+Canton+Rd+Jasper+GA" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div class="map rv">
+      <iframe title="Map of The Original Squeaky Clean LLC in Jasper, GA" src="https://maps.google.com/maps?q=664%20Canton%20Rd%20Suite%2019%2C%20Jasper%2C%20GA%2030143&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="sec-title">Good questions, <em>clear answers</em></h2>
+      <p class="sec-lead">Sample answers for this preview. Call (706) 692-9013 for the details on your home.</p>
+    </div>
+    <div class="faq-list rv">
+      <details open>
+        <summary>Do you clean windows inside and outside?</summary>
+        <p>Yes. Most homes book both sides, along with sliding glass doors, sunroom panels, screens and tracks, so everything is clear at once.</p>
+      </details>
+      <details>
+        <summary>Will washing hurt my siding?</summary>
+        <p>House washing uses hot water at high volume and low pressure. That loosens mildew and grime gently instead of forcing water under siding or stripping paint.</p>
+      </details>
+      <details>
+        <summary>How often should gutters be cleaned up here?</summary>
+        <p>With pines and hardwoods all around, twice a year works for most mountain homes: once after the leaves drop and once in spring after pollen and seed season.</p>
+      </details>
+      <details>
+        <summary>How long before I can park on a new epoxy floor?</summary>
+        <p>Light foot traffic is usually fine the next day, and parking a car after a few days of curing. Your quote will list the timeline for your garage.</p>
+      </details>
+      <details>
+        <summary>Do you need me home during the cleaning?</summary>
+        <p>For inside windows, yes, or someone who can let the crew in. Outside work, gutters and house washing can be done while you are out.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section quote" id="quote">
+  <div class="wrap quote-grid">
+    <div class="rv">
+      <p class="eyebrow">Free quote</p>
+      <h2 class="sec-title">Tell us about <em>your home</em></h2>
+      <p class="sec-lead">Fill this in and your phone opens a text to (706) 692-9013 with the details ready to send.</p>
+      <div class="contact-list">
+        <a href="tel:+17066929013"><small>Call or text</small><b>(706) 692-9013</b></a>
+        <div><small>Find us</small><b>664 Canton Rd Suite 19, Jasper, GA</b></div>
+      </div>
+    </div>
+    <form class="qf rv" id="quoteForm" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label class="full">Street or town<input name="where" autocomplete="street-address" placeholder="For example: Jasper, GA"></label>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="svc" value="Windows inside and out">Windows</label>
+          <label><input type="checkbox" name="svc" value="Screens and tracks">Screens and tracks</label>
+          <label><input type="checkbox" name="svc" value="House washing">House washing</label>
+          <label><input type="checkbox" name="svc" value="Gutter cleaning">Gutters</label>
+          <label><input type="checkbox" name="svc" value="Driveway cleaning">Driveway</label>
+          <label><input type="checkbox" name="svc" value="Garage floor epoxy">Garage epoxy</label>
+        </div>
+      </fieldset>
+      <label>Home size<select name="size"><option>One story</option><option>Two story</option><option>Three story or more</option><option>Not sure</option></select></label>
+      <label>Timing<select name="when"><option>As soon as possible</option><option>Within two weeks</option><option>This month</option><option>Just pricing for now</option></select></label>
+      <label class="full">Anything else?<textarea name="notes" placeholder="Number of windows, sunroom, steep roof, gate code, best time to call"></textarea></label>
+      <button class="btn btn-dark hero-btn" type="submit"><span>Text my quote request</span><span class="blinking-dot" aria-hidden="true"></span></button>
+      <p class="form-note">Opens your messages app. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2 class="foot-title">The Original Squeaky Clean LLC</h2>
+      <p class="foot-title quote">Clear glass. Mountain air.</p>
+    </div>
+    <hr class="foot-divider">
+    <div class="foot-bottom">
+      <div class="foot-contact">
+        <a href="tel:+17066929013">(706) 692-9013</a>
+        <a href="mailto:Lexi.squeakyclean@gmail.com">Lexi.squeakyclean@gmail.com</a>
+        <a href="https://www.facebook.com/p/The-Original-Squeaky-Clean-100022948717045/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#area">Service area</a>
+        <a href="#quote">Free quote</a>
+      </nav>
+      <div class="foot-copy">© 2026 The Original Squeaky Clean LLC</div>
+    </div>
+    <p class="foot-note">Preview built by Diland for The Original Squeaky Clean LLC. Some details are sample content.</p>
+  </div>
+</footer>
+
+<div class="pv-pill" id="pvPill" role="note">
+  <span>Preview built by Diland for The Original Squeaky Clean LLC. Some details are sample content.</span>
+  <button type="button" id="pvClose" aria-label="Close preview note">×</button>
+</div>
+
+<div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+<div id="glass-card" class="glass-card" aria-hidden="true"><span class="cursor-text"><span class="w">Free</span> Quote!</span></div>
+
+<script type="module">
+document.documentElement.classList.add('js');
+const PHONE = '+17066929013';
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Hard safety: reveal everything after 6s even if something fails */
+const revealAll = () => document.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+setTimeout(revealAll, 6000);
+
+/* Header: solid once scrolled */
+const header = document.querySelector('.site-header');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 30);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* Wordmark: letter by letter slide in from the left (spec reveal, faster) */
+const logoText = document.querySelector('.logo-text');
+if (logoText && !reduce) {
+  const text = logoText.textContent.trim();
+  logoText.innerHTML = '';
+  [...text].forEach((ch, i) => {
+    const wrapper = document.createElement('span');
+    wrapper.className = 'letter-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'letter-inner';
+    inner.textContent = ch === ' ' ? '\u00A0' : ch;
+    inner.style.animationDelay = `${0.25 + i * 0.045}s`;
+    wrapper.appendChild(inner);
+    logoText.appendChild(wrapper);
+  });
+}
+
+/* Headline: word by word slide up from a mask with blur */
+const heroTitle = document.querySelector('.hero-title');
+if (heroTitle && !reduce) {
+  const parts = heroTitle.innerHTML.split(/(\s+|<br\s*\/?>)/i);
+  heroTitle.innerHTML = '';
+  let w = 0;
+  parts.forEach(part => {
+    if (part.trim() === '') {
+      heroTitle.appendChild(document.createTextNode(' '));
+    } else if (part.toLowerCase().startsWith('<br')) {
+      heroTitle.appendChild(document.createElement('br'));
+    } else {
+      const wrapper = document.createElement('span');
+      wrapper.className = 'word-wrapper';
+      const inner = document.createElement('span');
+      inner.className = 'word-inner';
+      inner.textContent = part;
+      inner.style.animationDelay = `${w * 0.06}s`;
+      w++;
+      wrapper.appendChild(inner);
+      heroTitle.appendChild(wrapper);
+    }
+  });
+}
+
+/* Scroll reveals */
+if ('IntersectionObserver' in window && !reduce) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+} else {
+  revealAll();
+}
+
+/* Signature effect: looping glass shine sweep and sparkles drawn in code over the hero photo.
+   The photo stays underneath as the fallback if canvas is missing. */
+(() => {
+  const canvas = document.getElementById('shine');
+  const host = canvas && canvas.parentElement;
+  const ctx = canvas && canvas.getContext ? canvas.getContext('2d') : null;
+  if (!ctx) { if (canvas) canvas.remove(); return; }
+  let W = 0, H = 0, dpr = 1, sparks = [], motes = [];
+  const SWEEP_EVERY = 5200, SWEEP_LEN = 1700;
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const build = () => {
+    const r = host.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = Math.max(1, r.width); H = Math.max(1, r.height);
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = W < 700 ? 22 : 42;
+    sparks = Array.from({ length: n }, () => ({
+      x: rand(0.03, 0.97) * W,
+      y: rand(0.18, 0.78) * H,
+      s: rand(5, 15),
+      p: rand(0, Math.PI * 2),
+      v: rand(0.6, 1.6),
+      tint: Math.random() < 0.25 ? '255,246,170' : (Math.random() < 0.5 ? '220,240,255' : '255,255,255')
+    }));
+    motes = Array.from({ length: W < 700 ? 14 : 28 }, () => ({ x: rand(0, W), y: rand(0, H), r: rand(0.6, 1.8), vy: rand(-0.12, -0.35), vx: rand(-0.08, 0.08), a: rand(0.15, 0.45) }));
+  };
+  const star = (x, y, size, alpha, tint) => {
+    if (alpha <= 0.01) return;
+    const g = ctx.createRadialGradient(x, y, 0, x, y, size * 0.9);
+    g.addColorStop(0, `rgba(${tint},${alpha})`);
+    g.addColorStop(1, `rgba(${tint},0)`);
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(x, y, size * 0.9, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+    const t = Math.max(0.6, size * 0.08);
+    ctx.beginPath();
+    ctx.moveTo(x - size * 1.6, y); ctx.quadraticCurveTo(x, y - t, x + size * 1.6, y); ctx.quadraticCurveTo(x, y + t, x - size * 1.6, y);
+    ctx.moveTo(x, y - size * 1.6); ctx.quadraticCurveTo(x + t, y, x, y + size * 1.6); ctx.quadraticCurveTo(x - t, y, x, y - size * 1.6);
+    ctx.fill();
+  };
+  let running = true, start = performance.now();
+  const frame = (now) => {
+    const t = now - start;
+    ctx.clearRect(0, 0, W, H);
+    ctx.globalCompositeOperation = 'lighter';
+    // diagonal glass shine sweep
+    const cyc = t % SWEEP_EVERY;
+    let sweepX = -9999;
+    if (cyc < SWEEP_LEN) {
+      const k = cyc / SWEEP_LEN;
+      const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      sweepX = -0.35 * W + e * 1.7 * W;
+      ctx.save();
+      ctx.translate(sweepX, 0);
+      ctx.transform(1, 0, -0.45, 1, 0, 0);
+      const bw = Math.max(160, W * 0.16);
+      const g = ctx.createLinearGradient(-bw, 0, bw, 0);
+      g.addColorStop(0, 'rgba(255,255,255,0)');
+      g.addColorStop(0.38, 'rgba(255,255,255,0.10)');
+      g.addColorStop(0.5, 'rgba(255,255,255,0.42)');
+      g.addColorStop(0.54, 'rgba(255,252,215,0.22)');
+      g.addColorStop(0.68, 'rgba(255,255,255,0.06)');
+      g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(-bw, 0, bw * 2, H);
+      const g2 = ctx.createLinearGradient(bw * 0.9, 0, bw * 1.25, 0);
+      g2.addColorStop(0, 'rgba(255,255,255,0)');
+      g2.addColorStop(0.5, 'rgba(255,255,255,0.22)');
+      g2.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g2;
+      ctx.fillRect(bw * 0.9, 0, bw * 0.35, H);
+      ctx.restore();
+    }
+    // sparkles twinkle, and flare as the shine passes
+    for (const s of sparks) {
+      const base = 0.5 + 0.5 * Math.sin(t * 0.0016 * s.v + s.p);
+      let a = Math.pow(base, 6) * 0.75;
+      if (sweepX > -9000) {
+        const dx = (s.x + 0.45 * s.y) - sweepX;
+        a += Math.exp(-(dx * dx) / (2 * 90 * 90)) * 0.9;
+      }
+      star(s.x, s.y, s.s * (0.6 + Math.min(a, 1) * 0.6), Math.min(a, 1), s.tint);
+    }
+    // fine mountain air motes
+    for (const m of motes) {
+      m.x += m.vx; m.y += m.vy;
+      if (m.y < -4) { m.y = H + 4; m.x = rand(0, W); }
+      ctx.fillStyle = `rgba(255,255,255,${m.a})`;
+      ctx.beginPath(); ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalCompositeOperation = 'source-over';
+    if (running && !reduce) requestAnimationFrame(frame);
+  };
+  build();
+  window.addEventListener('resize', () => { build(); if (reduce) frame(start + 2600); }, { passive: true });
+  if (reduce) { frame(start + 2600); return; }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      const was = running; running = e.isIntersecting && !document.hidden;
+      if (running && !was) requestAnimationFrame(frame);
+    }).observe(host);
+  }
+  document.addEventListener('visibilitychange', () => {
+    const was = running; running = !document.hidden;
+    if (running && !was) requestAnimationFrame(frame);
+  });
+  requestAnimationFrame(frame);
+})();
+
+/* Before and after glass slider */
+(() => {
+  const box = document.getElementById('compare');
+  if (!box) return;
+  const input = box.querySelector('input');
+  const set = v => box.style.setProperty('--x', v + '%');
+  input.addEventListener('input', () => set(input.value));
+  set(input.value);
+})();
+
+/* Quote form opens a text to the business */
+document.getElementById('quoteForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  const svcs = [...f.querySelectorAll('input[name="svc"]:checked')].map(i => i.value);
+  const lines = [
+    'Hi, I would like a free quote.',
+    `Name: ${f.name.value.trim() || '(not given)'}`,
+    `Phone: ${f.phone.value.trim() || '(not given)'}`,
+    `Location: ${f.where.value.trim() || '(not given)'}`,
+    `Services: ${svcs.length ? svcs.join(', ') : 'Not sure yet'}`,
+    `Home: ${f.size.value}`,
+    `Timing: ${f.when.value}`
+  ];
+  if (f.notes.value.trim()) lines.push(`Notes: ${f.notes.value.trim()}`);
+  window.location.href = `sms:${PHONE}?&body=${encodeURIComponent(lines.join('\n'))}`;
+});
+
+/* Preview pill: auto hide after about 6s */
+const pill = document.getElementById('pvPill');
+document.getElementById('pvClose').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+
+/* Custom cursor: instant ring and a lagging glass pill (spec LERP physics) */
+(() => {
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const card = document.getElementById('glass-card');
+  const ring = document.getElementById('cursor-ring');
+  if (!fine || !card || !ring) return;
+  let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, scale = 0, target = 0, cardScale = 0, first = true, overUI = false;
+  const UI = 'a, button, input, select, textarea, summary, label, iframe, .compare';
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    if (first) { cx = mx; cy = my; first = false; card.classList.add('active'); ring.classList.add('active'); }
+    overUI = !!(e.target.closest && e.target.closest(UI));
+    ring.classList.toggle('expanded', overUI);
+    target = 1;
+  });
+  document.addEventListener('mouseleave', () => { target = 0; });
+  document.addEventListener('mouseenter', () => { target = 1; });
+  const loop = () => {
+    cx += (mx - cx) * 0.08;
+    cy += (my - cy) * 0.08;
+    scale += (target - scale) * 0.15;
+    cardScale += ((overUI ? 0 : target) - cardScale) * 0.15;
+    card.style.transform = `translate3d(${cx}px, ${cy + 34}px, 0) translate(-50%, -50%) scale(${cardScale.toFixed(3)})`;
+    const rs = overUI ? 1.6 * scale : scale;
+    ring.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%) scale(${rs.toFixed(3)})`;
+    requestAnimationFrame(loop);
+  };
+  loop();
+})();
+</script>
+</body>
+</html>
