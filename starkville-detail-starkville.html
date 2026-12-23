@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Starkville Detail · Hand Washes, Interior and Full Details in Starkville, MS</title>
+<meta name="description" content="Starkville Detail at 98 Boyd Rd, Starkville, MS. Hand washes, interior details, full details and auto cleaning supplies. Rated 4.8 on Google. Call (662) 312-2627.">
+<meta name="theme-color" content="#0a0708">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in')})},6000);
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.143.0/build/three.module.js",
+  "three/examples/jsm/": "https://unpkg.com/three@0.143.0/examples/jsm/"
+}}
+</script>
+<style>
+:root{
+  --bg:#0a0708; --bg-2:#120b0d; --ink:#f8f5f4; --muted:#bdb1b2; --muted-2:#8a7d7f;
+  --line:rgba(255,215,222,.11); --line-strong:rgba(255,215,222,.22);
+  --accent:#a8243e; --accent-2:#6f1226; --accent-hi:#ea6c82; --accent-ink:#ffffff;
+  --glass:rgba(22,13,15,.6); --glass-2:rgba(28,17,20,.72);
+  --radius:18px; --radius-lg:26px; --maxw:1180px;
+  --shadow:0 30px 80px -30px rgba(0,0,0,.8);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-bottom:12px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+ul{list-style:none}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* fast staggered reveal (no masks, so descenders never clip) */
+.js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .55s cubic-bezier(.22,.7,.2,1),transform .55s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms);will-change:opacity,transform}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* fixed WebGL wheel behind everything */
+.planet-canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.gl-on .planet-canvas{opacity:1}
+.backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(60% 45% at 50% 108%,rgba(168,36,62,.42),transparent 70%),
+  radial-gradient(40% 30% at 85% 10%,rgba(168,36,62,.12),transparent 70%),
+  linear-gradient(180deg,#0a0708,#0d090a 60%,#140a0d)}
+.no-gl .backdrop::after{content:"";position:absolute;left:50%;bottom:-62vmin;width:110vmin;height:110vmin;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#0b0b0c 0 36%,#3a3a3e 36.6% 37.4%,#131315 38% 52%,#1b1b1e 52% 58%,#0e0e10 58% 100%);
+  box-shadow:0 0 0 2px rgba(255,255,255,.05),0 -20px 120px rgba(168,36,62,.45);opacity:.9}
+.page{position:relative;z-index:1}
+
+/* nav: transparent at top, solid once scrolled */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s ease,border-color .3s ease,backdrop-filter .3s ease;border-bottom:1px solid transparent}
+.topbar.solid{background:rgba(12,8,9,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.brand-mark{width:22px;height:22px;flex:none;color:var(--accent-hi)}
+.brand small{font-weight:600;color:var(--muted);letter-spacing:.16em}
+.nav-links{display:flex;gap:28px;font-size:14.5px;color:var(--muted)}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;gap:10px;align-items:center}
+.nav-call{display:none}
+
+h1,h2,h3{padding-bottom:.06em}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(72px,10vw,132px) 24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-hi);margin-bottom:18px}
+.section-head{max-width:700px;margin:0 auto clamp(44px,5.5vw,72px);text-align:center}
+.section-head h2,.showcase-copy h2,.cta-card h2,.split-head h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.06;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
+.section-head p,.split-head p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-primary{color:var(--accent-ink);background:linear-gradient(180deg,#bf2c49,var(--accent-2));box-shadow:0 10px 30px -8px rgba(191,44,73,.6),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(191,44,73,.75)}
+.btn-outline{color:var(--ink);background:rgba(255,255,255,.05);border-color:var(--line-strong);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-outline:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:rgba(255,255,255,.06);border-color:var(--line-strong);padding:9px 18px;font-size:14px}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;z-index:1;
+  background:radial-gradient(125% 62% at 50% -10%,rgba(10,7,8,.86) 0%,rgba(10,7,8,.3) 44%,transparent 68%)}
+.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 40px;transform:translateY(-8vh)}
+.hero-kicker{font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:22px;display:inline-flex;align-items:center;gap:10px}
+.hero-kicker .stars{display:inline-flex;gap:2px;color:var(--accent-hi)}
+.hero-kicker .stars svg{width:13px;height:13px;fill:currentColor}
+.hero-title{font-size:clamp(38px,6vw,76px);font-weight:800;line-height:1.04;letter-spacing:-.03em;max-width:15ch;text-shadow:0 2px 50px rgba(0,0,0,.6)}
+.hero-title em{font-style:normal;background:linear-gradient(180deg,#ffffff 10%,var(--accent-hi) 95%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero-sub{margin-top:24px;max-width:580px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--muted);text-shadow:0 1px 24px rgba(0,0,0,.7)}
+.hero-actions{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.scroll-cue{margin-top:34px;display:inline-flex;flex-direction:column;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
+.scroll-cue i{display:block;width:1px;height:38px;background:linear-gradient(var(--accent-hi),transparent);transform-origin:top;animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.logos{text-align:center;padding:0 24px clamp(36px,6vw,64px);position:relative;z-index:1}
+.logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:18px}
+.logos-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px clamp(24px,4.5vw,52px)}
+.logo{font-size:17px;font-weight:700;color:var(--muted);opacity:.85;transition:color .2s,opacity .2s;letter-spacing:-.01em}
+.logo:hover{color:var(--ink);opacity:1}
+.logo span{color:var(--accent-hi)}
+
+/* glass card */
+.card{position:relative;padding:30px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .3s ease,border-color .3s ease,background .3s ease;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 0% 0%,rgba(234,108,130,.1),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
+.card:hover::before{opacity:1}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:var(--accent-hi);background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.22);margin-bottom:22px}
+.card h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.card p{margin-top:10px;font-size:15px;line-height:1.6;color:var(--muted)}
+.tag-soon{display:inline-block;margin-left:8px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-hi);vertical-align:middle}
+
+/* SHOWCASE + STATS */
+.showcase-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:center}
+.showcase-copy p{margin-top:18px;color:var(--muted);font-size:17px;line-height:1.7}
+.showcase-copy .btn{margin-top:30px}
+.dashboard{position:relative;padding:24px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.dashboard::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(234,108,130,.45),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+.dash-top strong{font-size:15px;font-weight:700}
+.dash-top small{display:block;font-size:12px;color:var(--muted-2);font-weight:500;margin-top:3px}
+.dash-live{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--accent-hi);padding:6px 11px;border-radius:999px;background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.25)}
+.dash-live i{width:7px;height:7px;border-radius:50%;background:var(--accent-hi);box-shadow:0 0 0 0 rgba(234,108,130,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(234,108,130,0)}100%{box-shadow:0 0 0 0 rgba(234,108,130,0)}}
+.dash-bars{display:flex;align-items:flex-end;gap:10px;height:150px;padding:16px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px}
+.dash-bar{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--accent-hi),rgba(168,36,62,.25));transform-origin:bottom;transform:scaleY(0)}
+.in .dash-bar{animation:grow .7s cubic-bezier(.22,.7,.2,1) forwards;animation-delay:calc(var(--i) * 70ms)}
+@keyframes grow{to{transform:scaleY(1)}}
+.dash-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted-2);margin:8px 4px 18px}
+.dash-rows{display:grid;gap:12px}
+.dash-row{display:grid;grid-template-columns:150px 1fr 38px;gap:14px;align-items:center;font-size:13.5px;color:var(--muted)}
+.dash-row b{font-weight:600;color:var(--ink);font-size:12.5px;text-align:right}
+.dash-track{height:8px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+.dash-fill{height:100%;width:var(--w);border-radius:inherit;background:linear-gradient(90deg,var(--accent-2),var(--accent-hi));transform-origin:left;transform:scaleX(0)}
+.in .dash-fill{animation:fill .8s .25s cubic-bezier(.22,.7,.2,1) forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.dash-note{margin-top:16px;font-size:11.5px;color:var(--muted-2)}
+.stats{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{text-align:center;padding:30px 18px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.stat-value{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.1;padding-bottom:.08em;background:linear-gradient(180deg,#fff 20%,var(--accent-hi));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-label{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.45}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-radius:var(--radius);overflow:hidden;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.step figure{aspect-ratio:4/5;overflow:hidden;position:relative}
+.step img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.7,.2,1)}
+.step:hover img{transform:scale(1.05)}
+.step figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,7,8,.75))}
+.step-num{position:absolute;left:16px;bottom:14px;z-index:1;font-size:12px;font-weight:700;letter-spacing:.18em;color:#fff}
+.step-body{padding:20px 20px 24px}
+.step h3{font-size:18px;font-weight:700}
+.step p{margin-top:8px;font-size:14.5px;line-height:1.6;color:var(--muted)}
+
+/* PACKAGES */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.pkg{display:flex;flex-direction:column}
+.pkg-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.price{font-size:34px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.price small{font-size:12px;font-weight:600;color:var(--muted-2);letter-spacing:.08em;text-transform:uppercase;margin-right:4px}
+.pkg .meta{margin-top:6px;font-size:13px;color:var(--muted-2)}
+.ticks{margin:20px 0 26px;display:grid;gap:10px;font-size:14.5px;color:var(--muted)}
+.ticks li{position:relative;padding-left:26px;line-height:1.5}
+.ticks li::before{content:"";position:absolute;left:3px;top:5px;width:10px;height:6px;border-left:2px solid var(--accent-hi);border-bottom:2px solid var(--accent-hi);transform:rotate(-45deg)}
+.pkg .btn{margin-top:auto;align-self:flex-start}
+.pkg.featured{background:radial-gradient(120% 90% at 50% 0%,rgba(168,36,62,.22),transparent 60%),var(--glass-2);border-color:rgba(234,108,130,.35)}
+.pkg-flag{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--accent);padding:5px 10px;border-radius:999px}
+.pkg.featured .pkg-top{padding-right:96px;flex-direction:column;gap:6px}
+.pkg-row2{margin-top:18px;display:grid;grid-template-columns:1fr 1.15fr;gap:18px}
+.photo-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:300px;border:1px solid var(--line)}
+.photo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,7,8,.85))}
+.photo-card figcaption{position:absolute;left:22px;right:22px;bottom:20px;z-index:1;font-size:15px;line-height:1.5;color:#f1e9ea}
+.photo-card figcaption b{display:block;font-size:19px;color:#fff;margin-bottom:4px}
+.addons{display:grid;gap:12px;align-content:stretch}
+.addon{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;padding:22px 24px}
+.addon h3{font-size:17px}
+.addon p{margin-top:0;grid-column:1;font-size:14px}
+.addon .price{font-size:24px;grid-row:1 / span 2;grid-column:2}
+.addon .soon{font-size:13px;font-weight:600;color:var(--accent-hi);letter-spacing:.1em;text-transform:uppercase;grid-row:1 / span 2;grid-column:2}
+.fine{margin-top:22px;text-align:center;font-size:13.5px;color:var(--muted-2)}
+
+/* SUPPLIES */
+.shelf-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,4vw,48px);align-items:stretch}
+.shelf-grid .photo-card{min-height:440px}
+.split-head{margin-bottom:28px}
+.shelf{padding:8px 26px}
+.shelf li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.shelf li:last-child{border-bottom:0}
+.shelf strong{font-size:16px;font-weight:600}
+.shelf span{font-size:13.5px;color:var(--muted);grid-column:1}
+.shelf em{font-style:normal;font-weight:700;font-size:17px;grid-column:2;grid-row:1 / span 2;align-self:center}
+
+/* REVIEWS */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review{display:flex;flex-direction:column;margin:0}
+.review .stars{display:flex;gap:3px;color:var(--accent-hi);margin-bottom:18px}
+.review .stars svg{width:16px;height:16px;fill:currentColor}
+.review blockquote{font-size:16px;line-height:1.7;color:#ece4e5;flex:1}
+.review figcaption{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
+.review figcaption span{display:block;font-weight:500;color:var(--muted-2);font-size:12.5px;margin-top:3px}
+.reviews-link{display:flex;justify-content:center;margin-top:30px}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:start}
+.faq-grid .split-head{position:sticky;top:110px}
+.faq{display:grid;gap:12px}
+.faq details{border-radius:16px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .2s}
+.faq details[open]{border-color:var(--line-strong);background:var(--glass-2)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 56px 20px 22px;font-weight:600;font-size:16px;position:relative;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:24px;top:50%;width:9px;height:9px;border-right:2px solid var(--accent-hi);border-bottom:2px solid var(--accent-hi);transform:translateY(-70%) rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 22px 22px;color:var(--muted);font-size:15px;line-height:1.65}
+
+/* VISIT */
+.visit-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:420px;background:#151012}
+.map iframe{display:block;width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+.info{display:flex;flex-direction:column;gap:22px}
+.info dl{display:grid;gap:18px}
+.info dt{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.info dd{margin-top:5px;font-size:16px;line-height:1.5}
+.info dd a{border-bottom:1px solid var(--line-strong)}
+.info dd a:hover{border-color:var(--accent-hi)}
+.area{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:6px}
+.area li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.info .btn{align-self:flex-start}
+
+/* CTA + FORM */
+.cta-card{position:relative;max-width:860px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(24px,5vw,60px);border-radius:var(--radius-lg);overflow:hidden;
+  background:radial-gradient(120% 140% at 50% 0%,rgba(168,36,62,.2),transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.cta-bg{position:absolute;inset:0;z-index:-1;opacity:.16}
+.cta-bg img{width:100%;height:100%;object-fit:cover}
+.cta-head{text-align:center;max-width:620px;margin:0 auto}
+.cta-head p{margin-top:16px;color:var(--muted);font-size:17px;line-height:1.65}
+.form{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid var(--line-strong);outline:none;font-size:15px;transition:border-color .2s,background .2s}
+.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 54%,calc(100% - 15px) 54%;background-size:5px 5px;background-repeat:no-repeat}
+.field select option{background:#1a1113;color:#fff}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent-hi);background:rgba(0,0,0,.5)}
+.form-actions{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:6px}
+.form-actions small{font-size:13px;color:var(--muted-2);max-width:380px;line-height:1.5}
+.form-ok{display:none;grid-column:1 / -1;text-align:center;padding:16px;border-radius:12px;background:rgba(168,36,62,.14);border:1px solid rgba(234,108,130,.3);font-size:15px}
+.sent .form-ok{display:block}
+
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(64px,9vw,110px);padding-top:48px;border-top:1px solid var(--line)}
+.footer-brand p{margin-top:14px;color:var(--muted);font-size:14.5px;max-width:300px;line-height:1.6}
+.footer-cols{display:flex;gap:clamp(32px,6vw,72px);flex-wrap:wrap}
+.footer-cols h4{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
+.footer-cols li{margin-bottom:10px;font-size:14.5px;color:var(--muted)}
+.footer-cols a:hover{color:var(--ink)}
+.copyright{text-align:center;margin-top:56px;font-size:13px;color:var(--muted-2);padding-bottom:40px}
+
+/* preview pill: small, auto hides */
+.pv-note{position:fixed;left:10px;bottom:10px;z-index:400;display:flex;align-items:center;gap:8px;max-width:min(23rem,calc(100vw - 20px));padding:5px 5px 5px 11px;border-radius:999px;background:rgba(10,8,9,.86);color:#fff;font:500 11px/1.3 var(--font);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.08);transition:opacity .6s,transform .6s}
+.pv-note button{width:20px;height:20px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;flex:none;cursor:pointer;display:grid;place-items:center}
+.pv-note.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+
+@media (max-width:980px){
+  .feature-grid,.pkg-grid,.review-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr;text-align:center}
+  .showcase-copy{max-width:640px;margin:0 auto}
+  .dashboard{text-align:left}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .pkg-row2,.shelf-grid,.faq-grid,.visit-grid{grid-template-columns:1fr}
+  .faq-grid .split-head{position:static}
+  .nav-links{gap:20px}
+}
+@media (max-width:820px){
+  .nav-links{display:none}
+  .nav-call{display:inline-flex}
+}
+@media (max-width:720px){
+  .nav{padding:14px 18px}
+  .brand{font-size:13.5px;letter-spacing:.12em}
+  .section{padding:clamp(64px,16vw,104px) 20px}
+  .hero-inner{transform:translateY(-4vh);padding-top:110px}
+}
+@media (max-width:560px){
+  .feature-grid,.pkg-grid,.review-grid,.steps{grid-template-columns:1fr}
+  .step figure{aspect-ratio:16/11}
+  .dash-row{grid-template-columns:104px 1fr 34px;font-size:12.5px}
+  .hero-actions{width:100%}
+  .hero-actions .btn{flex:1}
+  .cta-card{padding:40px 20px}
+  .form{grid-template-columns:1fr}
+  .footer{flex-direction:column;gap:32px}
+  .area{grid-template-columns:1fr 1fr}
+  .shelf{padding:4px 18px}
+  .nav-right .btn-ghost{padding:8px 14px;font-size:13px}
+  .pkg.featured .pkg-top{padding-right:0;padding-top:30px}
+}
+@media (max-width:420px){
+  .nav-call{display:none}
+  .brand{font-size:12.5px;letter-spacing:.1em}
+}
+@media (max-width:380px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .dash-bar,.dash-fill{animation:none!important;transform:none}
+  .scroll-cue i,.dash-live i{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<canvas class="planet-canvas" aria-hidden="true"></canvas>
+
+<div class="topbar" id="topbar">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Starkville Detail home">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3"/><path d="M12 2.5v6.5M12 15v6.5M2.5 12H9M15 12h6.5"/></svg>
+      <span>Starkville <small>Detail</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#packages">Packages</a><a href="#supplies">Supplies</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+    </div>
+    <div class="nav-right">
+      <a class="btn btn-ghost nav-call" href="tel:+16623122627" aria-label="Call Starkville Detail">Call</a>
+      <a class="btn btn-ghost" href="#book">Book a detail</a>
+    </div>
+  </nav>
+</div>
+
+<div class="page" id="top">
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-kicker" data-reveal style="--rd:0ms">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></span>
+        4.8 on Google · Starkville, MS
+      </div>
+      <h1 class="hero-title" data-reveal style="--rd:60ms">Road Dirty,<br>Showroom <em>Gloss</em></h1>
+      <p class="hero-sub" data-reveal style="--rd:180ms">Hand washes, interior details and full details on Boyd Rd, plus the cleaning supplies we trust on our own shelf. Bring it in muddy. Drive it out looking brand new.</p>
+      <div class="hero-actions" data-reveal style="--rd:300ms">
+        <a class="btn btn-primary" href="#book">Book a Detail <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn btn-outline" href="tel:+16623122627">Call (662) 312-2627</a>
+      </div>
+      <div class="scroll-cue" data-reveal style="--rd:420ms" aria-hidden="true">Scroll to wash it clean<i></i></div>
+    </div>
+    <div class="logos" data-reveal style="--rd:420ms">
+      <p class="logos-label">Everything your vehicle needs at 98 Boyd Rd</p>
+      <div class="logos-row">
+        <span class="logo">Hand Washes</span><span class="logo">Interior Detail</span><span class="logo">Full Details</span><span class="logo">SUVs <span>&amp;</span> Trucks</span><span class="logo">Supplies Shop</span><span class="logo">Tint <span>soon</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section features" id="services">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>What we do</span>
+      <h2 data-reveal style="--rd:80ms">One stop for a cleaner car, inside and out</h2>
+      <p data-reveal style="--rd:160ms">From a quick hand wash before the weekend to a full reset after a muddy season, our team treats every vehicle like it is headed for the showroom floor.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="card" data-reveal style="--rd:0ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3s6 6.4 6 10.6A6 6 0 0 1 6 13.6C6 9.4 12 3 12 3Z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"/></svg></div>
+        <h3>Hand washes</h3>
+        <p>Foam pre soak, careful hand wash with clean mitts, wheels and tires, then a towel dry that leaves no swirl marks behind.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:90ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M7 21h10"/><path d="M8 17h8l1.5 4"/><path d="M6.5 21 8 17"/><path d="M8 17V6a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v11"/><path d="M10 9h4"/></svg></div>
+        <h3>Interior detail</h3>
+        <p>Deep vacuum, seats and carpets cleaned, dash, vents and console wiped down, and glass streak free from the inside.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:180ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7Z"/><path d="M19 16.5c.2 1.4.9 2.1 2.3 2.3-1.4.2-2.1.9-2.3 2.3-.2-1.4-.9-2.1-2.3-2.3 1.4-.2 2.1-.9 2.3-2.3Z"/></svg></div>
+        <h3>Full details</h3>
+        <p>The whole package. Exterior and interior together, finished with a slick layer of protection so the shine lasts.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:270ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M2 16V8a1 1 0 0 1 1-1h10v9"/><path d="M13 10h4.5l3.5 3.5V16"/><circle cx="6.5" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M8.5 17H15"/></svg></div>
+        <h3>SUVs and trucks</h3>
+        <p>Third rows, cargo areas, truck beds and the red clay that comes with them. Bigger vehicles get the same attention.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:360ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Paint protection</h3>
+        <p>Ceramic style sealant that makes water bead and roll off, keeps road film from sticking and makes the next wash easier.</p>
+      </article>
+      <article class="card" data-reveal style="--rd:450ms">
+        <div class="card-icon"><svg class="ico" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v3l-3 3v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9l-3-3V3"/><path d="M7 13h10"/></svg></div>
+        <h3>Supplies shop <span class="tag-soon">and tint soon</span></h3>
+        <p>Grab the same cleaners, towels and dressings we use, right off our shelf. Auto tinting is coming soon.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section showcase" id="finish">
+    <div class="showcase-grid">
+      <div class="showcase-copy">
+        <span class="eyebrow" data-reveal>Built for the finish</span>
+        <h2 data-reveal style="--rd:90ms">Watch the grime give way to gloss</h2>
+        <p data-reveal style="--rd:180ms">Road film, red dirt, brake dust and pollen come off in stages, never in a rush. Every vehicle goes through the same checklist, so the last panel gets the same care as the first.</p>
+        <a class="btn btn-primary" href="#packages" data-reveal style="--rd:270ms">See the packages <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="dashboard" data-reveal style="--rd:160ms">
+        <div class="dash-top">
+          <div><strong>Bay 1 · Full detail</strong><small>Sample job card</small></div>
+          <span class="dash-live"><i></i>In progress</span>
+        </div>
+        <div class="dash-bars" aria-hidden="true">
+          <div class="dash-bar" style="--i:0;height:18%"></div><div class="dash-bar" style="--i:1;height:30%"></div><div class="dash-bar" style="--i:2;height:44%"></div><div class="dash-bar" style="--i:3;height:57%"></div><div class="dash-bar" style="--i:4;height:71%"></div><div class="dash-bar" style="--i:5;height:86%"></div><div class="dash-bar" style="--i:6;height:98%"></div>
+        </div>
+        <div class="dash-axis" aria-hidden="true"><span>Drop off</span><span>Shine level</span><span>Pick up</span></div>
+        <div class="dash-rows">
+          <div class="dash-row"><span>Exterior hand wash</span><div class="dash-track"><div class="dash-fill" style="--w:100%"></div></div><b>100%</b></div>
+          <div class="dash-row"><span>Wheels and tires</span><div class="dash-track"><div class="dash-fill" style="--w:90%"></div></div><b>90%</b></div>
+          <div class="dash-row"><span>Interior reset</span><div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div><b>72%</b></div>
+          <div class="dash-row"><span>Sealant and glass</span><div class="dash-track"><div class="dash-fill" style="--w:48%"></div></div><b>48%</b></div>
+        </div>
+        <p class="dash-note">Illustration of how a full detail moves through the bay.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">4.8</div><div class="stat-label">Star rating on Google</div></div>
+      <div class="stat" data-reveal style="--rd:80ms"><div class="stat-value">23</div><div class="stat-label">Google reviews and counting</div></div>
+      <div class="stat" data-reveal style="--rd:160ms"><div class="stat-value">100%</div><div class="stat-label">Recommend us on Facebook</div></div>
+      <div class="stat" data-reveal style="--rd:240ms"><div class="stat-value">8:30 AM</div><div class="stat-label">Doors open, call for hours</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>How it works</span>
+      <h2 data-reveal style="--rd:80ms">Four steps from road dirty to showroom ready</h2>
+      <p data-reveal style="--rd:160ms">No shortcuts and no harsh brushes. Just the right product, clean towels and patient hands.</p>
+    </div>
+    <div class="steps">
+      <article class="step" data-reveal style="--rd:0ms">
+        <figure><img src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=700&q=80" alt="grey car covered in soap suds during a car wash" loading="lazy" width="700" height="875"><span class="step-num">01</span></figure>
+        <div class="step-body"><h3>Foam pre soak</h3><p>Thick foam loosens dirt and grit so it rinses away instead of scratching the paint.</p></div>
+      </article>
+      <article class="step" data-reveal style="--rd:90ms">
+        <figure><img src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=700&q=80" alt="man washing a car with a sponge" loading="lazy" width="700" height="875"><span class="step-num">02</span></figure>
+        <div class="step-body"><h3>Hand wash</h3><p>Panel by panel by hand, wheels and tires scrubbed, then a soft towel dry.</p></div>
+      </article>
+      <article class="step" data-reveal style="--rd:180ms">
+        <figure><img src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=700&q=80" alt="detailer cleaning the dashboard of a classic car" loading="lazy" width="700" height="875"><span class="step-num">03</span></figure>
+        <div class="step-body"><h3>Interior reset</h3><p>Vacuum, wipe down and condition every surface you touch, down to the vents and cup holders.</p></div>
+      </article>
+      <article class="step" data-reveal style="--rd:270ms">
+        <figure><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=700&q=80" alt="person polishing a blue car's hood with an orbital buffer" loading="lazy" width="700" height="875"><span class="step-num">04</span></figure>
+        <div class="step-body"><h3>Polish and protect</h3><p>Gloss brought back up and sealed in, so the shine holds up through the next few washes.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="packages">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Packages</span>
+      <h2 data-reveal style="--rd:80ms">Pick your level of clean</h2>
+      <p data-reveal style="--rd:160ms">Sample pricing for cars and small crossovers. Call or text for an exact quote on your vehicle.</p>
+    </div>
+    <div class="pkg-grid">
+      <article class="card pkg" data-reveal style="--rd:0ms">
+        <div class="pkg-top"><h3>Hand Wash</h3><span class="price"><small>from</small>$35</span></div>
+        <p class="meta">About 45 minutes · sample price</p>
+        <ul class="ticks"><li>Foam pre soak and rinse</li><li>Two bucket hand wash</li><li>Wheels, tires and tire shine</li><li>Towel dry and exterior glass</li></ul>
+        <a class="btn btn-outline" href="#book" data-pkg="Hand Wash">Book this</a>
+      </article>
+      <article class="card pkg" data-reveal style="--rd:90ms">
+        <div class="pkg-top"><h3>Interior Detail</h3><span class="price"><small>from</small>$129</span></div>
+        <p class="meta">About 2 to 3 hours · sample price</p>
+        <ul class="ticks"><li>Full vacuum, seats, carpets and mats</li><li>Seat and carpet shampoo or leather clean</li><li>Dash, vents, console and door panels</li><li>Door jambs and inside glass</li></ul>
+        <a class="btn btn-outline" href="#book" data-pkg="Interior Detail">Book this</a>
+      </article>
+      <article class="card pkg featured" data-reveal style="--rd:180ms">
+        <span class="pkg-flag">Most booked</span>
+        <div class="pkg-top"><h3>Full Detail</h3><span class="price"><small>from</small>$219</span></div>
+        <p class="meta">Most of the day · sample price</p>
+        <ul class="ticks"><li>Everything in Hand Wash and Interior Detail</li><li>Clay bar decontamination</li><li>Spray sealant for gloss and beading</li><li>Trim dressing and final inspection</li></ul>
+        <a class="btn btn-primary" href="#book" data-pkg="Full Detail">Book this</a>
+      </article>
+    </div>
+    <div class="pkg-row2">
+      <figure class="photo-card" data-reveal>
+        <img src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1100&q=80" alt="black and gray car interior" loading="lazy" width="1100" height="800">
+        <figcaption><b>Interiors that feel new again</b>Seats, carpets and every seam vacuumed and wiped, so the cabin looks and smells like the day you bought it.</figcaption>
+      </figure>
+      <div class="addons">
+        <article class="card addon" data-reveal style="--rd:80ms"><h3>SUV and Truck Add On</h3><p>Third rows, cargo areas and truck beds.</p><span class="price">+$30</span></article>
+        <article class="card addon" data-reveal style="--rd:160ms"><h3>Ceramic Style Sealant</h3><p>Months of slick, water beading protection.</p><span class="price">$149</span></article>
+        <article class="card addon" data-reveal style="--rd:240ms"><h3>Window Tint</h3><p>Auto tinting is on the way to Boyd Rd.</p><span class="soon">Coming soon</span></article>
+      </div>
+    </div>
+    <p class="fine">All prices on this page are sample prices. Final price depends on vehicle size and condition.</p>
+  </section>
+
+  <section class="section" id="supplies">
+    <div class="shelf-grid">
+      <figure class="photo-card" data-reveal>
+        <img src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=1000&q=80" alt="gloved person cleaning a car tire with a brush" loading="lazy" width="1000" height="1100">
+        <figcaption><b>Take the shine home</b>Ask our team what to use between visits. We stock what we reach for in the bay.</figcaption>
+      </figure>
+      <div>
+        <div class="split-head">
+          <span class="eyebrow" data-reveal>The supplies shelf</span>
+          <h2 data-reveal style="--rd:80ms">Auto cleaning supplies, in store</h2>
+          <p data-reveal style="--rd:160ms">Keep it clean between details with the same kind of products our team uses every day.</p>
+        </div>
+        <ul class="card shelf" data-reveal style="--rd:200ms">
+          <li><strong>pH balanced car shampoo</strong><span>16 oz, gentle on wax and sealant</span><em>$12</em></li>
+          <li><strong>Plush microfiber towels</strong><span>6 pack, lint free for paint and glass</span><em>$15</em></li>
+          <li><strong>Interior quick detailer</strong><span>Dash, vinyl and plastics, matte finish</span><em>$11</em></li>
+          <li><strong>Tire shine gel</strong><span>Deep black, no sling</span><em>$10</em></li>
+          <li><strong>Streak free glass cleaner</strong><span>Safe on tinted windows</span><em>$9</em></li>
+          <li><strong>Spray wax topper</strong><span>Quick gloss after a wash</span><em>$16</em></li>
+        </ul>
+        <p class="fine" style="text-align:left">Sample shelf. Products and prices change, ask in store.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Reviews</span>
+      <h2 data-reveal style="--rd:80ms">4.8 stars from 23 Google reviews</h2>
+      <p data-reveal style="--rd:160ms">Word for word, from customers around Starkville and West Point.</p>
+    </div>
+    <div class="review-grid">
+      <figure class="card review" data-reveal style="--rd:0ms">
+        <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+        <blockquote>We have used them many times and recommended them to others. They make the vehicle look like brand-new. Work is impeccable, service is great, reasonable, extremely friendly. Please use them.</blockquote>
+        <figcaption>teresa jeffries<span>Local Guide · Google review</span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal style="--rd:90ms">
+        <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+        <blockquote>I seldom write reviews, but Starkville Detail's outstanding service motivated me to do so. Last week, I took a family member's automobile for a car wash and interior detail.</blockquote>
+        <figcaption>Paul Binford<span>Google review</span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal style="--rd:180ms">
+        <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></svg></div>
+        <blockquote>Shawn and his team do a superb job inside and out! I have used several detail places in West Point and Starkville and Starkville Detailing is by far the best. Very reasonable priced and Shawn and team are very personal. I won’t take my vehicle anywhere else!</blockquote>
+        <figcaption>Lauri Hayes<span>Local Guide · Google review</span></figcaption>
+      </figure>
+    </div>
+    <div class="reviews-link" data-reveal><a class="btn btn-outline" href="https://www.google.com/maps/place/Starkville+Detail/@33.4747526,-88.7571738,17z/data=!3m1!4b1!4m6!3m5!1s0x8881351e9fc43417:0x90d6bff3d387884e!8m2!3d33.4747526!4d-88.7571738!16s%2Fg%2F11mw0rsp1d" target="_blank" rel="noopener">Read all reviews on Google</a></div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="faq-grid">
+      <div class="split-head">
+        <span class="eyebrow" data-reveal>Questions</span>
+        <h2 data-reveal style="--rd:80ms">Good to know before you pull in</h2>
+        <p data-reveal style="--rd:160ms">Still wondering about something? Call or text (662) 312-2627 and our team will help.</p>
+      </div>
+      <div class="faq">
+        <details data-reveal style="--rd:0ms"><summary>Do I need an appointment?</summary><p>Booking ahead is the best way to get the time you want, especially for interior and full details. Call or text to check what is open today.</p></details>
+        <details data-reveal style="--rd:60ms"><summary>How long does a full detail take?</summary><p>Most full details take a good part of the day, depending on size and condition. We will give you a pick up time when you drop off.</p></details>
+        <details data-reveal style="--rd:120ms"><summary>Do you clean SUVs and trucks?</summary><p>Yes. SUVs, trucks and family haulers come through all the time. The SUV and Truck Add On covers third rows, cargo areas and beds.</p></details>
+        <details data-reveal style="--rd:180ms"><summary>Can I buy the products you use?</summary><p>Yes. Our supplies shelf carries shampoos, towels, interior cleaners, tire shine and more. Ask our team what fits your vehicle.</p></details>
+        <details data-reveal style="--rd:240ms"><summary>Do you do window tint?</summary><p>Auto tinting is coming soon. Call to ask about timing and get on the list.</p></details>
+        <details data-reveal style="--rd:300ms"><summary>What are your hours?</summary><p>We open at 8:30 AM. Closing times can change, so please call (662) 312-2627 before you head over.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>Visit</span>
+      <h2 data-reveal style="--rd:80ms">Find us on Boyd Rd</h2>
+      <p data-reveal style="--rd:160ms">Drivers come in from all over the Golden Triangle. Pull in, drop off, and come back to a vehicle that looks brand new.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="map" data-reveal>
+        <iframe title="Map to Starkville Detail, 98 Boyd Rd, Starkville, MS" src="https://maps.google.com/maps?q=98%20Boyd%20Rd%2C%20Starkville%2C%20MS%2039759&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="card info" data-reveal style="--rd:100ms">
+        <dl>
+          <div><dt>Address</dt><dd>98 Boyd Rd<br>Starkville, MS 39759</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+16623122627">(662) 312-2627</a></dd></div>
+          <div><dt>Hours</dt><dd>Opens 8:30 AM, call for hours</dd></div>
+          <div><dt>Customers come from</dt><dd><ul class="area"><li>Starkville</li><li>West Point</li><li>Columbus</li><li>Mississippi State area</li><li>Maben</li><li>Sturgis</li></ul></dd></div>
+        </dl>
+        <a class="btn btn-outline" href="https://www.google.com/maps/place/Starkville+Detail/@33.4747526,-88.7571738,17z/data=!3m1!4b1!4m6!3m5!1s0x8881351e9fc43417:0x90d6bff3d387884e!8m2!3d33.4747526!4d-88.7571738!16s%2Fg%2F11mw0rsp1d" target="_blank" rel="noopener">Open in Google Maps <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta" id="book">
+    <div class="cta-card" data-reveal>
+      <div class="cta-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=1400&q=80" alt="parked black car" loading="lazy" width="1400" height="900"></div>
+      <div class="cta-head">
+        <span class="eyebrow">Ready when you are</span>
+        <h2>Put your ride back in showroom shape</h2>
+        <p>Tell us about your vehicle and the package you want. Your phone opens a text to our team with the details, and we will reply with a time.</p>
+      </div>
+      <form class="form" id="bookForm" novalidate>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="First and last name"></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(662) 555 0123"></div>
+        <div class="field"><label for="f-vehicle">Vehicle</label><input id="f-vehicle" name="vehicle" placeholder="Year, make and model"></div>
+        <div class="field"><label for="f-pkg">Package</label>
+          <select id="f-pkg" name="package">
+            <option>Hand Wash</option><option>Interior Detail</option><option selected>Full Detail</option><option>Ceramic Style Sealant</option><option>Not sure yet</option>
+          </select></div>
+        <div class="field"><label for="f-day">Preferred day</label><input id="f-day" name="day" placeholder="Example: Saturday morning"></div>
+        <div class="field"><label for="f-size">Vehicle size</label>
+          <select id="f-size" name="size"><option>Car</option><option>Small SUV or crossover</option><option>Large SUV or minivan</option><option>Truck</option></select></div>
+        <div class="field full"><label for="f-notes">Anything we should know?</label><textarea id="f-notes" name="notes" placeholder="Pet hair, stains, mud, a road trip coming up..."></textarea></div>
+        <div class="form-actions">
+          <small>Sending opens your messages app with a text to (662) 312-2627. Nothing is sent until you press send there.</small>
+          <button class="btn btn-primary" type="submit">Text my request <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </div>
+        <p class="form-ok" role="status">Your messages app should open now. If it did not, call or text (662) 312-2627.</p>
+      </form>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3"/><path d="M12 2.5v6.5M12 15v6.5M2.5 12H9M15 12h6.5"/></svg><span>Starkville <small>Detail</small></span></a>
+        <p>Auto detailing, hand washes and auto cleaning supplies in Starkville, Mississippi. Auto tinting coming soon.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#supplies">Supplies</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li>98 Boyd Rd</li><li>Starkville, MS 39759</li><li>Opens 8:30 AM</li><li>Call for hours</li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="tel:+16623122627">(662) 312-2627</a></li><li><a href="mailto:Starkvilledetail@gmail.com">Starkvilledetail@gmail.com</a></li><li><a href="#book">Book a detail</a></li></ul></div>
+      </div>
+    </footer>
+    <p class="copyright">© <span data-year>2026</span> Starkville Detail · Starkville, Mississippi</p>
+  </section>
+</div>
+
+<div class="pv-note" role="note"><span>Preview built by Diland for Starkville Detail. Some details are sample content.</span><button type="button" aria-label="Close preview note"><svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<script type="module">
+const html = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- reveals ---------- */
+const rv = [...document.querySelectorAll('[data-reveal]')];
+if (reduce || !('IntersectionObserver' in window)) rv.forEach((e) => e.classList.add('in'));
+else {
+  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+  rv.forEach((e) => io.observe(e));
+}
+
+/* ---------- header solid once scrolled ---------- */
+const bar = document.getElementById('topbar');
+const onScroll = () => bar.classList.toggle('solid', scrollY > 8);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ---------- preview pill: auto hide ---------- */
+const note = document.querySelector('.pv-note');
+if (note) {
+  note.querySelector('button').addEventListener('click', () => note.remove());
+  setTimeout(() => note.classList.add('hide'), 6000);
+}
+
+/* ---------- year ---------- */
+document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+/* ---------- package buttons preselect the form ---------- */
+const pkgSel = document.getElementById('f-pkg');
+document.querySelectorAll('[data-pkg]').forEach((a) => a.addEventListener('click', () => { pkgSel.value = a.dataset.pkg; }));
+
+/* ---------- booking form opens a text ---------- */
+const form = document.getElementById('bookForm');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const fd = new FormData(form);
+  const name = (fd.get('name') || '').toString().trim();
+  const phone = (fd.get('phone') || '').toString().trim();
+  if (!name || !phone) { (name ? form.elements.phone : form.elements.name).focus(); return; }
+  const labels = { name: 'Name', phone: 'Phone', vehicle: 'Vehicle', package: 'Package', day: 'Preferred day', size: 'Size', notes: 'Notes' };
+  const lines = [...fd.entries()].filter(([, v]) => v.toString().trim()).map(([k, v]) => `${labels[k] || k}: ${v}`);
+  const body = encodeURIComponent(`Hi Starkville Detail, I would like to book a detail.\n${lines.join('\n')}`);
+  form.classList.add('sent');
+  location.href = `sms:6623122627?&body=${body}`;
+});
+
+/* ---------- Lenis smooth scroll ---------- */
+let lenis = null;
+async function startLenis() {
+  if (reduce) return;
+  try {
+    const m = await import('https://unpkg.com/lenis@1.3.23/dist/lenis.mjs');
+    lenis = new m.default({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.5 });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    lenis.on('scroll', onScroll);
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]'); if (!a) return;
+      const id = a.getAttribute('href'); if (id.length < 2) return;
+      const t = document.querySelector(id); if (!t) return;
+      e.preventDefault(); lenis.scrollTo(t, { offset: id === '#top' ? 0 : -76, duration: 1.3 });
+    });
+  } catch (e) { lenis = null; }
+}
+startLenis();
+
+/* ---------- WebGL wheel: road dirty to showroom gloss ---------- */
+const withTimeout = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error('timeout')), ms))]);
+function hasGL() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } }
+
+const SNOISE = `
+vec4 permute(vec4 x){return mod(((x*34.0)+1.0)*x, 289.0);}
+vec4 taylorInvSqrt(vec4 r){return 1.79284291400159 - 0.85373472095314 * r;}
+float snoise(vec3 v){
+  const vec2 C = vec2(1.0/6.0, 1.0/3.0); const vec4 D = vec4(0.0, 0.5, 1.0, 2.0);
+  vec3 i = floor(v + dot(v, C.yyy)); vec3 x0 = v - i + dot(i, C.xxx);
+  vec3 g = step(x0.yzx, x0.xyz); vec3 l = 1.0 - g;
+  vec3 i1 = min(g.xyz, l.zxy); vec3 i2 = max(g.xyz, l.zxy);
+  vec3 x1 = x0 - i1 + 1.0 * C.xxx; vec3 x2 = x0 - i2 + 2.0 * C.xxx; vec3 x3 = x0 - 1.0 + 3.0 * C.xxx;
+  i = mod(i, 289.0);
+  vec4 p = permute(permute(permute(i.z + vec4(0.0, i1.z, i2.z, 1.0)) + i.y + vec4(0.0, i1.y, i2.y, 1.0)) + i.x + vec4(0.0, i1.x, i2.x, 1.0));
+  float n_ = 1.0/7.0; vec3 ns = n_ * D.wyz - D.xzx;
+  vec4 j = p - 49.0 * floor(p * ns.z *ns.z);
+  vec4 x_ = floor(j * ns.z); vec4 y_ = floor(j - 7.0 * x_);
+  vec4 x = x_ *ns.x + ns.yyyy; vec4 y = y_ *ns.x + ns.yyyy; vec4 h = 1.0 - abs(x) - abs(y);
+  vec4 b0 = vec4(x.xy, y.xy); vec4 b1 = vec4(x.zw, y.zw);
+  vec4 s0 = floor(b0)*2.0 + 1.0; vec4 s1 = floor(b1)*2.0 + 1.0; vec4 sh = -step(h, vec4(0.0));
+  vec4 a0 = b0.xzyw + s0.xzyw*sh.xxyy; vec4 a1 = b1.xzyw + s1.xzyw*sh.zzww;
+  vec3 p0 = vec3(a0.xy,h.x); vec3 p1 = vec3(a0.zw,h.y); vec3 p2 = vec3(a1.xy,h.z); vec3 p3 = vec3(a1.zw,h.w);
+  vec4 norm = taylorInvSqrt(vec4(dot(p0,p0), dot(p1,p1), dot(p2, p2), dot(p3,p3)));
+  p0 *= norm.x; p1 *= norm.y; p2 *= norm.z; p3 *= norm.w;
+  vec4 m = max(0.5 - vec4(dot(x0,x0), dot(x1,x1), dot(x2,x2), dot(x3,x3)), 0.0); m = m * m;
+  return 42.0 * dot(m*m, vec4(dot(p0,x0), dot(p1,x1), dot(p2,x2), dot(p3,x3)));
+}`;
+
+/* road grime shader injected into every wheel material */
+const DIRT = `
+#include <dithering_fragment>
+vec3 dN = normalize(vNormal);
+float dShade = 0.30 + 0.70 * max(dot(dN, normalize(vec3(-0.35, 0.8, 0.55))), 0.0);
+float dR = length(vObj.xy);
+float dAng = atan(vObj.y, vObj.x);
+if (uKind < 0.5) {
+  float tread = step(1.915, dR);
+  float g = smoothstep(0.02, 0.0, abs(abs(vObj.z) - 0.09)) + smoothstep(0.02, 0.0, abs(abs(vObj.z) - 0.21));
+  float sipe = smoothstep(0.82, 1.0, sin(dAng * 96.0 + sign(vObj.z) * 1.6)) * step(0.1, abs(vObj.z));
+  gl_FragColor.rgb *= 1.0 - tread * clamp(g + sipe * 0.7, 0.0, 1.0) * 0.8;
+}
+float n1 = snoise(vObj * 2.1 + vec3(3.1, 1.7, 0.4));
+float n2 = snoise(vObj * 7.0 + vec3(0.0, 5.0, 2.0));
+float n3 = snoise(vObj * 24.0 + vec3(9.0));
+float dn = 0.5 + 0.5 * (n1 * 0.6 + n2 * 0.3 + n3 * 0.1);
+dn = dn * 0.82 + 0.18 * smoothstep(0.5, 1.95, dR);
+float th = mix(-0.18, 1.18, uClean);
+float dirty = smoothstep(th - 0.05, th + 0.05, dn);
+vec3 mud = uKind < 0.5 ? vec3(0.12, 0.085, 0.05) : vec3(0.085, 0.07, 0.055);
+vec3 mudLight = uKind < 0.5 ? vec3(0.24, 0.18, 0.11) : vec3(0.20, 0.17, 0.13);
+vec3 mudCol = mix(mud, mudLight, smoothstep(-0.4, 0.8, n3)) * (0.85 + 0.3 * n2);
+float speck = smoothstep(0.62, 0.7, snoise(vObj * 46.0));
+mudCol *= 1.0 - speck * 0.45;
+float mudA = dirty * (0.55 + 0.42 * smoothstep(0.25, 0.75, dn));
+gl_FragColor.rgb = mix(gl_FragColor.rgb, mudCol * dShade, mudA);
+float film = (1.0 - uClean) * 0.25;
+float lum = dot(gl_FragColor.rgb, vec3(0.299, 0.587, 0.114));
+gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(lum) * vec3(1.05, 0.95, 0.82), film);
+float band = smoothstep(0.05, 0.0, abs(dn - th)) * smoothstep(0.0, 0.04, uClean) * (1.0 - smoothstep(0.93, 1.0, uClean));
+float bub = 0.7 + 0.3 * snoise(vObj * 70.0 + vec3(uTime * 0.6));
+gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(0.92) * (0.55 + 0.6 * dShade) * bub, band * 0.85);
+`;
+
+async function initScene() {
+  if (!hasGL()) throw new Error('no webgl');
+  const load = Promise.all([
+    import('three'),
+    import('three/examples/jsm/postprocessing/EffectComposer.js'),
+    import('three/examples/jsm/postprocessing/RenderPass.js'),
+    import('three/examples/jsm/postprocessing/UnrealBloomPass.js'),
+    import('three/examples/jsm/postprocessing/ShaderPass.js'),
+    import('three/examples/jsm/shaders/GammaCorrectionShader.js'),
+    import('three/examples/jsm/environments/RoomEnvironment.js'),
+  ]);
+  const [THREE, { EffectComposer }, { RenderPass }, { UnrealBloomPass }, { ShaderPass }, { GammaCorrectionShader }, { RoomEnvironment }] = await withTimeout(load, 9000);
+
+  const CONFIG = {
+    glowColor: '#a3213a', glowIntensity: 1.1, tireRadius: 1.95, spin: 0.03, initRotation: 2.07,
+    bgColor: '#0b0708', flameColor: '#8c1d33', flameColor2: '#ffd6dd', flameAmt: 0.16,
+    dustColor: '#c9a27a', atmoCount: 260, atmoSize: 20, atmoSpeed: 0.8,
+    starColor: '#ffe6ea', starCount: 1100, starSize: 1.5, starFlicker: 1,
+    sparkColor: '#fff3e6', sparkCount: 70, sparkSize: 26, sparkSpeed: 0.35,
+    bubbleCount: 240, bubbleSize: 34,
+  };
+  const STOPS_X = [{ p: 0, v: 0 }, { p: 0.32, v: -3.1 }, { p: 0.64, v: 3.2 }, { p: 1, v: 0 }];
+  const STOPS_Y = [{ p: 0, v: -4.5 }, { p: 0.32, v: 0.55 }, { p: 0.64, v: 0.45 }, { p: 1, v: 0.15 }];
+  const STOPS_S = [{ p: 0, v: 2.15 }, { p: 0.32, v: 1.0 }, { p: 0.64, v: 0.92 }, { p: 1, v: 1.12 }];
+  const STOPS_CLEAN = [{ p: 0, v: 0 }, { p: 0.06, v: 0.02 }, { p: 0.42, v: 0.78 }, { p: 0.56, v: 1 }, { p: 1, v: 1 }];
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const Lerp = (a, b, t) => a + (b - a) * t;
+  const lin = (c) => Math.pow(c, 2.2);
+  const hexToVec3 = (hex, linear = false) => { const c = new THREE.Color(hex); return linear ? new THREE.Vector3(lin(c.r), lin(c.g), lin(c.b)) : new THREE.Vector3(c.r, c.g, c.b); };
+  const sample = (stops, p) => {
+    if (p <= stops[0].p) return stops[0].v;
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i], b = stops[i + 1];
+      if (p <= b.p) { let t = (p - a.p) / (b.p - a.p); t = t * t * (3 - 2 * t); return Lerp(a.v, b.v, t); }
+    }
+    return stops[stops.length - 1].v;
+  };
+
+  const canvas = document.querySelector('.planet-canvas');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+  const DPR = Math.min(devicePixelRatio || 1, 1.75);
+  renderer.setPixelRatio(DPR);
+  renderer.setSize(innerWidth, innerHeight, false);
+  renderer.outputEncoding = THREE.sRGBEncoding;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x000000);
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+  const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 200);
+  camera.position.set(0, 0, 8);
+  scene.add(camera);
+  scene.add(new THREE.AmbientLight(0xffffff, 0.25));
+  const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(-3, 5, 6); scene.add(key);
+  const rimL = new THREE.PointLight(0xc2304b, 5, 14); rimL.position.set(2.5, 1.5, -3); scene.add(rimL);
+
+  const U = { clean: { value: 0 }, time: { value: 0 } };
+  function dirtify(mat, kind) {
+    mat.onBeforeCompile = (sh) => {
+      sh.uniforms.uClean = U.clean; sh.uniforms.uTime = U.time; sh.uniforms.uKind = { value: kind };
+      sh.vertexShader = 'varying vec3 vObj;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vObj = position;');
+      sh.fragmentShader = 'uniform float uClean; uniform float uTime; uniform float uKind; varying vec3 vObj;\n' + SNOISE + '\n' + sh.fragmentShader.replace('#include <dithering_fragment>', DIRT);
+    };
+    return mat;
+  }
+  const tireMat = dirtify(new THREE.MeshPhysicalMaterial({ color: 0x0d0d0e, roughness: 0.92, metalness: 0, clearcoat: 0.02, clearcoatRoughness: 0.5, side: THREE.DoubleSide }), 0);
+  const rimMat = dirtify(new THREE.MeshPhysicalMaterial({ color: 0x17171a, metalness: 0.85, roughness: 0.5, clearcoat: 0.2, clearcoatRoughness: 0.3, envMapIntensity: 1.2, side: THREE.DoubleSide }), 1);
+  const chromeMat = dirtify(new THREE.MeshPhysicalMaterial({ color: 0xe2e2e4, metalness: 1, roughness: 0.35, clearcoat: 0.02, envMapIntensity: 1.4 }), 1);
+  const maroonMat = dirtify(new THREE.MeshPhysicalMaterial({ color: 0x7c1529, metalness: 0.45, roughness: 0.4, clearcoat: 0.3, clearcoatRoughness: 0.2 }), 1);
+  const discMat = dirtify(new THREE.MeshPhysicalMaterial({ color: 0x4a4a4e, metalness: 0.9, roughness: 0.45, clearcoat: 0.02 }), 1);
+
+  const worldGroup = new THREE.Group();
+  const tiltGroup = new THREE.Group();
+  const spinGroup = new THREE.Group();
+  worldGroup.add(tiltGroup); tiltGroup.add(spinGroup); scene.add(worldGroup);
+  tiltGroup.rotation.set(-0.14, 0.38, 0);
+
+  const bake = (geo, m) => { geo.applyMatrix4(m); return geo; };
+  const R = CONFIG.tireRadius;
+  // tire: lathe of a sidewall and tread profile, axis turned to face the camera
+  const prof = [[1.27, -0.36], [1.33, -0.40], [1.45, -0.44], [1.60, -0.465], [1.74, -0.46], [1.84, -0.43], [1.905, -0.37], [1.94, -0.30], [R, -0.22], [R, 0.0], [R, 0.22], [1.94, 0.30], [1.905, 0.37], [1.84, 0.43], [1.74, 0.46], [1.60, 0.465], [1.45, 0.44], [1.33, 0.40], [1.27, 0.36]];
+  const tireProfile = new THREE.SplineCurve(prof.map(([r, y]) => new THREE.Vector2(r, y))).getPoints(90);
+  const tireGeo = new THREE.LatheGeometry(tireProfile, 180); tireGeo.rotateX(Math.PI / 2);
+  const tire = new THREE.Mesh(tireGeo, tireMat); spinGroup.add(tire);
+  // rim barrel and polished lip
+  const barrel = new THREE.LatheGeometry([[1.05, -0.40], [1.08, 0.0], [1.12, 0.18], [1.2, 0.3], [1.24, 0.34]].map(([r, y]) => new THREE.Vector2(r, y)), 128); barrel.rotateX(Math.PI / 2);
+  spinGroup.add(new THREE.Mesh(barrel, rimMat));
+  const lipGeo = new THREE.TorusGeometry(1.245, 0.042, 20, 200); lipGeo.translate(0, 0, 0.36);
+  spinGroup.add(new THREE.Mesh(lipGeo, chromeMat));
+  // five twin spokes
+  const sh = new THREE.Shape(); sh.moveTo(-0.1, 0.36); sh.lineTo(-0.055, 1.17); sh.lineTo(0.055, 1.17); sh.lineTo(0.1, 0.36); sh.closePath();
+  const spokeBase = new THREE.ExtrudeGeometry(sh, { depth: 0.07, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.022, bevelSegments: 3, curveSegments: 4 });
+  const spokeGeos = [];
+  for (let i = 0; i < 5; i++) for (const off of [-0.13, 0.13]) {
+    const m = new THREE.Matrix4().makeRotationZ(i * Math.PI * 2 / 5 + off).multiply(new THREE.Matrix4().makeTranslation(0, 0, 0.1)).multiply(new THREE.Matrix4().makeRotationX(0.2));
+    const g = bake(spokeBase.clone(), m); spokeGeos.push(g); spinGroup.add(new THREE.Mesh(g, rimMat));
+  }
+  // hub, cap, lug nuts, disc
+  const hub = new THREE.CylinderGeometry(0.42, 0.44, 0.16, 64); hub.rotateX(Math.PI / 2); hub.translate(0, 0, 0.22);
+  spinGroup.add(new THREE.Mesh(hub, rimMat));
+  const cap = new THREE.CylinderGeometry(0.17, 0.18, 0.06, 48); cap.rotateX(Math.PI / 2); cap.translate(0, 0, 0.32);
+  spinGroup.add(new THREE.Mesh(cap, maroonMat));
+  for (let i = 0; i < 5; i++) {
+    const a = i * Math.PI * 2 / 5 + Math.PI / 5;
+    const nut = new THREE.CylinderGeometry(0.045, 0.045, 0.08, 6); nut.rotateX(Math.PI / 2); nut.translate(Math.cos(a) * 0.29, Math.sin(a) * 0.29, 0.32);
+    spinGroup.add(new THREE.Mesh(nut, chromeMat));
+  }
+  const disc = new THREE.CylinderGeometry(0.98, 0.98, 0.05, 96); disc.rotateX(Math.PI / 2); disc.translate(0, 0, -0.12);
+  spinGroup.add(new THREE.Mesh(disc, discMat));
+  // maroon caliper stays put while the wheel rolls
+  const cs = new THREE.Shape(); const a0 = 0.35, a1 = 1.15;
+  cs.absarc(0, 0, 1.04, a0, a1, false); cs.lineTo(Math.cos(a1) * 0.8, Math.sin(a1) * 0.8); cs.absarc(0, 0, 0.8, a1, a0, true); cs.closePath();
+  const calGeo = new THREE.ExtrudeGeometry(cs, { depth: 0.16, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 3, curveSegments: 24 }); calGeo.translate(0, 0, -0.06);
+  tiltGroup.add(new THREE.Mesh(calGeo, maroonMat));
+
+  // soft maroon spotlight halo behind the wheel (billboard)
+  const glowMat = new THREE.ShaderMaterial({
+    uniforms: { uGlow: { value: hexToVec3(CONFIG.glowColor, true) }, uIntensity: { value: CONFIG.glowIntensity } },
+    vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+    fragmentShader: 'uniform vec3 uGlow; uniform float uIntensity; varying vec2 vUv; void main(){ float d = length(vUv - 0.5) * 2.0; float a = pow(clamp(1.0 - d, 0.0, 1.0), 2.2); gl_FragColor = vec4(uGlow * a * uIntensity, a); }',
+    transparent: true, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending,
+  });
+  const glowMesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), glowMat);
+  glowMesh.scale.setScalar(R * 2.4); glowMesh.position.z = -1.0; worldGroup.add(glowMesh);
+
+  const uRes = { value: new THREE.Vector2(innerWidth, innerHeight) };
+
+  // wash suds: bubbles drifting up around the wheel during the wash stage
+  {
+    var bubbleMat;
+    const n = CONFIG.bubbleCount, pos = new Float32Array(n * 3), size = new Float32Array(n), seed = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, r = 1.2 + Math.random() * 1.6;
+      pos[i * 3] = Math.cos(a) * r; pos[i * 3 + 1] = Math.sin(a) * r; pos[i * 3 + 2] = -0.3 + Math.random() * 1.4;
+      size[i] = CONFIG.bubbleSize * (0.3 + Math.random()); seed[i] = Math.random() * 10;
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('size', new THREE.BufferAttribute(size, 1)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1));
+    bubbleMat = new THREE.ShaderMaterial({
+      uniforms: { uTime: { value: 0 }, uShow: { value: 0 }, uRes },
+      vertexShader: `attribute float size; attribute float seed; uniform float uTime; uniform vec2 uRes; varying float vA;
+        void main(){ vec3 p = position; float t = uTime * (0.12 + 0.08 * fract(seed)); p.y = mod(p.y + 3.0 + t, 6.0) - 3.0; p.x += sin(uTime * 0.5 + seed * 3.0) * 0.08;
+          vA = smoothstep(3.0, 2.2, abs(p.y)); vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          gl_PointSize = max(size * uRes.y / 900.0 / -mv.z * 6.0, 1.0); gl_Position = projectionMatrix * mv; }`,
+      fragmentShader: `uniform float uShow; varying float vA;
+        void main(){ vec2 p = gl_PointCoord - 0.5; float l = length(p); if (l > 0.5) discard;
+          float ring = smoothstep(0.5, 0.44, l) * smoothstep(0.3, 0.46, l); float hi = smoothstep(0.12, 0.0, length(p - vec2(-0.16, -0.16)));
+          float a = (ring * 0.8 + hi * 0.9 + 0.06) * uShow * vA; gl_FragColor = vec4(vec3(1.0), a); }`,
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    });
+    const pts = new THREE.Points(g, bubbleMat); pts.frustumCulled = false; worldGroup.add(pts);
+  }
+
+  // road dust motes around the camera (fade out as it gets clean)
+  const atmoMat = new THREE.ShaderMaterial({
+    uniforms: { uTime: { value: 0 }, uRes, uColor: { value: hexToVec3(CONFIG.dustColor, true) }, uAmt: { value: 1 } },
+    vertexShader: `attribute float size; attribute float seed; uniform float uTime; uniform vec2 uRes; varying float vA;
+      vec3 warp(vec3 p, float t){ float c=0.9,a=1.9,b=0.02,s=0.05; p*=2.;
+        p.x+=c*sin(s*t+a*p.y)+t*b; p.y+=c*cos(s*t+a*p.x); p.y+=c*sin(s*t+a*p.z)+t*b;
+        p.z+=c*cos(s*t+a*p.y); p.z+=c*sin(s*t+a*p.x)+t*b; p.x+=c*cos(s*t+a*p.z);
+        return cos(p+vec3(1,2,4)); }
+      void main(){ vec3 v = position*4.0 + warp(position, uTime)*1.2; vec4 mv = modelViewMatrix * vec4(v, 1.0);
+        float r = length(v); float farF = 1.0 - smoothstep(5.0, 6.5, r); float nearF = smoothstep(0.0, 0.5, -mv.z);
+        vA = farF * nearF; gl_PointSize = size * uRes.y / 900.0 / -mv.z; gl_PointSize = max(gl_PointSize, 1.0); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform vec3 uColor; uniform float uAmt; varying float vA;
+      void main(){ vec2 p = gl_PointCoord - 0.5; float l = length(p); if (l > 0.5) discard;
+        float tex = smoothstep(0.5, 0.0, l); gl_FragColor = vec4(uColor * tex, tex * vA * 0.5 * uAmt); }`,
+    transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+  });
+  {
+    const n = CONFIG.atmoCount, pos = new Float32Array(n * 3), size = new Float32Array(n), seed = new Float32Array(n);
+    for (let i = 0; i < n; i++) { pos[i * 3] = Math.random() * 2 - 1; pos[i * 3 + 1] = Math.random() * 2 - 1; pos[i * 3 + 2] = Math.random() * 2 - 1; size[i] = CONFIG.atmoSize * (0.4 + Math.random()); seed[i] = Math.random(); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('size', new THREE.BufferAttribute(size, 1)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1));
+    var atmo = new THREE.Points(g, atmoMat); atmo.frustumCulled = false; scene.add(atmo);
+  }
+
+  // showroom bokeh field (starfield)
+  const starMat = new THREE.ShaderMaterial({
+    uniforms: { uTime: { value: 0 }, uSize: { value: CONFIG.starSize }, uFlicker: { value: CONFIG.starFlicker }, uColor: { value: hexToVec3(CONFIG.starColor, true) }, uRes },
+    vertexShader: `attribute float seed; attribute float bright; uniform float uTime; uniform float uSize; uniform float uFlicker; uniform vec2 uRes; varying float vTw;
+      void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); float tw = 0.6 + 0.4 * sin(uTime * uFlicker + seed); vTw = bright * tw;
+        gl_PointSize = max(uSize * uRes.y / 900.0 * (90.0 / max(-mv.z, 1.0)), 1.0); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform vec3 uColor; varying float vTw;
+      void main(){ vec2 p = gl_PointCoord - 0.5; float l = length(p); if (l > 0.5) discard; float core = smoothstep(0.5, 0.0, l); gl_FragColor = vec4(uColor, core * vTw); }`,
+    transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+  });
+  {
+    const n = CONFIG.starCount, pos = new Float32Array(n * 3), seed = new Float32Array(n), bright = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      const u = Math.random() * 2 - 1, t = Math.random() * Math.PI * 2, s = Math.sqrt(1 - u * u);
+      pos[i * 3] = 90 * s * Math.cos(t); pos[i * 3 + 1] = 90 * s * Math.sin(t); pos[i * 3 + 2] = 90 * u;
+      seed[i] = Math.random() * 100; bright[i] = 0.35 + Math.random() * 0.65;
+    }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1)); g.setAttribute('bright', new THREE.BufferAttribute(bright, 1));
+    const stars = new THREE.Points(g, starMat); stars.frustumCulled = false; scene.add(stars);
+  }
+
+  // showroom glints that ping on the polished lip, spokes and sidewall once clean
+  const sparkMat = new THREE.ShaderMaterial({
+    uniforms: { uTime: { value: 0 }, uColor: { value: hexToVec3(CONFIG.sparkColor, true) }, uSize: { value: CONFIG.sparkSize }, uSpeed: { value: CONFIG.sparkSpeed }, uShow: { value: 0 }, uRes },
+    vertexShader: `attribute float seed; uniform float uSize; uniform vec2 uRes; varying float vSeed;
+      void main(){ vSeed = seed; vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_PointSize = max(uSize * uRes.y / 900.0 * (7.0 / max(-mv.z, 1.0)), 2.0); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform vec3 uColor; uniform float uTime; uniform float uSpeed; uniform float uShow; varying float vSeed;
+      void main(){ vec2 p = gl_PointCoord - 0.5; float d = length(p) * 2.0; if (d > 1.0) discard;
+        float ph = fract(uTime * uSpeed + vSeed); float tw = pow(sin(ph * 3.14159), 4.0);
+        float rays = (smoothstep(0.05, 0.0, abs(p.x)) + smoothstep(0.05, 0.0, abs(p.y))) * (1.0 - d);
+        float core = smoothstep(0.28, 0.0, d); float ring = smoothstep(0.06, 0.0, abs(d - ph)) * (1.0 - ph) * 0.5;
+        float a = clamp((core + rays) * tw + ring * tw, 0.0, 1.0) * uShow; gl_FragColor = vec4(uColor, a); }`,
+    transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+  });
+  {
+    const src = [lipGeo, ...spokeGeos, tireGeo];
+    const pts = [];
+    while (pts.length < CONFIG.sparkCount * 3) {
+      const g = src[Math.random() < 0.45 ? 0 : (Math.random() < 0.6 ? 1 + Math.floor(Math.random() * spokeGeos.length) : src.length - 1)];
+      const pa = g.attributes.position; const k = Math.floor(Math.random() * pa.count);
+      const x = pa.getX(k), y = pa.getY(k), z = pa.getZ(k);
+      if (z < 0.2) continue;
+      pts.push(x * 1.004, y * 1.004, z + 0.03);
+    }
+    const seed = new Float32Array(CONFIG.sparkCount); for (let i = 0; i < seed.length; i++) seed[i] = Math.random();
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pts), 3)); g.setAttribute('seed', new THREE.BufferAttribute(seed, 1));
+    const sp = new THREE.Points(g, sparkMat); sp.frustumCulled = false; spinGroup.add(sp);
+  }
+
+  // composer: scene, bloom, the background and corner flame composite, then gamma
+  const composer = new EffectComposer(renderer);
+  composer.setPixelRatio(DPR); composer.setSize(innerWidth, innerHeight);
+  composer.addPass(new RenderPass(scene, camera));
+  const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.5, 0.45, 0.72);
+  composer.addPass(bloom);
+  const FinalPass = {
+    uniforms: { iTime: { value: 0 }, tDiffuse: { value: null }, uBg: { value: hexToVec3(CONFIG.bgColor, true) }, uFlameA: { value: hexToVec3(CONFIG.flameColor, true) }, uFlameB: { value: hexToVec3(CONFIG.flameColor2, true) }, uFlameAmt: { value: CONFIG.flameAmt } },
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position, 1.0); }',
+    fragmentShader: `uniform float iTime; uniform sampler2D tDiffuse; uniform vec3 uBg; uniform vec3 uFlameA; uniform vec3 uFlameB; uniform float uFlameAmt; varying vec2 vUv;
+      vec3 warp3d(vec3 pos, float t){ float curv=.8,a=1.9,b=0.7; pos*=2.;
+        pos.x+=curv*sin(t+a*pos.y)+t*b; pos.y+=curv*cos(t+a*pos.x);
+        pos.y+=curv*sin(t+a*pos.z)+t*b; pos.z+=curv*cos(t+a*pos.y);
+        pos.z+=curv*sin(t+a*pos.x)+t*b; pos.x+=curv*cos(t+a*pos.z);
+        return 0.5+0.5*cos(pos.xyz+vec3(1,2,4)); }
+      void main(){ vec2 uv = 2.*vUv - 1.;
+        vec3 w = pow(warp3d(vec3(uv.x, sin(uv.y), uv.y), iTime*1.5), vec3(1.5));
+        vec3 flame = 1.5*uFlameA*w.x; flame*=w.y; flame += uFlameB*w.z*0.35;
+        flame *= smoothstep(0.25, 1., abs(uv.y));
+        float md = smoothstep(-0.7, 1., -uv.y*uv.x); flame *= md*md;
+        vec3 bg = uBg * (1.0 - 0.4 * length(uv));
+        gl_FragColor = vec4(bg + flame*uFlameAmt + texture2D(tDiffuse, vUv).xyz, 1.); }`,
+  };
+  const finalPass = new ShaderPass(FinalPass);
+  composer.addPass(finalPass);
+  composer.addPass(new ShaderPass(GammaCorrectionShader));
+
+  addEventListener('resize', () => {
+    const w = innerWidth, h = innerHeight;
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h);
+    uRes.value.set(w, h);
+  });
+
+  let curP = 0, curX = STOPS_X[0].v, curY = STOPS_Y[0].v, curS = STOPS_S[0].v, spinPhase = 0, last = performance.now(), entryT = 0;
+  const ENTRY_DUR = 1.9, ENTRY_START_Y = -6.5;
+  worldGroup.position.set(curX, curY, 0); worldGroup.scale.setScalar(curS);
+  let shown = false;
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    const pTarget = clamp((lenis && typeof lenis.animatedScroll === 'number' ? lenis.animatedScroll : scrollY) / max, 0, 1);
+    curP += (pTarget - curP) * Math.min(1, dt * 4.5);
+    const sideScale = clamp(innerWidth / 1200, 0.5, 1);
+    const k = Math.min(1, dt * 3.2);
+    curX += (sample(STOPS_X, curP) * sideScale - curX) * k;
+    curY += (sample(STOPS_Y, curP) - curY) * k;
+    curS += (sample(STOPS_S, curP) - curS) * k;
+    let entryY = 0;
+    if (!reduce && entryT < ENTRY_DUR) { entryT += dt; const t = clamp(entryT / ENTRY_DUR, 0, 1); entryY = ENTRY_START_Y * (1 - (1 - Math.pow(1 - t, 3))); }
+    worldGroup.position.set(curX, curY + entryY, 0);
+    worldGroup.scale.setScalar(curS);
+    spinPhase += dt * CONFIG.spin;
+    spinGroup.rotation.z = -(CONFIG.initRotation + spinPhase + curP * Math.PI * 1.6);
+    tiltGroup.rotation.y = 0.32 - curX * 0.09;
+    glowMesh.quaternion.copy(camera.quaternion);
+
+    const clean = sample(STOPS_CLEAN, curP);
+    U.clean.value = clean; U.time.value += dt;
+    tireMat.roughness = Lerp(0.92, 0.42, clean); tireMat.clearcoat = Lerp(0.02, 0.35, clean);
+    rimMat.roughness = Lerp(0.5, 0.1, clean); rimMat.clearcoat = Lerp(0.2, 1, clean);
+    chromeMat.roughness = Lerp(0.35, 0.04, clean);
+    maroonMat.roughness = Lerp(0.4, 0.12, clean); maroonMat.clearcoat = Lerp(0.3, 1, clean);
+    discMat.roughness = Lerp(0.55, 0.28, clean);
+    glowMat.uniforms.uIntensity.value = CONFIG.glowIntensity * (0.55 + 0.9 * clean);
+    bubbleMat.uniforms.uShow.value = clamp((clean - 0.04) / 0.18, 0, 1) * (1 - clamp((clean - 0.62) / 0.25, 0, 1));
+    bubbleMat.uniforms.uTime.value += dt;
+    sparkMat.uniforms.uShow.value = clamp((clean - 0.78) / 0.2, 0, 1);
+    sparkMat.uniforms.uTime.value += dt;
+    starMat.uniforms.uTime.value += dt;
+    atmoMat.uniforms.uTime.value = now / 1000 * CONFIG.atmoSpeed * 8;
+    atmoMat.uniforms.uAmt.value = 1 - 0.75 * clean;
+    atmo.position.copy(camera.position);
+    finalPass.uniforms.iTime.value = now / 1000 * 0.25;
+
+    composer.render();
+    if (!shown) { shown = true; html.classList.add('gl-on'); }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+initScene().catch(() => html.classList.add('no-gl'));
+</script>
+</body>
+</html>

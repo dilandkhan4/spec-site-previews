@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&amp;L Mobile Detail | Mobile Car Detailing in Monroe, LA</title>
+<meta name="description" content="L&amp;L Mobile Detail brings interior and exterior car detailing to your driveway or office in Monroe, West Monroe and nearby towns. 4.9 on Google from 63 reviews. Call (318) 582-0562.">
+<meta name="theme-color" content="#07100f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script>
+/* safety net: if the module never runs, reveal the page anyway */
+setTimeout(function () {
+  if (window.__llOK) return;
+  var d = document.documentElement;
+  d.classList.add('go', 'force', 'no-gl');
+  var l = document.getElementById('loader'); if (l) l.remove();
+  var f = document.querySelector('.hero-fallback img'); if (f && f.dataset.src) f.src = f.dataset.src;
+}, 6000);
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<style>
+:root{
+  --bg:#07100f; --ink:#e9eff1; --mut:#a3b5b3; --dim:#71878a; --line:rgba(255,255,255,.1);
+  --acc:#2e9bff; --acc2:#7cc4ff; --chrome:#c9d3da;
+  --f-sans:"Inter",system-ui,sans-serif; --f-disp:"Raleway","Inter",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,monospace; --f-word:"Space Grotesk","Inter",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1); --orb:radial-gradient(circle at 50% 30%,#8fd0ff 0%,#1e86ff 55%,#062a66 100%);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;overflow-x:clip}
+html{scroll-padding-top:96px}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-sans);-webkit-font-smoothing:antialiased;line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(124,196,255,.22);border-radius:99px}::-webkit-scrollbar-thumb:hover{background:rgba(124,196,255,.4)}
+::selection{background:#1e86ff;color:#fff}
+.ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic.sm{width:14px;height:14px}.ic.lg{width:20px;height:20px}
+.star{width:15px;height:15px;fill:#e9eff1;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- background layers (opacity crossfade between stages) ---------- */
+.bgl{position:fixed;inset:0;z-index:-10;opacity:0;transition:opacity 1.2s cubic-bezier(.65,0,.35,1)}
+.bgl.on{opacity:1}
+#bg0{background:radial-gradient(circle at 50% 44%,#1b3a34 0%,#0e221e 40%,#060d0c 100%)}
+#bg1{background:radial-gradient(circle at 50% 50%,#14304a 0%,#0a1829 42%,#04090f 100%)}
+#bg2{background:radial-gradient(circle at 50% 50%,#26323a 0%,#141c20 42%,#07090b 100%)}
+#bg3{background:radial-gradient(circle at 50% 0%,#12271f 0%,#0a1614 50%,#060b0a 100%)}
+#glwrap{position:fixed;inset:0;z-index:0;pointer-events:none;transition:opacity .6s}
+#glwrap.off{opacity:0}
+#gl{width:100%;height:100%;display:block}
+
+/* ---------- loader ---------- */
+#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  background:radial-gradient(circle at 50% 42%,#1d3d37 0%,#0c1c19 50%,#050a09 100%);transition:opacity .55s cubic-bezier(.65,0,.35,1)}
+#loader.leave{opacity:0;pointer-events:none}
+#loader>*{opacity:0;transform:translateY(18px);filter:blur(6px);animation:lin .9s var(--ease) forwards}
+#loader>*:nth-child(1){animation-delay:.1s}#loader>*:nth-child(2){animation-delay:.26s}#loader>*:nth-child(3){animation-delay:.42s}
+@keyframes lin{to{opacity:1;transform:none;filter:none}}
+.ld-st{font:500 10px var(--f-mono);letter-spacing:.28em;text-transform:uppercase;color:#8fb3c8}
+.ld-bar{width:clamp(180px,32vw,280px);height:2px;background:rgba(124,196,255,.16);border-radius:99px;overflow:hidden}
+.ld-fill{height:100%;width:0;background:linear-gradient(90deg,#8fd0ff 0%,#1e86ff 100%);box-shadow:0 0 14px rgba(46,155,255,.6);border-radius:99px;transition:width .45s var(--ease)}
+.ld-n{font:700 11px var(--f-mono);letter-spacing:.1em;color:var(--acc2);font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:30;height:80px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;
+  opacity:0;transform:translateY(-16px);transition:opacity .8s var(--ease),transform .8s var(--ease),background .35s,border-color .35s,height .35s;border-bottom:1px solid transparent}
+.go .hdr{opacity:1;transform:none}
+.hdr.solid{background:rgba(6,14,13,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:rgba(255,255,255,.07)}
+.word{font-family:var(--f-word);font-weight:700;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:baseline;gap:.7em;white-space:nowrap;color:#f4f8fa}
+.word b{font-size:19px;font-weight:700}
+.word span{font-size:12px;color:var(--chrome);letter-spacing:.26em}
+.nav{display:none;gap:44px;font:500 14px var(--f-disp)}
+.nav a{transition:opacity .25s;color:#dfe7ea}.nav a:hover{opacity:.6}
+.hdr-r{display:flex;align-items:center;gap:10px}
+.glassbtn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid rgba(255,255,255,.16);
+  background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:inset 0 1.5px 2px rgba(255,255,255,.18),0 8px 30px rgba(0,0,0,.2);transition:background .25s}
+.glassbtn:hover{background:rgba(255,255,255,.12)}
+.cta{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 18px;border-radius:99px;font:500 13px var(--f-disp);white-space:nowrap;
+  background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.1);border-top-color:rgba(255,255,255,.35);border-bottom-color:rgba(255,255,255,.22);
+  box-shadow:inset 0 1.5px 2px rgba(255,255,255,.16),0 8px 30px rgba(0,0,0,.2);cursor:pointer}
+.orb{width:32px;height:32px;border-radius:50%;background:var(--orb);display:grid;place-items:center;color:#fff;transition:transform .3s var(--ease);flex:none;box-shadow:0 0 18px rgba(46,155,255,.35)}
+.cta:hover .orb{transform:scale(1.06)}
+.cta .long{display:none}
+@media(min-width:768px){.hdr{height:96px;padding:0 48px}.glassbtn{width:44px;height:44px}.cta{padding-left:24px;font-size:14px}.cta .long{display:inline}.cta .short{display:none}}
+@media(min-width:1024px){.nav{display:flex}}
+@media(max-width:520px){.word span{display:none}}
+
+/* ---------- shared type ---------- */
+.lbl{font:500 11px var(--f-mono);letter-spacing:.25em;text-transform:uppercase;color:var(--acc2);opacity:.9}
+.h2{font:500 clamp(2.5rem,6.4vw,80px)/.98 var(--f-disp);letter-spacing:-.035em;margin:24px 0 0;color:#f3f7f9;padding-bottom:.06em}
+.p{font:500 clamp(16px,1.35vw,19px)/1.55 var(--f-disp);color:#b9c8c9;margin:28px 0 0;max-width:34rem}
+.muted{color:var(--mut)}
+
+/* ---------- reveal (fast) ---------- */
+.rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .7s var(--ease),transform .7s var(--ease),filter .7s var(--ease);transition-delay:var(--d,0s)}
+.rv.in,.force .rv{opacity:1;transform:none;filter:none}
+
+/* ---------- 4 scene sections ---------- */
+.stage{position:relative;z-index:10;min-height:100vh;min-height:100svh}
+#hero{display:flex;align-items:flex-end;padding:0 24px 88px}
+.hero-fallback{display:none;position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-fallback img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.hero-fallback::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,13,12,.55) 0%,rgba(6,13,12,.35) 40%,rgba(6,13,12,.92) 100%),radial-gradient(circle at 70% 30%,rgba(46,155,255,.18),transparent 60%)}
+.no-gl .hero-fallback{display:block}
+.no-gl #glwrap,.no-gl #fxbtn{display:none}
+.hero-row{width:100%;display:flex;flex-direction:column;gap:32px;justify-content:space-between}
+.hero-l{display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex:1;min-width:0}
+.h-eye{font:500 12px var(--f-disp);letter-spacing:.05em;text-transform:uppercase;color:var(--acc2);margin-bottom:16px}
+.h1{font:500 2.7rem/.95 var(--f-disp);letter-spacing:-.045em;margin:0;color:#f6f9fb;padding-bottom:.08em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.h1 em{font-style:normal;background:linear-gradient(100deg,#ffffff 10%,#b9c6cf 45%,#7cc4ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:99px;font:600 14px var(--f-disp);letter-spacing:.01em;cursor:pointer;border:1px solid transparent;transition:transform .3s var(--ease),background .25s,border-color .25s;min-height:46px}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(180deg,#3aa6ff,#1673e6);color:#fff;box-shadow:0 10px 30px -8px rgba(46,155,255,.6),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-g{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#eef4f6;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.btn-g:hover{background:rgba(255,255,255,.12)}
+.hero-r{max-width:300px;flex:none}
+.hero-r p{font:500 15px/1.4 var(--f-disp);margin:0;color:#d5e0e3}
+.rate{display:flex;align-items:center;gap:10px;margin-top:18px;font:500 13px var(--f-disp);color:#dfe8ea}
+.stars{display:flex;gap:2px}
+.credit{font:500 10px var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-top:18px}
+.cue{display:none;align-items:center;gap:8px;margin-top:14px;color:var(--dim);font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+.hin{opacity:0;transform:translateY(var(--y,18px));transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.go .hin{opacity:1;transform:none}
+@media(min-width:640px){.h1{font-size:3.9rem}}
+@media(min-width:768px){#hero{padding:0 48px 56px}.hero-row{flex-direction:row;align-items:flex-end}.h-eye{font-size:14px;margin-bottom:24px}.cue{display:flex}.hero-r{width:280px}}
+@media(min-width:1024px){.h1{font-size:clamp(4.4rem,6.6vw,92px);line-height:1}}
+@media(min-width:1700px){.h1{white-space:nowrap}}
+
+#drop{display:flex;align-items:center;padding:140px 24px 140px}
+.grid12{display:grid;grid-template-columns:1fr;gap:40px;width:100%;align-items:start}
+.stats{display:flex;flex-direction:column;gap:14px}
+.gcard{position:relative;border-radius:1.4rem;padding:1px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 45%,rgba(255,255,255,.03));box-shadow:0 14px 40px -12px rgba(0,0,0,.55);transition:transform .35s var(--ease)}
+.gcard:hover{transform:translateY(-2px)}
+.gin{position:relative;border-radius:1.35rem;background:rgba(10,22,24,.55);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:20px 24px;overflow:hidden}
+.gin::before{content:"";position:absolute;left:10%;right:10%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent)}
+.sc-h{display:flex;align-items:center;gap:12px;font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.sc-h .dot{margin-left:auto}
+.dot{width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8fd0ff,#1e86ff);box-shadow:0 0 8px rgba(46,155,255,.7);flex:none}
+.sc-v{font:600 19px var(--f-disp);margin-top:10px;color:#f2f6f8}
+.sc-d{font-size:13px;color:var(--mut);margin-top:4px}
+@media(min-width:768px){#drop{padding:160px 48px 160px}}
+@media(min-width:1024px){.grid12{grid-template-columns:7fr 5fr;gap:64px}.stats{padding-top:12px}}
+
+#form{display:flex;flex-direction:column;justify-content:space-between;padding:140px 24px;gap:48px}
+#form .bot{align-self:flex-end;max-width:24rem}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#cfdade;margin-top:28px}
+@media(min-width:768px){#form{padding:176px 48px}#form .bot{text-align:right}#form .bot .p{margin-left:auto}}
+
+#release{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:140px 24px}
+#release .p{margin-left:auto;margin-right:auto;max-width:28rem}
+@media(min-width:768px){#release{padding:176px 48px}}
+
+/* ---------- content sections ---------- */
+.sec{position:relative;z-index:10;padding:96px 24px;max-width:1440px;margin:0 auto}
+.sec-h{display:flex;flex-direction:column;gap:20px;margin-bottom:48px}
+.sec-h .p{margin-top:0}
+@media(min-width:768px){.sec{padding:112px 48px}.sec-h{flex-direction:row;align-items:flex-end;justify-content:space-between}.sec-h .p{max-width:26rem}}
+
+/* come to you */
+.come{display:grid;gap:28px}
+.ph{position:relative;border-radius:1.6rem;overflow:hidden;background:#0d1b1a}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.04)}
+.come .ph{aspect-ratio:4/3}
+.ph-tag{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(6,14,13,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);font:500 12px var(--f-disp);color:#eaf1f3}
+.rows{display:flex;flex-direction:column;margin-top:32px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row .ib{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(46,155,255,.1);border:1px solid rgba(124,196,255,.22);color:var(--acc2)}
+.row h3{margin:0;font:600 17px var(--f-disp);color:#f0f5f7}
+.row p{margin:4px 0 0;font-size:14px;color:var(--mut)}
+@media(min-width:1024px){.come{grid-template-columns:7fr 5fr;gap:56px;align-items:center}}
+
+/* packages */
+.toggle{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.toggle button{border:0;background:transparent;padding:10px 18px;border-radius:99px;font:600 13px var(--f-disp);color:#bccacc;cursor:pointer;white-space:nowrap;min-height:42px}
+.toggle button.on{background:#eef4f6;color:#08120f}
+.pk-grid{display:grid;gap:18px;margin-top:28px}
+.pk{display:flex;flex-direction:column;border-radius:1.6rem;overflow:hidden;border:1px solid var(--line);background:rgba(12,24,25,.6);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:transform .4s var(--ease),border-color .3s}
+.pk:hover{transform:translateY(-4px);border-color:rgba(124,196,255,.3)}
+.pk.feat{border-color:rgba(124,196,255,.4);box-shadow:0 30px 60px -30px rgba(46,155,255,.45)}
+.pk .ph{aspect-ratio:16/10;border-radius:0}
+.pk-b{padding:24px;display:flex;flex-direction:column;flex:1}
+.pk-k{display:flex;justify-content:space-between;align-items:center;font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.pk-k .tag{color:var(--acc2)}
+.pk h3{font:600 24px var(--f-disp);margin:12px 0 6px;letter-spacing:-.01em;color:#f3f7f9}
+.pk p{margin:0;font-size:14px;color:var(--mut)}
+.pk ul{list-style:none;padding:0;margin:18px 0 22px;display:flex;flex-direction:column;gap:9px;font-size:14px;color:#d3dee1}
+.pk li{display:flex;gap:10px;align-items:flex-start}.pk li .ic{color:var(--acc2);margin-top:3px}
+.pk-f{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
+.price{font:600 34px var(--f-disp);letter-spacing:-.02em;line-height:1;color:#fff}
+.price small{display:block;font:500 10px var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-top:8px}
+.addons{display:grid;gap:12px;margin-top:18px}
+.ad{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:18px 20px;border-radius:1.2rem;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.ad .ib{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--chrome)}
+.ad h4{margin:0;font:600 16px var(--f-disp);color:#eef4f6}.ad p{margin:2px 0 0;font-size:13px;color:var(--mut)}
+.ad b{font:600 18px var(--f-disp);white-space:nowrap}
+.note{font:500 11px var(--f-mono);letter-spacing:.08em;color:var(--dim);margin-top:18px}
+@media(min-width:900px){.pk-grid{grid-template-columns:repeat(3,1fr)}.addons{grid-template-columns:repeat(3,1fr)}}
+
+/* steps */
+.how{display:grid;gap:36px}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.steps .n{font:500 12px var(--f-mono);letter-spacing:.18em;color:var(--acc2);padding-top:6px}
+.steps h3{margin:0;font:500 clamp(22px,2.2vw,30px)/1.15 var(--f-disp);letter-spacing:-.02em;color:#f2f6f8}
+.steps p{margin:8px 0 0;color:var(--mut);font-size:15px;max-width:34rem}
+.how .ph{aspect-ratio:4/5;max-height:640px}
+.ph-card{position:absolute;left:16px;right:16px;bottom:16px;padding:16px 18px;border-radius:1.1rem;background:rgba(6,14,13,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);display:flex;gap:14px;align-items:center}
+.ph-card b{display:block;font:600 16px var(--f-disp)}.ph-card span{font-size:13px;color:var(--mut)}
+.ph-card .ib{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(46,155,255,.14);color:var(--acc2);flex:none}
+@media(min-width:1024px){.how{grid-template-columns:7fr 5fr;gap:64px;align-items:start}}
+
+/* reviews */
+.rev{display:grid;gap:28px}
+.big{font:500 clamp(64px,9vw,120px)/1 var(--f-disp);letter-spacing:-.05em;color:#fff}
+.rev-l .stars{margin:10px 0 6px}.rev-l .star{width:18px;height:18px}
+.rev-l .ph{aspect-ratio:16/11;margin-top:28px}
+.quotes{display:flex;flex-direction:column;gap:14px}
+blockquote{margin:0}
+.q .gin{padding:26px 28px}
+.q blockquote{font:500 clamp(16px,1.3vw,19px)/1.5 var(--f-disp);color:#e6eef0}
+.q figcaption{display:flex;align-items:center;gap:10px;margin-top:16px;font:500 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.q figcaption .stars .star{width:12px;height:12px}
+.lnk{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font:600 14px var(--f-disp);color:var(--acc2);border-bottom:1px solid rgba(124,196,255,.35);padding-bottom:2px}
+.lnk:hover{color:#fff}
+@media(min-width:1024px){.rev{grid-template-columns:5fr 7fr;gap:56px;align-items:start}}
+
+/* area */
+.area{display:grid;gap:28px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.town{padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);font:500 14px var(--f-disp);color:#e3ebee}
+.town.main{border-color:rgba(124,196,255,.45);color:#fff;background:rgba(46,155,255,.1)}
+.facts{display:grid;gap:10px;margin-top:28px}
+.fact{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:1rem;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.fact .ic{color:var(--acc2)}.fact b{display:block;font:600 15px var(--f-disp)}.fact span{font-size:13px;color:var(--mut)}
+.map{border-radius:1.6rem;overflow:hidden;border:1px solid var(--line);height:420px;background:#0d1b1a}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.25) contrast(1.05)}
+@media(min-width:1024px){.area{grid-template-columns:5fr 7fr;gap:56px;align-items:start}.map{height:520px}}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:960px}
+.faq details{border:1px solid var(--line);border-radius:1.2rem;background:rgba(255,255,255,.03);transition:border-color .3s,background .3s}
+.faq details[open]{border-color:rgba(124,196,255,.3);background:rgba(46,155,255,.05)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;font:600 17px var(--f-disp);color:#eef4f6}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ic{transition:transform .35s var(--ease);color:var(--acc2)}
+.faq details[open] summary .ic{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 22px 22px;color:var(--mut);font-size:15px;max-width:46rem}
+
+/* booking */
+.book{display:grid;gap:32px}
+.book-l .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.frm .gin{padding:28px}
+.fg{display:grid;gap:14px}
+.f2{display:grid;gap:14px}
+.fl label{display:block;font:500 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.fl input,.fl select,.fl textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(4,10,10,.5);color:#f1f6f8;font-size:15px;outline:none;transition:border-color .25s,background .25s;min-height:48px}
+.fl textarea{min-height:92px;resize:vertical}
+.fl select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a3b5b3' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.fl select option{background:#0c1918;color:#f1f6f8}
+.fl input:focus,.fl select:focus,.fl textarea:focus{border-color:rgba(124,196,255,.6);background:rgba(4,10,10,.7)}
+.fl input::-webkit-calendar-picker-indicator{filter:invert(.8)}
+.frm .btn{width:100%;justify-content:center;margin-top:6px}
+.small{font-size:12px;color:var(--dim);margin-top:12px}
+@media(min-width:640px){.f2{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.book{grid-template-columns:5fr 7fr;gap:56px;align-items:start}}
+
+/* ---------- footer ---------- */
+footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:2.5rem 2.5rem 0 0;overflow:hidden;margin-top:40px}
+.bloom{position:absolute;border-radius:50%;filter:blur(40px);pointer-events:none}
+.bloom.a{width:28rem;height:28rem;right:-8rem;top:-8rem;background:radial-gradient(circle,#2e9bff55 0%,transparent 65%)}
+.bloom.b{width:32rem;height:32rem;left:-10rem;bottom:-12rem;background:radial-gradient(circle,#1f6f5f55 0%,transparent 65%)}
+.mq{border-bottom:1px solid rgba(255,255,255,.1);padding:20px 0;overflow:hidden;position:relative}
+.mq-t{display:inline-flex;white-space:nowrap;animation:mq 26s linear infinite;font:500 clamp(28px,6vw,64px)/1.1 var(--f-disp);color:rgba(255,255,255,.9);padding-bottom:.08em}
+.mq-t span{display:inline-flex;align-items:center}
+.mq-t i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2e9bff;box-shadow:0 0 12px rgba(46,155,255,.7)}
+.mq-t span b{font-weight:500;padding:0 32px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.fbody{position:relative;padding:64px 24px 40px;display:grid;gap:48px}
+.fcta h2{font:500 clamp(2.3rem,5vw,4rem)/.98 var(--f-disp);letter-spacing:-.03em;margin:18px 0 28px;padding-bottom:.06em}
+.lbl.w{color:rgba(255,255,255,.45)}
+.pillink{display:inline-flex;align-items:center;gap:16px;padding:8px 8px 8px 26px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);font:500 17px var(--f-disp);transition:background .25s}
+.pillink:hover{background:rgba(255,255,255,.1)}
+.pillink .orb{width:40px;height:40px}
+.pillink .orb .ic{transition:transform .35s var(--ease)}
+.pillink:hover .orb .ic{transform:rotate(45deg)}
+.fcols{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.fcol h4{margin:0 0 16px;font:500 10px var(--f-mono);letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.fcol ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.fcol a,.fcol li>span{font:500 15px var(--f-disp);color:rgba(255,255,255,.75);display:inline-flex;align-items:center;gap:6px;transition:color .25s;word-break:break-word}
+.fcol a .ic{opacity:0;transform:translate(-4px,4px);transition:opacity .25s,transform .25s}
+.fcol a:hover{color:#fff}.fcol a:hover .ic{opacity:1;transform:none}
+.fbar{grid-column:1/-1;margin-top:24px;padding-top:28px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.fbar .l{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.fbar .l b{font-family:var(--f-word);font-weight:700;letter-spacing:.22em}
+.fbar .l small{font:400 11px var(--f-mono);color:rgba(255,255,255,.45)}
+.soc{display:flex;gap:10px}
+.soc a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;color:rgba(255,255,255,.7);transition:color .25s,border-color .25s}
+.soc a:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+.fr{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.fr.in,.force .fr{opacity:1;transform:none}
+@media(min-width:640px){.fcols{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:768px){footer{border-radius:4rem 4rem 0 0}.fbody{padding:96px 48px 40px}.fbar{flex-direction:row;align-items:center}}
+@media(min-width:1024px){.fbody{grid-template-columns:5fr 7fr}}
+
+/* ---------- drawer ---------- */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(2,6,6,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .4s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:50;width:100%;max-width:420px;background:rgba(8,17,17,.96);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-left:1px solid rgba(255,255,255,.08);
+  padding:32px;transform:translateX(100%);transition:transform .6s cubic-bezier(.22,1.2,.36,1);display:flex;flex-direction:column;gap:22px;overflow-y:auto}
+.drawer.on{transform:none}
+.dr-h{display:flex;align-items:center;justify-content:space-between}
+.dr-h b{display:flex;align-items:center;gap:10px;font:700 14px var(--f-word);letter-spacing:.2em;text-transform:uppercase}
+.dr-note{font:italic 400 12px/1.6 var(--f-mono);color:var(--dim);margin:0}
+.dr-t{display:flex;align-items:center;gap:8px;font:700 10px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#cfdade}
+.themes{display:grid;gap:10px}
+.theme{text-align:left;border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.03);cursor:pointer;transition:transform .3s var(--ease),background .25s}
+.theme.on{background:#eef4f6;color:#08120f;transform:scale(1.02);border-color:#eef4f6}
+.theme .t1{display:flex;justify-content:space-between;align-items:center;font:700 12px var(--f-disp)}
+.theme .sw{width:12px;height:12px;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
+.theme .t2{font-size:11px;margin-top:6px;opacity:.7}
+.dr-f{margin-top:auto;display:grid;gap:8px;font:500 9px var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.dr-f div{display:flex;justify-content:space-between}
+.reset{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;font:600 12px var(--f-disp);color:#dfe8ea}
+
+/* ---------- preview pill ---------- */
+#pv{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);padding:5px 5px 5px 12px;border-radius:99px;
+  background:rgba(6,14,13,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);font:500 11px/1.3 var(--f-sans);color:#cfdade;transition:opacity .6s,transform .6s}
+#pv.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+#pv button{width:22px;height:22px;border-radius:50%;border:0;background:rgba(255,255,255,.1);display:grid;place-items:center;cursor:pointer;flex:none;color:#fff}
+#pv button .ic{width:12px;height:12px}
+
+@media (prefers-reduced-motion: reduce){
+  .rv,.fr,.hin{transition:none!important;opacity:1!important;transform:none!important;filter:none!important}
+  .mq-t{animation:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-upr" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-mouse" viewBox="0 0 24 24"><path d="M12.586 12.586 19 19"/><path d="M3.688 3.037a.497.497 0 0 0-.651.651l6.5 15.999a.501.501 0 0 0 .947-.062l1.569-6.083a2 2 0 0 1 1.448-1.479l6.124-1.579a.5.5 0 0 0 .063-.947z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-bld" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-rot" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M6.3 17.7l2.1-2.1M15.6 8.4l2.1-2.1"/></symbol>
+  <symbol id="i-seat" viewBox="0 0 24 24"><path d="M7 3h6a2 2 0 0 1 2 2v8H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M5 13h12a2 2 0 0 1 2 2v2H5zM7 17v4M17 17v4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+</svg>
+
+<div class="bgl on" id="bg0"></div><div class="bgl" id="bg1"></div><div class="bgl" id="bg2"></div><div class="bgl" id="bg3"></div>
+<div id="glwrap" aria-hidden="true"><canvas id="gl"></canvas></div>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-st" id="ldSt">Mixing the foam</div>
+  <div class="ld-bar"><div class="ld-fill" id="ldFill"></div></div>
+  <div class="ld-n" id="ldN">000%</div>
+</div>
+
+<header class="hdr" id="hdr">
+  <a href="#hero" class="word" aria-label="L&amp;L Mobile Detail, back to top"><b>L&amp;L</b><span>Mobile Detail</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#packages">Packages</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="hdr-r">
+    <button class="glassbtn" id="fxbtn" type="button" aria-label="Open finish controls"><svg class="ic"><use href="#i-sliders"/></svg></button>
+    <a href="#book" class="cta"><span class="long">Book a detail</span><span class="short">Book</span><span class="orb"><svg class="ic"><use href="#i-chev"/></svg></span></a>
+  </div>
+</header>
+
+<main>
+<!-- 01 HERO -->
+<section class="stage" id="hero">
+  <div class="hero-fallback"><img data-src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1800&q=80" alt="grayscale photo of a black car"></div>
+  <div class="hero-row">
+    <div class="hero-l">
+      <div class="h-eye hin" style="--d:.15s;--y:14px">[ Mobile detailing · Monroe, LA ]</div>
+      <h1 class="h1 hin" style="--d:.28s;--y:22px">Less grime. <em>More shine.</em></h1>
+      <div class="hero-act hin" style="--d:.4s">
+        <a class="btn btn-p" href="#book">Book a detail <svg class="ic"><use href="#i-chev"/></svg></a>
+        <a class="btn btn-g" href="tel:+13185820562"><svg class="ic"><use href="#i-phone"/></svg>(318) 582-0562</a>
+      </div>
+    </div>
+    <div class="hero-r hin" style="--d:.45s">
+      <p>Interior and exterior detailing that comes to you. We roll up to your driveway or office in Monroe and nearby towns and leave your car looking sharp.</p>
+      <div class="rate"><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>4.9 on Google · 63 reviews</div>
+      <div class="credit">© 2026 · L&amp;L Mobile Detail</div>
+      <div class="cue"><svg class="ic sm"><use href="#i-down"/></svg>Scroll</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 DROP -->
+<section class="stage" id="drop">
+  <div class="grid12">
+    <div>
+      <div class="lbl rv">[ 02 · Rinse ]</div>
+      <h2 class="h2 rv" style="--d:.06s">When the grime<br>lets go.</h2>
+      <p class="p rv" style="--d:.12s">Keep scrolling and the suds let go. Road film, bugs and pollen rinse off and fall away, the way water should run off a clean, cared for finish.</p>
+    </div>
+    <div class="stats rv" style="--d:.16s">
+      <div class="gcard"><div class="gin"><div class="sc-h"><span>01</span><span>Google rating</span><span class="dot"></span></div><div class="sc-v">4.9 stars</div><div class="sc-d">From 63 Google reviews</div></div></div>
+      <div class="gcard"><div class="gin"><div class="sc-h"><span>02</span><span>Hours</span><span class="dot"></span></div><div class="sc-v">Opens 9 AM, by appointment</div><div class="sc-d">Text or call to set your time</div></div></div>
+      <div class="gcard"><div class="gin"><div class="sc-h"><span>03</span><span>Service</span><span class="dot"></span></div><div class="sc-v">Mobile, inside and out</div><div class="sc-d">At your driveway or office lot</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 FORM -->
+<section class="stage" id="form">
+  <div>
+    <div class="lbl rv">[ 03 · Form ]</div>
+    <h2 class="h2 rv" style="--d:.06s;max-width:44rem">Suds, then shine.</h2>
+  </div>
+  <div class="bot">
+    <p class="p rv" style="--d:.1s">Out of the foam, the shape of your car comes back, every panel finding its place. Move your cursor through it and watch it scatter and settle again.</p>
+    <span class="chip rv" style="--d:.16s"><svg class="ic sm"><use href="#i-mouse"/></svg>Swipe through it</span>
+  </div>
+</section>
+
+<!-- 04 RELEASE -->
+<section class="stage" id="release">
+  <div style="max-width:48rem">
+    <div class="lbl rv">[ 04 · Release ]</div>
+    <h2 class="h2 rv" style="--d:.08s;font-size:clamp(2.8rem,7vw,88px)">And then,<br>spotless.</h2>
+    <p class="p rv" style="--d:.14s">The last of the foam lifts off and rushes past you, until nothing is left but a clean car parked right where you left it. Less grime.</p>
+  </div>
+</section>
+
+<!-- 05 WE COME TO YOU -->
+<section class="sec" id="come">
+  <div class="come">
+    <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=1400&q=80" alt="man washing a car with a sponge"><span class="ph-tag"><svg class="ic sm"><use href="#i-pin"/></svg>At your driveway or office</span></div>
+    <div>
+      <div class="lbl rv">[ 05 · We come to you ]</div>
+      <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Your driveway. Your office lot. Our detail.</h2>
+      <p class="p rv" style="--d:.1s">Skip the drive across town and the waiting room. Book a time, keep your day going, and come back to a car that looks and smells clean.</p>
+      <div class="rows rv" style="--d:.14s">
+        <div class="row"><span class="ib"><svg class="ic lg"><use href="#i-home"/></svg></span><div><h3>At home</h3><p>We detail in your driveway while you get on with your morning.</p></div></div>
+        <div class="row"><span class="ib"><svg class="ic lg"><use href="#i-bld"/></svg></span><div><h3>At work</h3><p>Park at the office, head inside, and walk out to a fresh car after your shift.</p></div></div>
+        <div class="row"><span class="ib"><svg class="ic lg"><use href="#i-car"/></svg></span><div><h3>Cars, trucks and SUVs</h3><p>From daily sedans to full size pickups, inside and out.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PACKAGES -->
+<section class="sec" id="packages">
+  <div class="sec-h">
+    <div>
+      <div class="lbl rv">[ 06 · Packages ]</div>
+      <h2 class="h2 rv" style="--d:.06s">Pick your detail.</h2>
+    </div>
+    <div class="rv" style="--d:.1s">
+      <p class="p">Sample packages and prices for this preview. Your final price depends on vehicle size and condition.</p>
+      <div class="toggle" role="group" aria-label="Vehicle size" style="margin-top:18px">
+        <button type="button" class="on" data-size="car" aria-pressed="true">Car or sedan</button>
+        <button type="button" data-size="truck" aria-pressed="false">Truck or SUV</button>
+      </div>
+    </div>
+  </div>
+  <div class="pk-grid">
+    <article class="pk rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&w=900&q=80" alt="black car covered in soap suds during a wash"></div>
+      <div class="pk-b">
+        <div class="pk-k"><span>01 · Outside</span><span class="tag">About 1 hr</span></div>
+        <h3>Exterior Wash</h3>
+        <p>A careful hand wash that takes off the film from Louisiana roads.</p>
+        <ul>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Foam pre soak and hand wash</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Wheels, tires and tire shine</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Windows and spot free dry</li>
+        </ul>
+        <div class="pk-f"><div class="price"><span data-car="$60" data-truck="$80">$60</span><small>Sample price</small></div><button class="btn btn-g" type="button" data-pkg="Exterior Wash">Book this</button></div>
+      </div>
+    </article>
+    <article class="pk rv" style="--d:.06s">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&w=900&q=80" alt="man cleaning a car dashboard with a brush"></div>
+      <div class="pk-b">
+        <div class="pk-k"><span>02 · Inside</span><span class="tag">About 1.5 hr</span></div>
+        <h3>Interior Refresh</h3>
+        <p>Crumbs, dust and everyday spills gone from every seat and corner.</p>
+        <ul>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Full vacuum, mats and trunk</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Dash, vents and console detailed</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Spot clean seats and inside glass</li>
+        </ul>
+        <div class="pk-f"><div class="price"><span data-car="$90" data-truck="$115">$90</span><small>Sample price</small></div><button class="btn btn-g" type="button" data-pkg="Interior Refresh">Book this</button></div>
+      </div>
+    </article>
+    <article class="pk feat rv" style="--d:.12s">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=900&q=80" alt="person polishing a blue car's hood with an orbital buffer"></div>
+      <div class="pk-b">
+        <div class="pk-k"><span>03 · Inside and out</span><span class="tag">About 3 hr</span></div>
+        <h3>Full Detail</h3>
+        <p>Everything in both packages plus the extra time that makes it feel new.</p>
+        <ul>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Exterior wash and interior refresh</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Seats shampooed or conditioned</li>
+          <li><svg class="ic sm"><use href="#i-check"/></svg>Hand applied wax for gloss</li>
+        </ul>
+        <div class="pk-f"><div class="price"><span data-car="$180" data-truck="$220">$180</span><small>Sample price</small></div><button class="btn btn-p" type="button" data-pkg="Full Detail">Book this</button></div>
+      </div>
+    </article>
+  </div>
+  <div class="addons">
+    <div class="ad rv"><span class="ib"><svg class="ic lg"><use href="#i-seat"/></svg></span><div><h4>Seat conditioning</h4><p>Clean and condition leather seats.</p></div><b>+$35</b></div>
+    <div class="ad rv" style="--d:.05s"><span class="ib"><svg class="ic lg"><use href="#i-drop"/></svg></span><div><h4>Bug and road grime removal</h4><p>Bumper, mirrors and grille.</p></div><b>+$25</b></div>
+    <div class="ad rv" style="--d:.1s"><span class="ib"><svg class="ic lg"><use href="#i-truck"/></svg></span><div><h4>Truck and SUV size</h4><p>Bigger cabins and beds take longer.</p></div><b>+$20 to $40</b></div>
+  </div>
+  <p class="note">All prices and times on this page are samples for the preview.</p>
+</section>
+
+<!-- 07 HOW IT WORKS -->
+<section class="sec" id="how">
+  <div class="how">
+    <div>
+      <div class="lbl rv">[ 07 · How mobile detailing works ]</div>
+      <h2 class="h2 rv" style="--d:.06s">Four steps. Zero driving.</h2>
+      <ol class="steps rv" style="--d:.1s;margin-top:40px">
+        <li><span class="n">01</span><div><h3>Book</h3><p>Text or call (318) 582-0562, or send the form below. Tell us the vehicle, the package and where to meet you.</p></div></li>
+        <li><span class="n">02</span><div><h3>We arrive</h3><p>Our team pulls up at your driveway or office at the time you picked, ready to work.</p></div></li>
+        <li><span class="n">03</span><div><h3>Detail on site</h3><p>Inside and out, right where the car is parked, while you get on with your day.</p></div></li>
+        <li><span class="n">04</span><div><h3>You inspect</h3><p>Walk around the car with us before we pack up. If a spot needs another pass, we take care of it.</p></div></li>
+      </ol>
+    </div>
+    <div class="ph rv" style="--d:.12s"><img loading="lazy" src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=1000&q=80" alt="gloved person cleaning a car tire with a brush">
+      <div class="ph-card"><span class="ib"><svg class="ic lg"><use href="#i-clock"/></svg></span><div><b>Opens 9 AM, by appointment</b><span>Pick a time that works for you</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 REVIEWS -->
+<section class="sec" id="reviews">
+  <div class="rev">
+    <div class="rev-l">
+      <div class="lbl rv">[ 08 · Reviews ]</div>
+      <div class="rv" style="--d:.06s;margin-top:24px">
+        <div class="big">4.9</div>
+        <div class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></div>
+        <p class="muted" style="margin:6px 0 0">Average from 63 Google reviews</p>
+        <a class="lnk" href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener">Read all reviews on Google <svg class="ic sm"><use href="#i-upr"/></svg></a>
+      </div>
+      <div class="ph rv" style="--d:.1s"><img loading="lazy" src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1000&q=80" alt="black and gray car interior"></div>
+    </div>
+    <div class="quotes">
+      <figure class="gcard q rv" style="margin:0"><div class="gin">
+        <blockquote>"Mr Leon did a fantastic job on my Mercedes Benz inside and out, got the grease from eating off my seats and even condition the seats for me."</blockquote>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Shabba Shabba · Google</figcaption>
+      </div></figure>
+      <figure class="gcard q rv" style="margin:0;--d:.06s"><div class="gin">
+        <blockquote>"Visiting Monroe from New Mexico and yes, I like my ride to be sharp! Leondell and L&amp;L were in and out in an hour but did an amazing job on my F250. Road grime and bugs are all gone and they provided professional, focused service to my vehicle."</blockquote>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>V HD Horne · Google</figcaption>
+      </div></figure>
+      <figure class="gcard q rv" style="margin:0;--d:.12s"><div class="gin">
+        <blockquote>"Leon did an excellent job! He showed up on time and was VERY thorough in his work. Will absolutely use him again and recommend for service to anyone!"</blockquote>
+        <figcaption><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>Jacob Knight (Tarthibaim) · Google</figcaption>
+      </div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 09 SERVICE AREA -->
+<section class="sec" id="area">
+  <div class="area">
+    <div>
+      <div class="lbl rv">[ 09 · Service area ]</div>
+      <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Based in Monroe. Out to you.</h2>
+      <p class="p rv" style="--d:.1s">We work out of Monroe and drive to homes and offices across the area. Not sure if you are in range? Send a text and ask.</p>
+      <div class="towns rv" style="--d:.12s">
+        <span class="town main">Monroe</span><span class="town">West Monroe</span><span class="town">Sterlington</span><span class="town">Calhoun</span><span class="town">Swartz</span><span class="town">Rayville</span>
+      </div>
+      <div class="facts rv" style="--d:.14s">
+        <div class="fact"><svg class="ic lg"><use href="#i-clock"/></svg><div><b>Opens 9 AM, by appointment</b><span>Text or call to book your time</span></div></div>
+        <a class="fact" href="tel:+13185820562"><svg class="ic lg"><use href="#i-phone"/></svg><div><b>(318) 582-0562</b><span>Tap to call</span></div></a>
+        <a class="fact" href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener"><svg class="ic lg"><use href="#i-pin"/></svg><div><b>Monroe, LA</b><span>Mobile service area · View on Google Maps</span></div></a>
+      </div>
+    </div>
+    <div class="map rv" style="--d:.1s"><iframe title="Map of Monroe, LA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Monroe%2C%20LA&amp;z=13&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+<!-- 10 FAQ -->
+<section class="sec" id="faq">
+  <div class="sec-h">
+    <div>
+      <div class="lbl rv">[ 10 · FAQ ]</div>
+      <h2 class="h2 rv" style="--d:.06s">Good questions.</h2>
+    </div>
+    <p class="p rv" style="--d:.1s">Sample answers for this preview. Text us for anything specific to your car.</p>
+  </div>
+  <div class="faq rv" style="--d:.1s">
+    <details open><summary>Do you need my water or power?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Sample answer: we bring what we need for most jobs, so all you need is a spot where we can park next to the car. If anything is different for your location, we will let you know when you book.</p></details>
+    <details><summary>Can you detail my car at work?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Yes. Many customers book at the office. Leave the keys with us or meet us at the car, and it will be ready before you clock out.</p></details>
+    <details><summary>How long does a detail take?<svg class="ic"><use href="#i-plus"/></svg></summary><p>An exterior wash takes about an hour. A full detail takes longer, depending on vehicle size and how much attention the interior needs.</p></details>
+    <details><summary>Do you work on trucks and SUVs?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Absolutely, from compact SUVs to full size pickups. Larger vehicles use the Truck or SUV prices shown in the packages.</p></details>
+    <details><summary>Which areas do you cover?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Monroe, West Monroe, Sterlington, Calhoun, Swartz and Rayville. Outside those towns? Text us and ask.</p></details>
+    <details><summary>What should I do before you arrive?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Take out valuables and anything you want kept as is, and make sure we can get to the car. We handle the rest.</p></details>
+  </div>
+</section>
+
+<!-- 11 BOOK -->
+<section class="sec" id="book">
+  <div class="book">
+    <div class="book-l">
+      <div class="lbl rv">[ 11 · Book ]</div>
+      <h2 class="h2 rv" style="--d:.06s;font-size:clamp(2.3rem,4.6vw,64px)">Tell us where to meet you.</h2>
+      <p class="p rv" style="--d:.1s">Fill this out and your phone opens a text to L&amp;L Mobile Detail with everything filled in. Nothing is sent until you press send.</p>
+      <div class="btns rv" style="--d:.14s">
+        <a class="btn btn-p" href="tel:+13185820562"><svg class="ic"><use href="#i-phone"/></svg>Call (318) 582-0562</a>
+        <a class="btn btn-g" href="sms:3185820562"><svg class="ic"><use href="#i-msg"/></svg>Text us</a>
+      </div>
+    </div>
+    <form class="gcard frm rv" id="bookForm" style="--d:.1s" novalidate>
+      <div class="gin fg">
+        <div class="f2">
+          <div class="fl"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" placeholder="First and last name" required></div>
+          <div class="fl"><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="(318) 555 0100"></div>
+        </div>
+        <div class="f2">
+          <div class="fl"><label for="fCar">Vehicle</label><input id="fCar" name="vehicle" placeholder="Year, make and model"></div>
+          <div class="fl"><label for="fSize">Size</label><select id="fSize" name="size"><option>Car or sedan</option><option>Truck or SUV</option></select></div>
+        </div>
+        <div class="f2">
+          <div class="fl"><label for="fPkg">Package</label><select id="fPkg" name="package"><option>Full Detail</option><option>Exterior Wash</option><option>Interior Refresh</option><option>Not sure yet</option></select></div>
+          <div class="fl"><label for="fAdd">Add on</label><select id="fAdd" name="addon"><option>None</option><option>Seat conditioning</option><option>Bug and road grime removal</option><option>Both</option></select></div>
+        </div>
+        <div class="fl"><label for="fWhere">Where should we come?</label><input id="fWhere" name="where" placeholder="Home or office, street and town"></div>
+        <div class="f2">
+          <div class="fl"><label for="fDay">Preferred day</label><input id="fDay" name="day" type="date"></div>
+          <div class="fl"><label for="fTime">Preferred time</label><select id="fTime" name="time"><option>Morning (from 9 AM)</option><option>Midday</option><option>Afternoon</option><option>Flexible</option></select></div>
+        </div>
+        <div class="fl"><label for="fNotes">Notes</label><textarea id="fNotes" name="notes" placeholder="Pet hair, stains, anything we should know"></textarea></div>
+        <button class="btn btn-p" type="submit"><svg class="ic"><use href="#i-msg"/></svg>Text my booking request</button>
+        <p class="small" style="margin:0">Opens your messages app with a text to (318) 582-0562.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="bloom a"></span><span class="bloom b"></span>
+  <div class="mq" aria-hidden="true"><div class="mq-t">
+    <span><b>Less grime</b><i></i></span><span><b>More shine</b><i></i></span><span><b>We come to you</b><i></i></span><span><b>Book your detail</b><i></i></span>
+    <span><b>Less grime</b><i></i></span><span><b>More shine</b><i></i></span><span><b>We come to you</b><i></i></span><span><b>Book your detail</b><i></i></span>
+  </div></div>
+  <div class="fbody">
+    <div class="fcta fr">
+      <div class="lbl w">[ Ready when you are ]</div>
+      <h2>Want your car<br>looking sharp again?</h2>
+      <a class="pillink" href="tel:+13185820562">(318) 582-0562<span class="orb"><svg class="ic"><use href="#i-upr"/></svg></span></a>
+    </div>
+    <div class="fcols">
+      <div class="fcol fr" style="--d:0s"><h4>Detail</h4><ul>
+        <li><a href="#packages">Packages<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#how">How it works<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#reviews">Reviews<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#book">Book<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+      </ul></div>
+      <div class="fcol fr" style="--d:.08s"><h4>Area</h4><ul>
+        <li><a href="#area">Monroe<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#area">West Monroe<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#area">Sterlington<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="#area">Rayville<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+      </ul></div>
+      <div class="fcol fr" style="--d:.16s"><h4>Contact</h4><ul>
+        <li><a href="tel:+13185820562">Call<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="sms:3185820562">Text<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><a href="mailto:details3021@gmail.com">Email<svg class="ic sm"><use href="#i-upr"/></svg></a></li>
+        <li><span>Opens 9 AM, by appointment</span></li>
+      </ul></div>
+    </div>
+    <div class="fbar fr">
+      <div class="l"><b>L&amp;L</b><span class="dot"></span><small>© 2026 L&amp;L Mobile Detail · Monroe, LA</small></div>
+      <div class="soc">
+        <a href="tel:+13185820562" aria-label="Call L&amp;L Mobile Detail"><svg class="ic"><use href="#i-phone"/></svg></a>
+        <a href="https://www.facebook.com/LLmobiledetail1/" target="_blank" rel="noopener" aria-label="L&amp;L Mobile Detail on Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+        <a href="https://www.google.com/maps/place/L%26L+Mobile+Detail/@32.5093109,-92.1193012,17z/data=!3m1!4b1!4m6!3m5!1s0x862e47cfbc103623:0x1ca328ff4b051fbc!8m2!3d32.5093109!4d-92.1193012!16s%2Fg%2F11fs_xkq0r" target="_blank" rel="noopener" aria-label="L&amp;L Mobile Detail on Google Maps"><svg class="ic"><use href="#i-pin"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- finish controls drawer (palette switcher from the spec) -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Finish controls" aria-hidden="true">
+  <div class="dr-h"><b><svg class="ic"><use href="#i-sliders"/></svg>Finish Controls</b><button class="glassbtn" id="drClose" type="button" aria-label="Close finish controls"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <p class="dr-note">Pick the foam color for the hero. As you scroll, the field turns rinse blue, then chrome as the car takes shape.</p>
+  <div class="dr-t"><svg class="ic sm"><use href="#i-spark"/></svg>Hero foam finish</div>
+  <div class="themes" id="themes">
+    <button type="button" class="theme on" data-theme="silver"><div class="t1">Chrome Silver<span class="sw" style="background:#c5ced6"></span></div><div class="t2">Pearl silver suds floating over a midnight green night.</div></button>
+    <button type="button" class="theme" data-theme="blue"><div class="t1">Electric Blue<span class="sw" style="background:#1f8fff"></span></div><div class="t2">Bright rinse blue, cold and clean.</div></button>
+    <button type="button" class="theme" data-theme="green"><div class="t1">Midnight Green<span class="sw" style="background:#2f8a74"></span></div><div class="t2">Deep green beads, like a fresh coat of wax.</div></button>
+    <button type="button" class="theme" data-theme="graphite"><div class="t1">Graphite<span class="sw" style="background:#2d3439"></span></div><div class="t2">Smoked charcoal beads with chrome glints.</div></button>
+  </div>
+  <div class="dr-f">
+    <div><span>Render engine</span><span>Three.js WebGL</span></div>
+    <div><span>Dynamics solver</span><span>3D collision Verlet</span></div>
+    <button type="button" class="reset" id="reset"><svg class="ic sm"><use href="#i-rot"/></svg>Reset defaults</button>
+  </div>
+</aside>
+
+<div id="pv" role="note"><span>Preview built by Diland for L&amp;L Mobile Detail. Some details are sample content.</span><button type="button" id="pvx" aria-label="Close preview note"><svg class="ic"><use href="#i-x"/></svg></button></div>
+
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const root = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+try { history.scrollRestoration = 'manual'; } catch (e) {}
+scrollTo(0, 0);
+
+/* shared state */
+const control = { progress: 0, started: false };
+const mousePos = { x: 99, y: 99, isDown: false };
+let sceneApi = null;
+let ready = false;
+
+/* ---------- loader ---------- */
+const loader = $('#loader'), ldFill = $('#ldFill'), ldN = $('#ldN'), ldSt = $('#ldSt');
+let lval = 0, llast = performance.now(), finished = false;
+setTimeout(() => { ready = true; }, 4200);
+function loaderTick(now) {
+  const dt = Math.min(0.05, (now - llast) / 1000); llast = now;
+  if (!ready) lval += (92 - lval) * 1.7 * dt;
+  else { lval += (100 - lval) * 6 * dt; if (lval >= 99.4) lval = 100; }
+  ldFill.style.width = lval + '%';
+  ldN.textContent = String(Math.floor(lval)).padStart(3, '0') + '%';
+  ldSt.textContent = lval >= 100 ? 'Ready to roll' : 'Mixing the foam';
+  if (lval >= 99.9 && ready) { finishLoader(); return; }
+  requestAnimationFrame(loaderTick);
+}
+requestAnimationFrame(loaderTick);
+function finishLoader() {
+  if (finished) return; finished = true;
+  setTimeout(() => {
+    loader.classList.add('leave');
+    setTimeout(onDone, 520);
+    setTimeout(() => loader.remove(), 1200);
+  }, 140);
+}
+function onDone() {
+  root.classList.add('go');
+  control.started = true;
+  setTimeout(() => $('#pv') && $('#pv').classList.add('hide'), 6000);
+}
+/* absolute cap: page always shows by about 6 s */
+setTimeout(() => { ready = true; if (!finished) { finished = true; loader.classList.add('leave'); onDone(); setTimeout(() => loader.remove(), 800); } }, 5600);
+window.__llOK = true;
+
+/* ---------- preview pill ---------- */
+$('#pvx').addEventListener('click', () => $('#pv').remove());
+
+/* ---------- smooth scroll (lerp 0.09) ---------- */
+let sTarget = scrollY, sCur = scrollY, sAnim = false, locked = false;
+const maxScroll = () => document.documentElement.scrollHeight - innerHeight;
+if (!reduce && finePointer) {
+  addEventListener('wheel', (e) => {
+    if (e.ctrlKey || locked) return;
+    if (e.target.closest && e.target.closest('.drawer')) return;
+    e.preventDefault();
+    const d = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerHeight : 1);
+    if (!sAnim) { sTarget = scrollY; sCur = scrollY; }
+    sTarget = Math.max(0, Math.min(maxScroll(), sTarget + d));
+    sAnim = true;
+  }, { passive: false });
+}
+function smoothTick() {
+  if (sAnim) {
+    sCur += (sTarget - sCur) * 0.09;
+    if (Math.abs(sTarget - sCur) < 0.5) { sCur = sTarget; sAnim = false; }
+    scrollTo(0, sCur);
+  }
+  requestAnimationFrame(smoothTick);
+}
+requestAnimationFrame(smoothTick);
+function goTo(y) {
+  y = Math.max(0, Math.min(maxScroll(), y));
+  if (reduce) { scrollTo(0, y); return; }
+  if (finePointer) { sCur = scrollY; sTarget = y; sAnim = true; }
+  else scrollTo({ top: y, behavior: 'smooth' });
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  const t = document.querySelector(id); if (!t) return;
+  e.preventDefault();
+  const off = id === '#hero' ? 0 : (innerWidth >= 768 ? 72 : 64);
+  goTo(t.getBoundingClientRect().top + scrollY - off);
+});
+
+/* ---------- scroll progress (section based) ---------- */
+const stageEls = ['#hero', '#drop', '#form', '#release'].map((s) => $(s));
+let tops = [0, 1, 2, 3, 4];
+function measure() {
+  tops = stageEls.map((el) => el.offsetTop);
+  const r = stageEls[3]; tops.push(r.offsetTop + r.offsetHeight);
+}
+function computeProgress() {
+  const y = scrollY;
+  for (let i = 0; i < 4; i++) {
+    if (y < tops[i + 1]) return i + Math.max(0, y - tops[i]) / Math.max(1, tops[i + 1] - tops[i]);
+  }
+  return 4 + (y - tops[4]) / (innerHeight || 1);
+}
+const bgs = [0, 1, 2, 3].map((i) => $('#bg' + i));
+const hdr = $('#hdr'), glwrap = $('#glwrap');
+let curStage = 0, scrollQueued = false;
+function onScroll() {
+  if (scrollQueued) return; scrollQueued = true;
+  requestAnimationFrame(() => {
+    scrollQueued = false;
+    const p = computeProgress();
+    control.progress = p;
+    const stage = p > 3.55 ? 3 : p > 1.55 ? 2 : p > 0.7 ? 1 : 0;
+    if (stage !== curStage) { bgs[curStage].classList.remove('on'); bgs[stage].classList.add('on'); curStage = stage; }
+    hdr.classList.toggle('solid', scrollY > 8);
+    glwrap.classList.toggle('off', p > 3.9);
+  });
+}
+addEventListener('scroll', () => { if (!sAnim) { sTarget = sCur = scrollY; } onScroll(); }, { passive: true });
+addEventListener('resize', () => { measure(); onScroll(); });
+measure(); onScroll();
+addEventListener('load', () => { measure(); onScroll(); });
+
+/* ---------- pointer ---------- */
+addEventListener('pointermove', (e) => {
+  mousePos.x = (e.clientX / innerWidth) * 2 - 1;
+  mousePos.y = -(e.clientY / innerHeight) * 2 + 1;
+}, { passive: true });
+addEventListener('mousedown', () => { mousePos.isDown = true; });
+addEventListener('mouseup', () => { mousePos.isDown = false; });
+addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') { mousePos.x = 99; mousePos.y = 99; } });
+document.addEventListener('mouseleave', () => { mousePos.x = 99; mousePos.y = 99; });
+
+/* ---------- reveals ---------- */
+const io = new IntersectionObserver((ents) => {
+  for (const en of ents) if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+$$('.rv, .fr').forEach((el) => io.observe(el));
+
+/* ---------- packages size toggle + book buttons ---------- */
+$$('.toggle button').forEach((b) => b.addEventListener('click', () => {
+  $$('.toggle button').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  const s = b.dataset.size;
+  $$('[data-car]').forEach((el) => { el.textContent = el.dataset[s]; });
+  $('#fSize').value = s === 'truck' ? 'Truck or SUV' : 'Car or sedan';
+}));
+$$('[data-pkg]').forEach((b) => b.addEventListener('click', () => {
+  $('#fPkg').value = b.dataset.pkg;
+  const t = $('#book'); goTo(t.getBoundingClientRect().top + scrollY - 72);
+}));
+
+/* ---------- booking form -> sms ---------- */
+const day = $('#fDay');
+const today = new Date(); day.min = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+$('#bookForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = e.target, v = (n) => (f.elements[n].value || '').trim();
+  if (!v('name')) { f.elements.name.focus(); f.elements.name.style.borderColor = '#ff7a7a'; return; }
+  const lines = [
+    'Hi L&L Mobile Detail, I would like to book a detail.',
+    'Name: ' + v('name'),
+    v('phone') && 'Phone: ' + v('phone'),
+    v('vehicle') && 'Vehicle: ' + v('vehicle') + ' (' + v('size') + ')',
+    !v('vehicle') && 'Size: ' + v('size'),
+    'Package: ' + v('package') + (v('addon') !== 'None' ? ' + ' + v('addon') : ''),
+    v('where') && 'Location: ' + v('where'),
+    v('day') && 'Day: ' + v('day'),
+    'Time: ' + v('time'),
+    v('notes') && 'Notes: ' + v('notes'),
+  ].filter(Boolean);
+  location.href = 'sms:3185820562?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---------- drawer ---------- */
+const drawer = $('#drawer'), scrim = $('#scrim');
+let currentTheme = 'silver';
+function openDrawer(on) {
+  drawer.classList.toggle('on', on); scrim.classList.toggle('on', on);
+  drawer.setAttribute('aria-hidden', on ? 'false' : 'true');
+  locked = on; document.body.style.overflow = on ? 'hidden' : '';
+}
+$('#fxbtn').addEventListener('click', () => openDrawer(true));
+$('#drClose').addEventListener('click', () => openDrawer(false));
+scrim.addEventListener('click', () => openDrawer(false));
+addEventListener('keydown', (e) => { if (e.key === 'Escape') openDrawer(false); });
+function setTheme(id) {
+  currentTheme = id;
+  $$('.theme').forEach((t) => t.classList.toggle('on', t.dataset.theme === id));
+  if (sceneApi) sceneApi.setHero(id);
+}
+$$('.theme').forEach((t) => t.addEventListener('click', () => setTheme(t.dataset.theme)));
+$('#reset').addEventListener('click', () => setTheme('silver'));
+
+/* ---------- WebGL foam field ---------- */
+function noGL() {
+  root.classList.add('no-gl');
+  const img = $('.hero-fallback img'); if (img && !img.src) img.src = img.dataset.src;
+  ready = true;
+}
+async function initScene() {
+  let ok = false;
+  try { const c = document.createElement('canvas'); ok = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) {}
+  if (!ok) { noGL(); return; }
+  let THREE;
+  try { THREE = await import('three'); } catch (e) { noGL(); return; }
+  try { await buildScene(THREE); } catch (e) { console.warn(e); noGL(); }
+}
+
+async function buildScene(THREE) {
+  const container = $('#glwrap'), canvas = $('#gl');
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
+  camera.position.set(0, 0, 11);
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  /* soft studio reflections so the beads read as chrome and glass on a dark night */
+  try {
+    const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
+    const pm = new THREE.PMREMGenerator(renderer);
+    scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+  } catch (e) {}
+
+  const PRESETS = {
+    silver:   { pastel: '#F1F4F6', light: '#C5CED6', medium: '#8E9BA8', deep: '#3B4752', glass: '#D3E6F5' },
+    blue:     { pastel: '#DCEFFF', light: '#7DC3FF', medium: '#1F8FFF', deep: '#0A4FD0', glass: '#5AB3FF' },
+    green:    { pastel: '#DCEFE9', light: '#7FBFAE', medium: '#2F8A74', deep: '#0F4A3E', glass: '#8FE3CC' },
+    graphite: { pastel: '#9AA3A9', light: '#5B656C', medium: '#2D3439', deep: '#14191C', glass: '#A9C8DA' },
+    chrome:   { pastel: '#FFFFFF', light: '#D7DEE4', medium: '#A7B3BE', deep: '#1F8FFF', glass: '#C4E6FF' },
+  };
+  const mkPal = (o) => ({ pastel: new THREE.Color(o.pastel), light: new THREE.Color(o.light), medium: new THREE.Color(o.medium), deep: new THREE.Color(o.deep), glass: new THREE.Color(o.glass) });
+  const ROLES = ['pastel', 'light', 'medium', 'deep', 'glass'];
+  const palHero = mkPal(PRESETS[currentTheme] || PRESETS.silver);
+  const palRinse = mkPal(PRESETS.blue);
+  const palChrome = mkPal(PRESETS.chrome);
+  const palette = palHero;
+  const curPal = { pastel: new THREE.Color(), light: new THREE.Color(), medium: new THREE.Color(), deep: new THREE.Color(), glass: new THREE.Color() };
+
+  const hemiLight = new THREE.HemisphereLight(0xffffff, palette.medium.clone(), 1.6);
+  scene.add(hemiLight);
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.4);
+  keyLight.position.set(-6, 10, 8);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 2048; keyLight.shadow.mapSize.height = 2048;
+  keyLight.shadow.camera.near = 0.5; keyLight.shadow.camera.far = 30;
+  keyLight.shadow.camera.left = -8; keyLight.shadow.camera.right = 8;
+  keyLight.shadow.camera.top = 8; keyLight.shadow.camera.bottom = -8;
+  keyLight.shadow.bias = -0.0003; keyLight.shadow.radius = 12.0;
+  scene.add(keyLight);
+  const rimLight = new THREE.DirectionalLight(0x9fd2ff, 1.25); rimLight.position.set(8, 7, -8); scene.add(rimLight);
+  const frontLight = new THREE.DirectionalLight(0xffffff, 0.4); frontLight.position.set(0, 0, 11); scene.add(frontLight);
+  const sideBounceLight = new THREE.DirectionalLight(0xffffff, 0.3); sideBounceLight.position.set(-9, -2, 4); scene.add(sideBounceLight);
+
+  let viewportWidth = 10, viewportHeight = 6;
+  const updateFrustumBounds = () => {
+    const fovRad = THREE.MathUtils.degToRad(camera.fov);
+    viewportHeight = 2 * Math.tan(fovRad / 2) * camera.position.z;
+    viewportWidth = viewportHeight * (container.clientWidth / container.clientHeight);
+  };
+  updateFrustumBounds();
+  const isMobile = window.innerWidth < 768;
+  const ballCount = isMobile ? 54 : 96;
+
+  const sphereGeometry = new THREE.SphereGeometry(1, 48, 48);
+  const balls = [];
+  for (let i = 0; i < ballCount; i++) {
+    let radius;
+    const rand = Math.random();
+    if (rand < 0.3) radius = 0.27 + Math.random() * 0.12;
+    else if (rand < 0.8) radius = 0.42 + Math.random() * 0.18;
+    else radius = 0.66 + Math.random() * 0.21;
+    const mass = Math.pow(radius, 3);
+    let role = 'medium', sphereMat;
+    const isGlass = Math.random() < 0.22;
+    if (isGlass) {
+      sphereMat = new THREE.MeshPhysicalMaterial({
+        color: palette.glass.clone(), roughness: 0.08, metalness: 0.0,
+        clearcoat: 1.0, clearcoatRoughness: 0.03, transmission: 0.95,
+        ior: 1.485, thickness: 2.2,
+        specularColor: new THREE.Color('#ffffff'), specularIntensity: 1.0,
+        attenuationColor: palette.pastel.clone(), attenuationDistance: 1.0,
+        emissive: palette.glass.clone(), emissiveIntensity: 0.12,
+        envMapIntensity: 1.1, transparent: true,
+      });
+      role = 'glass';
+    } else {
+      const cr = Math.random();
+      if (cr < 0.25) role = 'pastel'; else if (cr < 0.55) role = 'light'; else if (cr < 0.85) role = 'medium'; else role = 'deep';
+      sphereMat = new THREE.MeshPhysicalMaterial({
+        color: palette[role].clone(), roughness: 0.44, metalness: 0.0,
+        clearcoat: 0.24, clearcoatRoughness: 0.35,
+        emissive: palette[role].clone(), emissiveIntensity: 0.08,
+        envMapIntensity: 0.6, transparent: true,
+      });
+    }
+    const group = new THREE.Group();
+    const sphereMesh = new THREE.Mesh(sphereGeometry, sphereMat);
+    sphereMesh.scale.setScalar(radius);
+    sphereMesh.castShadow = true; sphereMesh.receiveShadow = true;
+    group.add(sphereMesh); scene.add(group);
+    balls.push({ id: i, radius, mass, position: new THREE.Vector3(), velocity: new THREE.Vector3(),
+      meshGroup: group, sphere: sphereMesh, material: sphereMat, role, isGlass, visualScale: radius, shapeTarget: new THREE.Vector3() });
+  }
+  const meanRadius = balls.reduce((s, b) => s + b.radius, 0) / balls.length;
+  let shapeScale = 1;
+
+  /* car silhouette targets (replaces the spec's heart): side profile body + two wheels */
+  const CAR = [[-2.2, -0.22], [-2.22, 0.06], [-2.02, 0.22], [-1.25, 0.31], [-0.8, 0.37], [-0.36, 0.8], [0.74, 0.82], [1.32, 0.38], [2.02, 0.31], [2.22, 0.14], [2.2, -0.22]];
+  const WHEELS = [[-1.35, -0.4], [1.35, -0.4]], WR = 0.42;
+  const inPoly = (x, y) => {
+    let c = false;
+    for (let i = 0, j = CAR.length - 1; i < CAR.length; j = i++) {
+      const xi = CAR[i][0], yi = CAR[i][1], xj = CAR[j][0], yj = CAR[j][1];
+      if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) c = !c;
+    }
+    return c;
+  };
+  const inCar = (x, y) => inPoly(x, y) || WHEELS.some(([cx, cy]) => (x - cx) * (x - cx) + (y - cy) * (y - cy) < WR * WR);
+  const CAR_AREA = 4.4;
+  const assignShapeTargets = () => {
+    const S = isMobile ? Math.min(viewportWidth * 0.205, viewportHeight * 0.3) : Math.min(viewportWidth * 0.165, viewportHeight * 0.28);
+    const baseCY = -viewportHeight * 0.02;
+    const want = Math.sqrt((CAR_AREA * S * S * 0.62) / (balls.length * Math.PI * meanRadius * meanRadius));
+    shapeScale = Math.max(0.3, Math.min(1, want));
+    for (let i = 0; i < balls.length; i++) {
+      let x = 0, y = 0, tries = 0;
+      do { x = (Math.random() * 2 - 1) * 2.25; y = Math.random() * 1.7 - 0.84; tries++; } while (!inCar(x, y) && tries < 80);
+      balls[i].shapeTarget.set(x * S, y * S + baseCY, (Math.random() - 0.5) * 0.35);
+    }
+  };
+  assignShapeTargets();
+
+  const scatterFar = (withInwardVelocity) => {
+    const R = Math.max(viewportWidth, viewportHeight) * 1.5;
+    for (const b of balls) {
+      const a = Math.random() * Math.PI * 2;
+      const px = Math.cos(a) * R * 1.25, py = Math.sin(a) * R * 0.85, pz = (Math.random() - 0.5) * 4;
+      b.position.set(px, py, pz); b.meshGroup.position.copy(b.position);
+      if (withInwardVelocity) b.velocity.set(-px, -py, -pz).normalize().multiplyScalar(0.08 + Math.random() * 0.05);
+      else b.velocity.set(0, 0, 0);
+    }
+  };
+  scatterFar(false);
+
+  const params = { rebound: -0.3, mouseRepelForce: 0.05, mouseRepelRadius: 4.4, centerAttractForce: 0.0035, bounciness: 0.02 };
+  const mouseProjVec = new THREE.Vector3(), mouseWorld3D = new THREE.Vector3();
+  const updateMouse3D = () => {
+    mouseProjVec.set(mousePos.x, mousePos.y, 0.5);
+    mouseProjVec.unproject(camera);
+    const dir = mouseProjVec.sub(camera.position).normalize();
+    const distance = -camera.position.z / dir.z;
+    mouseWorld3D.copy(camera.position).add(dir.multiplyScalar(distance));
+  };
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+  const smoothstep = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+  const clock = new THREE.Clock();
+  let localStarted = false, entranceStart = 0, reportedReady = false, idle = false;
+  const diffVec = new THREE.Vector3(), collideDiff = new THREE.Vector3(), relVel = new THREE.Vector3();
+  const deltaPos = new THREE.Vector3(), rotAxis = new THREE.Vector3(), prevMouseWorld = new THREE.Vector3();
+  let mouseSpeed = 0;
+
+  const simulateAndRender = () => {
+    requestAnimationFrame(simulateAndRender);
+    const time = clock.getElapsedTime();
+    updateMouse3D();
+    if (control.started && !localStarted) { localStarted = true; entranceStart = time; scatterFar(true); }
+    if (!localStarted) {
+      renderer.render(scene, camera);
+      if (!reportedReady) { reportedReady = true; ready = true; }
+      return;
+    }
+    const progress = control.progress;
+    /* past the field: pause the simulation and rendering to save battery */
+    if (progress > 4.2) { if (!idle) { idle = true; renderer.clear(); } return; }
+    idle = false;
+
+    const heroF = 1 - smoothstep(0.30, 0.80, progress);
+    const dropRaw = smoothstep(0.40, 0.95, progress);
+    const flyF = smoothstep(2.7, 3.45, progress);
+    const shapeF = smoothstep(1.40, 2.05, progress) * (1 - smoothstep(2.55, 3.0, progress));
+    const dropF = dropRaw * (1 - smoothstep(1.25, 1.75, progress));
+
+    const bRinse = smoothstep(0.55, 1.05, progress);
+    const bChrome = smoothstep(1.40, 1.95, progress);
+    for (const role of ROLES) curPal[role].copy(palHero[role]).lerp(palRinse[role], bRinse).lerp(palChrome[role], bChrome);
+    hemiLight.groundColor.copy(curPal.medium);
+
+    const entranceT = easeOutCubic(clamp01((time - entranceStart) / 2.2));
+    const attractionBoost = lerp(7.5, 1, entranceT);
+    const isMouseInteracting = Math.abs(mousePos.x) < 0.99 || Math.abs(mousePos.y) < 0.99;
+    mouseSpeed = isMouseInteracting ? mouseWorld3D.distanceTo(prevMouseWorld) : 0;
+    if (mouseSpeed > 3) mouseSpeed = 3;
+    prevMouseWorld.copy(mouseWorld3D);
+
+    let damping = 0.91;
+    damping = lerp(damping, 0.992, dropF);
+    damping = lerp(damping, 0.90, shapeF);
+    damping = lerp(damping, 0.985, flyF);
+    const camZ = camera.position.z;
+    const clusterActive = Math.max(heroF, entranceT < 1 ? 1 : 0);
+
+    for (let i = 0; i < balls.length; i++) {
+      const b = balls[i];
+      if (heroF > 0.01) {
+        b.velocity.x += Math.sin(time * 0.4 + b.id * 1.5) * 0.0004 * b.radius * heroF;
+        b.velocity.y += Math.cos(time * 0.5 + b.id * 1.2) * 0.0004 * b.radius * heroF;
+        b.velocity.z += Math.sin(time * 0.35 + b.id) * 0.0001 * heroF;
+      }
+      const clusterStrength = params.centerAttractForce * attractionBoost * clusterActive;
+      if (clusterStrength > 0.00001) {
+        b.velocity.x += (0 - b.position.x) * clusterStrength * 0.38;
+        b.velocity.y += (0 - b.position.y) * clusterStrength * 1.85;
+        b.velocity.z += (0 - b.position.z) * clusterStrength * 1.8;
+      }
+      if (dropF > 0.001) b.velocity.y -= 0.011 * dropF;
+      if (shapeF > 0.001) {
+        const k = 0.06 * shapeF;
+        b.velocity.x += (b.shapeTarget.x - b.position.x) * k;
+        b.velocity.y += (b.shapeTarget.y - b.position.y) * k;
+        b.velocity.z += (b.shapeTarget.z - b.position.z) * k;
+      }
+      if (flyF > 0.001) {
+        const stagger = (b.id * 0.6180339887) % 1;
+        const local = smoothstep(stagger * 0.55, stagger * 0.55 + 0.45, flyF);
+        b.velocity.z += 0.05 * local;
+        b.velocity.x += b.position.x * 0.006 * local;
+        b.velocity.y += b.position.y * 0.006 * local;
+      }
+      if (isMouseInteracting) {
+        diffVec.subVectors(b.position, mouseWorld3D);
+        const rawDist = diffVec.length();
+        const down = mousePos.isDown;
+        const R = down ? params.mouseRepelRadius * 1.4 : params.mouseRepelRadius;
+        const F = down ? params.mouseRepelForce * 1.7 : params.mouseRepelForce;
+        if (rawDist < R && rawDist > 0.0001) {
+          const ratio = rawDist / R;
+          const smoothFactor = 1.0 - (ratio * ratio * (3.0 - 2.0 * ratio));
+          const push = smoothFactor * F * (1 + mouseSpeed * 3.2);
+          diffVec.normalize(); diffVec.z *= 0.12; diffVec.normalize();
+          b.velocity.addScaledVector(diffVec, push);
+        }
+      }
+      b.velocity.multiplyScalar(damping);
+      b.position.addScaledVector(b.velocity, 1);
+
+      const c = b.isGlass ? curPal.glass : curPal[b.role];
+      b.material.color.copy(c);
+      b.material.emissive.copy(c);
+      b.material.opacity = flyF > 0.001 ? 1 - smoothstep(camZ - 2.6, camZ - 0.3, b.position.z) : 1;
+      const targetVis = b.radius * (1 - (1 - shapeScale) * shapeF);
+      b.visualScale += (targetVis - b.visualScale) * 0.12;
+      b.sphere.scale.setScalar(b.visualScale);
+    }
+
+    const collideScale = 0.28 * (1 - 0.93 * shapeF) * (1 - flyF);
+    for (let step = 0; step < 4; step++) {
+      for (let i = 0; i < balls.length; i++) {
+        for (let j = i + 1; j < balls.length; j++) {
+          const b1 = balls[i], b2 = balls[j];
+          collideDiff.subVectors(b2.position, b1.position);
+          const dist = collideDiff.length();
+          const minDist = b1.visualScale + b2.visualScale;
+          if (dist < minDist && dist > 0.001) {
+            const overlap = minDist - dist;
+            collideDiff.multiplyScalar(1 / dist);
+            const totalMass = b1.mass + b2.mass;
+            b1.position.addScaledVector(collideDiff, -overlap * (b2.mass / totalMass) * collideScale);
+            b2.position.addScaledVector(collideDiff, overlap * (b1.mass / totalMass) * collideScale);
+            relVel.subVectors(b2.velocity, b1.velocity);
+            const van = relVel.dot(collideDiff);
+            if (van < -0.0001) {
+              const impulse = -(1 + params.bounciness) * van / (1 / b1.mass + 1 / b2.mass);
+              b1.velocity.addScaledVector(collideDiff, -impulse / b1.mass);
+              b2.velocity.addScaledVector(collideDiff, impulse / b2.mass);
+            }
+          }
+        }
+      }
+    }
+
+    const xBound = viewportWidth / 2 - 0.2;
+    const topY = viewportHeight / 2 - 0.05;
+    const floorY = -viewportHeight / 2 + 0.05;
+    const zBound = 2.0;
+    const restitution = 0.30 + 0.35 * dropF;
+    const contain = flyF < 0.5, zContain = flyF < 0.02;
+    for (let i = 0; i < balls.length; i++) {
+      const b = balls[i], r = b.visualScale;
+      if (contain) {
+        if (b.position.x < -xBound - r) { b.position.x = -xBound - r; b.velocity.x *= params.rebound; }
+        else if (b.position.x > xBound + r) { b.position.x = xBound + r; b.velocity.x *= params.rebound; }
+        if (b.position.y - r < floorY) {
+          b.position.y = floorY + r;
+          if (b.velocity.y < 0) b.velocity.y = -b.velocity.y * restitution;
+          if (dropF > 0.3) { b.velocity.x *= 0.86; b.velocity.z *= 0.86; }
+        }
+        if (b.position.y + r > topY) { b.position.y = topY - r; if (b.velocity.y > 0) b.velocity.y *= params.rebound; }
+      }
+      if (zContain) {
+        if (b.position.z < -zBound) { b.position.z = -zBound; b.velocity.z *= params.rebound; }
+        else if (b.position.z > zBound) { b.position.z = zBound; b.velocity.z *= params.rebound; }
+      }
+      deltaPos.copy(b.position).sub(b.meshGroup.position);
+      if (deltaPos.lengthSq() > 0.000001) {
+        rotAxis.set(deltaPos.y, -deltaPos.x, 0).normalize();
+        b.meshGroup.rotateOnWorldAxis(rotAxis, (deltaPos.length() / b.radius) * 0.95);
+      }
+      b.meshGroup.position.copy(b.position);
+    }
+    renderer.render(scene, camera);
+    if (!reportedReady) { reportedReady = true; ready = true; }
+  };
+  simulateAndRender();
+
+  const handleResize = () => {
+    const w = container.clientWidth, h = container.clientHeight;
+    if (!w || !h) return;
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+    updateFrustumBounds(); assignShapeTargets();
+  };
+  new ResizeObserver(handleResize).observe(container);
+
+  sceneApi = {
+    setHero(id) {
+      const p = PRESETS[id] || PRESETS.silver;
+      for (const role of ROLES) palHero[role].set(p[role]);
+      /* re-key the field like the spec: fly back in with the new finish */
+      if (control.progress < 0.6) { entranceStart = clock.getElapsedTime(); scatterFar(true); }
+    },
+  };
+}
+initScene();
+</script>
+</body>
+</html>
