@@ -160,6 +160,16 @@ header.top{display:flex;align-items:center;padding:1.5rem 1.5rem 0;font-size:.75
 .arw.prev svg{scale:-1 1}.arw:hover{border-color:var(--ink)}
 .arw.solid{background:var(--deep);border-color:var(--deep);color:#fff}.arw.solid:hover{background:var(--brand);border-color:var(--brand)}
 
+/* trust heading: one readable line with the photo beside it (below it on phones) */
+.tgrid{position:relative;z-index:5;max-width:88rem;margin:3rem auto 0;display:grid;gap:2rem;align-items:center}
+@media (min-width:768px){.tgrid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:3rem;margin-top:4rem}}
+.tgrid .ghost{margin:0;max-width:none;font-size:clamp(2.5rem,6vw,6.2rem);text-transform:none;line-height:1.02;letter-spacing:-.025em}
+.tgrid .ghost .gw{display:block;color:var(--deep)}
+.tgrid .coach{position:relative;left:auto;top:auto;translate:none;margin:0 auto;width:min(100%,17rem)}
+@media (min-width:768px){.tgrid .coach{width:min(100%,19rem)}}
+.tgrid .coach figure{transform:rotate(3deg)}
+@media (min-width:640px){.trust .ctrl{margin-top:3.5rem}}
+
 /* services */
 .services{background:var(--surface);border-radius:var(--rcl);padding:6rem 1.5rem 8.5rem}
 @media (min-width:640px){.services{padding:6rem 2.5rem 8.5rem}}
@@ -393,7 +403,7 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
 
 <main id="main">
 <section class="hero" id="top">
-  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1643701079732-3b1c7a797e3d?auto=format&fit=crop&w=2000&q=80" alt="Mechanic working under a car raised on a lift"></div></div>
+  <div class="plate" aria-hidden="true"><div class="in" id="plate"><img src="https://images.unsplash.com/photo-1429772011165-0c2e054367b8?auto=format&fit=crop&w=2000&q=80" alt="Close up of an engine timing chain and camshafts"></div></div>
   <header class="top">
     <nav class="l" aria-label="Sections"><a href="#services">Services</a><a href="#promise">Pricing promise</a><a href="#reviews">Reviews</a></nav>
     <a class="brand" href="#top" aria-label="Affordable Auto Care, back to top"><svg class="mark"><use href="#mk"/></svg>Affordable Auto Care</a>
@@ -427,11 +437,10 @@ footer{background:var(--deep);color:#fff;border-radius:var(--rcl);margin-top:.75
     <div class="pct" data-rv><b>8 AM</b><small>Doors open, call for hours</small></div>
     <article class="bcard" data-rv><h3>A neighborhood shop on East Ridgeley Street</h3><p>Affordable Auto Care fixes cars and trucks for drivers around Atmore. Reviewers keep coming back to the same things: honest pricing, good communication, a clean lobby and repairs finished on time.</p></article>
   </div>
-  <h2 class="ghost" id="ghost" aria-live="polite">
-    <span class="rw"><span class="gw"><span>Front</span></span><span class="gw"><span>End</span></span></span>
-    <span class="rw"><span class="gw ink"><span>Done</span></span><span class="gw"><span>Right</span></span></span>
-  </h2>
-  <div class="coach" data-rv><figure><img id="c0" src="https://images.unsplash.com/photo-1708449474154-e76585464b5e?auto=format&fit=crop&w=700&h=930&q=80" alt="Mechanic working under a jacked up pickup truck"><img id="c1" class="off" alt=""><figcaption><b id="cn">Front end and steering</b><small id="cr">Tie rods, ball joints, sway bar links</small></figcaption></figure></div>
+  <div class="tgrid">
+    <h2 class="ghost" id="ghost" aria-live="polite"><span class="gw"><span>Front end done right</span></span></h2>
+    <div class="coach" data-rv><figure><img id="c0" src="https://images.unsplash.com/photo-1708449474154-e76585464b5e?auto=format&fit=crop&w=700&h=930&q=80" alt="Mechanic working under a jacked up pickup truck"><img id="c1" class="off" alt=""><figcaption><b id="cn">Front end and steering</b><small id="cr">Tie rods, ball joints, sway bar links</small></figcaption></figure></div>
+  </div>
   <div class="ctrl">
     <button class="arw prev" id="tprev" aria-label="Previous"><svg><use href="#ar"/></svg></button>
     <div class="dots" id="tdots"><button class="on" aria-label="Slide 1"><i></i></button><button aria-label="Slide 2"><i></i></button><button aria-label="Slide 3"><i></i></button></div>
@@ -770,9 +779,9 @@ onReady(() => { st = setInterval(() => showS(si + 1), 3800); });
 
 /* trust carousel: ghost words + photo swap (later slides use tighter crops) */
 const SL = [
-  { w: ['Front', 'End', 'Done', 'Right'], img: '1708449474154-e76585464b5e', n: 'Front end and steering', r: 'Tie rods, ball joints, sway bar links', alt: 'Mechanic working under a jacked up pickup truck' },
-  { w: ['Clear', 'Answers', 'Then', 'Prices'], img: '1429772011165-0c2e054367b8', z: [0.5, 0.5, 1.7], n: 'Diagnostics', r: 'Found, explained, then priced', alt: 'Close up of an engine timing chain and camshafts' },
-  { w: ['Lines', 'And', 'Leaks', 'Fixed'], img: '1775590766345-c117265f0c1b', z: [0.45, 0.55, 1.6], n: 'Transmission lines', r: 'Leaks found and lines replaced', alt: 'Mechanic using a wrench on an engine' },
+  { w: ['Front end done right'], img: '1708449474154-e76585464b5e', n: 'Front end and steering', r: 'Tie rods, ball joints, sway bar links', alt: 'Mechanic working under a jacked up pickup truck' },
+  { w: ['Clear answers, then prices'], img: '1643701079732-3b1c7a797e3d', n: 'Diagnostics', r: 'Found, explained, then priced', alt: 'Mechanic working under a car on a lift' },
+  { w: ['Lines and leaks fixed'], img: '1775590766345-c117265f0c1b', z: [0.45, 0.55, 1.6], n: 'Transmission lines', r: 'Leaks found and lines replaced', alt: 'Mechanic using a wrench on an engine' },
 ];
 const gws = [...document.querySelectorAll('#ghost .gw')], c0 = document.getElementById('c0'), c1 = document.getElementById('c1'), cn = document.getElementById('cn'), cr = document.getElementById('cr'), td = [...document.querySelectorAll('#tdots button')];
 let ti = 0, front = c0, back = c1;
@@ -792,7 +801,7 @@ const gio = new IntersectionObserver((es) => { if (es[0].isIntersecting) { gio.d
 /* ghost word scroll parallax on X */
 const trust = document.getElementById('trust'); const GX = [[-3, 3], [3, -3], [-2, 4], [4, -3]];
 const gpar = () => { const p = progressOf(trust); gws.forEach((g, k) => { g.style.transform = `translateX(${GX[k][0] + (GX[k][1] - GX[k][0]) * p}%)`; }); requestAnimationFrame(gpar); };
-if (!reduce) requestAnimationFrame(gpar);
+/* single line heading: no word parallax */
 
 /* count-up: HTML holds the real value; only numbers still below the fold at load are animated, once visible */
 document.querySelectorAll('[data-cu]').forEach((el) => {

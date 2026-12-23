@@ -77,7 +77,8 @@ body{background:radial-gradient(circle at 50% 30%,var(--bg-inner) 0%,var(--bg-mi
 .hero .bg{position:absolute;inset:-6% 0;z-index:0;will-change:transform}
 .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 22s ease-out forwards}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,11,12,.92) 0%,rgba(10,11,12,.72) 38%,rgba(10,11,12,.25) 70%,rgba(10,11,12,.45) 100%),linear-gradient(0deg,rgba(10,11,12,.9) 0%,transparent 35%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,11,12,.86) 0%,rgba(10,11,12,.6) 26%,rgba(10,11,12,.14) 48%,rgba(10,11,12,0) 62%,rgba(10,11,12,0) 82%,rgba(10,11,12,.3) 100%),linear-gradient(0deg,rgba(10,11,12,.7) 0%,transparent 26%)}
+.title,.kick,.desc{text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .hc{position:relative;z-index:2;width:100%;display:flex;justify-content:space-between;align-items:stretch;gap:2rem;padding:8rem 4% 3rem}
 .left{display:flex;flex-direction:column;justify-content:center;gap:1.6rem;max-width:44rem}
 .kick{font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--steel)}
@@ -104,7 +105,8 @@ body{background:radial-gradient(circle at 50% 30%,var(--bg-inner) 0%,var(--bg-mi
 .stars{display:flex;gap:3px;color:var(--acc)}.stars svg{width:15px;height:15px}
 .rcard small{display:block;font-size:.8rem;color:var(--muted);margin-top:.3rem}
 @media (max-width:1023px){
-  .hero::before{background:linear-gradient(180deg,rgba(10,11,12,.55) 0%,rgba(10,11,12,.82) 45%,rgba(10,11,12,.95) 100%)}
+  .hero::before{background:linear-gradient(180deg,rgba(10,11,12,.35) 0%,rgba(10,11,12,.08) 18%,rgba(10,11,12,.06) 34%,rgba(10,11,12,.62) 52%,rgba(10,11,12,.9) 70%,rgba(10,11,12,.96) 100%)}
+  .hero .bg img{object-position:62% 30%}
   .hc{flex-direction:column;justify-content:flex-end;padding:6.5rem 5% 2rem;gap:1.6rem}
   .left{gap:1.1rem}.title{font-size:4rem}.desc{font-size:.98rem;min-height:6.5em}
   .right{align-items:flex-start;text-align:left;min-width:0}.side{display:none}
@@ -123,13 +125,16 @@ section.blk{position:relative;z-index:2;padding:6rem 4%}
 .fine{margin-top:1.2rem;font-size:.82rem;color:var(--muted)}
 
 /* stats */
-.stats{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats .gc{min-width:0}
 @media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}}
 .stats .gc{padding:1.6rem 1.6rem 1.4rem}
 .stats b{display:block;font-family:var(--disp);font-weight:900;font-size:4.2rem;line-height:.95}
 .stats b i{font-style:normal;color:var(--acc)}
 .stats span{display:block;margin-top:.4rem;font-size:.9rem;color:var(--muted);line-height:1.4}
 section.statsb{padding-top:4rem;padding-bottom:2rem}
+@media (max-width:500px){.stats{gap:.7rem}.stats .gc{padding:1.1rem 1rem 1rem;border-radius:20px}.stats b{font-size:2.9rem}.stats span{font-size:.8rem}}
+@media (max-width:340px){.stats{grid-template-columns:minmax(0,1fr)}}
 
 /* services */
 .svc{margin-top:3rem;display:grid;gap:3rem}
@@ -358,7 +363,7 @@ footer.ft .wm{width:100%;font-family:var(--disp);font-weight:900;text-transform:
       <li data-rv><span class="n">03</span><div><h3>Your OK first</h3><p>You get a clear price before any work starts. No surprise add ons.</p></div></li>
       <li data-rv><span class="n">04</span><div><h3>Back on the road</h3><p>The repair is done, road tested and ready for pickup by 5 PM whenever possible.</p></div></li>
     </ol>
-    <figure data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1643701079732-3b1c7a797e3d?auto=format&fit=crop&w=1000&h=1100&q=80" alt="Mechanic working under a car on a lift"></figure>
+    <figure data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1795165317202-1ea9e569bf42?auto=format&fit=crop&w=1000&h=1100&q=80" alt="Yellow orbital sander on a car bumper"></figure>
   </div>
 </section>
 

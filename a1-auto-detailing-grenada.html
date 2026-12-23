@@ -138,8 +138,8 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 @media (min-width:1024px){.scroll-cue{display:none}}
 
 /* Statement */
-.statement{padding:7rem 1.5rem}
-@media (min-width:1024px){.statement{padding:10rem 3rem}}
+.statement{padding:7rem 1.5rem 3.5rem}
+@media (min-width:1024px){.statement{padding:10rem 3rem 4rem}.statement+#services{padding-top:3.5rem}}
 .statement .inner{max-width:80rem;margin-inline:auto}
 .statement .eyebrow{margin-bottom:3rem}
 .big{font-family:"Playfair Display",serif;font-size:1.875rem;line-height:1.3;color:var(--ink)}
@@ -169,7 +169,10 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 @media (min-width:1024px){.pin-copy h2,.pin-center h2{font-size:3.75rem}}
 .pin-body{margin-top:2rem;font-size:1.125rem;line-height:1.625;color:var(--on-dark-muted)}
 .pin-plate{aspect-ratio:3/4;width:100%}
-@media (min-width:1024px){.pin-plate{grid-column:8/span 5}}
+@media (min-width:1024px){.pin-plate{grid-column:8/span 5}
+  .pinned:not(#book) .pin-copy{grid-column:1/span 6;max-width:40rem}
+  .pinned:not(#book) .pin-copy .pin-body{font-size:1.25rem}
+  .pinned:not(#book) .pin-plate{grid-column:7/span 6;aspect-ratio:5/4;max-height:72vh}}
 @media (max-width:1023px){.pin-plate{aspect-ratio:4/3}}
 
 /* Principles */
@@ -194,14 +197,16 @@ h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spa
 @media (max-width:640px){.ba{aspect-ratio:4/3}}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.35);transform-origin:50% 55%}
 .ba .before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
-.ba .before img{filter:saturate(.7) brightness(.86) contrast(.78)}
-.ba .swirl{position:absolute;inset:0;mix-blend-mode:screen;opacity:.9;background:
-  repeating-radial-gradient(circle at 22% 30%,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.07) 2.5px,rgba(255,255,255,0) 3.5px 5px),
-  repeating-radial-gradient(circle at 64% 42%,rgba(255,255,255,0) 0 3px,rgba(255,255,255,.06) 3.5px,rgba(255,255,255,0) 4.5px 6px),
-  repeating-radial-gradient(circle at 40% 78%,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.05) 2.5px,rgba(255,255,255,0) 3.5px 5.5px),
-  repeating-radial-gradient(circle at 86% 74%,rgba(255,255,255,0) 0 2.5px,rgba(255,255,255,.055) 3px,rgba(255,255,255,0) 4px 6px);
-  -webkit-mask:radial-gradient(70% 90% at 45% 45%,#000 30%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.3));mask:radial-gradient(70% 90% at 45% 45%,#000 30%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.3))}
-.ba .film{position:absolute;inset:0;background:radial-gradient(60% 70% at 40% 40%,rgba(210,212,216,.16),rgba(170,172,176,.1) 60%,rgba(120,120,124,.14)),linear-gradient(180deg,rgba(190,190,195,.08),rgba(90,88,86,.12))}
+.ba .before img{filter:saturate(.8) contrast(.8) brightness(1.03)}
+.ba .swirl{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none;background:
+  repeating-radial-gradient(circle at 18% 22%,rgba(226,229,233,0) 0 3.1px,rgba(226,229,233,.07) 3.1px 3.7px,rgba(226,229,233,0) 3.7px 5.1px),
+  repeating-radial-gradient(circle at 78% 86%,rgba(226,229,233,0) 0 2.4px,rgba(226,229,233,.06) 2.4px 2.9px,rgba(226,229,233,0) 2.9px 4.3px)}
+.ba .swirl::before,.ba .swirl::after{content:"";position:absolute;inset:0}
+.ba .swirl::before{background:repeating-radial-gradient(circle at 32% 40%,rgba(230,232,236,0) 0 2.6px,rgba(230,232,236,.2) 2.6px 3.2px,rgba(230,232,236,0) 3.2px 4.4px);
+  -webkit-mask:radial-gradient(circle at 32% 40%,#000 0,rgba(0,0,0,.75) 16%,rgba(0,0,0,0) 44%);mask:radial-gradient(circle at 32% 40%,#000 0,rgba(0,0,0,.75) 16%,rgba(0,0,0,0) 44%)}
+.ba .swirl::after{background:repeating-radial-gradient(circle at 66% 64%,rgba(230,232,236,0) 0 3px,rgba(230,232,236,.17) 3px 3.6px,rgba(230,232,236,0) 3.6px 4.9px);
+  -webkit-mask:radial-gradient(circle at 66% 64%,#000 0,rgba(0,0,0,.7) 14%,rgba(0,0,0,0) 40%);mask:radial-gradient(circle at 66% 64%,#000 0,rgba(0,0,0,.7) 14%,rgba(0,0,0,0) 40%)}
+.ba .film{position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 65% at 35% 42%,rgba(214,216,220,.2),rgba(190,192,196,.12) 55%,rgba(160,160,164,.1)),linear-gradient(180deg,rgba(200,200,204,.08),rgba(120,118,116,.1))}
 .ba .after-gloss{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.16) 45%,transparent 58%);mix-blend-mode:screen;pointer-events:none}
 .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
 .ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:3rem;height:3rem;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 6px 24px rgba(0,0,0,.25)}

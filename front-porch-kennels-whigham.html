@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Front Porch Kennels | Boarding, Grooming and Daycare in Whigham, GA</title>
+<meta name="description" content="Front Porch Kennels in Whigham, Georgia: overnight dog boarding, grooming and daycare near Cairo. Call or text 229.403.7979.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  // Failsafe: whatever happens with CDNs, reveal the page after 6 seconds.
+  setTimeout(function(){
+    document.documentElement.classList.add('ready','failsafe');
+    document.querySelectorAll('[data-reveal],[data-fade]').forEach(function(el){ el.classList.add('in'); });
+    var p = document.getElementById('preloader'); if (p) { p.classList.add('gone'); }
+  }, 6000);
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+img,video,iframe{display:block;max-width:100%}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0;appearance:none;-webkit-appearance:none}
+button{cursor:pointer}
+
+:root{
+  --background:#15100c; --foreground:#f3e9d6; --surface:#1d1611; --surface-2:#281e16;
+  --muted:#a89a84; --line:rgba(243,233,214,0.12); --line-strong:rgba(243,233,214,0.26);
+  --accent:#c4432c; --accent-2:#dc6443; --barn:#a8321f;
+  --pine:#2f5b45; --pine-2:#467b5f; --wood:#b07d4f; --wood-2:#7a5233;
+  --cream:#efe4cf; --cream-2:#e4d6bc; --ink:#1f1812; --ink-muted:#6b5a47; --ink-line:rgba(31,24,18,0.14);
+  --gutter:2.5rem; --section:7rem;
+  --font-display:"Anton",sans-serif; --font-sans:"Onest",system-ui,sans-serif;
+  --expo:cubic-bezier(0.16,1,0.3,1); --quart:cubic-bezier(0.165,0.84,0.44,1);
+  --fs-hero:22rem; --fs-mega:13rem; --fs-display:7.5rem; --fs-h1:5rem; --fs-h2:3.25rem; --fs-h3:1.75rem; --fs-lead:1.375rem; --fs-body:1.0625rem; --fs-eyebrow:0.8125rem;
+}
+html{font-size:16px;background:var(--background);scroll-padding-top:5.5rem}
+@media (max-width:1920px){html{font-size:0.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}:root{--gutter:16px;--section:4.5rem}}
+html,body{overflow-x:clip}
+body{background:var(--background);color:var(--foreground);font-family:var(--font-sans);font-size:var(--fs-body);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent);color:var(--background)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main{position:relative;width:100%;overflow-x:clip}
+.display{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-0.01em}
+
+/* Eyebrow */
+.eyebrow{display:flex;align-items:center;gap:0.75rem;font-size:var(--fs-eyebrow);line-height:1.2;font-weight:500;text-transform:uppercase;letter-spacing:0.22em;color:var(--muted)}
+.eyebrow::before{content:"";width:0.5rem;height:0.5rem;border-radius:9999px;background:var(--accent);flex:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0 1.6rem;border-radius:9999px;font-size:0.95rem;font-weight:600;letter-spacing:0.01em;white-space:nowrap;transition:background .3s ease,color .3s ease,border-color .3s ease,transform .3s var(--expo)}
+.btn-solid{background:var(--accent);color:#fff7ec}
+.btn-solid:hover{background:var(--accent-2);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--line-strong);color:var(--foreground)}
+.btn-line:hover{border-color:var(--foreground)}
+.btn svg{width:1.05rem;height:1.05rem;flex:none}
+@media (max-width:640px){.btn{min-height:3rem;padding:0 1.2rem;font-size:0.9rem}}
+
+/* Preloader */
+.preloader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem;padding:var(--gutter);transition:transform .62s cubic-bezier(0.22,1,0.36,1);animation:plFail 0.01s linear 6s forwards}
+.preloader::before{content:"";position:absolute;inset:0;z-index:-10;background:var(--background)}
+.preloader .pl-brand{font-family:var(--font-display);font-size:var(--fs-h3);text-transform:uppercase;line-height:1;letter-spacing:-0.01em;transition:opacity .25s ease}
+.preloader .pl-count{font-family:var(--font-display);font-size:var(--fs-display);line-height:1;font-variant-numeric:tabular-nums;transition:opacity .25s ease}
+.preloader .pl-count span{color:var(--accent)}
+.preloader.fade .pl-brand,.preloader.fade .pl-count{opacity:0}
+.preloader.gone{transform:translateY(-100%);pointer-events:none}
+@keyframes plFail{to{transform:translateY(-100%);visibility:hidden;pointer-events:none}}
+@media (max-width:640px){.preloader{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0.75rem}}
+
+/* Header */
+.site-header{position:fixed;inset-inline:0;top:0;z-index:50;transition:background .35s ease,box-shadow .35s ease,backdrop-filter .35s ease}
+.site-header.scrolled{background:rgba(21,16,12,0.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.site-header nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.25rem var(--gutter)}
+.site-header.scrolled nav{padding-block:0.85rem}
+.logo{display:flex;align-items:center;gap:0.75rem;min-width:0}
+.logo-mark{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:9999px;border:1px solid var(--line-strong);font-weight:600;font-size:0.9rem;letter-spacing:-0.01em;flex:none;background:rgba(21,16,12,0.4)}
+.logo-name{font-size:var(--fs-eyebrow);font-weight:500;text-transform:uppercase;letter-spacing:0.22em;color:var(--foreground);white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:2.5rem}
+.nav-links a.link{position:relative;font-size:var(--fs-eyebrow);font-weight:500;text-transform:uppercase;letter-spacing:0.18em;color:var(--muted);transition:color .3s ease}
+.nav-links a.link::after{content:"";position:absolute;bottom:-0.3rem;left:0;height:1px;width:0;background:var(--accent);transition:width .35s var(--expo)}
+.nav-links a.link:hover{color:var(--foreground)}
+.nav-links a.link:hover::after{width:100%}
+.nav-cta{min-height:2.75rem;padding:0 1.25rem;font-size:0.85rem}
+.nav-right{display:flex;align-items:center;gap:0.6rem}
+.call-compact{display:none}
+.burger{display:none;width:2.75rem;height:2.75rem;flex-direction:column;align-items:center;justify-content:center;gap:0.375rem}
+.burger i{display:block;height:2px;width:1.5rem;background:var(--foreground);transition:transform .35s var(--expo),opacity .25s ease}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(calc(0.375rem + 2px)) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(calc(-0.375rem - 2px)) rotate(-45deg)}
+.mobile-menu{display:none}
+@media (max-width:767px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .call-compact{display:inline-flex;min-height:2.6rem;padding:0 1rem;font-size:0.85rem}
+  .mobile-menu{display:flex;position:fixed;inset:0;z-index:49;background:var(--background);flex-direction:column;justify-content:center;padding-inline:var(--gutter);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s}
+  .mobile-menu.open{opacity:1;visibility:visible;transition:opacity .45s ease}
+  .mobile-menu a{display:block;font-family:var(--font-display);font-size:var(--fs-h2);text-transform:uppercase;line-height:1;letter-spacing:-0.01em;padding:0.55rem 0;transform:translateY(48px);opacity:0;transition:transform .42s var(--expo),opacity .42s ease}
+  .mobile-menu.open a{transform:none;opacity:1}
+  .mobile-menu .mm-foot{margin-top:2rem;font-size:0.95rem;color:var(--muted)}
+}
+@media (max-width:640px){.logo-name{display:none}}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;flex-direction:column}
+.hero-top{position:relative;z-index:30;display:flex;align-items:flex-start;gap:4rem;padding:8rem var(--gutter) 0;width:64%}
+.roles{font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:-0.01em;font-size:var(--fs-h2);flex:none}
+.roles .ln{display:block}
+.roles .ln:last-child{color:var(--wood)}
+.hero-copy{max-width:27rem}
+.hero-copy p{font-size:var(--fs-body);color:var(--muted)}
+.hero-copy p strong{color:var(--foreground);font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.75rem}
+.rating{display:flex;align-items:center;gap:0.75rem;margin-top:1.5rem;font-size:0.9rem;color:var(--muted)}
+.stars{display:inline-flex;gap:0.15rem;color:#e0a63a}
+.stars svg{width:0.95rem;height:0.95rem}
+.rating b{color:var(--foreground);font-weight:600}
+.hero-photo{position:absolute;z-index:10;right:var(--gutter);top:7.5rem;bottom:0;width:34vw;border-radius:999px 999px 0 0;overflow:hidden;background:var(--surface-2);box-shadow:0 0 0 0.5rem rgba(176,125,79,0.18)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.08);transition:transform 1.6s var(--expo)}
+html.ready .hero-photo img{transform:scale(1)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(21,16,12,0) 55%,rgba(21,16,12,0.55))}
+.hero-fade{position:absolute;inset-inline:0;bottom:0;z-index:15;height:22vh;background:linear-gradient(to bottom,transparent,var(--background));pointer-events:none}
+.hero-name{position:relative;z-index:20;margin:auto 0 0;padding:2.5rem var(--gutter) 0;transform:translateY(7%);display:grid;grid-template-columns:auto auto;grid-template-areas:"a t" "b .";justify-content:start;align-items:start;column-gap:0.06em;font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:0.8;letter-spacing:-0.01em;color:var(--accent);font-size:min(var(--fs-hero),31svh);text-shadow:0 0.04em 0.18em rgba(21,16,12,0.45)}
+.hero-name .l0{grid-area:a}.hero-name .l1{grid-area:b}.hero-name .tag{grid-area:t}
+.hero-name .line{display:block;white-space:nowrap;overflow:hidden;padding:0.04em 0 0.1em;margin-bottom:-0.1em}
+.hero-name .tag{display:block;font-size:0.16em;line-height:1;color:var(--foreground);margin-top:0.55em;letter-spacing:0.01em;text-shadow:none}
+.hero-name .tag small{display:block;font-family:var(--font-sans);font-size:0.36em;letter-spacing:0.22em;color:var(--muted);margin-top:0.6em;font-weight:500}
+.ch{display:inline-block}
+.js .hero-name .ch{transform:translateY(105%);opacity:0;transition:transform .7s var(--expo),opacity .45s ease;transition-delay:calc(var(--i,0) * 40ms + var(--l,0) * 160ms)}
+html.ready .hero-name .ch{transform:none;opacity:1}
+.js .hero-name .tag{opacity:0;transform:translateY(14px);transition:opacity .5s ease .45s,transform .6s var(--expo) .45s}
+html.ready .hero-name .tag{opacity:1;transform:none}
+.js .roles .ln{overflow:hidden;padding-bottom:0.08em;margin-bottom:-0.08em}
+.js .roles .ln>span{display:block;transform:translateY(110%);opacity:0;transition:transform .65s var(--expo),opacity .45s ease;transition-delay:calc(120ms + var(--i,0) * 60ms)}
+html.ready .roles .ln>span{transform:none;opacity:1}
+.js .hero-copy{opacity:0;transform:translateY(16px);transition:opacity .5s ease .3s,transform .55s var(--expo) .3s}
+html.ready .hero-copy{opacity:1;transform:none}
+.scroll-cue{position:absolute;z-index:30;bottom:2rem;right:calc(var(--gutter) + 2rem);display:flex;align-items:center;gap:0.75rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.22em;color:var(--foreground)}
+.scroll-cue::before{content:"";width:2.5rem;height:1px;background:var(--accent)}
+.js .scroll-cue{opacity:0;transition:opacity .5s ease .7s}
+html.ready .scroll-cue{opacity:1}
+@media (max-width:1023px){
+  .hero-top{flex-direction:column;gap:1.75rem;width:58%;padding-top:7.5rem}
+  .hero-photo{width:36vw}
+  :root{--fs-hero:15rem}
+}
+@media (max-width:640px){
+  .hero{min-height:auto}
+  .hero-name{transform:none;order:1;margin:0;padding:5.5rem var(--gutter) 0;font-size:6.8rem;grid-template-columns:auto;grid-template-areas:"a" "b" "t"}
+  .hero-name .tag{font-size:1.5rem;margin-top:0.9rem}
+  .hero-name .tag small{display:inline;margin:0 0 0 0.6rem;font-size:0.62rem}
+  .hero-top{order:2;width:100%;padding:1.5rem var(--gutter) 0;gap:1.25rem}
+  .roles{font-size:var(--fs-h3);display:flex;flex-wrap:wrap;column-gap:0.6rem}
+  .roles .ln{display:inline-block}
+  .ctas .btn{flex:1 1 auto}
+  .hero-photo{position:relative;order:3;right:auto;width:auto;height:58vh;margin:2rem var(--gutter) 0;border-radius:999px 999px 1.25rem 1.25rem}
+  .hero-fade,.scroll-cue{display:none}
+}
+
+/* Marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0;background:var(--background)}
+.marquee-track{display:flex;width:max-content;flex-wrap:nowrap;animation:marquee 22s linear infinite}
+.marquee-item{display:flex;align-items:center;font-family:var(--font-display);font-size:var(--fs-h2);text-transform:uppercase;letter-spacing:-0.01em;white-space:nowrap;line-height:1.1}
+.marquee-item:nth-child(3n+2){color:var(--wood)}
+.marquee-item::after{content:"";margin-inline:2rem;width:0.625rem;height:0.625rem;border-radius:9999px;background:var(--accent)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:640px){.marquee{padding:1.25rem 0}.marquee-item{font-size:2rem}.marquee-item::after{margin-inline:1.25rem}}
+
+/* Section shell */
+.section{padding:var(--section) var(--gutter)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}
+.h-sec{margin-top:1.5rem;font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:0.95;letter-spacing:-0.01em;font-size:var(--fs-h1)}
+.h-sec.sm{font-size:var(--fs-h2);line-height:1}
+.sec-note{font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.2em;color:var(--muted);text-align:right;max-width:22rem;line-height:1.5}
+@media (max-width:640px){.sec-head{flex-direction:column;align-items:flex-start;gap:1rem}.sec-note{text-align:left}.h-sec{font-size:var(--fs-h2)}}
+
+/* Reveal system */
+.ln{display:block}
+.js [data-reveal] .ln{overflow:hidden;padding-bottom:0.14em;margin-bottom:-0.14em}
+.js [data-reveal] .ln>span{display:block;transform:translateY(110%);opacity:0;transition:transform .7s var(--expo),opacity .45s ease;transition-delay:calc(var(--i,0) * 70ms)}
+[data-reveal].in .ln>span{transform:none!important;opacity:1!important}
+.js [data-fade]{opacity:0;transform:translateY(24px);transition:opacity .5s ease,transform .6s var(--expo);transition-delay:var(--d,0ms)}
+[data-fade].in{opacity:1!important;transform:none!important}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter)}
+.story-left{grid-column:span 6}
+.story-left .h-sec{max-width:15ch}
+.story-left p.lead{margin-top:2rem;max-width:44ch;font-size:var(--fs-lead);line-height:1.45;color:var(--muted)}
+.story-right{grid-column:span 6;padding-top:0.5rem}
+.principle{display:grid;grid-template-columns:3.25rem 1fr;column-gap:1.5rem;border-top:1px solid var(--line);padding:1.9rem 0}
+.principle:last-child{border-bottom:1px solid var(--line)}
+.principle .num{font-size:var(--fs-h3);font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent);line-height:1.15}
+.principle h3{font-size:var(--fs-h3);font-weight:600;letter-spacing:-0.01em;line-height:1.15}
+.principle p{margin-top:0.75rem;max-width:44ch;color:var(--muted)}
+@media (max-width:1023px){.story-left,.story-right{grid-column:span 12}}
+@media (max-width:640px){.story-grid{gap:2.5rem}.principle{grid-template-columns:2.25rem 1fr;column-gap:1rem;padding:1.4rem 0}.principle h3{font-size:1.3rem}.principle .num{font-size:1.3rem}}
+
+/* Services (cream) */
+.services{background:var(--cream);color:var(--ink)}
+.services .eyebrow,.services .sec-note{color:var(--ink-muted)}
+.cards{margin-top:4rem;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gutter);row-gap:3.5rem}
+.cards li:nth-child(even){margin-top:6rem}
+.card .media{position:relative;overflow:hidden;aspect-ratio:16/11;border-radius:0.25rem;background:var(--cream-2)}
+.card .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .media .veil{position:absolute;inset:0;background:var(--wood-2);mix-blend-mode:color;opacity:0.32;transition:opacity .38s ease;pointer-events:none}
+.card .media .glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(196,67,44,0.28) 50%,transparent 70%);opacity:0;transition:opacity .34s ease;pointer-events:none}
+.card .media .vig{position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 120%,rgba(21,16,12,0.45),transparent 60%);pointer-events:none}
+.card:hover .media .veil{opacity:0}
+.card:hover .media .glow{opacity:1}
+.card .row{margin-top:1.5rem;border-top:1px solid var(--ink-line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.card h3{font-size:var(--fs-h3);font-weight:600;letter-spacing:-0.01em;line-height:1.15;transition:color .34s ease}
+.card:hover h3{color:var(--barn)}
+.card p{margin-top:0.5rem;max-width:42ch;color:var(--ink-muted)}
+.card .meta{flex:none;text-align:right}
+.card .unit{font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.18em;color:var(--ink-muted);white-space:nowrap}
+.card .price{margin-top:0.4rem;font-family:var(--font-display);font-size:2.4rem;line-height:1;color:var(--barn);white-space:nowrap}
+.card .cat{margin-top:0.75rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.22em;color:var(--pine)}
+.extras{margin-top:5rem;display:grid;grid-template-columns:1fr 1fr 1.4fr;border-top:1px solid var(--ink-line)}
+.extra{padding:2rem 2rem 0 0}
+.extra+.extra{border-left:1px solid var(--ink-line);padding-left:2rem}
+.extra .k{font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.2em;color:var(--ink-muted)}
+.extra .v{margin-top:0.6rem;font-family:var(--font-display);font-size:2.4rem;line-height:1;color:var(--ink)}
+.extra p{margin-top:0.6rem;color:var(--ink-muted);max-width:40ch}
+.extra.holiday{background:var(--pine);color:var(--cream);padding:2rem;border-left:0!important;border-radius:0 0 0.25rem 0.25rem}
+.extra.holiday .k{color:rgba(239,228,207,0.75)}
+.extra.holiday .v{color:var(--cream)}
+.extra.holiday p{color:rgba(239,228,207,0.85)}
+.price-note{margin-top:2.5rem;font-size:0.9rem;color:var(--ink-muted)}
+@media (max-width:767px){.cards{grid-template-columns:1fr}.cards li:nth-child(even){margin-top:0}.extras{grid-template-columns:1fr}.extra,.extra+.extra{border-left:0;padding:1.5rem 0;border-bottom:1px solid var(--ink-line)}.extra.holiday{margin-top:1.5rem;border-radius:0.25rem;padding:1.5rem}}
+@media (max-width:640px){.card h3{font-size:1.35rem}.card .price{font-size:1.9rem}.card .row{gap:1rem}}
+
+/* Stay */
+.stay-grid{margin-top:4rem;display:grid;grid-template-columns:5fr 7fr;gap:var(--gutter);align-items:start}
+.stay-photo{position:sticky;top:6.5rem;aspect-ratio:4/5;border-radius:0.25rem;overflow:hidden;background:var(--surface-2)}
+.stay-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.stay-photo figcaption{position:absolute;left:1rem;bottom:1rem;right:1rem;background:rgba(21,16,12,0.88);border:1px solid var(--line);padding:0.9rem 1.1rem;font-size:0.9rem;color:var(--foreground);border-radius:0.25rem}
+.timeline li{display:grid;grid-template-columns:9rem 1fr;gap:1.5rem;border-top:1px solid var(--line);padding:1.75rem 0}
+.timeline li:last-child{border-bottom:1px solid var(--line)}
+.timeline .when{font-family:var(--font-display);font-size:1.9rem;text-transform:uppercase;line-height:1.05;color:var(--wood)}
+.timeline h3{font-size:1.4rem;font-weight:600;line-height:1.2}
+.timeline p{margin-top:0.5rem;color:var(--muted);max-width:50ch}
+.sample-tag{display:inline-block;margin-top:1.25rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.2em;color:var(--foreground);border:1px solid var(--line-strong);border-radius:9999px;padding:0.5rem 0.9rem}
+@media (max-width:1023px){.stay-grid{grid-template-columns:1fr}.stay-photo{position:relative;top:0;aspect-ratio:16/11}}
+@media (max-width:640px){.timeline li{grid-template-columns:1fr;gap:0.4rem;padding:1.3rem 0}.timeline .when{font-size:1.5rem}}
+
+/* Bring */
+.bring{background:var(--surface)}
+.bring-grid{display:grid;grid-template-columns:6fr 6fr;gap:var(--gutter);align-items:center}
+.bring-photo{position:relative;aspect-ratio:5/4;border-radius:0.25rem;overflow:hidden}
+.bring-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bring-list{margin-top:2.25rem;display:grid;grid-template-columns:1fr 1fr;column-gap:2rem}
+.bring-list li{border-top:1px solid var(--line);padding:1.25rem 0;display:grid;grid-template-columns:2.25rem 1fr;gap:0.75rem}
+.bring-list .n{font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.bring-list b{display:block;font-weight:600;font-size:1.1rem;line-height:1.3}
+.bring-list span.d{display:block;margin-top:0.3rem;color:var(--muted);font-size:0.95rem;line-height:1.5}
+@media (max-width:1023px){.bring-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.bring-list{grid-template-columns:1fr}}
+
+/* Impact */
+.stats{margin-top:4rem;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:3rem 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:2rem}
+.stat dd{font-family:var(--font-display);font-size:var(--fs-display);line-height:1;letter-spacing:-0.01em;transition:color .34s ease-out}
+.stat:hover dd{color:var(--accent)}
+.stat dt{max-width:20ch;font-size:var(--fs-body);text-transform:uppercase;letter-spacing:0.14em;color:var(--muted);line-height:1.45}
+@media (max-width:1023px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0;padding-left:0}}
+@media (max-width:640px){.stats{grid-template-columns:1fr}.stat,.stat+.stat{border-left:0;padding:1.75rem 0}.stat dd{font-size:4.5rem}}
+
+/* Voices */
+.voices-grid{margin-top:4rem;display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter)}
+.voice-list{grid-column:span 5}
+.voice-btn{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid var(--line);padding:1.75rem 0;text-align:left}
+.voice-list li:last-child .voice-btn{border-bottom:1px solid var(--line)}
+.voice-btn .idx{font-size:var(--fs-eyebrow);font-variant-numeric:tabular-nums;letter-spacing:0.18em;color:var(--muted);transition:color .3s}
+.voice-btn .who{flex:1}
+.voice-btn .nm{display:block;font-size:var(--fs-h3);font-weight:600;letter-spacing:-0.01em;line-height:1.15;color:var(--muted);transition:color .3s}
+.voice-btn .rl{display:block;margin-top:0.35rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.18em;color:var(--muted)}
+.voice-btn .rule{height:1px;width:0;background:var(--accent);transition:width .4s var(--expo);align-self:center}
+.voice-btn.active .idx{color:var(--accent)}
+.voice-btn.active .nm{color:var(--foreground)}
+.voice-btn.active .rule{width:2.5rem}
+.voice-panel{grid-column:span 7;display:grid;grid-template-columns:1fr 16rem;gap:2.5rem;align-items:start}
+.voice-panel blockquote p{max-width:30ch;font-size:var(--fs-h3);font-weight:500;line-height:1.32;letter-spacing:-0.01em}
+.voice-panel blockquote .w{display:inline-block;transition:transform .52s var(--quart),opacity .52s var(--quart)}
+.voice-panel blockquote .w.pre{transform:translateY(18px);opacity:0;transition:none}
+.voice-panel footer{margin-top:2rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.18em;color:var(--muted)}
+.voice-photo{position:relative;aspect-ratio:4/5;border-radius:0.25rem;overflow:hidden;background:var(--surface-2)}
+.voice-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.voice-src{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:0.75rem 1.5rem;font-size:0.9rem;color:var(--muted)}
+.voice-src a{border-bottom:1px solid var(--line-strong);color:var(--foreground)}
+@media (max-width:1023px){.voice-list,.voice-panel{grid-column:span 12}}
+@media (max-width:640px){.voice-panel{grid-template-columns:1fr}.voice-photo{order:-1;aspect-ratio:16/10}.voice-btn .nm{font-size:1.3rem}.voice-panel blockquote p{font-size:1.35rem}}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:var(--gutter)}
+.faq-grid .intro p{margin-top:1.75rem;color:var(--muted);max-width:38ch}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.5rem 0;font-size:1.3rem;font-weight:600;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{position:relative;width:1rem;height:1rem;flex:none}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:0;top:50%;width:100%;height:1.5px;background:var(--accent);transition:transform .3s var(--expo)}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] summary .pm::after{transform:rotate(0)}
+.faq details p{padding:0 0 1.5rem;color:var(--muted);max-width:60ch}
+@media (max-width:1023px){.faq-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.faq summary{font-size:1.1rem;padding:1.2rem 0}}
+
+/* Visit */
+.visit{background:var(--surface)}
+.towns{margin-top:3rem;display:flex;flex-wrap:wrap;column-gap:2.25rem;row-gap:0.25rem}
+.towns li{font-family:var(--font-display);text-transform:uppercase;font-size:var(--fs-h2);line-height:1.1;color:var(--muted)}
+.towns li:first-child{color:var(--accent)}
+.visit-grid{margin-top:3.5rem;display:grid;grid-template-columns:5fr 7fr;gap:var(--gutter);align-items:stretch}
+.visit-info{display:flex;flex-direction:column;gap:1.5rem}
+.vi{border-top:1px solid var(--line);padding-top:1.25rem}
+.vi .k{font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.2em;color:var(--muted)}
+.vi .v{margin-top:0.5rem;font-size:1.25rem;font-weight:500;line-height:1.45}
+.vi .v a{border-bottom:1px solid var(--line-strong)}
+.vi .v a:hover{border-color:var(--accent)}
+.vi small{display:block;margin-top:0.35rem;color:var(--muted);font-size:0.92rem}
+.map{position:relative;min-height:26rem;border-radius:0.25rem;overflow:hidden;border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(0.25) saturate(0.85)}
+@media (max-width:1023px){.visit-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.towns li{font-size:2.1rem}.towns{column-gap:1.25rem}.map{min-height:20rem}}
+
+/* Book / footer */
+.book{padding:var(--section) var(--gutter) 0}
+.book-grid{display:grid;grid-template-columns:6fr 6fr;gap:var(--gutter);align-items:start}
+.book .h-sec{font-size:var(--fs-h1);max-width:16ch}
+.book .lead{margin-top:2rem;max-width:42ch;font-size:var(--fs-lead);line-height:1.45;color:var(--muted)}
+.email{margin-top:2.5rem;display:inline-flex;align-items:baseline;gap:0.75rem;font-size:var(--fs-h3);font-weight:600;letter-spacing:-0.01em;word-break:break-all;transition:transform .34s ease-out,color .34s ease-out}
+.email:hover{transform:translateX(14px);color:var(--accent)}
+.email .arr{color:var(--accent)}
+.phone-big{display:block;margin-top:1rem;font-family:var(--font-display);font-size:var(--fs-h2);line-height:1;color:var(--foreground)}
+.phone-big:hover{color:var(--accent)}
+form.booking{background:var(--surface);border:1px solid var(--line);border-radius:0.5rem;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem}
+form.booking .full{grid-column:1/-1}
+form.booking label{display:block;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);margin-bottom:0.45rem}
+form.booking input,form.booking select,form.booking textarea{width:100%;min-height:3rem;padding:0.7rem 0.9rem;border:1px solid var(--line-strong);border-radius:0.35rem;background:var(--background);color:var(--foreground);font-size:1rem}
+form.booking select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 1.1rem) 55%,calc(100% - 0.75rem) 55%;background-size:0.35rem 0.35rem;background-repeat:no-repeat;padding-right:2rem}
+form.booking textarea{min-height:6rem;resize:vertical}
+form.booking input:focus,form.booking select:focus,form.booking textarea:focus{outline:none;border-color:var(--accent)}
+form.booking .btn{width:100%}
+form.booking .fine{font-size:0.85rem;color:var(--muted)}
+.footer-bar{margin-top:var(--section);border-top:1px solid var(--line);padding:3rem 0;display:grid;grid-template-columns:repeat(12,1fr);gap:2.5rem}
+.fb-left{grid-column:span 6}
+.fb-left .sig{font-family:var(--font-display);font-size:var(--fs-h2);text-transform:uppercase;line-height:1;letter-spacing:-0.01em}
+.fb-left .sub{margin-top:1rem;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.2em;color:var(--muted);line-height:1.6}
+.fb-mid{grid-column:span 3}
+.fb-mid a{display:inline-flex;align-items:center;gap:0;color:var(--muted);padding:0.25rem 0;transition:color .3s,gap .3s}
+.fb-mid a::before{content:"";width:0;height:1px;background:var(--accent);transition:width .35s var(--expo)}
+.fb-mid a:hover{color:var(--foreground);gap:0.6rem}
+.fb-mid a:hover::before{width:1.5rem}
+.fb-right{grid-column:span 3;text-align:right;font-size:var(--fs-eyebrow);text-transform:uppercase;letter-spacing:0.18em;color:var(--muted);line-height:1.7}
+@media (max-width:1023px){.book-grid{grid-template-columns:1fr}.fb-left{grid-column:span 12}.fb-mid,.fb-right{grid-column:span 6}}
+@media (max-width:640px){form.booking{grid-template-columns:1fr;padding:1.25rem}.fb-mid,.fb-right{grid-column:span 12;text-align:left}.email{font-size:1.15rem}.book .h-sec{font-size:var(--fs-h2)}}
+
+/* Preview pill */
+.pill{position:fixed;left:1rem;bottom:1rem;z-index:60;display:flex;align-items:center;gap:0.5rem;max-width:min(22rem,calc(100vw - 2rem));padding:0.45rem 0.45rem 0.45rem 0.85rem;border-radius:9999px;background:rgba(31,24,18,0.92);border:1px solid var(--line-strong);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:0.72rem;line-height:1.35;color:var(--foreground);transition:opacity .6s ease,transform .6s var(--expo)}
+.pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pill button{flex:none;width:1.6rem;height:1.6rem;border-radius:9999px;display:grid;place-items:center;border:1px solid var(--line-strong);font-size:0.9rem;line-height:1}
+.pill button:hover{border-color:var(--foreground)}
+@media (max-width:640px){.pill{font-size:0.68rem;left:0.6rem;bottom:0.6rem}}
+
+@media (prefers-reduced-motion:reduce){
+  .preloader{display:none}
+  .marquee-track{animation:none}
+  .js [data-reveal] .ln>span,.js [data-fade],.js .hero-name .ch,.js .hero-name .tag,.js .roles .ln>span,.js .hero-copy,.js .scroll-cue{transform:none!important;opacity:1!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pl-brand">Front Porch Kennels</div>
+  <div class="pl-count"><b id="plNum">0</b><span>%</span></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <nav aria-label="Main">
+    <a class="logo" href="#top" aria-label="Front Porch Kennels, back to top">
+      <span class="logo-mark">FP</span>
+      <span class="logo-name">Front Porch Kennels</span>
+    </a>
+    <ul class="nav-links">
+      <li><a class="link" href="#services">Services</a></li>
+      <li><a class="link" href="#stay">The Stay</a></li>
+      <li><a class="link" href="#voices">Reviews</a></li>
+      <li><a class="link" href="#visit">Visit</a></li>
+      <li><a class="btn btn-solid nav-cta" href="#book">Book a stay</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="btn btn-solid call-compact" href="tel:+12294037979">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i></i><i></i><i></i></button>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#stay">The Stay</a>
+  <a href="#voices">Reviews</a>
+  <a href="#visit">Visit</a>
+  <a href="#book">Book a stay</a>
+  <p class="mm-foot">Call or text <a href="tel:+12294037979" style="font-family:var(--font-sans);font-size:inherit;display:inline;padding:0;opacity:1;transform:none;color:var(--foreground)">229.403.7979</a></p>
+</div>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-top">
+      <h2 class="roles" aria-label="Boarding, grooming, daycare in Whigham, Georgia">
+        <span class="ln"><span style="--i:0">Boarding</span></span>
+        <span class="ln"><span style="--i:1">Grooming</span></span>
+        <span class="ln"><span style="--i:2">Daycare</span></span>
+        <span class="ln"><span style="--i:3">Whigham, GA</span></span>
+      </h2>
+      <div class="hero-copy">
+        <p>A country kennel on <strong>Old 179 North</strong>, about ten miles from Cairo. Overnight boarding, grooming and daycare with real front porch hospitality, whether it is a quick groom or a long trip away.</p>
+        <div class="ctas">
+          <a class="btn btn-solid" href="#book">Book a stay</a>
+          <a class="btn btn-line" href="tel:+12294037979"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call or text 229.403.7979</a>
+        </div>
+        <p class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></span><span><b>4.7</b> on Google from 26 reviews</span></p>
+      </div>
+    </div>
+
+    <figure class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1777383504729-2a33a1de3649?auto=format&fit=crop&w=1200&q=80" alt="Two puppies resting inside a wooden doghouse" fetchpriority="high">
+    </figure>
+    <div class="hero-fade" aria-hidden="true"></div>
+
+    <h1 class="hero-name" id="heroName">
+      <span class="line l0" data-split data-l="0">Front</span>
+      <span class="tag" aria-hidden="true">Kennels<small>Whigham, Georgia</small></span>
+      <span class="line l1" data-split data-l="1">Porch</span>
+      <span class="sr"> Kennels</span>
+    </h1>
+    <a class="scroll-cue" href="#porch">Step up on the porch</a>
+  </section>
+
+  <section class="marquee" aria-label="What we offer">
+    <div class="marquee-track">
+      <span class="marquee-item">Overnight Boarding</span>
+      <span class="marquee-item">Doggy Daycare</span>
+      <span class="marquee-item">Full Grooms</span>
+      <span class="marquee-item">Bath And Tidy</span>
+      <span class="marquee-item">Grady County</span>
+      <span class="marquee-item">Call Or Text To Book</span>
+      <span class="marquee-item" aria-hidden="true">Overnight Boarding</span>
+      <span class="marquee-item" aria-hidden="true">Doggy Daycare</span>
+      <span class="marquee-item" aria-hidden="true">Full Grooms</span>
+      <span class="marquee-item" aria-hidden="true">Bath And Tidy</span>
+      <span class="marquee-item" aria-hidden="true">Grady County</span>
+      <span class="marquee-item" aria-hidden="true">Call Or Text To Book</span>
+    </div>
+  </section>
+
+  <section class="section" id="porch">
+    <div class="story-grid">
+      <div class="story-left">
+        <p class="eyebrow">The Porch</p>
+        <h2 class="h-sec" data-reveal>
+          <span class="ln"><span style="--i:0">Come on up.</span></span>
+          <span class="ln"><span style="--i:1">Dogs are</span></span>
+          <span class="ln"><span style="--i:2">company here.</span></span>
+        </h2>
+        <p class="lead" data-fade>Front Porch Kennels is a country kennel just outside Whigham offering boarding, grooming and daycare. Some families have been bringing their dogs here for a long time, and new faces get the same easy welcome you would give a neighbor stopping by the porch.</p>
+      </div>
+      <ul class="story-right">
+        <li class="principle" data-fade style="--d:0ms"><span class="num">01</span><div><h3>Boarding with room to rest</h3><p>Overnight stays for a weekend or a long trip. Dogs settle into a steady routine of meals, rest and time outside while you are away.</p></div></li>
+        <li class="principle" data-fade style="--d:80ms"><span class="num">02</span><div><h3>Grooming weekdays and Saturdays</h3><p>Baths, tidies and full grooms on weekdays and Saturdays, so a fresh groom fits around work and school.</p></div></li>
+        <li class="principle" data-fade style="--d:160ms"><span class="num">03</span><div><h3>Daycare for the long days</h3><p>Drop off in the morning for a day of company and fresh air, then pick up a tired, happy dog on the way home.</p></div></li>
+        <li class="principle" data-fade style="--d:240ms"><span class="num">04</span><div><h3>Call or text to schedule</h3><p>No app and no login. Call or text 229.403.7979 and your dog is on the books.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Services and pricing</p>
+        <h2 class="h-sec" data-reveal style="max-width:14ch">
+          <span class="ln"><span style="--i:0">Everything under</span></span>
+          <span class="ln"><span style="--i:1">one porch roof.</span></span>
+        </h2>
+      </div>
+      <p class="sec-note">Sample prices for this preview. Call for current rates.</p>
+    </div>
+
+    <ul class="cards">
+      <li data-fade style="--d:0ms">
+        <article class="card">
+          <figure class="media liquid"><img src="https://images.unsplash.com/photo-1588943211346-0908a1fb0b01?auto=format&fit=crop&w=1100&q=80" alt="Brown and white long coated small dog lying on green grass" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+          <div class="row">
+            <div><h3>Overnight boarding</h3><p>A safe, steady place to stay while you travel, with meals on your schedule and time outside every day.</p></div>
+            <div class="meta"><div class="unit">Per night</div><div class="price">$30</div></div>
+          </div>
+          <p class="cat">Kennel stays</p>
+        </article>
+      </li>
+      <li data-fade style="--d:110ms">
+        <article class="card">
+          <figure class="media liquid"><img src="https://images.unsplash.com/photo-1597746585761-789b1a341933?auto=format&fit=crop&w=1100&q=80" alt="Brown short coated dog on green grass" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+          <div class="row">
+            <div><h3>Doggy daycare</h3><p>Company, fresh air and a good nap in between. Made for long workdays, appointments and moving days.</p></div>
+            <div class="meta"><div class="unit">Per day</div><div class="price">$20</div></div>
+          </div>
+          <p class="cat">Day visits</p>
+        </article>
+      </li>
+      <li data-fade style="--d:0ms">
+        <article class="card">
+          <figure class="media liquid"><img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?auto=format&fit=crop&w=1100&q=80" alt="Fluffy white dog wearing a blue bandana and tie" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+          <div class="row">
+            <div><h3>Full groom</h3><p>Bath, blow out, haircut to your style, nails and ears cleaned. Priced by size and coat.</p></div>
+            <div class="meta"><div class="unit">From</div><div class="price">$55</div></div>
+          </div>
+          <p class="cat">Grooming</p>
+        </article>
+      </li>
+      <li data-fade style="--d:110ms">
+        <article class="card">
+          <figure class="media liquid"><img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=1100&q=80" alt="Long coated white and brown puppy" loading="lazy"><span class="veil"></span><span class="glow"></span><span class="vig"></span></figure>
+          <div class="row">
+            <div><h3>Bath and tidy</h3><p>Bath, brush out, a neat face, feet and sanitary trim, nails and a fresh clean scent between full grooms.</p></div>
+            <div class="meta"><div class="unit">From</div><div class="price">$35</div></div>
+          </div>
+          <p class="cat">Grooming</p>
+        </article>
+      </li>
+    </ul>
+
+    <div class="extras" data-fade>
+      <div class="extra"><div class="k">Nail trim</div><div class="v">$12</div><p>Quick trim for any dog, or add it to a stay.</p></div>
+      <div class="extra"><div class="k">Bath before pickup</div><div class="v">$20</div><p>Add a bath to the end of a boarding stay so your dog comes home fresh.</p></div>
+      <div class="extra holiday"><div class="k">Holiday boarding</div><div class="v">Book early</div><p>Thanksgiving, Christmas, New Year and spring break weeks fill up first. Call or text as soon as your travel dates are set.</p></div>
+    </div>
+    <p class="price-note">All prices on this page are sample figures for the preview. Final rates depend on size, coat and length of stay.</p>
+  </section>
+
+  <section class="section" id="stay">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">A day on the porch</p>
+        <h2 class="h-sec" data-reveal style="max-width:16ch">
+          <span class="ln"><span style="--i:0">What boarding</span></span>
+          <span class="ln"><span style="--i:1">looks like here.</span></span>
+        </h2>
+      </div>
+      <p class="sec-note">Sample day. The exact routine is confirmed when you book.</p>
+    </div>
+    <div class="stay-grid">
+      <figure class="stay-photo" data-fade>
+        <img src="https://images.unsplash.com/photo-1776880952098-1cc6dbbda513?auto=format&fit=crop&w=1000&q=80" alt="Hands gently petting a dog's head outdoors" loading="lazy">
+        <figcaption>Every stay starts with a calm hello at the front porch.</figcaption>
+      </figure>
+      <div>
+        <ol class="timeline">
+          <li data-fade style="--d:0ms"><span class="when">Drop off</span><div><h3>Porch check in</h3><p>Food, medicine and any notes are labeled and logged, and your dog meets the routine before you even pull away.</p></div></li>
+          <li data-fade style="--d:70ms"><span class="when">Morning</span><div><h3>Breakfast and a stretch</h3><p>Meals served the way you feed at home, followed by time outside to sniff around and settle in.</p></div></li>
+          <li data-fade style="--d:140ms"><span class="when">Midday</span><div><h3>Quiet rest</h3><p>A clean kennel, fresh water and a slow middle of the day. Bring a blanket from home and it goes right in.</p></div></li>
+          <li data-fade style="--d:210ms"><span class="when">Afternoon</span><div><h3>Back outside</h3><p>More fresh air and attention, weather permitting. Daycare dogs head home tired and happy.</p></div></li>
+          <li data-fade style="--d:280ms"><span class="when">Evening</span><div><h3>Supper and lights low</h3><p>Dinner, a last trip outside and a quiet night. Want a photo update? Ask when you book.</p></div></li>
+        </ol>
+        <span class="sample-tag">Sample routine for this preview</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bring" id="bring">
+    <div class="bring-grid">
+      <figure class="bring-photo" data-fade>
+        <img src="https://images.unsplash.com/photo-1742865813584-db3ba820b15a?auto=format&fit=crop&w=1100&q=80" alt="Woman petting a boston terrier on a sofa" loading="lazy">
+      </figure>
+      <div>
+        <p class="eyebrow">What to bring</p>
+        <h2 class="h-sec sm" data-reveal>
+          <span class="ln"><span style="--i:0">Pack a little</span></span>
+          <span class="ln"><span style="--i:1">piece of home.</span></span>
+        </h2>
+        <ul class="bring-list">
+          <li data-fade style="--d:0ms"><span class="n">01</span><div><b>Food for every day</b><span class="d">In a labeled bag or bin, with a little extra in case plans change.</span></div></li>
+          <li data-fade style="--d:60ms"><span class="n">02</span><div><b>Vaccination records</b><span class="d">Ask which vaccines are required when you call to book.</span></div></li>
+          <li data-fade style="--d:120ms"><span class="n">03</span><div><b>Medicines and notes</b><span class="d">In the original bottle with written times and doses.</span></div></li>
+          <li data-fade style="--d:180ms"><span class="n">04</span><div><b>Leash and collar</b><span class="d">With ID tags, for the walk from the car to the porch.</span></div></li>
+          <li data-fade style="--d:240ms"><span class="n">05</span><div><b>Something familiar</b><span class="d">A blanket or a well loved toy that smells like home.</span></div></li>
+          <li data-fade style="--d:300ms"><span class="n">06</span><div><b>Two phone numbers</b><span class="d">Yours, plus a backup contact while you travel.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="impact">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">By the numbers</p>
+        <h2 class="h-sec sm" data-reveal>
+          <span class="ln"><span style="--i:0">Word gets around</span></span>
+          <span class="ln"><span style="--i:1">Grady County.</span></span>
+        </h2>
+      </div>
+    </div>
+    <dl class="stats">
+      <div class="stat" data-fade style="--d:0ms"><dd>4.7</dd><dt>Star rating on Google</dt></div>
+      <div class="stat" data-fade style="--d:90ms"><dd>26</dd><dt>Google reviews and counting</dt></div>
+      <div class="stat" data-fade style="--d:180ms"><dd>100%</dd><dt>Recommend on Facebook, 44 reviews</dt></div>
+      <div class="stat" data-fade style="--d:270ms"><dd>6</dd><dt>Grooming days a week, weekdays and Saturdays</dt></div>
+    </dl>
+  </section>
+
+  <section class="section" id="voices" style="padding-top:0">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Reviews</p>
+        <h2 class="h-sec sm" data-reveal>
+          <span class="ln"><span style="--i:0">What families say.</span></span>
+        </h2>
+      </div>
+    </div>
+    <div class="voices-grid">
+      <ul class="voice-list" data-fade>
+        <li><button class="voice-btn active" data-v="0" type="button"><span class="idx">01</span><span class="who"><span class="nm">Alabama Lucey</span><span class="rl">Google review, Local Guide</span></span><span class="rule"></span></button></li>
+        <li><button class="voice-btn" data-v="1" type="button"><span class="idx">02</span><span class="who"><span class="nm">Rachel Hayes</span><span class="rl">Comment on Facebook</span></span><span class="rule"></span></button></li>
+        <li><button class="voice-btn" data-v="2" type="button"><span class="idx">03</span><span class="who"><span class="nm">Google Maps</span><span class="rl">Review highlight</span></span><span class="rule"></span></button></li>
+      </ul>
+      <div class="voice-panel" data-fade style="--d:100ms">
+        <div>
+          <blockquote id="voiceQuote"><p>“My parents have used them for a long time, but this was my first time going there. I dropped off one of their dogs for grooming and they did a GREAT job! People made comments afterwards about how good the dog looked.”</p><footer id="voiceWho">Alabama Lucey, Google review</footer></blockquote>
+          <div class="voice-src"><a href="https://www.google.com/maps/place/Front+Porch+Kennels/data=!4m7!3m6!1s0x88ed0bd74f4e05b5:0xef3eeff672005332!8m2!3d31.0463132!4d-84.3337332!16s%2Fg%2F11cmt2rzm0!19sChIJtQVOT9cL7YgRMlMAcvbvPu8" target="_blank" rel="noopener noreferrer">Read all 26 reviews on Google</a><a href="https://www.facebook.com/frontporchkennels/" target="_blank" rel="noopener noreferrer">See them on Facebook</a></div>
+        </div>
+        <figure class="voice-photo">
+          <img src="https://images.unsplash.com/photo-1776880952098-1cc6dbbda513?auto=format&fit=crop&w=700&q=80" alt="Hands gently petting a dog's head outdoors" loading="lazy" style="object-position:30% 70%;transform:scale(1.35)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="faq-grid">
+      <div class="intro">
+        <p class="eyebrow">Questions</p>
+        <h2 class="h-sec sm" data-reveal>
+          <span class="ln"><span style="--i:0">Before your</span></span>
+          <span class="ln"><span style="--i:1">first visit.</span></span>
+        </h2>
+        <p data-fade>These answers are sample content for the preview. Call or text 229.403.7979 to confirm the details for your dog.</p>
+      </div>
+      <div class="faq" data-fade>
+        <details open><summary>How do I book a stay or a groom?<span class="pm"></span></summary><p>Call or text 229.403.7979, or use the form at the bottom of this page. It opens a text message with your dates and details already filled in.</p></details>
+        <details><summary>Which days do you groom?<span class="pm"></span></summary><p>Grooming runs on weekdays and Saturdays. Popular Saturday spots go quickly, so book a few days ahead.</p></details>
+        <details><summary>What are your hours?<span class="pm"></span></summary><p>Google lists an 8 AM opening. Drop off, pick up and holiday hours can vary, so please call for hours before you head over.</p></details>
+        <details><summary>Do I need to book holiday boarding early?<span class="pm"></span></summary><p>Yes. Thanksgiving, Christmas, New Year and spring break are the busiest weeks of the year. Reach out as soon as your travel dates are set.</p></details>
+        <details><summary>Can two dogs from the same family stay together?<span class="pm"></span></summary><p>Many families ask for this. Mention it when you book and the kennel will let you know what works for your dogs.</p></details>
+        <details><summary>What vaccines are required?<span class="pm"></span></summary><p>Please ask when you call. Bring current records to drop off so there is no delay at the porch.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <p class="eyebrow">Find the porch</p>
+    <h2 class="h-sec" data-reveal style="max-width:18ch">
+      <span class="ln"><span style="--i:0">On Old 179,</span></span>
+      <span class="ln"><span style="--i:1">just outside Whigham.</span></span>
+    </h2>
+    <ul class="towns" data-fade aria-label="Service area">
+      <li>Whigham</li><li>Cairo</li><li>Climax</li><li>Bainbridge</li><li>Thomasville</li><li>Pelham</li>
+    </ul>
+    <div class="visit-grid">
+      <div class="visit-info" data-fade>
+        <div class="vi"><div class="k">Address</div><div class="v"><a href="https://www.google.com/maps/place/Front+Porch+Kennels/data=!4m7!3m6!1s0x88ed0bd74f4e05b5:0xef3eeff672005332!8m2!3d31.0463132!4d-84.3337332!16s%2Fg%2F11cmt2rzm0!19sChIJtQVOT9cL7YgRMlMAcvbvPu8" target="_blank" rel="noopener noreferrer">5212 Old 179 N<br>Whigham, GA 39897</a></div><small>In Grady County, about ten miles from Cairo.</small></div>
+        <div class="vi"><div class="k">Call or text</div><div class="v"><a href="tel:+12294037979">(229) 403 7979</a></div><small>Texting is a great way to schedule.</small></div>
+        <div class="vi"><div class="k">Hours</div><div class="v">Opens 8 AM</div><small>Call for full hours, drop off and pick up times.</small></div>
+        <div class="vi"><div class="k">Email</div><div class="v"><a href="mailto:FrontPorchKennels@gmail.com">FrontPorchKennels@gmail.com</a></div></div>
+      </div>
+      <div class="map" data-fade style="--d:100ms">
+        <iframe title="Map to Front Porch Kennels" src="https://maps.google.com/maps?q=5212%20Old%20179%20N%2C%20Whigham%2C%20GA%2039897&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="book" id="book">
+    <div class="book-grid">
+      <div>
+        <p class="eyebrow">Book a stay</p>
+        <h2 class="h-sec" data-reveal>
+          <span class="ln"><span style="--i:0">Headed out</span></span>
+          <span class="ln"><span style="--i:1">of town?</span></span>
+          <span class="ln"><span style="--i:2">Save a spot.</span></span>
+        </h2>
+        <p class="lead" data-fade>Fill in the form and your phone opens a text to Front Porch Kennels with everything ready to send. Prefer to talk? Just call.</p>
+        <a class="phone-big" href="tel:+12294037979" data-fade>229.403.7979</a>
+        <a class="email" href="mailto:FrontPorchKennels@gmail.com" data-fade>FrontPorchKennels@gmail.com <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+      <form class="booking" id="bookingForm" data-fade style="--d:100ms" novalidate>
+        <div><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" placeholder="First and last name" required></div>
+        <div><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="(229) 555 0123"></div>
+        <div><label for="fDog">Dog's name and breed</label><input id="fDog" name="dog" placeholder="Biscuit, beagle mix"></div>
+        <div><label for="fService">Service</label>
+          <select id="fService" name="service">
+            <option>Overnight boarding</option>
+            <option>Holiday boarding</option>
+            <option>Doggy daycare</option>
+            <option>Full groom</option>
+            <option>Bath and tidy</option>
+            <option>Nail trim</option>
+          </select>
+        </div>
+        <div><label for="fIn">Drop off date</label><input id="fIn" name="in" type="date"></div>
+        <div><label for="fOut">Pick up date</label><input id="fOut" name="out" type="date"></div>
+        <div class="full"><label for="fNotes">Notes</label><textarea id="fNotes" name="notes" placeholder="Feeding, medicines, how many dogs, anything we should know"></textarea></div>
+        <div class="full"><button class="btn btn-solid" type="submit">Text my request</button></div>
+        <p class="full fine">Opens a text message to (229) 403 7979 on your phone. Nothing is sent until you press send.</p>
+      </form>
+    </div>
+
+    <div class="footer-bar">
+      <div class="fb-left">
+        <p class="sig">Front Porch Kennels</p>
+        <p class="sub">Boarding, Grooming, and Daycare<br>5212 Old 179 N, Whigham, GA 39897</p>
+      </div>
+      <nav class="fb-mid" aria-label="Elsewhere">
+        <ul>
+          <li><a href="https://www.facebook.com/frontporchkennels/" target="_blank" rel="noreferrer noopener">Facebook</a></li>
+          <li><a href="https://www.google.com/maps/place/Front+Porch+Kennels/data=!4m7!3m6!1s0x88ed0bd74f4e05b5:0xef3eeff672005332!8m2!3d31.0463132!4d-84.3337332!16s%2Fg%2F11cmt2rzm0!19sChIJtQVOT9cL7YgRMlMAcvbvPu8" target="_blank" rel="noreferrer noopener">Google Maps</a></li>
+          <li><a href="tel:+12294037979">Call 229.403.7979</a></li>
+        </ul>
+      </nav>
+      <p class="fb-right">© 2026 Front Porch Kennels<br>Whigham, Georgia</p>
+    </div>
+  </footer>
+</main>
+
+<div class="pill" id="previewPill" role="note">
+  <span>Preview built by Diland for Front Porch Kennels. Some details are sample content.</span>
+  <button type="button" id="pillClose" aria-label="Close preview note">×</button>
+</div>
+
+<script type="module">
+const root = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Adaptive grid above 1920px
+const FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+function applyAdaptiveGrid(){
+  const w = window.innerWidth;
+  const reduction = ((BASE_W - w) / BASE_W) * 100 * COEF;
+  const size = FONT_BASE - (FONT_BASE * reduction) / 100;
+  if (size > FONT_BASE) root.style.fontSize = size + 'px';
+  else root.style.removeProperty('font-size');
+}
+applyAdaptiveGrid();
+addEventListener('resize', applyAdaptiveGrid);
+
+// Split hero name into letters
+document.querySelectorAll('[data-split]').forEach((el) => {
+  const text = el.textContent;
+  const l = el.dataset.l || '0';
+  el.setAttribute('aria-label', text);
+  el.textContent = '';
+  [...text].forEach((c, i) => {
+    const s = document.createElement('span');
+    s.className = 'ch';
+    s.setAttribute('aria-hidden', 'true');
+    s.style.setProperty('--i', i);
+    s.style.setProperty('--l', l);
+    s.textContent = c;
+    el.appendChild(s);
+  });
+});
+
+// Lenis (optional, loads in parallel, fails gracefully)
+let lenis = null;
+let preDone = false;
+if (!reduce) {
+  import('https://cdn.jsdelivr.net/npm/lenis@1.3.19/dist/lenis.mjs').then((mod) => {
+    const Lenis = mod.default;
+    lenis = new Lenis({ smoothWheel: true });
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    if (!preDone) lenis.stop();
+  }).catch(() => { lenis = null; });
+}
+
+// Preloader
+const pre = document.getElementById('preloader');
+const num = document.getElementById('plNum');
+function reveal(){ root.classList.add('ready'); }
+function finishPreloader(){
+  pre.classList.add('fade');
+  setTimeout(() => {
+    pre.classList.add('gone');
+    preDone = true;
+    reveal();
+    if (lenis) lenis.start();
+  }, 380);
+  setTimeout(() => { pre.style.display = 'none'; }, 1100);
+}
+if (reduce || root.classList.contains('failsafe')) {
+  pre.style.display = 'none'; preDone = true; reveal();
+} else {
+  window.scrollTo(0, 0);
+  const DUR = 1100; const t0 = performance.now();
+  const tick = (t) => {
+    const p = Math.min(1, (t - t0) / DUR);
+    num.textContent = String(Math.round(p * 100));
+    if (p < 1) requestAnimationFrame(tick); else finishPreloader();
+  };
+  requestAnimationFrame(tick);
+}
+
+// Smooth anchors
+document.querySelectorAll('a[href^="#"]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    if (id.length < 2) return;
+    const target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    closeMenu();
+    if (lenis) lenis.scrollTo(target, { offset: -72 });
+    else target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+  });
+});
+
+// Header solid once scrolled
+const header = document.getElementById('siteHeader');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Mobile menu
+const burger = document.getElementById('burger');
+const menu = document.getElementById('mobileMenu');
+function closeMenu(){
+  if (!menu.classList.contains('open')) return;
+  menu.classList.remove('open');
+  menu.setAttribute('aria-hidden', 'true');
+  burger.setAttribute('aria-expanded', 'false');
+  burger.setAttribute('aria-label', 'Open menu');
+  if (lenis) lenis.start();
+}
+burger.addEventListener('click', () => {
+  const open = !menu.classList.contains('open');
+  if (!open) { closeMenu(); return; }
+  menu.classList.add('open');
+  menu.setAttribute('aria-hidden', 'false');
+  burger.setAttribute('aria-expanded', 'true');
+  burger.setAttribute('aria-label', 'Close menu');
+  menu.querySelectorAll(':scope > a').forEach((a, i) => { a.style.transitionDelay = (100 + i * 60) + 'ms'; });
+  if (lenis) lenis.stop();
+});
+addEventListener('resize', () => { if (innerWidth >= 768) closeMenu(); });
+
+// In view reveals
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((en) => {
+    if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+}, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-reveal],[data-fade]').forEach((el) => io.observe(el));
+
+// Voices
+const voices = [
+  { q: 'My parents have used them for a long time, but this was my first time going there. I dropped off one of their dogs for grooming and they did a GREAT job! People made comments afterwards about how good the dog looked.', who: 'Alabama Lucey, Google review' },
+  { q: 'Y’all are the best!!! Our 3 pups get so excited to get their grooms at Front Porch Kennels!', who: 'Rachel Hayes, comment on Facebook' },
+  { q: 'Great service and nice owner!', who: 'Review highlight on Google Maps' }
+];
+const quoteP = document.querySelector('#voiceQuote p');
+const quoteWho = document.getElementById('voiceWho');
+let active = 0;
+function setVoice(i){
+  if (i === active) return;
+  active = i;
+  document.querySelectorAll('.voice-btn').forEach((b) => b.classList.toggle('active', Number(b.dataset.v) === i));
+  const words = ('“' + voices[i].q + '”').split(' ');
+  quoteP.textContent = '';
+  words.forEach((w, k) => {
+    const s = document.createElement('span');
+    s.className = 'w pre';
+    s.textContent = w;
+    s.style.transitionDelay = (k * 22) + 'ms';
+    quoteP.appendChild(s);
+    if (k < words.length - 1) quoteP.appendChild(document.createTextNode(' '));
+  });
+  quoteWho.textContent = voices[i].who;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    quoteP.querySelectorAll('.w').forEach((s) => s.classList.remove('pre'));
+  }));
+}
+document.querySelectorAll('.voice-btn').forEach((b) => {
+  const i = Number(b.dataset.v);
+  b.addEventListener('click', () => setVoice(i));
+  b.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover)').matches) setVoice(i); });
+  b.addEventListener('focus', () => setVoice(i));
+});
+
+// Liquid hover on service photos (desktop only)
+const canHover = matchMedia('(hover:hover) and (min-width:769px)').matches;
+if (canHover && !reduce) {
+  const NS = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll('.liquid').forEach((fig, n) => {
+    const id = 'liq' + n;
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('width', '0'); svg.setAttribute('height', '0');
+    svg.style.position = 'absolute';
+    svg.innerHTML = '<filter id="' + id + '"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter>';
+    fig.appendChild(svg);
+    const turb = svg.querySelector('feTurbulence');
+    const disp = svg.querySelector('feDisplacementMap');
+    const img = fig.querySelector('img');
+    img.style.filter = 'url(#' + id + ')';
+    let x = 0, v = 0, target = 0, running = false;
+    const K = 140, C = 13;
+    const step = () => {
+      const dt = 1 / 60;
+      const f = -K * (x - target) - C * v;
+      v += f * dt; x += v * dt;
+      disp.setAttribute('scale', String(1 + 27 * Math.max(0, x)));
+      turb.setAttribute('baseFrequency', String(0.009 + 0.013 * Math.max(0, x)));
+      if (Math.abs(v) > 0.001 || Math.abs(x - target) > 0.001) requestAnimationFrame(step);
+      else { running = false; }
+    };
+    const go = (t) => { target = t; if (!running) { running = true; requestAnimationFrame(step); } };
+    fig.closest('.card').addEventListener('mouseenter', () => go(1));
+    fig.closest('.card').addEventListener('mouseleave', () => go(0));
+  });
+}
+
+// Booking form opens a text
+document.getElementById('bookingForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = e.target;
+  const val = (n) => (f.elements[n].value || '').trim();
+  const lines = [
+    'Hi Front Porch Kennels, I would like to book.',
+    'Name: ' + (val('name') || 'not given'),
+    val('phone') ? 'Phone: ' + val('phone') : '',
+    val('dog') ? 'Dog: ' + val('dog') : '',
+    'Service: ' + val('service'),
+    val('in') ? 'Drop off: ' + val('in') : '',
+    val('out') ? 'Pick up: ' + val('out') : '',
+    val('notes') ? 'Notes: ' + val('notes') : ''
+  ].filter(Boolean);
+  window.location.href = 'sms:+12294037979?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+// Preview pill: auto hide after about 6 seconds, keep close button
+const pill = document.getElementById('previewPill');
+document.getElementById('pillClose').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 7500);
+</script>
+</body>
+</html>

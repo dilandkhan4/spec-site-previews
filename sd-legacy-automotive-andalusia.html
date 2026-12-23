@@ -418,6 +418,25 @@ html,body{overflow-x:clip}
   .plate.type .big{font-size:3.2rem}
   .plate.type .fill{padding:1.4rem 1.5rem}
 }
+/* services and fleet scroll in normal flow: no sticky overlap with the process section */
+.layer.l1{position:relative;top:auto!important}
+.layer.l1 .inner{transform:none!important;visibility:visible!important}
+.layer.l1 .shade{display:none}
+.work{padding-bottom:7rem}
+@media (max-width:639px){.work{padding-bottom:5rem}}
+@media (max-width:639px){.tl{padding-top:4.5rem}.tl h2{margin-top:0}}
+.seam{display:none!important}
+.pad{padding-top:6rem}
+/* address label clear of the hero cards */
+@media (min-width:768px){.hero .ph .cap{right:19.5rem;bottom:24%}}
+@media (min-width:640px) and (max-width:767px){.hero .ph .cap{display:none}}
+/* request service: solid accent button */
+.cta .fl{transform:scaleX(1);transition:fill .25s}
+.cta span,.cta .ar{color:var(--ink9);font-weight:700}
+.cta:hover .fl{fill:#fff}
+.cta:hover span,.cta:hover .ar{color:var(--ink9)}
+.bar .go button{background:var(--accent);color:var(--ink9);font-weight:700}
+.bar .go button:hover{background:#fff;color:var(--ink9)}
 /* footer: full copyright row always visible */
 .foot{padding-bottom:1rem}
 .foot .in{padding-bottom:3.5rem}
@@ -486,7 +505,6 @@ html,body{overflow-x:clip}
 
   <div class="layer l1"><div class="inner">
   <section class="work" id="work">
-    <canvas class="seam" data-carry="light" aria-hidden="true"></canvas>
     <canvas class="ht" id="ht" aria-hidden="true"></canvas>
     <h2 class="D" data-split="words">Diagnose it right.</h2>
     <p class="intro" data-rv>Light and medium duty repairs, from a check engine light to a full engine or transmission swap. Our technicians find the real cause, explain it in plain words, and fix it once. Prices on this page are samples.</p>
@@ -522,7 +540,6 @@ html,body{overflow-x:clip}
   </div><div class="shade"></div></div>
 
   <section class="tl" id="process">
-    <canvas class="seam" data-carry="light" aria-hidden="true" style="height:22svh"></canvas>
     <h2 class="D"><span data-split="words">From the bay</span><span data-split="words" style="--d:80ms">to the road.</span></h2>
     <div class="rail" id="rail"><svg id="railsvg"><line x1="8" y1="0" x2="8" y2="100%" stroke="rgb(255 255 255/.2)" stroke-dasharray="6 6"/><rect id="thread" x="7.5" y="0" width="1" height="0" fill="#fff"/><rect id="mark" x="-4.5" y="-4.5" width="9" height="9" fill="#fff"/></svg></div>
     <div class="rows" id="rows">
@@ -536,7 +553,6 @@ html,body{overflow-x:clip}
 </div>
 
 <section class="pad" id="reviews">
-  <canvas class="seam" data-carry="dark" aria-hidden="true" style="height:24svh"></canvas>
   <canvas class="ct" id="ct2" aria-hidden="true"></canvas>
   <div class="g">
     <div>
@@ -824,26 +840,9 @@ function contour(cv, colour, alpha) {
 }
 contour($('#ct1'), '#d8dfe5', .95); contour($('#ct2'), 'rgba(11,13,16,.08)', 1); contour($('#ct3'), 'rgba(255,255,255,.1)', 1);
 
-/* ---------- chequered dissolve seams ---------- */
-const noise = (x, y) => { let h = Math.imul(x, 374761393) + Math.imul(y, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967295; };
-document.querySelectorAll('canvas.seam').forEach((cv) => {
-  const ctx = cv.getContext('2d'); const light = cv.dataset.carry === 'light'; const host = cv.parentElement;
-  let lastP = -1;
-  const render = (p) => {
-    const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); if (cv.width !== Math.round(r.width * d)) { cv.width = r.width * d; cv.height = r.height * d; }
-    ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, r.width, r.height);
-    const CELL = innerWidth < 640 ? 16 : 24, cols = Math.ceil(r.width / CELL), rows = Math.ceil(r.height / CELL), lift = p * 2;
-    const surf = light ? '#f3f5f7' : '#0b0d10';
-    for (let y = 0; y < rows; y++) { const depth = y / Math.max(1, rows - 1) + lift; if (depth > 1) break; const solid = depth <= .16; const fade = clamp01(1 - (depth - .16) / .84); if (!solid && fade <= 0) break;
-      for (let x = 0; x < cols; x++) { if (!solid) { if ((x + y) % 2) continue; if (noise(x, y) > fade) continue; } ctx.fillStyle = !solid && noise(x + 101, y + 57) < .06 ? '#5b95cc' : surf; ctx.fillRect(x * CELL, y * CELL, CELL, CELL); } }
-  };
-  const loop = () => { const r = host.getBoundingClientRect(); const p = clamp01(1 - r.top / innerHeight); if (Math.abs(p - lastP) > .002) { lastP = p; render(p); } requestAnimationFrame(loop); };
-  requestAnimationFrame(loop);
-});
-
 /* ---------- sticky stack recede ---------- */
-const layers = [...document.querySelectorAll('.layer')];
-const pinned = layers.map((l, i) => ({ inner: l.querySelector('.inner'), shade: l.querySelector('.shade'), next: layers[i + 1] || $('#process') }));
+const layers = [...document.querySelectorAll('.layer.l0')];
+const pinned = layers.map((l) => ({ inner: l.querySelector('.inner'), shade: l.querySelector('.shade'), next: document.querySelector('.layer.l1') }));
 const phone = matchMedia('(max-width: 639px)');
 const recede = () => { const vh = innerHeight || 1, shrink = phone.matches ? 0 : .1;
   for (const { inner, shade, next } of pinned) { const p = clamp01(1 - next.getBoundingClientRect().top / vh);

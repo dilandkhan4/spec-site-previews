@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grooming Co. | Full Service Pet Salon in Greenville, AL</title>
+<meta name="description" content="The Grooming Co. is a full service pet salon on Luverne Hwy in Greenville, Alabama. Baths, full grooms, puppy intros and nail trims. Call (334) 371-0950.">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap');
+
+:root{
+  --cream:#F4EFE4;
+  --cream-2:#EBE5D7;
+  --sage:#B9C6AA;
+  --sage-soft:#DEE5D3;
+  --sage-deep:#6F8562;
+  --ink:#1D3227;
+  --ink-2:#28443A;
+  --terra:#C4633E;
+  --terra-deep:#A94F2D;
+  --terra-soft:#EBC2AD;
+  --muted:rgba(29,50,39,.70);
+  --line:rgba(29,50,39,.16);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Outfit',system-ui,-apple-system,Segoe UI,sans-serif;
+  --display:'General Sans',-apple-system,'Outfit',sans-serif;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --reveal:cubic-bezier(0.05,0.9,0.1,1);
+  --pad:clamp(20px,4vw,48px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-family:var(--display);font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-deep)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.2vw,3.5rem);line-height:1.1;letter-spacing:-.015em;padding-bottom:.08em}
+.h2 em{font-style:italic;color:var(--terra-deep)}
+.lead{font-size:1.1rem;color:var(--muted);max-width:36rem}
+section{position:relative}
+.sec{padding:clamp(4.5rem,8vw,6.5rem) 0}
+
+/* ---------- buttons ---------- */
+.hero-btn,.btn{font-family:var(--sans);font-size:1.05rem;font-weight:500;letter-spacing:.02em;color:var(--cream);background:var(--ink);border:1px solid rgba(244,239,228,.22);padding:1.1rem 2.1rem;border-radius:9999px;display:inline-flex;align-items:center;gap:.9rem;cursor:pointer;text-decoration:none;transition:all .3s var(--ease);box-shadow:0 4px 25px rgba(0,0,0,.25);white-space:nowrap}
+.hero-btn:hover,.btn:hover{background:var(--cream);color:var(--ink);border-color:var(--cream);transform:translateY(-2px)}
+.btn.light{background:var(--ink);color:var(--cream)}
+.btn.light:hover{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.terra{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.terra:hover{background:var(--terra-deep);border-color:var(--terra-deep);color:#fff}
+.ghost{font-family:var(--sans);font-weight:500;font-size:1rem;color:var(--cream);text-decoration:none;padding:1.05rem 1.6rem;border-radius:9999px;border:1px solid rgba(244,239,228,.55);display:inline-flex;align-items:center;gap:.6rem;white-space:nowrap;transition:all .3s var(--ease)}
+.ghost:hover{background:rgba(244,239,228,.12);border-color:var(--cream)}
+.ghost.dark{color:var(--ink);border-color:rgba(29,50,39,.45)}
+.ghost.dark:hover{background:rgba(29,50,39,.06);border-color:var(--ink)}
+.blinking-dot{width:10px;height:10px;background:var(--terra);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.blinking-dot::after{content:'';position:absolute;inset:-5px;background:rgba(196,99,62,.45);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.6;transform:scale(.85);box-shadow:0 0 4px rgba(196,99,62,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(196,99,62,.9)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s var(--ease),box-shadow .35s var(--ease),color .35s;color:var(--cream)}
+.hdr .in{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:74px}
+.logo{font-family:var(--display);font-weight:500;font-size:1.2rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;display:flex;align-items:baseline;gap:.35rem}
+.logo i{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.25rem;color:var(--terra-soft)}
+.nav{display:flex;gap:2rem;align-items:center}
+.nav a{font-size:.95rem;text-decoration:none;letter-spacing:.02em;opacity:.9;transition:opacity .25s}
+.nav a:hover{opacity:.6}
+.hdr-cta{display:flex;align-items:center;gap:.8rem}
+.hdr-call{font-size:.95rem;text-decoration:none;white-space:nowrap;font-weight:500}
+.hdr-book{font-size:.92rem;font-weight:500;text-decoration:none;padding:.65rem 1.2rem;border-radius:9999px;background:var(--terra);color:#fff;white-space:nowrap;transition:background .25s}
+.hdr-book:hover{background:var(--terra-deep)}
+.hdr.scrolled{background:rgba(244,239,228,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.hdr.scrolled .logo i{color:var(--terra-deep)}
+.hdr-callbtn{display:none}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:600px){
+  .hdr .in{height:64px}
+  .hdr-call,.hdr-book{display:none}
+  .hdr-callbtn{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:500;text-decoration:none;padding:.55rem 1rem;border-radius:9999px;border:1px solid currentColor;white-space:nowrap}
+  .logo{font-size:1.05rem}
+  .logo i{font-size:1.1rem}
+}
+
+/* ---------- hero (Loopstack footer hero, re-themed) ---------- */
+.hero{min-height:100vh;min-height:100svh;background:var(--ink);color:var(--cream);overflow:hidden;display:flex;isolation:isolate}
+.hero-media{position:absolute;left:0;right:0;bottom:0;height:90%;overflow:hidden;z-index:-3}
+.hero-media img{position:absolute;left:0;top:-5%;width:100%;height:110%;object-fit:cover;object-position:center 40%;animation:drift 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{0%{transform:scale(1.04) translate3d(0,0,0)}100%{transform:scale(1.12) translate3d(-1.5%,-1.5%,0)}}
+.hero-fade{position:absolute;inset:0;z-index:-2;pointer-events:none;background:
+  radial-gradient(120% 62% at 50% 0%,var(--ink) 30%,rgba(29,50,39,.86) 52%,rgba(29,50,39,0) 78%),
+  linear-gradient(to top,rgba(20,36,28,.92) 0%,rgba(20,36,28,.55) 24%,rgba(20,36,28,0) 46%)}
+.bubbles{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero-inner{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;padding:104px 20px 18px}
+.hero-content{display:flex;flex-direction:column;align-items:center;text-align:center;width:95%;max-width:1100px;margin:0 auto}
+.hero-content .eyebrow{color:var(--terra-soft);margin-bottom:1.1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(2.4rem,4.6vw,4.3rem);font-weight:400;line-height:1.1;letter-spacing:-.015em;margin-bottom:1.2rem;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.hero-title em{font-style:italic;color:var(--terra-soft)}
+.hero-sub{max-width:34rem;color:rgba(244,239,228,.84);font-size:1.08rem;margin-bottom:1.8rem}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;justify-content:center}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.18em;margin-bottom:-.18em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(14px);animation:word-reveal-mask .75s var(--reveal) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(14px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.js .hero-title:not(.split){visibility:hidden;animation:showLate 0s 2.5s forwards}
+@keyframes showLate{to{visibility:visible}}
+
+.hero-strip{margin-top:auto;padding-top:2.5rem;width:100%}
+.strip-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding:0 5px}
+.strip-title{font-family:var(--display);font-size:1.3rem;font-weight:400;letter-spacing:-.015em}
+.strip-title.quote{font-family:var(--serif);font-style:italic;color:var(--terra-soft)}
+.divider{border:none;height:1px;background:rgba(244,239,228,.24);margin:1.2rem 0;width:100%}
+.strip-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 5px}
+.strip-rating{flex:1;display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:rgba(244,239,228,.85)}
+.stars{display:inline-flex;gap:2px;color:#E9B04A}
+.stars svg{width:15px;height:15px}
+.strip-links{flex:2;display:flex;gap:2.4rem;justify-content:center}
+.strip-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em;transition:opacity .3s}
+.strip-links a:hover{opacity:.7}
+.strip-addr{flex:1;text-align:right;font-size:.95rem;color:rgba(244,239,228,.7)}
+.strip-addr a{text-decoration:none}
+
+.wordmark-wrap{width:100%;margin-top:1.2rem;overflow:hidden}
+.wordmark{font-family:var(--display);font-size:14vw;font-weight:400;color:var(--cream);letter-spacing:-.03em;line-height:1;white-space:nowrap;text-align:center;opacity:.95;pointer-events:none}
+.wordmark .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:1;padding-bottom:.08em}
+.wordmark .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(14px);animation:letter-reveal-mask .8s var(--reveal) forwards}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(14px)}25%{opacity:1}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+
+@media (max-width:900px){
+  .strip-links{display:none}
+}
+@media (max-width:600px){
+  .hero-inner{padding:92px 16px 14px}
+  .hero-media{height:58%}
+  .hero-fade{background:linear-gradient(to bottom,var(--ink) 0%,var(--ink) 40%,rgba(29,50,39,.25) 62%,rgba(29,50,39,0) 72%),linear-gradient(to top,rgba(20,36,28,.92) 0%,rgba(20,36,28,0) 34%)}
+  .hero-sub{font-size:1rem}
+  .hero-btn{padding:1rem 1.6rem;font-size:1rem}
+  .ghost{padding:.95rem 1.3rem}
+  .strip-top{flex-direction:column;align-items:flex-start;gap:.2rem}
+  .strip-title{font-size:1.1rem}
+  .strip-bottom{flex-direction:column;align-items:flex-start;gap:.4rem}
+  .strip-addr{text-align:left}
+}
+
+/* ---------- custom cursor ---------- */
+.glass-cursor-card,.cursor-ring-outline{display:none}
+@media (hover:hover) and (pointer:fine){
+  .glass-cursor-card,.cursor-ring-outline{display:block}
+}
+.glass-cursor-card{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(244,239,228,.10);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(244,239,228,.22);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.15);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),background .35s var(--ease),border-color .35s var(--ease)}
+.glass-cursor-card.active{opacity:1}
+.glass-cursor-card.dark-mode{background:rgba(29,50,39,.86);border-color:rgba(255,255,255,.08)}
+.cursor-card-text{font-family:var(--display);font-size:.8rem;font-weight:500;letter-spacing:.06em;color:#F0A27F;text-transform:uppercase;white-space:nowrap}
+.cursor-card-text .text-white{color:#fff}
+.cursor-ring-outline{position:fixed;top:0;left:0;width:44px;height:44px;border:1.5px solid rgba(244,239,228,.5);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--ease),border-color .4s ease}
+.cursor-ring-outline.active{opacity:1}
+.cursor-ring-outline.on-light{border-color:rgba(29,50,39,.45)}
+.cursor-ring-outline.expanded{border-color:rgba(196,99,62,.55)}
+
+/* ---------- reveal ---------- */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .55s var(--ease),transform .55s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about-copy .h2{margin:.9rem 0 1.2rem}
+.about-copy p{color:var(--muted);margin-bottom:1rem;max-width:34rem}
+.fb-quote{margin:1.6rem 0 0;padding:1.2rem 1.4rem;border-left:3px solid var(--terra);background:rgba(222,229,211,.6);border-radius:0 14px 14px 0;font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.5;color:var(--ink)}
+.fb-quote cite{display:block;margin-top:.6rem;font-family:var(--sans);font-style:normal;font-size:.85rem;color:var(--muted)}
+.about-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--sage-soft)}
+.about-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(3rem,6vw,4.5rem);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:1.6rem 1.2rem 1.5rem;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,4.4vw,3.6rem);letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+.stat span{display:block;font-size:.92rem;color:var(--muted);margin-top:.35rem}
+@media (max-width:860px){
+  .about-grid{grid-template-columns:1fr}
+  .about-photo{aspect-ratio:4/3}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+
+/* ---------- services ---------- */
+.services{background:var(--sage-soft)}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.svc-head .h2{margin-top:.8rem}
+.svc-head p{max-width:24rem;color:var(--muted);font-size:.98rem}
+.svc-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,4vw,3.5rem);align-items:start}
+.svc-photo{position:sticky;top:100px;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--sage)}
+.svc-photo img{width:100%;height:100%;object-fit:cover}
+.svc-photo figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(244,239,228,.94);border-radius:14px;padding:.85rem 1rem;font-size:.9rem;color:var(--ink);line-height:1.45}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;gap:1.2rem;padding:1.5rem 0;border-bottom:1px solid var(--line);align-items:start}
+.svc .num{font-family:var(--display);font-size:.95rem;color:var(--terra-deep);padding-top:.35rem}
+.svc h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.2vw,1.8rem);line-height:1.2;padding-bottom:.05em}
+.svc p{color:var(--muted);font-size:.98rem;margin-top:.3rem;max-width:30rem}
+.price{font-family:var(--display);font-size:1.35rem;font-weight:500;white-space:nowrap;text-align:right;padding-top:.2rem}
+.price small{display:block;font-family:var(--sans);font-size:.75rem;font-weight:400;color:var(--muted);letter-spacing:.04em}
+.sizes{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem}
+.sizes button{font-family:var(--sans);font-size:.88rem;padding:.5rem .95rem;border-radius:9999px;border:1px solid rgba(29,50,39,.3);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap;transition:all .2s}
+.sizes button[aria-pressed="true"]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.size-note{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.svc-foot{margin-top:1.6rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.svc-foot p{font-size:.88rem;color:var(--muted)}
+@media (max-width:860px){
+  .svc-grid{grid-template-columns:1fr}
+  .svc-photo{position:relative;top:0;aspect-ratio:16/11}
+}
+@media (max-width:560px){
+  .svc{grid-template-columns:2.2rem minmax(0,1fr);gap:.8rem}
+  .price{grid-column:2;text-align:left;padding-top:0}
+  .price small{display:inline;margin-left:.4rem}
+}
+
+/* ---------- what to expect ---------- */
+.expect-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.expect-intro .h2{margin:.8rem 0 1rem}
+.expect-photo{margin-top:2rem;border-radius:24px;overflow:hidden;aspect-ratio:5/4;position:relative;background:var(--sage-soft)}
+.expect-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover}
+.steps{list-style:none;counter-reset:s}
+.step{display:grid;grid-template-columns:3.6rem minmax(0,1fr);gap:1rem;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.step:first-child{border-top:1px solid var(--line)}
+.step .n{width:2.6rem;height:2.6rem;border-radius:50%;background:var(--ink);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:.9rem}
+.step h3{font-family:var(--display);font-weight:500;font-size:1.2rem;letter-spacing:-.01em;margin-bottom:.25rem}
+.step p{color:var(--muted);font-size:.98rem}
+.expect-note{font-size:.88rem;color:var(--muted);margin-top:1.2rem}
+@media (max-width:860px){.expect-grid{grid-template-columns:1fr}}
+
+/* ---------- band ---------- */
+.band{height:min(78vh,680px);min-height:440px;overflow:hidden;color:var(--cream)}
+.band img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;object-position:center 55%;will-change:transform}
+.band::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(20,36,28,.78) 0%,rgba(20,36,28,.15) 50%,rgba(20,36,28,0) 70%)}
+.band .wrap{position:relative;z-index:2;height:100%;display:flex;align-items:flex-end;padding-bottom:clamp(2rem,5vw,3.5rem)}
+.band-card{max-width:36rem}
+.band-card .h2{color:var(--cream);margin:.7rem 0 1rem}
+.band-card p{color:rgba(244,239,228,.88);margin-bottom:1.4rem}
+.band .eyebrow{color:var(--terra-soft)}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--cream-2)}
+.rev-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:end;margin-bottom:3rem}
+.rev-top .h2{margin-top:.8rem}
+.score{display:flex;gap:1.6rem;align-items:flex-end;flex-wrap:wrap}
+.score b{font-family:var(--display);font-weight:400;font-size:clamp(4rem,8vw,6rem);line-height:.95;letter-spacing:-.04em}
+.score .stars svg{width:20px;height:20px}
+.score p{color:var(--muted);font-size:.95rem;margin-top:.3rem}
+.rev-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:stretch}
+.rev-main{background:var(--ink);color:var(--cream);border-radius:26px;padding:clamp(1.8rem,4vw,3rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.rev-main blockquote{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.42}
+.who{font-size:.92rem;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.who strong{font-weight:500}
+.who span{opacity:.7}
+.rev-side{display:grid;grid-template-rows:auto auto 1fr;gap:1.2rem}
+.rev-card{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:1.5rem 1.6rem}
+.rev-card blockquote{font-family:var(--serif);font-size:1.2rem;line-height:1.45;margin-bottom:1rem}
+.rev-card .who span{opacity:.75}
+.rev-photo{border-radius:22px;overflow:hidden;min-height:220px;position:relative;background:var(--sage)}
+.rev-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fb-line{margin-top:1.6rem;font-size:.92rem;color:var(--muted)}
+.fb-line a{color:var(--terra-deep)}
+@media (max-width:860px){.rev-top,.rev-grid{grid-template-columns:1fr}.rev-side{grid-template-rows:auto}}
+
+/* ---------- faq ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.faq-side .h2{margin:.8rem 0 1.1rem}
+.faq-side p{color:var(--muted);margin-bottom:1.6rem}
+.faq-photo{border-radius:24px;overflow:hidden;aspect-ratio:1/1;background:var(--sage-soft)}
+.faq-photo img{width:100%;height:100%;object-fit:cover}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;font-family:var(--display);font-weight:500;font-size:1.15rem;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid rgba(29,50,39,.3);position:relative;transition:transform .3s var(--ease),background .3s}
+summary .pm::before,summary .pm::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
+summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s var(--ease)}
+details[open] summary .pm{background:var(--sage-soft)}
+details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
+details p{color:var(--muted);padding:0 2.5rem 1.4rem 0;max-width:40rem}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}.faq-photo{aspect-ratio:16/10}}
+
+/* ---------- area ---------- */
+.area{background:var(--sage-soft);padding:clamp(3.5rem,6vw,5rem) 0}
+.area-in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:2rem;align-items:center}
+.area .h2{font-size:clamp(1.8rem,3.2vw,2.6rem);margin-top:.7rem}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:0}
+.towns li{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.3;padding:.2rem 1.1rem .3rem 0;margin-right:1.1rem;border-right:1px solid rgba(29,50,39,.25)}
+.towns li:last-child{border-right:none}
+.towns li.home{color:var(--terra-deep);font-style:italic}
+.area-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
+@media (max-width:860px){.area-in{grid-template-columns:1fr}}
+
+/* ---------- visit & book ---------- */
+.visit{background:var(--ink);color:var(--cream)}
+.visit .eyebrow{color:var(--terra-soft)}
+.visit .h2{color:var(--cream);margin:.8rem 0 1rem}
+.visit .lead{color:rgba(244,239,228,.78)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,4vw,3.5rem);margin-top:2.6rem;align-items:start}
+.form{background:var(--cream);color:var(--ink);border-radius:26px;padding:clamp(1.5rem,3vw,2.4rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 1.1rem}
+.form h3{grid-column:1/-1;font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.2}
+.form .full{grid-column:1/-1}
+.form label{display:flex;flex-direction:column;gap:.4rem;font-size:.85rem;font-weight:500;letter-spacing:.02em;color:var(--ink)}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;font-size:1rem;color:var(--ink);background:#fff;border:1px solid rgba(29,50,39,.22);border-radius:12px;padding:.8rem .9rem;width:100%;min-height:48px;transition:border-color .2s,box-shadow .2s}
+.form textarea{min-height:96px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px rgba(196,99,62,.18)}
+.form .btn{justify-content:center;width:100%}
+.form .fine{grid-column:1/-1;font-size:.82rem;color:var(--muted);text-align:center}
+.info{display:flex;flex-direction:column;gap:1.2rem}
+.info-card{border:1px solid rgba(244,239,228,.18);border-radius:22px;padding:1.5rem 1.6rem;display:grid;gap:1rem}
+.info-row{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1rem;font-size:.98rem}
+.info-row dt{color:rgba(244,239,228,.6);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;padding-top:.15rem}
+.info-row dd a{text-decoration:none;border-bottom:1px solid rgba(244,239,228,.35)}
+.info-row dd a:hover{border-color:var(--terra-soft)}
+.map{border-radius:22px;overflow:hidden;height:300px;background:var(--ink-2)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.map-link{font-size:.92rem;color:var(--terra-soft)}
+@media (max-width:860px){.visit-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.form{grid-template-columns:1fr}.info-row{grid-template-columns:1fr;gap:.2rem}}
+
+/* ---------- footer (Loopstack strip) ---------- */
+.foot{background:#16271E;color:var(--cream);padding:clamp(3.5rem,6vw,5rem) 0 2rem}
+.foot .strip-top{padding:0}
+.foot .strip-title{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.foot .strip-bottom{padding:0}
+.foot-socials{flex:1;display:flex;gap:1.1rem;align-items:center}
+.social-icon{color:rgba(244,239,228,.6);display:inline-flex;transition:all .3s var(--ease)}
+.social-icon:hover{color:#fff;transform:translateY(-2px)}
+.foot-links{flex:2;display:flex;gap:2.4rem;justify-content:center;flex-wrap:wrap}
+.foot-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em}
+.foot-links a:hover{opacity:.7}
+.foot-copy{flex:1;text-align:right;font-size:.92rem;color:rgba(244,239,228,.5)}
+.foot-contact{margin-top:2.2rem;display:flex;gap:1.5rem 2.5rem;flex-wrap:wrap;font-size:.95rem;color:rgba(244,239,228,.75)}
+.foot-contact a{text-decoration:none;word-break:break-word}
+@media (max-width:700px){
+  .foot .strip-bottom{flex-direction:column;align-items:flex-start;gap:1.1rem}
+  .foot-links{justify-content:flex-start;gap:1.4rem}
+  .foot-copy{text-align:left}
+}
+
+/* ---------- preview pill ---------- */
+.pv{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:.5rem;max-width:min(320px,calc(100vw - 24px));background:rgba(29,50,39,.92);color:var(--cream);font-size:.72rem;line-height:1.35;padding:.45rem .5rem .45rem .8rem;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.2);transition:opacity .6s ease,transform .6s ease}
+.pv.hide{opacity:0;transform:translateY(8px);pointer-events:none}
+.pv button{flex:none;width:24px;height:24px;border-radius:50%;border:none;background:rgba(244,239,228,.16);color:var(--cream);font-size:15px;line-height:1;cursor:pointer}
+
+@media (prefers-reduced-motion:reduce){
+  .hero-media img{animation:none}
+  .hero-title .word-inner,.wordmark .letter-inner{animation:none;opacity:1;transform:none;filter:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap in">
+    <a class="logo" href="#top">The Grooming <i>Co.</i></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#groom">The groom</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="hdr-call" href="tel:+13343710950">(334) 371-0950</a>
+      <a class="hdr-book" href="#book">Book a groom</a>
+      <a class="hdr-callbtn" href="tel:+13343710950" aria-label="Call The Grooming Co."><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top" data-tone="dark">
+  <div class="hero-media" id="heroMedia">
+    <img src="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?auto=format&fit=crop&w=2000&q=80" alt="Small white dog being trimmed with scissors" fetchpriority="high">
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <canvas class="bubbles" id="bubbles" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="eyebrow">Full service pet salon in Greenville, Alabama</p>
+      <h1 class="hero-title">A calmer groom, <br> a happier dog.</h1>
+      <p class="hero-sub">Baths, haircuts and tidy ups from a team with over 15 years of experience in pet grooming, right on Luverne Hwy.</p>
+      <div class="hero-ctas">
+        <a class="hero-btn" href="#book"><span class="btn-text">Book a groom</span><span class="blinking-dot" aria-hidden="true"></span></a>
+        <a class="ghost" href="tel:+13343710950">Call (334) 371-0950</a>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <div class="strip-top">
+        <h2 class="strip-title">Groomed with care in Greenville</h2>
+        <h2 class="strip-title quote">Bathe. Brush. Repeat.</h2>
+      </div>
+      <hr class="divider">
+      <div class="strip-bottom">
+        <div class="strip-rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span>4.9 on Google from 37 reviews</div>
+        <nav class="strip-links" aria-label="Quick links">
+          <a href="#services">Services</a>
+          <a href="#groom">The groom</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <div class="strip-addr"><a href="https://www.google.com/maps/place/The+Grooming+Co./data=!4m7!3m6!1s0x888e3d473fad17a5:0x20f161da4ef98832!8m2!3d31.832302!4d-86.5895519!16s%2Fg%2F11ft4bvfgh!19sChIJpRetP0c9jogRMoj5Ttph8SA" target="_blank" rel="noopener">2198 Luverne Hwy, Greenville</a></div>
+      </div>
+    </div>
+    <div class="wordmark-wrap" id="wmWrap">
+      <p class="wordmark" id="wordmark" aria-hidden="true">Grooming Co.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about" data-tone="light">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="eyebrow rv">About the salon</p>
+        <h2 class="h2 rv" style="--d:.05s">Fresh, fluffy and <em>comfortable</em>, from nose to tail.</h2>
+        <p class="rv" style="--d:.1s">The Grooming Co. is a full service pet salon on Luverne Hwy, just outside downtown Greenville. Every visit is built around your dog: the coat, the temperament and the look you want to come home with.</p>
+        <p class="rv" style="--d:.12s">Book a quick bath and brush between haircuts, a full groom with a breed style or a simple short summer trim, or a gentle first visit for a new puppy.</p>
+        <blockquote class="fb-quote rv" style="--d:.15s">"The Grooming Co. is a full service pet salon, with over 15 years experience in pet grooming and pet needs. We look forward to serving you and your pets."<cite>From the salon's Facebook page</cite></blockquote>
+      </div>
+      <figure class="about-photo rv" style="--d:.1s">
+        <img data-par="0.04" src="https://images.unsplash.com/photo-1791714887477-c71786e32fba?auto=format&fit=crop&w=1100&q=80" alt="Fluffy cream pomeranian holding a toy bone on a black salon chair" loading="lazy">
+      </figure>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><b data-count="4.9" data-dec="1">4.9</b><span>Google rating</span></div>
+      <div class="stat"><b data-count="37">37</b><span>Google reviews</span></div>
+      <div class="stat"><b data-count="15" data-suffix="+">15+</b><span>Years of grooming experience</span></div>
+      <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>Recommend on Facebook (25 reviews)</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="services" data-tone="light">
+  <div class="wrap">
+    <div class="svc-head">
+      <div>
+        <p class="eyebrow rv">Services and sample prices</p>
+        <h2 class="h2 rv" style="--d:.05s">Baths, haircuts <em>and the little extras.</em></h2>
+      </div>
+      <p class="rv" style="--d:.1s">Sample prices for this preview. Final pricing depends on size, coat and condition, so call to confirm before your visit.</p>
+    </div>
+    <div class="svc-grid">
+      <figure class="svc-photo rv">
+        <img src="https://images.unsplash.com/photo-1611173622933-91942d394b04?auto=format&fit=crop&w=1000&q=80" alt="Brown pomeranian wrapped in a pink towel" loading="lazy">
+        <figcaption>Every groom starts with a warm bath and a soft towel dry before the brush out.</figcaption>
+      </figure>
+      <ol class="svc-list">
+        <li class="svc rv">
+          <span class="num">01</span>
+          <div><h3>Bath and brush</h3><p>Shampoo and conditioner, blow dry, full brush out, ears cleaned and nails trimmed. Great between haircuts.</p></div>
+          <div class="price">$35<small>from, sample</small></div>
+        </li>
+        <li class="svc rv">
+          <span class="num">02</span>
+          <div>
+            <h3>Full groom, by size</h3>
+            <p>Everything in the bath and brush plus a haircut: breed style, teddy face or a short summer cut.</p>
+            <div class="sizes" role="group" aria-label="Choose your dog's size">
+              <button type="button" data-price="55" data-note="Up to 20 lb, like a Yorkie or Shih Tzu" aria-pressed="true">Small</button>
+              <button type="button" data-price="70" data-note="21 to 50 lb, like a Cocker Spaniel or Schnauzer" aria-pressed="false">Medium</button>
+              <button type="button" data-price="85" data-note="51 to 90 lb, like a Doodle or Golden" aria-pressed="false">Large</button>
+              <button type="button" data-price="100" data-note="Over 90 lb, like a Newfoundland or Great Pyrenees" aria-pressed="false">Extra large</button>
+            </div>
+            <p class="size-note" id="sizeNote">Up to 20 lb, like a Yorkie or Shih Tzu</p>
+          </div>
+          <div class="price"><span id="groomPrice">$55</span><small>sample</small></div>
+        </li>
+        <li class="svc rv">
+          <span class="num">03</span>
+          <div><h3>Puppy intro</h3><p>A short, gentle first visit: a light bath, face and paw tidy, nail tips and lots of breaks so grooming feels normal.</p></div>
+          <div class="price">$30<small>sample</small></div>
+        </li>
+        <li class="svc rv">
+          <span class="num">04</span>
+          <div><h3>Nail trim</h3><p>A quick trim and smooth file for comfortable paws and quieter floors.</p></div>
+          <div class="price">$12<small>sample</small></div>
+        </li>
+        <li class="svc rv">
+          <span class="num">05</span>
+          <div><h3>De shedding treatment</h3><p>Conditioning treatment and a deep undercoat brush out for heavy shedders. Add to any bath or groom.</p></div>
+          <div class="price">$20<small>add on, sample</small></div>
+        </li>
+        <li class="svc rv">
+          <span class="num">06</span>
+          <div><h3>Teeth brushing</h3><p>A gentle brush with a dog safe paste for fresher breath at pickup.</p></div>
+          <div class="price">$10<small>add on, sample</small></div>
+        </li>
+      </ol>
+    </div>
+    <div class="svc-foot rv">
+      <a class="btn light" href="#book">Request a groom</a>
+      <p>Not sure what your dog needs? Call (334) 371-0950 and the team will help you choose.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec expect" id="groom" data-tone="light">
+  <div class="wrap expect-grid">
+    <div class="expect-intro">
+      <p class="eyebrow rv">What to expect</p>
+      <h2 class="h2 rv" style="--d:.05s">A full groom, <em>step by step.</em></h2>
+      <p class="lead rv" style="--d:.1s">No rushing and no surprises. Here is how a typical full groom goes, from drop off to the happy tail wag at pickup.</p>
+      <figure class="expect-photo rv" style="--d:.1s">
+        <img data-par="0.035" src="https://images.unsplash.com/photo-1638741280004-705bbded6ede?auto=format&fit=crop&w=1100&q=80" alt="Woman petting a dog on the nose" loading="lazy">
+      </figure>
+    </div>
+    <div>
+      <ol class="steps">
+        <li class="step rv"><span class="n">01</span><div><h3>Check in and a quick chat</h3><p>Tell us the look you want, how short to go and anything to know about skin, ears or nerves.</p></div></li>
+        <li class="step rv" style="--d:.04s"><span class="n">02</span><div><h3>Warm bath</h3><p>A gentle shampoo and conditioner picked for the coat, with ears cleaned along the way.</p></div></li>
+        <li class="step rv" style="--d:.08s"><span class="n">03</span><div><h3>Dry and brush out</h3><p>A careful blow dry and a full brush out to lift loose coat and work out tangles.</p></div></li>
+        <li class="step rv" style="--d:.12s"><span class="n">04</span><div><h3>Cut and finish</h3><p>Scissor and clipper work for the style you chose, then nails, a tidy face and neat paws.</p></div></li>
+        <li class="step rv" style="--d:.16s"><span class="n">05</span><div><h3>Pickup</h3><p>A call when your dog is ready, plus a few notes on the coat and when to come back.</p></div></li>
+      </ol>
+      <p class="expect-note rv">Sample walkthrough for this preview. Times vary by size and coat; a full groom often takes a few hours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" data-tone="dark" aria-label="Puppy intro">
+  <img data-par="0.08" src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=2000&q=80" alt="White shih tzu puppy running on grass" loading="lazy">
+  <div class="wrap">
+    <div class="band-card rv">
+      <p class="eyebrow">New puppy?</p>
+      <h2 class="h2">Start them young, <em style="color:var(--terra-soft)">and keep it fun.</em></h2>
+      <p>A puppy intro visit gets little ones used to the bath, the dryer and the table in short, gentle steps.</p>
+      <a class="btn terra" href="#book">Book a puppy intro</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews" data-tone="light">
+  <div class="wrap">
+    <div class="rev-top">
+      <div>
+        <p class="eyebrow rv">Reviews</p>
+        <h2 class="h2 rv" style="--d:.05s">Trusted with <em>precious fur babies.</em></h2>
+      </div>
+      <div class="score rv" style="--d:.1s">
+        <b>4.9</b>
+        <div>
+          <span class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span>
+          <p>37 Google reviews, 34 of them five star</p>
+        </div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-main rv">
+        <blockquote>"The staff were super friendly and had a great attitude about their work ethic. Chrissa is a really talented groomer. You can tell she has a passion for what she does. If your looking for a pet groomer who you can trust with your precious fur baby, this is the place for you."</blockquote>
+        <div class="who"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span><strong>PolarBear</strong><span>Google review</span></div>
+      </div>
+      <div class="rev-side">
+        <div class="rev-card rv" style="--d:.06s">
+          <blockquote>"Love love love the fluffy tail and head, her shedding will be so much less and she seems to be more comfy, I can only imagine w the summer heat coming!!"</blockquote>
+          <div class="who"><strong>Caroline Waite</strong><span>Google review</span></div>
+        </div>
+        <div class="rev-card rv" style="--d:.1s">
+          <blockquote>"Great service, great people!"</blockquote>
+          <div class="who"><span>Review highlight on Google Maps</span></div>
+        </div>
+        <figure class="rev-photo rv" style="--d:.12s">
+          <img src="https://images.unsplash.com/photo-1760750258977-c73e1b7f39fb?auto=format&fit=crop&w=900&q=80" alt="Two happy dogs wearing bandanas and sweaters" loading="lazy">
+        </figure>
+      </div>
+    </div>
+    <p class="fb-line rv">On Facebook, 100% of 25 reviewers recommend The Grooming Co. <a href="https://www.facebook.com/thegroomingco20/" target="_blank" rel="noopener">See the salon's Facebook page</a></p>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" data-tone="light">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <p class="eyebrow rv">FAQ</p>
+      <h2 class="h2 rv" style="--d:.05s">Good questions, <em>quick answers.</em></h2>
+      <p class="rv" style="--d:.1s">Sample answers for this preview. For anything specific to your dog, call the salon at (334) 371-0950.</p>
+      <figure class="faq-photo rv" style="--d:.1s">
+        <img src="https://images.unsplash.com/photo-1597595735781-6a57fb8e3e3d?auto=format&fit=crop&w=900&q=80" alt="Brown and white short coated dog" loading="lazy">
+      </figure>
+    </div>
+    <div class="faq-list rv" style="--d:.08s">
+      <details open>
+        <summary>How often should my dog be groomed?<span class="pm" aria-hidden="true"></span></summary>
+        <p>Most dogs with longer or curly coats do best every 4 to 8 weeks. Short coated dogs often need a bath, nail trim and de shedding brush out every month or two.</p>
+      </details>
+      <details>
+        <summary>How long does a full groom take?<span class="pm" aria-hidden="true"></span></summary>
+        <p>It depends on size, coat and how your dog handles the day. Plan on a few hours for a full groom; the salon will call as soon as your dog is ready for pickup.</p>
+      </details>
+      <details>
+        <summary>When can my puppy have a first groom?<span class="pm" aria-hidden="true"></span></summary>
+        <p>Once puppy shots are up to date, a short puppy intro visit is a great start. It keeps things calm and positive so future grooms are easy.</p>
+      </details>
+      <details>
+        <summary>Do I need vaccination records?<span class="pm" aria-hidden="true"></span></summary>
+        <p>Please bring current records or have your vet send them over before the first visit. Call ahead to confirm exactly what the salon needs.</p>
+      </details>
+      <details>
+        <summary>My dog gets nervous. Can you help?<span class="pm" aria-hidden="true"></span></summary>
+        <p>Yes. Let the team know at check in. Nervous dogs get a slower pace, extra breaks and plenty of patience, and a puppy intro style visit can help older dogs too.</p>
+      </details>
+      <details>
+        <summary>What are your hours?<span class="pm" aria-hidden="true"></span></summary>
+        <p>Google lists an opening time of 7:30 AM. Call (334) 371-0950 for full hours and the next open appointment.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="area" data-tone="light" aria-label="Service area">
+  <div class="wrap area-in">
+    <div>
+      <p class="eyebrow rv">Service area</p>
+      <h2 class="h2 rv" style="--d:.05s">Grooming dogs from Greenville <em>and the towns around it.</em></h2>
+    </div>
+    <div>
+      <ul class="towns rv" style="--d:.08s">
+        <li class="home">Greenville</li>
+        <li>Fort Deposit</li>
+        <li>Georgiana</li>
+        <li>Luverne</li>
+        <li>Pine Apple</li>
+        <li>Camden</li>
+      </ul>
+      <p class="area-note rv">The salon sits at 2198 Luverne Hwy in Greenville, an easy drive from nearby towns.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit" data-tone="dark">
+  <div class="wrap">
+    <p class="eyebrow rv">Visit and book</p>
+    <h2 class="h2 rv" style="--d:.05s">Book your dog's next groom.</h2>
+    <p class="lead rv" style="--d:.1s">Send a request by text and the salon will reply to confirm a time. Prefer to talk? Call (334) 371-0950.</p>
+    <div class="visit-grid">
+      <form class="form rv" id="book" novalidate>
+        <h3>Groom request</h3>
+        <label>Your name<input name="name" type="text" autocomplete="name" placeholder="First and last name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(334) 555 0123" required></label>
+        <label>Dog's name<input name="dog" type="text" placeholder="Biscuit"></label>
+        <label>Breed<input name="breed" type="text" placeholder="Shih Tzu, Doodle, mixed"></label>
+        <label>Size
+          <select name="size">
+            <option>Small, up to 20 lb</option>
+            <option>Medium, 21 to 50 lb</option>
+            <option>Large, 51 to 90 lb</option>
+            <option>Extra large, over 90 lb</option>
+          </select>
+        </label>
+        <label>Service
+          <select name="service">
+            <option>Full groom</option>
+            <option>Bath and brush</option>
+            <option>Puppy intro</option>
+            <option>Nail trim</option>
+            <option>De shedding treatment</option>
+            <option>Teeth brushing</option>
+          </select>
+        </label>
+        <label>Preferred day<input name="day" type="date"></label>
+        <label>Time of day
+          <select name="time">
+            <option>Morning</option>
+            <option>Midday</option>
+            <option>Afternoon</option>
+            <option>Any time</option>
+          </select>
+        </label>
+        <label class="full">Anything we should know?<textarea name="notes" placeholder="Coat condition, style you want, nerves, allergies"></textarea></label>
+        <div class="full"><button class="btn terra" type="submit">Text my request</button></div>
+        <p class="fine">Opens your messages app with a text to (334) 371-0950. Nothing is sent until you press send.</p>
+      </form>
+      <div class="info">
+        <dl class="info-card rv" style="--d:.06s">
+          <div class="info-row"><dt>Address</dt><dd>2198 Luverne Hwy<br>Greenville, AL 36037</dd></div>
+          <div class="info-row"><dt>Phone</dt><dd><a href="tel:+13343710950">(334) 371-0950</a></dd></div>
+          <div class="info-row"><dt>Email</dt><dd><a href="mailto:Thegroomco@gmail.com">Thegroomco@gmail.com</a></dd></div>
+          <div class="info-row"><dt>Hours</dt><dd>Opens at 7:30 AM. Call for full hours.</dd></div>
+          <div class="info-row"><dt>Facebook</dt><dd><a href="https://www.facebook.com/thegroomingco20/" target="_blank" rel="noopener">The Grooming Company</a></dd></div>
+        </dl>
+        <div class="map rv" style="--d:.1s">
+          <iframe title="Map to The Grooming Co., 2198 Luverne Hwy, Greenville, AL" src="https://maps.google.com/maps?q=2198%20Luverne%20Hwy%2C%20Greenville%2C%20AL%2036037&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a class="map-link rv" href="https://www.google.com/maps/place/The+Grooming+Co./data=!4m7!3m6!1s0x888e3d473fad17a5:0x20f161da4ef98832!8m2!3d31.832302!4d-86.5895519!16s%2Fg%2F11ft4bvfgh!19sChIJpRetP0c9jogRMoj5Ttph8SA" target="_blank" rel="noopener">Open The Grooming Co. on Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot" data-tone="dark">
+  <div class="wrap">
+    <div class="strip-top">
+      <h2 class="strip-title">Stay in touch</h2>
+      <h2 class="strip-title quote">Bathe. Brush. Repeat.</h2>
+    </div>
+    <hr class="divider">
+    <div class="strip-bottom">
+      <div class="foot-socials">
+        <a class="social-icon" href="https://www.facebook.com/thegroomingco20/" target="_blank" rel="noopener" aria-label="The Grooming Co. on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a class="social-icon" href="tel:+13343710950" aria-label="Call The Grooming Co."><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        <a class="social-icon" href="mailto:Thegroomco@gmail.com" aria-label="Email The Grooming Co."><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#groom">The groom</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#book">Book</a>
+      </nav>
+      <div class="foot-copy">© 2026 The Grooming Co.</div>
+    </div>
+    <div class="foot-contact">
+      <span>2198 Luverne Hwy, Greenville, AL 36037</span>
+      <a href="tel:+13343710950">(334) 371-0950</a>
+      <a href="mailto:Thegroomco@gmail.com">Thegroomco@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<div id="cursor-ring" class="cursor-ring-outline" aria-hidden="true"></div>
+<div id="glass-card" class="glass-cursor-card" aria-hidden="true"><span class="cursor-card-text"><span class="text-white">Book</span> a groom</span></div>
+
+<div class="pv" id="pv" role="note"><span>Preview built by Diland for The Grooming Co. Some details are sample content.</span><button type="button" id="pvX" aria-label="Close preview note">×</button></div>
+
+<script type="module">
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- preview pill: auto hide ---- */
+const pv = document.getElementById('pv');
+document.getElementById('pvX').addEventListener('click', () => pv.classList.add('hide'));
+setTimeout(() => pv.classList.add('hide'), 6000);
+
+/* ---- header ---- */
+const hdr = document.getElementById('hdr');
+const onHdr = () => hdr.classList.toggle('scrolled', window.scrollY > 0);
+onHdr();
+addEventListener('scroll', onHdr, { passive: true });
+
+/* ---- hero headline: word reveal ---- */
+const heroTitle = document.querySelector('.hero-title');
+if (heroTitle) {
+  const parts = heroTitle.innerHTML.split(/(\s+|<br\s*\/?>)/i);
+  heroTitle.innerHTML = '';
+  let i = 0;
+  parts.forEach(part => {
+    if (part === '') return;
+    if (part.trim() === '') { heroTitle.appendChild(document.createTextNode(' ')); return; }
+    if (part.toLowerCase().startsWith('<br')) { heroTitle.appendChild(document.createElement('br')); return; }
+    const w = document.createElement('span'); w.className = 'word-wrapper';
+    const inner = document.createElement('span'); inner.className = 'word-inner';
+    inner.textContent = part;
+    inner.style.animationDelay = `${0.15 + i * 0.06}s`;
+    i++;
+    w.appendChild(inner); heroTitle.appendChild(w);
+  });
+  heroTitle.classList.add('split');
+}
+
+/* ---- giant wordmark: letter reveal + fit to width ---- */
+const wm = document.getElementById('wordmark');
+const wmWrap = document.getElementById('wmWrap');
+if (wm) {
+  const text = wm.textContent.trim();
+  wm.innerHTML = '';
+  [...text].forEach((ch, idx) => {
+    const w = document.createElement('span'); w.className = 'letter-wrapper';
+    const inner = document.createElement('span'); inner.className = 'letter-inner';
+    inner.textContent = ch === ' ' ? '\u00A0' : ch;
+    inner.style.animationDelay = `${0.25 + idx * 0.045}s`;
+    w.appendChild(inner); wm.appendChild(w);
+  });
+}
+const fitWordmark = () => {
+  if (!wm || !wmWrap) return;
+  wm.style.fontSize = '100px';
+  wm.style.display = 'inline-block';
+  const natural = wm.scrollWidth;
+  const avail = wmWrap.clientWidth - 4;
+  wm.style.display = '';
+  if (natural > 0) wm.style.fontSize = `${Math.min(100 * avail / natural, window.innerHeight * 0.3)}px`;
+};
+fitWordmark();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitWordmark);
+addEventListener('resize', fitWordmark);
+
+/* ---- scroll reveals ---- */
+const rvs = [...document.querySelectorAll('.rv')];
+if ('IntersectionObserver' in window && !reduce) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  rvs.forEach(el => io.observe(el));
+} else {
+  rvs.forEach(el => el.classList.add('in'));
+}
+/* hard safety: never leave anything hidden */
+setTimeout(() => rvs.forEach(el => el.classList.add('in')), 6000);
+
+/* ---- count up (real values already in HTML) ---- */
+const counters = [...document.querySelectorAll('[data-count]')];
+const runCount = el => {
+  const end = parseFloat(el.dataset.count);
+  const dec = parseInt(el.dataset.dec || '0', 10);
+  const suf = el.dataset.suffix || '';
+  const dur = 900;
+  const t0 = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - t0) / dur);
+    const v = end * (1 - Math.pow(1 - p, 3));
+    el.textContent = v.toFixed(dec) + suf;
+    if (p < 1) requestAnimationFrame(tick); else el.textContent = end.toFixed(dec) + suf;
+  };
+  requestAnimationFrame(tick);
+};
+if ('IntersectionObserver' in window && !reduce) {
+  const cio = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { runCount(e.target); cio.unobserve(e.target); } });
+  }, { threshold: 0.6 });
+  counters.forEach(el => cio.observe(el));
+}
+
+/* ---- full groom size toggle ---- */
+const sizeBtns = [...document.querySelectorAll('.sizes button')];
+const groomPrice = document.getElementById('groomPrice');
+const sizeNote = document.getElementById('sizeNote');
+sizeBtns.forEach(b => b.addEventListener('click', () => {
+  sizeBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  groomPrice.textContent = `$${b.dataset.price}`;
+  sizeNote.textContent = b.dataset.note;
+}));
+
+/* ---- parallax (overscanned images only) ---- */
+const heroImg = document.querySelector('#heroMedia img');
+const parEls = [...document.querySelectorAll('[data-par]')];
+let parTick = false;
+const parallax = () => {
+  parTick = false;
+  const vh = window.innerHeight;
+  parEls.forEach(img => {
+    const r = img.parentElement.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > vh) return;
+    const k = parseFloat(img.dataset.par);
+    const c = (r.top + r.height / 2 - vh / 2);
+    img.style.transform = `translate3d(0, ${(-c * k).toFixed(1)}px, 0)`;
+  });
+  if (heroImg) {
+    const y = Math.min(window.scrollY, vh);
+    heroImg.parentElement.style.transform = `translate3d(0, ${(y * 0.18).toFixed(1)}px, 0)`;
+  }
+};
+if (!reduce) {
+  addEventListener('scroll', () => { if (!parTick) { parTick = true; requestAnimationFrame(parallax); } }, { passive: true });
+  parallax();
+}
+
+/* ---- booking form: open a text to the salon ---- */
+const form = document.getElementById('book');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(form);
+  const name = (f.get('name') || '').toString().trim();
+  const phone = (f.get('phone') || '').toString().trim();
+  if (!name || !phone) {
+    form.elements.namedItem(name ? 'phone' : 'name').focus();
+    return;
+  }
+  const lines = [
+    'Hi, I would like to book a groom at The Grooming Co.',
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    f.get('dog') ? `Dog: ${f.get('dog')}` : '',
+    f.get('breed') ? `Breed: ${f.get('breed')}` : '',
+    `Size: ${f.get('size')}`,
+    `Service: ${f.get('service')}`,
+    f.get('day') ? `Preferred day: ${f.get('day')}` : '',
+    `Time of day: ${f.get('time')}`,
+    f.get('notes') ? `Notes: ${f.get('notes')}` : ''
+  ].filter(Boolean).join('\n');
+  window.location.href = `sms:+13343710950?&body=${encodeURIComponent(lines)}`;
+});
+
+/* ---- hero bubbles (canvas 2D, decorative) ---- */
+const cv = document.getElementById('bubbles');
+const hero = document.getElementById('top');
+if (cv && cv.getContext && !reduce) {
+  const ctx = cv.getContext('2d');
+  let W = 0, H = 0, dpr = 1, bubbles = [], running = true;
+  const resize = () => {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  const make = initial => ({
+    x: Math.random() * W,
+    y: initial ? H * (0.35 + Math.random() * 0.65) : H + 30,
+    r: 4 + Math.random() * 16,
+    s: 0.15 + Math.random() * 0.4,
+    w: Math.random() * Math.PI * 2,
+    a: 0.18 + Math.random() * 0.25
+  });
+  resize();
+  const count = W < 600 ? 10 : 20;
+  for (let i = 0; i < count; i++) bubbles.push(make(true));
+  addEventListener('resize', resize);
+  new IntersectionObserver(es => { running = es[0].isIntersecting; if (running) requestAnimationFrame(draw); }).observe(hero);
+  function draw() {
+    if (!running) return;
+    ctx.clearRect(0, 0, W, H);
+    for (const b of bubbles) {
+      b.y -= b.s; b.w += 0.01;
+      const x = b.x + Math.sin(b.w) * 8;
+      const fade = Math.min(1, Math.max(0, (b.y - H * 0.2) / (H * 0.25)));
+      if (b.y < -40 || fade <= 0) Object.assign(b, make(false));
+      const g = ctx.createRadialGradient(x - b.r * 0.35, b.y - b.r * 0.35, b.r * 0.1, x, b.y, b.r);
+      g.addColorStop(0, `rgba(255,255,255,${0.5 * b.a * fade})`);
+      g.addColorStop(0.7, `rgba(222,229,211,${0.06 * fade})`);
+      g.addColorStop(1, `rgba(235,194,173,${0.35 * b.a * fade})`);
+      ctx.beginPath(); ctx.arc(x, b.y, b.r, 0, Math.PI * 2);
+      ctx.fillStyle = g; ctx.fill();
+      ctx.strokeStyle = `rgba(244,239,228,${0.45 * b.a * fade})`; ctx.lineWidth = 1; ctx.stroke();
+    }
+    requestAnimationFrame(draw);
+  }
+}
+
+/* ---- custom cursor: ring + lagging glass pill ---- */
+const glassCard = document.getElementById('glass-card');
+const cursorRing = document.getElementById('cursor-ring');
+if (glassCard && cursorRing && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  let mouseX = innerWidth / 2, mouseY = innerHeight / 2;
+  let cardX = mouseX, cardY = mouseY;
+  let first = true, scale = 0, targetScale = 0, overUI = false, toneCheck = 0;
+  const interactive = 'a, button, input, select, textarea, summary, label, iframe';
+  document.addEventListener('mousemove', e => {
+    mouseX = e.clientX; mouseY = e.clientY;
+    if (first) {
+      cardX = mouseX; cardY = mouseY; first = false;
+      glassCard.classList.add('active'); cursorRing.classList.add('active');
+    }
+    overUI = !!(e.target.closest && e.target.closest(interactive));
+    cursorRing.classList.toggle('expanded', overUI);
+    targetScale = overUI ? 0 : 1;
+  });
+  document.addEventListener('mouseleave', () => { targetScale = 0; });
+  document.addEventListener('mouseenter', () => { if (!overUI) targetScale = 1; });
+  const loop = () => {
+    cardX += (mouseX - cardX) * 0.08;
+    cardY += (mouseY - cardY) * 0.08;
+    scale += (targetScale - scale) * 0.15;
+    if (++toneCheck % 8 === 0) {
+      const el = document.elementFromPoint(mouseX, mouseY);
+      const sec = el && el.closest('[data-tone]');
+      const light = !!(sec && sec.dataset.tone === 'light');
+      glassCard.classList.toggle('dark-mode', light);
+      cursorRing.classList.toggle('on-light', light);
+    }
+    const ringScale = overUI ? 1.6 : scale;
+    glassCard.style.transform = `translate3d(${cardX}px, ${cardY}px, 0) translate(-50%, -50%) scale(${scale})`;
+    cursorRing.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%) scale(${ringScale})`;
+    requestAnimationFrame(loop);
+  };
+  loop();
+}
+</script>
+</body>
+</html>

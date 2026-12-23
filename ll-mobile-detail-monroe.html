@@ -353,6 +353,27 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
   .rv,.fr,.hin{transition:none!important;opacity:1!important;transform:none!important;filter:none!important}
   .mq-t{animation:none}
 }
+
+/* balance the hand wash columns: photo fills down to the end of the right column */
+@media(min-width:1024px){
+  #drop .grid12{align-items:stretch}
+  #drop .grid12>div:first-child{display:flex;flex-direction:column}
+  #drop .st-ph{aspect-ratio:auto;flex:1 1 auto;min-height:280px}
+  #drop .st-ph img{position:absolute;inset:0}
+  .rev{align-items:stretch}
+  .rev-l{display:flex;flex-direction:column}
+  .rev-l .ph{aspect-ratio:auto;flex:1 1 auto;min-height:240px}
+  .rev-l .ph img{position:absolute;inset:0}
+}
+#reviews{padding-bottom:40px}
+@media(min-width:768px){#reviews{padding-bottom:48px}}
+/* phones: stronger scrim behind the hero text */
+@media(max-width:767px){
+  .hero-fallback::after{background:linear-gradient(180deg,rgba(6,13,12,.5) 0%,rgba(6,13,12,.5) 28%,rgba(6,13,12,.86) 52%,rgba(6,13,12,.96) 72%,rgba(6,13,12,.98) 100%)}
+  #hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:78%;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(6,13,12,0) 0%,rgba(6,13,12,.7) 38%,rgba(6,13,12,.9) 100%)}
+  .hero-row{position:relative;z-index:1}
+  .h1 em{background:linear-gradient(100deg,#ffffff 0%,#e4eef4 55%,#a9d8ff 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
+}
 </style>
 </head>
 <body>
@@ -416,7 +437,6 @@ footer{position:relative;z-index:10;background:#050a09;color:#fff;border-radius:
     <div class="hero-r hin" style="--d:.45s">
       <p>Interior and exterior detailing that comes to you. We roll up to your driveway or office in Monroe and nearby towns and leave your car looking sharp.</p>
       <div class="rate"><span class="stars" aria-hidden="true"><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg></span>4.9 on Google from 63 reviews</div>
-      <div class="credit">© 2026 L&amp;L Mobile Detail</div>
       <div class="cue gl-only"><svg class="ic sm"><use href="#i-down"/></svg>Scroll</div>
     </div>
   </div>
