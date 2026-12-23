@@ -53,7 +53,7 @@ h1,h2,h3{overflow-wrap:break-word}
 .bgs i:nth-child(3){background:radial-gradient(circle at center,#ffffff 0%,#f0f8e6 38%,#c9e7ac 100%)}
 .bgs i:nth-child(4){background:var(--sand)}
 .bgs[data-s="0"] i:nth-child(1),.bgs[data-s="1"] i:nth-child(2),.bgs[data-s="2"] i:nth-child(3),.bgs[data-s="3"] i:nth-child(4){opacity:1}
-.bgs .fb{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(243,235,220,.2) 0%,rgba(243,235,220,.5) 55%,rgba(243,235,220,.96) 100%),url("https://images.unsplash.com/photo-1773917735999-2a89191afc55?auto=format&fit=crop&w=1800&q=80") center/cover}
+.bgs .fb{position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,rgba(243,235,220,.55) 0%,rgba(243,235,220,.35) 30%,rgba(243,235,220,.6) 58%,rgba(243,235,220,.96) 100%),url("https://images.unsplash.com/photo-1781797221329-c3d083ab6d99?auto=format&fit=crop&w=1800&q=80") center/cover}
 .nogl .bgs .fb{opacity:1}
 .nogl .bgs[data-s="1"] .fb,.nogl .bgs[data-s="2"] .fb,.nogl .bgs[data-s="3"] .fb{opacity:0}
 .field{position:fixed;inset:0;z-index:0;pointer-events:none}
@@ -71,7 +71,7 @@ h1,h2,h3{overflow-wrap:break-word}
 .ld-ct{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;font-weight:700;color:var(--lawnd);font-variant-numeric:tabular-nums}
 
 /* header */
-.top{position:fixed;top:0;left:0;right:0;width:100%;z-index:80;height:6rem;padding:0 3rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid transparent;transition:background-color .3s,border-color .3s,box-shadow .3s,height .3s}
+.top{position:fixed;top:0;left:0;right:0;width:100%;z-index:80;height:6rem;padding:0 3rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s,height .3s}
 .top.scrolled{background:#f3ebdc;border-bottom-color:#ddd0b6;box-shadow:0 8px 24px -14px rgba(38,38,36,.35);height:4.8rem}
 .hdr-in{opacity:0;transform:translateY(-16px);transition:opacity .8s var(--eo),transform .8s var(--eo)}
 .ready .hdr-in{opacity:1;transform:none}
@@ -408,6 +408,14 @@ h1,h2,h3{overflow-wrap:break-word}
   .mail{font-size:.85rem;padding-left:1rem}
   .fnote{padding-bottom:3.5rem}
 }
+
+/* QA fixes */
+.bh .lbl{margin-left:0;max-width:none;font-size:.7rem;line-height:normal;color:var(--lawnd);font-weight:500}
+.how .bh .lbl{color:var(--clip)}
+@media (min-width:900px){.nogl #shape{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:3rem}.nogl #shape .bot{align-self:center;max-width:none;text-align:left}.nogl #shape .bot .ng-ph{margin-left:0;max-width:none}}
+.nogl #drop,.nogl #shape,.nogl #release{padding-top:4.5rem;padding-bottom:4.5rem}
+@media (max-width:899px){.nogl #drop,.nogl #shape,.nogl #release{padding-top:3.5rem;padding-bottom:3.5rem}}
+.nogl .blk.first{padding-top:3.5rem}
 </style>
 </head>
 <body>
@@ -477,7 +485,7 @@ h1,h2,h3{overflow-wrap:break-word}
   <div class="bot pe">
     <p class="p-sec rvb" data-rv style="--d:120ms">Out of an overgrown yard comes a shape you picked: crisp bed lines, fresh mulch, hedges squared off and plants where they will thrive. <span class="gl-only">Move your cursor through the leaf and watch it scatter and settle back.</span></p>
     <span class="swipe rvb gl-only" data-rv style="--d:220ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/></svg>Swipe through it</span>
-    <figure class="ng-ph"><img loading="lazy" src="https://images.unsplash.com/photo-1784641337536-329644723325?auto=format&fit=crop&w=1000&q=80" alt="Lush green hedge in front of a house"></figure>
+    <figure class="ng-ph"><img loading="lazy" src="https://images.unsplash.com/photo-1777428762767-e3a797da389a?auto=format&fit=crop&w=1000&q=80" alt="Front yard with rounded shrubs, a mulched bed and a red azalea"></figure>
   </div>
 </section>
 
@@ -507,8 +515,8 @@ h1,h2,h3{overflow-wrap:break-word}
       <article class="sv s2" data-rv style="--d:60ms"><img loading="lazy" src="https://images.unsplash.com/photo-1622624583624-72e63171447c?auto=format&fit=crop&w=1000&q=80" alt="Neatly edged green grass beside a concrete path"><span class="tag">from $15</span><span class="no">02</span><h3>Edging and trimming</h3><p>Sharp lines along walks, drives and beds. Trimmed around fences, posts and trees.</p></article>
       <article class="sv s3" data-rv style="--d:120ms"><img loading="lazy" src="https://images.unsplash.com/photo-1634081727680-fa43e3237d5a?auto=format&fit=crop&w=1000&q=80" alt="Red rake lying on a pile of fallen leaves"><span class="tag">from $120</span><span class="no">03</span><h3>Leaf cleanup</h3><p>Leaves raked, blown and hauled off the property, not just pushed to the curb.</p></article>
       <article class="sv s4" data-rv><img loading="lazy" src="https://images.unsplash.com/photo-1740822399239-6f0eb5cabc76?auto=format&fit=crop&w=800&q=80" alt="Flowers blooming in a freshly mulched garden bed"><span class="tag">from $65</span><span class="no">04</span><h3>Mulch and flower beds</h3><p>Weeds out, fresh mulch down.</p></article>
-      <article class="sv s5" data-rv style="--d:60ms"><img loading="lazy" src="https://images.unsplash.com/photo-1788610830488-1343095c571c?auto=format&fit=crop&w=800&q=80" alt="Person on a ladder trimming a tall green hedge"><span class="tag">from $75</span><span class="no">05</span><h3>Hedge trimming</h3><p>Shrubs shaped and cleaned up.</p></article>
-      <article class="sv s6" data-rv style="--d:120ms"><img loading="lazy" src="https://images.unsplash.com/photo-1763732482274-e31b63665beb?auto=format&fit=crop&w=800&q=80" alt="Two people working in a yard as autumn leaves fall"><span class="tag">from $150</span><span class="no">06</span><h3>Seasonal cleanups</h3><p>Spring and fall resets.</p></article>
+      <article class="sv s5" data-rv style="--d:60ms"><img loading="lazy" src="https://images.unsplash.com/photo-1543309959-4d45288d1629?auto=format&fit=crop&crop=right&w=800&h=760&q=80" alt="Hedge trimmer blade shaping a round green shrub"><span class="tag">from $75</span><span class="no">05</span><h3>Hedge trimming</h3><p>Shrubs shaped and cleaned up.</p></article>
+      <article class="sv s6" data-rv style="--d:120ms"><img loading="lazy" src="https://images.unsplash.com/photo-1733286125300-b4c5563295ad?auto=format&fit=crop&w=800&q=80" alt="Worker clearing fallen leaves from a lawn with a backpack blower"><span class="tag">from $150</span><span class="no">06</span><h3>Seasonal cleanups</h3><p>Spring and fall resets.</p></article>
       <article class="sv s7" data-rv style="--d:180ms"><img loading="lazy" src="https://images.unsplash.com/photo-1710666184386-9f42d0227237?auto=format&fit=crop&w=800&q=80" alt="Gloved hands planting flowers in fresh soil"><span class="tag">from $500</span><span class="no">07</span><h3>Landscaping installs</h3><p>New beds, shrubs and plants.</p></article>
     </div>
   </div>

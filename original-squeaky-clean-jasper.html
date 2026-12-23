@@ -42,7 +42,7 @@ h1,h2,h3{overflow-wrap:break-word}
 .note{font-size:.82rem;color:var(--muted)}
 
 /* ---------- Header ---------- */
-.site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background .3s ease,box-shadow .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.site-header{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:box-shadow .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
 .site-header.scrolled{background:#FFFFFF;border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(7,28,41,.08)}
 .head-in{width:min(1320px,calc(100% - 40px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
 .brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);white-space:nowrap}
@@ -309,6 +309,10 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
   .step{grid-template-columns:52px minmax(0,1fr)}
   .step-n{font-size:2.1rem}
 }
+
+/* QA fixes */
+.foot-title.quote,.band-title.quote{background:none}
+.section{padding:clamp(52px,6vw,84px) 0}
 </style>
 </head>
 <body>
@@ -392,7 +396,7 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
         </div>
       </article>
       <article class="svc big rv">
-        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1792119729885-651f6f2e7c84?auto=format&fit=crop&w=1200&q=80" alt="Person wiping a window with a yellow cloth from inside a building" loading="lazy"></div>
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1737372842504-260e65e0eeab?auto=format&fit=crop&crop=left&w=1000&h=1000&q=80" alt="Person wiping a window with a yellow cloth inside a bright home" loading="lazy"></div>
         <div class="svc-body">
           <span class="svc-num">02</span>
           <h3>Screens and tracks</h3>
@@ -401,7 +405,7 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
         </div>
       </article>
       <article class="svc rv">
-        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1728721529009-bfaab6fcc8e6?auto=format&fit=crop&w=900&q=80" alt="House with many windows surrounded by trees" loading="lazy"></div>
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1598654797939-407635ee99b1?auto=format&fit=crop&w=900&q=80" alt="Two story home with clean green siding, white trim and a front porch" loading="lazy"></div>
         <div class="svc-body">
           <span class="svc-num">03</span>
           <h3>Soft wash house washing</h3>
@@ -410,7 +414,7 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
         </div>
       </article>
       <article class="svc rv">
-        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1792512519713-2acdf8710996?auto=format&fit=crop&w=900&q=80" alt="Water running freely from a dark metal gutter against a pale sky" loading="lazy"></div>
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1784932328948-84764ab7924e?auto=format&fit=crop&w=900&h=700&q=80" alt="Brown shingle roof with a gutter and downspout under tall green trees" loading="lazy"></div>
         <div class="svc-body">
           <span class="svc-num">04</span>
           <h3>Gutter cleaning</h3>
@@ -419,7 +423,7 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
         </div>
       </article>
       <article class="svc rv">
-        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1771531072574-af6ed6b954c0?auto=format&fit=crop&w=900&q=80" alt="High gloss floor reflecting rows of overhead lights" loading="lazy"></div>
+        <div class="svc-photo"><img src="https://images.unsplash.com/photo-1652305461546-bf0a76934433?auto=format&fit=crop&w=900&q=80" alt="Close up of a grey speckled flake floor finish" loading="lazy"></div>
         <div class="svc-body">
           <span class="svc-num">05</span>
           <h3>Garage floor epoxy</h3>
@@ -448,8 +452,8 @@ form.qf{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--l
     </div>
     <div class="rv">
       <div class="compare" id="compare" style="--x:50%">
-        <img src="https://images.unsplash.com/photo-1710883734891-93709398496d?auto=format&fit=crop&w=1400&q=80" alt="Bedroom with a large clean window looking out at the mountains" loading="lazy">
-        <div class="hazy" aria-hidden="true"><img src="https://images.unsplash.com/photo-1710883734891-93709398496d?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"><div class="film"></div></div>
+        <img src="https://images.unsplash.com/photo-1632518741173-9c2d8e962704?auto=format&fit=crop&w=1400&q=80" alt="Open window looking out over forested blue mountain ridges" loading="lazy">
+        <div class="hazy" aria-hidden="true"><img src="https://images.unsplash.com/photo-1632518741173-9c2d8e962704?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"><div class="film"></div></div>
         <div class="handle" aria-hidden="true"></div>
         <span class="tag l">Before</span><span class="tag r">After</span>
         <input type="range" min="0" max="100" value="50" aria-label="Drag to compare hazy glass and clean glass">
