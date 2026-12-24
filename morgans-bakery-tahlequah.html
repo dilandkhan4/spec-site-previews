@@ -28,7 +28,7 @@
 html,body{overflow-x:clip}
 html{scroll-behavior:auto}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12;margin:0 0 .5em;color:var(--brown);overflow-wrap:break-word}
 h2{font-size:clamp(30px,4.4vw,48px)}
@@ -52,18 +52,19 @@ p{margin:0 0 1em}
 .nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--brown)}
 .nav a:hover{color:var(--red);text-decoration:underline;text-underline-offset:4px}
 .top .btn{min-height:42px;padding:8px 16px;font-size:15px}
+.nav a.btn-red,.nav a.btn-red:hover{color:var(--cream);text-decoration:none}
 
 /* hero */
 .hero{background:var(--red);color:var(--cream)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:48px 0 56px}
 .hero h1{color:var(--cream);font-size:clamp(44px,6.6vw,84px);font-weight:900;letter-spacing:-.01em;margin-bottom:.25em}
 .since{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.6vw,30px);color:var(--butter);margin-bottom:18px}
 .hero p.lede{font-size:clamp(17px,1.6vw,19px);max-width:34em;color:#f4e6d3}
 .hero .phone{display:inline-block;font-family:var(--serif);font-weight:700;font-size:clamp(26px,3vw,34px);color:var(--cream);text-decoration:none;margin:6px 0 20px;border-bottom:2px solid var(--butter)}
 .hero .btns{display:flex;flex-wrap:wrap;gap:12px}
 .hero .facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(247,240,225,.35);font-size:15px;color:#f1dfca}
-.snap{background:var(--paper);padding:12px 12px 14px;transform:rotate(1.2deg);box-shadow:0 2px 0 rgba(0,0,0,.15)}
-.snap img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.snap{background:var(--paper);padding:12px 12px 14px;transform:rotate(1.2deg);box-shadow:0 2px 0 rgba(0,0,0,.15);width:100%;max-width:460px;justify-self:end;margin:0}
+.snap img{width:100%;aspect-ratio:4/5;max-height:min(62vh,560px);object-fit:cover;object-position:center 40%}
 .snap figcaption{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:15px;padding-top:9px;text-align:center}
 
 /* tiger cookie */
@@ -105,7 +106,7 @@ p{margin:0 0 1em}
 .board td:last-child{text-align:right;font-family:var(--serif);font-weight:700;color:var(--brown);white-space:nowrap;padding-left:14px}
 .board td span{display:block;font-size:14.5px;color:var(--muted)}
 .board .item{font-weight:700;color:var(--brown)}
-.board .foot{grid-column:1/-1;text-align:center;font-family:var(--serif);font-style:italic;color:var(--muted);margin:4px 0 0}
+.board .board-note{grid-column:1/-1;text-align:center;font-family:var(--serif);font-style:italic;color:var(--muted);margin:4px 0 0}
 
 /* orders */
 .orders{background:var(--brown);color:#efe3d0}
@@ -207,7 +208,7 @@ form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
 @media (max-width:980px){
   .hero .wrap,.tiger .wrap,.visit .grid,.order .wrap,.faq .wrap{grid-template-columns:1fr}
   .hero .wrap{gap:36px;padding:48px 0 56px}
-  .snap{max-width:520px;transform:rotate(.8deg)}
+  .snap{max-width:520px;justify-self:start;transform:rotate(.8deg)}
   .snap img{aspect-ratio:4/3}
   .orders .split{grid-template-columns:1fr;min-height:0}
   .orders .pic{min-height:340px}
@@ -275,7 +276,7 @@ form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
       </div>
     </div>
     <figure class="snap">
-      <img src="https://images.unsplash.com/photo-1773492136203-7d3decae79aa?auto=format&fit=crop&w=1000&q=80" alt="Trays of assorted donuts in a glass bakery case" width="1000" height="1250" fetchpriority="high">
+      <img src="https://images.unsplash.com/photo-1793093396046-f8822bf15fd9?auto=format&fit=crop&w=900&q=80" alt="Rows of glazed, iced and sprinkled donuts on the shelves of a bakery case" width="900" height="1125" fetchpriority="high">
       <figcaption>The morning case</figcaption>
     </figure>
   </div>
@@ -324,7 +325,7 @@ form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
       <p>The bakery case fills up early and the coffee is always on. This is a sample of a regular morning at the counter.</p>
     </div>
     <div class="strip fade">
-      <img src="https://images.unsplash.com/photo-1543876604-b8ac0e7ded00?auto=format&fit=crop&w=1200&q=80" alt="Fresh glazed doughnuts on a baking tray" loading="lazy" width="1200" height="700">
+      <img src="https://images.unsplash.com/photo-1543876604-b8ac0e7ded00?auto=format&fit=crop&w=1200&q=80" alt="Sugared jelly donuts and rolls on bakery trays" loading="lazy" width="1200" height="700">
       <img src="https://images.unsplash.com/photo-1674724199009-fbea5cce61df?auto=format&fit=crop&w=900&q=80" alt="A pan of fresh cinnamon rolls" loading="lazy" width="900" height="700">
     </div>
     <div class="board fade">
@@ -352,7 +353,7 @@ form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
           <tr><td class="item">Box of joe<span>Coffee for the office, about 10 cups</span></td><td>$16.00</td></tr>
         </table>
       </div>
-      <p class="foot">Sample menu. What is in the case changes by the day, so call ahead for something special.</p>
+      <p class="board-note">Sample menu. What is in the case changes by the day, so call ahead for something special.</p>
     </div>
   </div>
 </section>
@@ -360,7 +361,7 @@ form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
 <section class="orders" id="orders">
   <div class="split">
     <div class="pic">
-      <img src="https://images.unsplash.com/photo-1604413191066-4dd20bedf486?auto=format&fit=crop&w=1100&q=80" alt="A pink and white cake decorated with piped flowers" loading="lazy" width="1100" height="1300">
+      <img src="https://images.unsplash.com/photo-1604413191066-4dd20bedf486?auto=format&fit=crop&w=1100&q=80" alt="A mint green layer cake topped with pink frosting swirls and sprinkles" loading="lazy" width="1100" height="1300">
     </div>
     <div class="txt fade">
       <h2>Big cookies, cakes and orders by the dozen</h2>
