@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tacos El Borrego | Garden City, KS | From the truck to our own restaurant</title>
+<meta name="description" content="Tacos El Borrego in Garden City, Kansas: street tacos, burritos, tortas, quesadillas and tamales. Moving from the food truck to our own restaurant at 305 E. Kansas Ave. Grand opening January 1, 2027.">
+<meta name="theme-color" content="#16110e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Rethink+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in')})},6000);</script>
+<style>
+:root{
+  --char:#16110e; --char-2:#211814; --char-3:#2c201a;
+  --cream:#f6ead3; --cream-2:#ecdcbc; --cream-ink:#2a1a12; --cream-muted:#6b5443;
+  --terra:#a3432a; --terra-deep:#6e2a1a; --terra-soft:#c4603f;
+  --mari:#f2a516; --mari-2:#e0870b; --mari-ink:#2b1702;
+  --agave:#4f6b48; --agave-deep:#2f432c; --agave-soft:#9db58f;
+  --ink:#fbf1df; --muted:#d9c5a8; --muted-2:#a88f74;
+  --line:rgba(246,234,211,.14); --line-strong:rgba(246,234,211,.26);
+  --radius:14px; --radius-lg:22px; --maxw:1180px;
+  --serif:'Young Serif',Georgia,'Times New Roman',serif;
+  --sans:'Rethink Sans',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{font-family:var(--sans);color:var(--ink);background:var(--char);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-stopped{overflow:hidden}
+/* language */
+html[data-lang="en"] [data-l="es"]{display:none !important}
+html[data-lang="es"] [data-l="en"]{display:none !important}
+/* reveal */
+.js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .5s cubic-bezier(.22,.7,.2,1),transform .5s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms)}
+.js [data-reveal].in{opacity:1;transform:none}
+/* background scene */
+.sky-fallback{position:fixed;inset:0;z-index:0;background:
+  radial-gradient(70% 55% at 50% 112%, rgba(255,190,90,.95) 0%, rgba(242,165,22,.75) 18%, rgba(196,96,63,.55) 38%, rgba(110,42,26,.0) 70%),
+  linear-gradient(180deg,#140d0b 0%,#2b130d 40%,#6e2a1a 78%,#a3432a 100%);}
+.sky-fallback::after{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1621851709622-e19c9a4f0cc5?auto=format&fit=crop&w=1600&q=70") center 80%/cover no-repeat;mix-blend-mode:soft-light;opacity:.55}
+.ember-canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.ember-canvas.ready{opacity:1}
+.page{position:relative;z-index:1}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.section{position:relative;padding:clamp(60px,7.5vw,100px) 0}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mari);margin-bottom:16px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;overflow-wrap:break-word}
+h2{font-size:clamp(30px,4.6vw,54px);line-height:1.08;letter-spacing:-.01em;padding-bottom:.06em}
+.lead{font-size:clamp(16px,1.6vw,18.5px);line-height:1.65;color:var(--muted);max-width:620px}
+.note{font-size:13px;color:var(--muted-2);margin-top:14px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15.5px;font-weight:700;padding:14px 24px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease;white-space:nowrap;min-height:48px}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-mari{color:var(--mari-ink);background:linear-gradient(180deg,#ffbe3d,var(--mari-2));box-shadow:0 12px 30px -10px rgba(242,165,22,.7),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn-mari:hover{transform:translateY(-2px);box-shadow:0 18px 38px -10px rgba(242,165,22,.85)}
+.btn-line{color:var(--ink);background:rgba(22,17,14,.35);border-color:rgba(251,241,223,.5)}
+.btn-line:hover{background:rgba(22,17,14,.6);transform:translateY(-2px)}
+.btn-terra{color:#fff7ea;background:var(--terra)}
+.btn-terra:hover{background:var(--terra-deep);transform:translateY(-2px)}
+.btn-dark{color:var(--cream);background:var(--char)}
+.btn-dark:hover{transform:translateY(-2px)}
+
+/* header */
+.top{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s ease,box-shadow .25s ease}
+.top.solid{background:#16110e;box-shadow:0 8px 24px -12px rgba(0,0,0,.6)}
+.nav{max-width:var(--maxw);margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:22px;letter-spacing:.01em;white-space:nowrap}
+.brand .mark{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe2a0,var(--mari) 45%,var(--terra) 100%);box-shadow:0 0 14px 3px rgba(242,165,22,.6);transform:translateY(-2px)}
+.brand .short{display:none}
+.nav-links{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;border:1.5px solid var(--line-strong);border-radius:999px;padding:3px;background:#1d1511}
+.lang button{border:0;background:transparent;font-size:12.5px;font-weight:800;letter-spacing:.08em;padding:7px 11px;border-radius:999px;cursor:pointer;color:var(--muted);min-height:32px}
+.lang button[aria-pressed="true"]{background:var(--mari);color:var(--mari-ink)}
+.call-pill{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;background:var(--terra);color:#fff7ea;white-space:nowrap;min-height:42px}
+.call-pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.menu-btn{display:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line-strong);background:#1d1511;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.mnav{display:none}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(120% 70% at 50% -10%,rgba(20,12,9,.85) 0%,rgba(20,12,9,.35) 46%,transparent 72%)}
+.hero-inner{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 40px;transform:translateY(-4vh)}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:#1d1511;border:1px solid var(--line-strong);padding:8px 16px;border-radius:999px;margin-bottom:26px}
+.hero-kicker i{width:8px;height:8px;border-radius:50%;background:var(--mari);box-shadow:0 0 10px 2px rgba(242,165,22,.8);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+.hero-title{font-size:clamp(40px,7.4vw,96px);line-height:1.02;letter-spacing:-.015em;max-width:13ch;text-shadow:0 4px 50px rgba(0,0,0,.6);padding-bottom:.08em}
+.hero-title em{font-style:normal;background:linear-gradient(180deg,#ffd27a 10%,var(--mari) 55%,var(--terra-soft) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{margin-top:22px;max-width:600px;font-size:clamp(16px,1.9vw,19.5px);line-height:1.6;color:var(--cream);text-shadow:0 2px 24px rgba(0,0,0,.7)}
+.hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-strip{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 34px;padding:0 24px clamp(30px,5vw,54px);font-size:14px;font-weight:600;color:var(--cream)}
+.hero-strip b{color:var(--mari);font-weight:800;margin-right:6px}
+.hero-strip span.item{background:rgba(22,17,14,.55);padding:8px 14px;border-radius:10px}
+
+/* proof */
+.proof{padding:clamp(56px,7vw,90px) 0}
+.proof-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);background:#1a1310}
+.proof-cell{padding:30px 24px;border-left:1px solid var(--line);min-width:0}
+.proof-cell:first-child{border-left:0}
+.proof-val{font-family:var(--serif);font-size:clamp(38px,4.6vw,58px);line-height:1;color:var(--cream)}
+.proof-val small{font-size:.42em;color:var(--mari);margin-left:6px;letter-spacing:.06em;font-family:var(--sans);font-weight:800}
+.stars{display:flex;gap:3px;margin-top:12px}
+.stars svg{width:18px;height:18px;fill:var(--mari)}
+.proof-lbl{margin-top:12px;font-size:14.5px;color:var(--muted)}
+.proof-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+.proof-head h2{max-width:16ch}
+
+/* news */
+.news{background:var(--mari);color:var(--mari-ink)}
+.news .eyebrow{color:var(--terra-deep)}
+.news-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.news-date{font-family:var(--serif);font-size:clamp(64px,11vw,150px);line-height:.92;letter-spacing:-.02em;color:var(--char)}
+.news-date span.sep{color:var(--terra)}
+.news-date-sub{margin-top:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--terra-deep)}
+.news h2{color:var(--char)}
+.news p.body{margin-top:18px;font-size:17.5px;line-height:1.65;color:#3a2410;max-width:560px}
+.steps{margin-top:30px;display:grid;gap:0;border-top:1.5px solid rgba(43,23,2,.25)}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1.5px solid rgba(43,23,2,.25);align-items:baseline}
+.step b{font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-deep)}
+.step span{font-size:16.5px;color:var(--char)}
+
+/* menu board */
+.menu{background:var(--cream);color:var(--cream-ink)}
+.menu .eyebrow{color:var(--terra)}
+.menu .lead{color:var(--cream-muted)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:44px;align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tab{border:1.5px solid rgba(42,26,18,.22);background:transparent;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14.5px;cursor:pointer;color:var(--cream-ink);min-height:44px;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--char);color:var(--cream);border-color:var(--char)}
+.js .menu-panel:not(.on){display:none}
+.menu-panel h3{font-size:26px;margin-bottom:6px}
+.menu-panel .sub{color:var(--cream-muted);font-size:15px;margin-bottom:14px}
+.item-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:15px 0;border-bottom:1.5px dashed rgba(42,26,18,.2)}
+.item-row .nm{font-weight:800;font-size:17px}
+.item-row .ds{grid-column:1/2;color:var(--cream-muted);font-size:14.5px}
+.item-row .pr{grid-row:1/3;grid-column:2;align-self:center;font-family:var(--serif);font-size:22px;color:var(--terra)}
+.menu-photos{display:grid;gap:16px}
+.ph{position:relative;border-radius:var(--radius-lg);overflow:hidden;background:#2b1f18}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:12.5px;font-weight:600;background:#16110e;color:var(--cream);padding:6px 10px;border-radius:8px;width:max-content;max-width:calc(100% - 24px)}
+.menu-photos .ph:nth-child(1){aspect-ratio:4/5}
+.menu-photos .ph:nth-child(2){aspect-ratio:16/11}
+.menu-note{margin-top:18px;font-size:13.5px;color:var(--cream-muted)}
+
+/* restaurant */
+.resto{background:var(--terra-deep)}
+.resto-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:stretch}
+.facts{margin-top:28px;display:grid;gap:0}
+.fact{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line-strong)}
+.fact:last-child{border-bottom:1px solid var(--line-strong)}
+.fact dt{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mari);padding-top:3px}
+.fact dd{font-size:17px;color:var(--cream)}
+.fact dd a{text-decoration:underline;text-underline-offset:3px}
+.resto-actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.resto-media{display:grid;grid-template-rows:auto minmax(260px,1fr);gap:16px;min-width:0}
+.resto-media .ph{aspect-ratio:16/9}
+.mapbox{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line-strong);min-height:280px;background:#2b1f18}
+.mapbox iframe{width:100%;height:100%;min-height:280px;border:0;display:block;filter:saturate(.85) contrast(1.02)}
+
+/* catering */
+.cater{background:var(--agave-deep)}
+.cater .eyebrow{color:var(--agave-soft)}
+.cater-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:start}
+.cater .ph{aspect-ratio:4/5;margin-top:30px}
+.pkgs{display:grid;gap:14px}
+.pkg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;padding:24px;border-radius:var(--radius);background:#3a5236;border:1px solid rgba(246,234,211,.16)}
+.pkg h3{font-size:24px}
+.pkg .price{font-family:var(--serif);font-size:26px;color:var(--mari);text-align:right;white-space:nowrap}
+.pkg .price small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--agave-soft);font-weight:600}
+.pkg p{grid-column:1/-1;color:#e4dcc8;font-size:15.5px}
+.pkg ul{grid-column:1/-1;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pkg li{font-size:13px;font-weight:700;background:#2f432c;padding:6px 11px;border-radius:999px;color:var(--cream)}
+.pkg.feature{background:var(--cream);color:var(--cream-ink)}
+.pkg.feature p{color:var(--cream-muted)}
+.pkg.feature .price{color:var(--terra)}
+.pkg.feature .price small{color:var(--cream-muted)}
+.pkg.feature li{background:var(--cream-2);color:var(--cream-ink)}
+
+/* gallery */
+.gallery{background:linear-gradient(180deg,rgba(22,17,14,.55),rgba(22,17,14,.82))}
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:150px;gap:14px}
+.gal .ph:nth-child(1){grid-column:span 5;grid-row:span 3}
+.gal .ph:nth-child(2){grid-column:span 4;grid-row:span 2}
+.gal .ph:nth-child(3){grid-column:span 3;grid-row:span 2}
+.gal .ph:nth-child(4){grid-column:span 3;grid-row:span 2}
+.gal .ph:nth-child(5){grid-column:span 4;grid-row:span 2}
+.gal .ph:nth-child(6){grid-column:span 5;grid-row:span 1}
+.gal .ph img{transition:transform .8s cubic-bezier(.22,.7,.2,1)}
+.gal .ph:hover img{transform:scale(1.04)}
+
+/* reviews */
+.reviews{background:rgba(22,17,14,.82)}
+.rev-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.rev{background:#211814;border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.rev blockquote{font-family:var(--serif);font-size:clamp(20px,2.2vw,26px);line-height:1.35;color:var(--cream)}
+.rev.big blockquote{font-size:clamp(22px,2.8vw,34px)}
+.rev .who{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.rev .who b{color:var(--ink)}
+.rev-side{display:grid;gap:18px}
+.rev.big{background:var(--terra);border-color:transparent;justify-content:center}
+.rev.big .who{color:#ffe5cc}
+.rev .stars{margin-top:0}
+
+/* faq */
+.faq{background:var(--cream);color:var(--cream-ink)}
+.faq .eyebrow{color:var(--terra)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px)}
+.faq .lead{color:var(--cream-muted);margin-top:16px}
+details{border-bottom:1.5px solid rgba(42,26,18,.18)}
+details:first-child{border-top:1.5px solid rgba(42,26,18,.18)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:800;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:var(--serif);font-size:28px;color:var(--terra);transition:transform .2s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 0 20px;color:var(--cream-muted);font-size:16px;max-width:640px}
+
+/* request */
+.request{background:linear-gradient(180deg,rgba(22,17,14,.7),rgba(22,17,14,.92))}
+.req-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,60px);background:#1d1511;border:1px solid var(--line-strong);border-radius:28px;padding:clamp(28px,5vw,56px);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+.req-card .lead{margin-top:16px}
+.req-contact{margin-top:26px;display:grid;gap:10px;font-size:16px}
+.req-contact a{display:inline-flex;gap:10px;align-items:center;color:var(--cream);word-break:break-word}
+.req-contact a b{color:var(--mari);font-weight:800;min-width:64px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:7px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--muted);min-width:0}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#120d0b;border:1.5px solid var(--line-strong);border-radius:12px;padding:13px 14px;width:100%;min-width:0}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--mari);outline-offset:1px}
+form .btn{grid-column:1/-1;justify-self:start}
+.form-note{grid-column:1/-1;font-size:13px;color:var(--muted-2)}
+
+/* footer */
+footer{background:#120d0b;padding:64px 0 40px;border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot p{color:var(--muted);font-size:15px;margin-top:12px;max-width:320px}
+.foot h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:14px}
+.foot ul{list-style:none;display:grid;gap:9px;font-size:15px;color:var(--cream)}
+.foot ul a{word-break:break-word}
+.foot ul a:hover{color:var(--mari)}
+.copy{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted-2)}
+
+/* preview pill */
+.pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:8px;max-width:min(360px,calc(100vw - 28px));background:#16110e;color:#f6ead3;font-size:12px;line-height:1.35;padding:8px 8px 8px 12px;border-radius:12px;border:1px solid rgba(246,234,211,.22);box-shadow:0 10px 30px -10px rgba(0,0,0,.7);transition:opacity .5s ease,transform .5s ease}
+.pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pill button{flex:none;width:28px;height:28px;border-radius:8px;border:0;background:#2c201a;color:#f6ead3;cursor:pointer;font-size:16px;line-height:1}
+
+/* responsive */
+@media (max-width:1020px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-flex}
+  .mnav{position:absolute;top:100%;left:0;right:0;background:#16110e;border-top:1px solid var(--line);padding:10px 24px 18px;display:none;flex-direction:column}
+  .mnav.open{display:flex}
+  .mnav a{padding:13px 0;border-bottom:1px solid var(--line);font-weight:700}
+  .proof-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof-cell:nth-child(3){border-left:0}
+  .proof-cell:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:860px){
+  .news-grid,.menu-grid,.resto-grid,.cater-grid,.faq-grid,.req-card,.rev-grid{grid-template-columns:minmax(0,1fr)}
+  .menu-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .menu-photos .ph:nth-child(1),.menu-photos .ph:nth-child(2){aspect-ratio:4/5}
+  .cater .ph{aspect-ratio:16/10;margin-top:24px}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+  .gal .ph:nth-child(n){grid-column:span 1;grid-row:span 1}
+  .gal .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
+  .gal .ph:nth-child(6){grid-column:span 2}
+  .foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .nav{padding:12px 16px;gap:8px}
+  .brand{font-size:19px}
+  .brand .full{display:none}.brand .short{display:inline}
+  .call-pill .txt{display:none}
+  .call-pill{padding:10px 12px}
+  .wrap{padding:0 18px}
+  .hero-inner{padding:104px 18px 28px}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-strip{gap:10px}
+  .proof-row{grid-template-columns:minmax(0,1fr)}
+  .proof-cell{border-left:0 !important;border-top:1px solid var(--line)}
+  .proof-cell:first-child{border-top:0}
+  .step,.fact{grid-template-columns:minmax(0,1fr);gap:4px}
+  .menu-photos{grid-template-columns:minmax(0,1fr)}
+  .menu-photos .ph:nth-child(1){aspect-ratio:4/3}
+  .menu-photos .ph:nth-child(2){display:none}
+  .pkg{grid-template-columns:minmax(0,1fr)}
+  .pkg .price{text-align:left}
+  .gal{grid-template-columns:minmax(0,1fr);grid-auto-rows:220px}
+  .gal .ph:nth-child(n){grid-column:span 1;grid-row:span 1}
+  form{grid-template-columns:minmax(0,1fr)}
+  form .btn{justify-self:stretch}
+  .foot{grid-template-columns:minmax(0,1fr)}
+  .tab{padding:9px 13px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .hero-kicker i{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="sky-fallback" aria-hidden="true"></div>
+<canvas class="ember-canvas" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#hero" aria-label="Tacos El Borrego, top of page"><i class="mark"></i><span class="full">Tacos El Borrego</span><span class="short">El Borrego</span></a>
+    <div class="nav-links">
+      <a href="#menu"><span data-l="en" lang="en">Menu</span><span data-l="es" lang="es">Menú</span></a>
+      <a href="#restaurant"><span data-l="en" lang="en">New restaurant</span><span data-l="es" lang="es">Restaurante</span></a>
+      <a href="#catering"><span data-l="en" lang="en">Catering</span><span data-l="es" lang="es">Eventos</span></a>
+      <a href="#reviews"><span data-l="en" lang="en">Reviews</span><span data-l="es" lang="es">Reseñas</span></a>
+      <a href="#faq"><span data-l="en" lang="en">FAQ</span><span data-l="es" lang="es">Preguntas</span></a>
+    </div>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="call-pill" href="tel:+16202901719"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="txt"><span data-l="en" lang="en">Call</span><span data-l="es" lang="es">Llamar</span></span></a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+    </div>
+  </nav>
+  <div class="mnav" id="mnav">
+    <a href="#menu"><span data-l="en" lang="en">Menu</span><span data-l="es" lang="es">Menú</span></a>
+    <a href="#restaurant"><span data-l="en" lang="en">New restaurant</span><span data-l="es" lang="es">Restaurante nuevo</span></a>
+    <a href="#catering"><span data-l="en" lang="en">Catering and parties</span><span data-l="es" lang="es">Eventos y fiestas</span></a>
+    <a href="#reviews"><span data-l="en" lang="en">Reviews</span><span data-l="es" lang="es">Reseñas</span></a>
+    <a href="#faq"><span data-l="en" lang="en">FAQ</span><span data-l="es" lang="es">Preguntas</span></a>
+    <a href="#request"><span data-l="en" lang="en">Plan a party</span><span data-l="es" lang="es">Planear una fiesta</span></a>
+  </div>
+</header>
+
+<div class="page">
+
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <span class="hero-kicker" data-reveal style="--rd:0ms"><i></i><span data-l="en" lang="en">Grand opening January 1, 2027</span><span data-l="es" lang="es">Gran apertura el 1 de enero de 2027</span></span>
+    <h1 class="hero-title" data-reveal style="--rd:60ms"><span data-l="en" lang="en">From our truck to our own <em>table</em></span><span data-l="es" lang="es">De la troca a nuestra propia <em>mesa</em></span></h1>
+    <p class="hero-sub" data-reveal style="--rd:180ms"><span data-l="en" lang="en">Street tacos, burritos, tortas and tamales in Garden City, Kansas. Tacos El Borrego is moving from the food truck into our own restaurant at 305 E. Kansas Ave, with a full menu and more variety.</span><span data-l="es" lang="es">Tacos de la calle, burritos, tortas y tamales en Garden City, Kansas. Tacos El Borrego deja la troca y se muda a nuestro propio restaurante en 305 E. Kansas Ave, con menú completo y más variedad.</span></p>
+    <div class="hero-actions" data-reveal style="--rd:300ms">
+      <a class="btn btn-mari" href="#menu"><span data-l="en" lang="en">See the menu</span><span data-l="es" lang="es">Ver el menú</span> <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="btn btn-line" href="tel:+16202901719"><span data-l="en" lang="en">Call (620) 290-1719</span><span data-l="es" lang="es">Llamar al (620) 290-1719</span></a>
+    </div>
+  </div>
+  <div class="hero-strip" data-reveal style="--rd:420ms">
+    <span class="item"><b>5.0</b><span data-l="en" lang="en">on Google, 16 reviews</span><span data-l="es" lang="es">en Google, 16 reseñas</span></span>
+    <span class="item"><b><span data-l="en" lang="en">Jan 1</span><span data-l="es" lang="es">1 ene</span></b><span data-l="en" lang="en">Doors open at 305 E. Kansas Ave</span><span data-l="es" lang="es">Abrimos en 305 E. Kansas Ave</span></span>
+    <span class="item"><b>100%</b><span data-l="en" lang="en">recommend us on Facebook</span><span data-l="es" lang="es">nos recomienda en Facebook</span></span>
+  </div>
+</section>
+
+<section class="proof" id="proof" aria-label="Ratings">
+  <div class="wrap">
+    <div class="proof-head">
+      <h2 data-reveal><span data-l="en" lang="en">Garden City already knows the way to the window</span><span data-l="es" lang="es">Garden City ya conoce el camino a la ventanilla</span></h2>
+      <a class="btn btn-line" data-reveal style="--rd:120ms" href="https://www.google.com/maps/search/Tacos+El+Borrego+Garden+City+KS" target="_blank" rel="noopener"><span data-l="en" lang="en">See us on Google Maps</span><span data-l="es" lang="es">Véanos en Google Maps</span></a>
+    </div>
+    <div class="proof-row" data-reveal style="--rd:80ms">
+      <div class="proof-cell">
+        <div class="proof-val">5.0</div>
+        <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+        <div class="proof-lbl"><span data-l="en" lang="en">Google rating</span><span data-l="es" lang="es">Calificación en Google</span></div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-val">16<small><span data-l="en" lang="en">OF 16</span><span data-l="es" lang="es">DE 16</span></small></div>
+        <div class="proof-lbl"><span data-l="en" lang="en">Google reviews, every one of them five stars</span><span data-l="es" lang="es">Reseñas en Google, todas de cinco estrellas</span></div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-val">100%</div>
+        <div class="proof-lbl"><span data-l="en" lang="en">Recommend us on Facebook (7 reviews)</span><span data-l="es" lang="es">Nos recomiendan en Facebook (7 reseñas)</span></div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-val">1K</div>
+        <div class="proof-lbl"><span data-l="en" lang="en">Followers on Facebook</span><span data-l="es" lang="es">Seguidores en Facebook</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section news" id="news">
+  <div class="wrap news-grid">
+    <div data-reveal>
+      <div class="news-date">01<span class="sep">.</span>01<span class="sep">.</span>27</div>
+      <div class="news-date-sub"><span data-l="en" lang="en">Grand opening, 305 E. Kansas Ave</span><span data-l="es" lang="es">Gran apertura, 305 E. Kansas Ave</span></div>
+    </div>
+    <div>
+      <span class="eyebrow" data-reveal><span data-l="en" lang="en">Our announcement</span><span data-l="es" lang="es">Nuestro anuncio</span></span>
+      <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">We are trading the truck for a dining room</span><span data-l="es" lang="es">Cambiamos la troca por un restaurante</span></h2>
+      <p class="body" data-reveal style="--rd:160ms"><span data-l="en" lang="en">On December 13 we shared the news on Facebook: Tacos El Borrego is moving from the food truck to our own restaurant. Doors open January 1, 2027 at 305 E. Kansas Ave, with a full menu and more variety. Thank you, Garden City, for every order at the window.</span><span data-l="es" lang="es">El 13 de diciembre lo anunciamos en Facebook: Tacos El Borrego pasa de la troca a nuestro propio restaurante. Abrimos el 1 de enero de 2027 en 305 E. Kansas Ave, con menú completo y más variedad. Gracias, Garden City, por cada orden en la ventanilla.</span></p>
+      <div class="steps" data-reveal style="--rd:240ms">
+        <div class="step"><b><span data-l="en" lang="en">The truck</span><span data-l="es" lang="es">La troca</span></b><span><span data-l="en" lang="en">Serving at 1620 E Fulton Plaza</span><span data-l="es" lang="es">Sirviendo en 1620 E Fulton Plaza</span></span></div>
+        <div class="step"><b><span data-l="en" lang="en">Dec 13, 2026</span><span data-l="es" lang="es">13 dic 2026</span></b><span><span data-l="en" lang="en">The move announced on Facebook</span><span data-l="es" lang="es">Anunciamos el cambio en Facebook</span></span></div>
+        <div class="step"><b><span data-l="en" lang="en">Jan 1, 2027</span><span data-l="es" lang="es">1 ene 2027</span></b><span><span data-l="en" lang="en">Grand opening at 305 E. Kansas Ave</span><span data-l="es" lang="es">Gran apertura en 305 E. Kansas Ave</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <span class="eyebrow" data-reveal><span data-l="en" lang="en">The menu</span><span data-l="es" lang="es">El menú</span></span>
+    <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">Tacos by the meat, and a lot more</span><span data-l="es" lang="es">Tacos de la carne que guste, y mucho más</span></h2>
+    <p class="lead" data-reveal style="--rd:160ms"><span data-l="en" lang="en">Breakfast burritos, burritos, tacos, tortas, quesadillas, tamales and burgers. Prices on this page are samples for the preview.</span><span data-l="es" lang="es">Burritos de desayuno, burritos, tacos, tortas, quesadillas, tamales y hamburguesas. Los precios en esta página son de muestra.</span></p>
+    <div class="menu-grid">
+      <div data-reveal style="--rd:120ms">
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab" role="tab" type="button" aria-selected="true" aria-controls="p-tacos" id="t-tacos">Tacos</button>
+          <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="p-ques" id="t-ques">Quesadillas</button>
+          <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="p-burr" id="t-burr">Burritos</button>
+          <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="p-tort" id="t-tort">Tortas</button>
+          <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="p-more" id="t-more"><span data-l="en" lang="en">Tamales and burgers</span><span data-l="es" lang="es">Tamales y hamburguesas</span></button>
+          <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="p-drinks" id="t-drinks"><span data-l="en" lang="en">Drinks</span><span data-l="es" lang="es">Bebidas</span></button>
+        </div>
+
+        <div class="menu-panel on" id="p-tacos" role="tabpanel" aria-labelledby="t-tacos">
+          <h3><span data-l="en" lang="en">Street tacos</span><span data-l="es" lang="es">Tacos de la calle</span></h3>
+          <p class="sub"><span data-l="en" lang="en">Corn tortillas, cilantro and onion, lime and house salsa. Pick your meat.</span><span data-l="es" lang="es">Tortilla de maíz, cilantro y cebolla, limón y salsa de la casa. Escoja su carne.</span></p>
+          <div class="item-row"><span class="nm">Asada</span><span class="ds"><span data-l="en" lang="en">Grilled steak, chopped fine</span><span data-l="es" lang="es">Res asada, bien picadita</span></span><span class="pr">$3.00</span></div>
+          <div class="item-row"><span class="nm">Al pastor</span><span class="ds"><span data-l="en" lang="en">Marinated pork carved off the trompo</span><span data-l="es" lang="es">Cerdo adobado, cortado del trompo</span></span><span class="pr">$3.00</span></div>
+          <div class="item-row"><span class="nm">Pollo</span><span class="ds"><span data-l="en" lang="en">Grilled seasoned chicken</span><span data-l="es" lang="es">Pollo asado y sazonado</span></span><span class="pr">$2.75</span></div>
+          <div class="item-row"><span class="nm">Carnitas</span><span class="ds"><span data-l="en" lang="en">Slow cooked pork, crisp at the edges</span><span data-l="es" lang="es">Cerdo cocido a fuego lento, doradito</span></span><span class="pr">$3.00</span></div>
+          <div class="item-row"><span class="nm">Barbacoa</span><span class="ds"><span data-l="en" lang="en">Tender braised beef</span><span data-l="es" lang="es">Res suavecita en su jugo</span></span><span class="pr">$3.25</span></div>
+          <div class="item-row"><span class="nm">Lengua</span><span class="ds"><span data-l="en" lang="en">Beef tongue, simmered and seared</span><span data-l="es" lang="es">Lengua de res, cocida y dorada</span></span><span class="pr">$3.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Taco plate</span><span data-l="es" lang="es">Orden de tacos</span></span><span class="ds"><span data-l="en" lang="en">Three tacos with rice and beans</span><span data-l="es" lang="es">Tres tacos con arroz y frijoles</span></span><span class="pr">$10.50</span></div>
+        </div>
+
+        <div class="menu-panel" id="p-ques" role="tabpanel" aria-labelledby="t-ques">
+          <h3>Quesadillas</h3>
+          <p class="sub"><span data-l="en" lang="en">Melted cheese, folded and griddled until golden.</span><span data-l="es" lang="es">Queso derretido, doradas en la plancha.</span></p>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Cheese quesadilla</span><span data-l="es" lang="es">Quesadilla de queso</span></span><span class="ds"><span data-l="en" lang="en">Flour tortilla, sour cream and pico on the side</span><span data-l="es" lang="es">Tortilla de harina, crema y pico de gallo aparte</span></span><span class="pr">$7.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Quesadilla with meat</span><span data-l="es" lang="es">Quesadilla con carne</span></span><span class="ds"><span data-l="en" lang="en">Any taco meat, grilled onion</span><span data-l="es" lang="es">Cualquier carne, con cebolla asada</span></span><span class="pr">$9.50</span></div>
+          <div class="item-row"><span class="nm">Gringa</span><span class="ds"><span data-l="en" lang="en">Al pastor and cheese on a flour tortilla</span><span data-l="es" lang="es">Al pastor con queso en tortilla de harina</span></span><span class="pr">$4.25</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Family quesadilla</span><span data-l="es" lang="es">Quesadilla familiar</span></span><span class="ds"><span data-l="en" lang="en">Large, cut in eight, two meats</span><span data-l="es" lang="es">Grande, en ocho pedazos, dos carnes</span></span><span class="pr">$18.00</span></div>
+        </div>
+
+        <div class="menu-panel" id="p-burr" role="tabpanel" aria-labelledby="t-burr">
+          <h3>Burritos</h3>
+          <p class="sub"><span data-l="en" lang="en">Big flour tortillas, wrapped tight.</span><span data-l="es" lang="es">Tortillas de harina grandes, bien envueltas.</span></p>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Breakfast burrito</span><span data-l="es" lang="es">Burrito de desayuno</span></span><span class="ds"><span data-l="en" lang="en">Egg, potato and cheese with chorizo, bacon or ham</span><span data-l="es" lang="es">Huevo, papa y queso con chorizo, tocino o jamón</span></span><span class="pr">$7.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Asada burrito</span><span data-l="es" lang="es">Burrito de asada</span></span><span class="ds"><span data-l="en" lang="en">Steak, rice, beans, pico and cheese</span><span data-l="es" lang="es">Asada, arroz, frijoles, pico y queso</span></span><span class="pr">$11.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Chicken burrito</span><span data-l="es" lang="es">Burrito de pollo</span></span><span class="ds"><span data-l="en" lang="en">Grilled chicken, rice, beans and salsa</span><span data-l="es" lang="es">Pollo asado, arroz, frijoles y salsa</span></span><span class="pr">$10.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Smothered burrito</span><span data-l="es" lang="es">Burrito mojado</span></span><span class="ds"><span data-l="en" lang="en">Covered in red sauce and melted cheese</span><span data-l="es" lang="es">Bañado en salsa roja y queso derretido</span></span><span class="pr">$12.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Bean and cheese</span><span data-l="es" lang="es">Frijol con queso</span></span><span class="ds"><span data-l="en" lang="en">Refried beans, cheese, salsa</span><span data-l="es" lang="es">Frijoles refritos, queso y salsa</span></span><span class="pr">$6.50</span></div>
+        </div>
+
+        <div class="menu-panel" id="p-tort" role="tabpanel" aria-labelledby="t-tort">
+          <h3>Tortas</h3>
+          <p class="sub"><span data-l="en" lang="en">Toasted bolillo, beans, avocado, lettuce, tomato and jalapeño.</span><span data-l="es" lang="es">Bolillo tostado, frijoles, aguacate, lechuga, tomate y jalapeño.</span></p>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Asada torta</span><span data-l="es" lang="es">Torta de asada</span></span><span class="ds"><span data-l="en" lang="en">Grilled steak</span><span data-l="es" lang="es">Res asada</span></span><span class="pr">$10.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Al pastor torta</span><span data-l="es" lang="es">Torta de al pastor</span></span><span class="ds"><span data-l="en" lang="en">Pork off the trompo with pineapple</span><span data-l="es" lang="es">Pastor del trompo con piña</span></span><span class="pr">$10.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Milanesa torta</span><span data-l="es" lang="es">Torta de milanesa</span></span><span class="ds"><span data-l="en" lang="en">Breaded thin steak</span><span data-l="es" lang="es">Bistec empanizado</span></span><span class="pr">$11.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Ham and cheese torta</span><span data-l="es" lang="es">Torta de jamón</span></span><span class="ds"><span data-l="en" lang="en">Ham, white cheese, mayo</span><span data-l="es" lang="es">Jamón, queso blanco y mayonesa</span></span><span class="pr">$8.50</span></div>
+        </div>
+
+        <div class="menu-panel" id="p-more" role="tabpanel" aria-labelledby="t-more">
+          <h3><span data-l="en" lang="en">Tamales, burgers and sides</span><span data-l="es" lang="es">Tamales, hamburguesas y extras</span></h3>
+          <p class="sub"><span data-l="en" lang="en">Tamales are steamed fresh. Order by the dozen for the holidays.</span><span data-l="es" lang="es">Tamales recién hechos al vapor. Pídalos por docena para las fiestas.</span></p>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Pork tamal in red sauce</span><span data-l="es" lang="es">Tamal de puerco en rojo</span></span><span class="ds"><span data-l="en" lang="en">Each</span><span data-l="es" lang="es">Cada uno</span></span><span class="pr">$2.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Chicken tamal in green sauce</span><span data-l="es" lang="es">Tamal de pollo en verde</span></span><span class="ds"><span data-l="en" lang="en">Each</span><span data-l="es" lang="es">Cada uno</span></span><span class="pr">$2.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Tamales by the dozen</span><span data-l="es" lang="es">Docena de tamales</span></span><span class="ds"><span data-l="en" lang="en">Mix red and green</span><span data-l="es" lang="es">Puede combinar rojo y verde</span></span><span class="pr">$26.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Cheeseburger</span><span data-l="es" lang="es">Hamburguesa con queso</span></span><span class="ds"><span data-l="en" lang="en">Griddled patty, lettuce, tomato, jalapeño on request</span><span data-l="es" lang="es">Carne a la plancha, lechuga, tomate y jalapeño si gusta</span></span><span class="pr">$8.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Burger with fries</span><span data-l="es" lang="es">Hamburguesa con papas</span></span><span class="ds"><span data-l="en" lang="en">Add bacon for $1.50</span><span data-l="es" lang="es">Con tocino por $1.50 más</span></span><span class="pr">$11.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Rice and beans</span><span data-l="es" lang="es">Arroz y frijoles</span></span><span class="ds"><span data-l="en" lang="en">Side</span><span data-l="es" lang="es">Orden</span></span><span class="pr">$3.00</span></div>
+        </div>
+
+        <div class="menu-panel" id="p-drinks" role="tabpanel" aria-labelledby="t-drinks">
+          <h3><span data-l="en" lang="en">Drinks</span><span data-l="es" lang="es">Bebidas</span></h3>
+          <p class="sub"><span data-l="en" lang="en">Aguas frescas made in house.</span><span data-l="es" lang="es">Aguas frescas hechas en casa.</span></p>
+          <div class="item-row"><span class="nm">Horchata</span><span class="ds"><span data-l="en" lang="en">Rice, cinnamon and a little vanilla. Medium or large</span><span data-l="es" lang="es">Arroz, canela y un toque de vainilla. Mediana o grande</span></span><span class="pr">$3.50</span></div>
+          <div class="item-row"><span class="nm">Jamaica</span><span class="ds"><span data-l="en" lang="en">Hibiscus, tart and cold</span><span data-l="es" lang="es">Flor de jamaica, bien fría</span></span><span class="pr">$3.50</span></div>
+          <div class="item-row"><span class="nm">Tamarindo</span><span class="ds"><span data-l="en" lang="en">Sweet and tangy tamarind</span><span data-l="es" lang="es">Tamarindo dulce y agrio</span></span><span class="pr">$3.50</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Mexican sodas</span><span data-l="es" lang="es">Refrescos mexicanos</span></span><span class="ds"><span data-l="en" lang="en">Glass bottles, assorted flavors</span><span data-l="es" lang="es">En botella de vidrio, varios sabores</span></span><span class="pr">$3.00</span></div>
+          <div class="item-row"><span class="nm"><span data-l="en" lang="en">Bottled water</span><span data-l="es" lang="es">Agua embotellada</span></span><span class="ds"><span data-l="en" lang="en">Cold</span><span data-l="es" lang="es">Bien fría</span></span><span class="pr">$1.50</span></div>
+        </div>
+        <p class="menu-note"><span data-l="en" lang="en">Sample prices. Call (620) 290-1719 for the real menu and today's specials.</span><span data-l="es" lang="es">Precios de muestra. Llame al (620) 290-1719 para el menú real y las especialidades del día.</span></p>
+      </div>
+      <div class="menu-photos" data-reveal style="--rd:200ms">
+        <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=900&q=80" alt="Three beef street tacos topped with chopped white onion and fresh cilantro"><figcaption><span data-l="en" lang="en">Stand in photo: asada tacos</span><span data-l="es" lang="es">Foto de muestra: tacos de asada</span></figcaption></figure>
+        <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1596995804697-27d11d43652e?auto=format&fit=crop&w=900&q=80" alt="A cook slicing seasoned meat off a vertical spit"><figcaption><span data-l="en" lang="en">Stand in photo: al pastor on the trompo</span><span data-l="es" lang="es">Foto de muestra: pastor en el trompo</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section resto" id="restaurant">
+  <div class="wrap resto-grid">
+    <div>
+      <span class="eyebrow" data-reveal><span data-l="en" lang="en">The new restaurant</span><span data-l="es" lang="es">El nuevo restaurante</span></span>
+      <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">305 E. Kansas Ave opens January 1</span><span data-l="es" lang="es">305 E. Kansas Ave abre el 1 de enero</span></h2>
+      <p class="lead" data-reveal style="--rd:160ms"><span data-l="en" lang="en">Same food from the truck, now with a dining room, a full menu and more variety. Come sit down, or grab it to go.</span><span data-l="es" lang="es">La misma comida de la troca, ahora con comedor, menú completo y más variedad. Venga a sentarse o pídalo para llevar.</span></p>
+      <dl class="facts" data-reveal style="--rd:220ms">
+        <div class="fact"><dt><span data-l="en" lang="en">Address</span><span data-l="es" lang="es">Dirección</span></dt><dd>305 E. Kansas Ave, Garden City, KS</dd></div>
+        <div class="fact"><dt><span data-l="en" lang="en">Opening</span><span data-l="es" lang="es">Apertura</span></dt><dd><span data-l="en" lang="en">Grand opening Friday, January 1, 2027</span><span data-l="es" lang="es">Gran apertura el viernes 1 de enero de 2027</span></dd></div>
+        <div class="fact"><dt><span data-l="en" lang="en">Hours</span><span data-l="es" lang="es">Horario</span></dt><dd><span data-l="en" lang="en">Call for hours: </span><span data-l="es" lang="es">Llame para el horario: </span><a href="tel:+16202901719">(620) 290-1719</a></dd></div>
+        <div class="fact"><dt><span data-l="en" lang="en">The truck</span><span data-l="es" lang="es">La troca</span></dt><dd><span data-l="en" lang="en">Has been serving at 1620 E Fulton Plaza. Call to check where to find us before opening day.</span><span data-l="es" lang="es">Ha estado en 1620 E Fulton Plaza. Llame para saber dónde encontrarnos antes de la apertura.</span></dd></div>
+      </dl>
+      <div class="resto-actions" data-reveal style="--rd:280ms">
+        <a class="btn btn-mari" href="https://www.google.com/maps/search/?api=1&amp;query=305+E+Kansas+Ave+Garden+City+KS" target="_blank" rel="noopener"><span data-l="en" lang="en">Get directions</span><span data-l="es" lang="es">Cómo llegar</span></a>
+        <a class="btn btn-line" href="tel:+16202901719"><span data-l="en" lang="en">Call for hours</span><span data-l="es" lang="es">Llamar por horario</span></a>
+      </div>
+    </div>
+    <div class="resto-media" data-reveal style="--rd:160ms">
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1612208176815-e132bcf971b0?auto=format&fit=crop&w=1100&q=80" alt="People standing at a food truck window waiting to order"><figcaption><span data-l="en" lang="en">Stand in photo: ordering at the truck window</span><span data-l="es" lang="es">Foto de muestra: ordenando en la ventanilla</span></figcaption></figure>
+      <div class="mapbox"><iframe title="Map of 305 E. Kansas Ave, Garden City, KS" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=305%20E%20Kansas%20Ave%2C%20Garden%20City%2C%20KS&amp;z=13&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="section cater" id="catering">
+  <div class="wrap cater-grid">
+    <div>
+      <span class="eyebrow" data-reveal><span data-l="en" lang="en">Catering and parties</span><span data-l="es" lang="es">Eventos y fiestas</span></span>
+      <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">Tacos for the whole party</span><span data-l="es" lang="es">Tacos para toda la fiesta</span></h2>
+      <p class="lead" data-reveal style="--rd:160ms;color:#e4dcc8"><span data-l="en" lang="en">Birthdays, graduations, work lunches and quinceañeras. Pick a package, tell us the date and the head count, and our team will call you back.</span><span data-l="es" lang="es">Cumpleaños, graduaciones, comidas de trabajo y quinceañeras. Escoja un paquete, díganos la fecha y cuántos invitados, y nuestro equipo le llama.</span></p>
+      <figure class="ph" data-reveal style="--rd:220ms"><img loading="lazy" src="https://images.unsplash.com/photo-1700625916627-16ad4fb0553c?auto=format&fit=crop&w=900&q=80" alt="A table spread with plates of Mexican food and a bowl of guacamole"><figcaption><span data-l="en" lang="en">Stand in photo: a party spread</span><span data-l="es" lang="es">Foto de muestra: mesa para fiesta</span></figcaption></figure>
+    </div>
+    <div class="pkgs">
+      <article class="pkg" data-reveal style="--rd:100ms">
+        <h3><span data-l="en" lang="en">Party trays</span><span data-l="es" lang="es">Charolas para fiesta</span></h3>
+        <div class="price">$65<small><span data-l="en" lang="en">per tray, feeds about 10</span><span data-l="es" lang="es">por charola, para unas 10 personas</span></small></div>
+        <p><span data-l="en" lang="en">Pickup trays for the office or the backyard.</span><span data-l="es" lang="es">Charolas para recoger, para la oficina o el patio.</span></p>
+        <ul><li><span data-l="en" lang="en">Burritos cut in halves</span><span data-l="es" lang="es">Burritos en mitades</span></li><li><span data-l="en" lang="en">Tamales by the dozen</span><span data-l="es" lang="es">Tamales por docena</span></li><li><span data-l="en" lang="en">Rice and beans</span><span data-l="es" lang="es">Arroz y frijoles</span></li></ul>
+      </article>
+      <article class="pkg feature" data-reveal style="--rd:180ms">
+        <h3><span data-l="en" lang="en">Taco bar</span><span data-l="es" lang="es">Taquiza</span></h3>
+        <div class="price">$13<small><span data-l="en" lang="en">per person, 20 or more</span><span data-l="es" lang="es">por persona, 20 o más</span></small></div>
+        <p><span data-l="en" lang="en">Build your own street tacos, set up for your guests.</span><span data-l="es" lang="es">Cada quien arma sus tacos, todo listo para sus invitados.</span></p>
+        <ul><li><span data-l="en" lang="en">Two meats</span><span data-l="es" lang="es">Dos carnes</span></li><li><span data-l="en" lang="en">Corn tortillas</span><span data-l="es" lang="es">Tortillas de maíz</span></li><li><span data-l="en" lang="en">Cilantro, onion, limes</span><span data-l="es" lang="es">Cilantro, cebolla y limón</span></li><li><span data-l="en" lang="en">Red and green salsa</span><span data-l="es" lang="es">Salsa roja y verde</span></li><li><span data-l="en" lang="en">Rice and beans</span><span data-l="es" lang="es">Arroz y frijoles</span></li></ul>
+      </article>
+      <article class="pkg" data-reveal style="--rd:260ms">
+        <h3><span data-l="en" lang="en">Big celebration</span><span data-l="es" lang="es">Fiesta grande</span></h3>
+        <div class="price">$16<small><span data-l="en" lang="en">per person, 50 or more</span><span data-l="es" lang="es">por persona, 50 o más</span></small></div>
+        <p><span data-l="en" lang="en">For weddings, quinceañeras and big family days.</span><span data-l="es" lang="es">Para bodas, quinceañeras y reuniones familiares grandes.</span></p>
+        <ul><li><span data-l="en" lang="en">Three meats</span><span data-l="es" lang="es">Tres carnes</span></li><li>Quesadillas</li><li><span data-l="en" lang="en">Aguas frescas by the gallon</span><span data-l="es" lang="es">Aguas frescas por galón</span></li><li><span data-l="en" lang="en">Setup and serving</span><span data-l="es" lang="es">Montaje y servicio</span></li></ul>
+      </article>
+      <p class="note" style="color:#c9d6bf" data-reveal><span data-l="en" lang="en">Sample packages and prices. Final menu and pricing confirmed by phone.</span><span data-l="es" lang="es">Paquetes y precios de muestra. El menú y precio final se confirman por teléfono.</span></p>
+      <a class="btn btn-mari" href="#request" data-reveal style="justify-self:start"><span data-l="en" lang="en">Plan a party</span><span data-l="es" lang="es">Planear una fiesta</span> <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <div class="gal-head">
+      <div>
+        <span class="eyebrow" data-reveal><span data-l="en" lang="en">From the plancha</span><span data-l="es" lang="es">De la plancha</span></span>
+        <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">A taste of what is coming</span><span data-l="es" lang="es">Un antojo de lo que viene</span></h2>
+      </div>
+      <p class="lead" data-reveal style="--rd:160ms;max-width:420px"><span data-l="en" lang="en">Stand in stock photos for this preview. Real photos from the truck and the new dining room can replace them anytime.</span><span data-l="es" lang="es">Fotos de muestra para esta vista previa. Se pueden cambiar por fotos reales de la troca y del nuevo restaurante.</span></p>
+    </div>
+    <div class="gal" data-reveal style="--rd:120ms">
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1768716697811-75b2ce9c5b54?auto=format&fit=crop&w=1000&q=80" alt="A hand holding a street taco filled with meat and onions"><figcaption><span data-l="en" lang="en">Stand in: a street taco</span><span data-l="es" lang="es">Muestra: taco de la calle</span></figcaption></figure>
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1563599175592-c58dc214deff?auto=format&fit=crop&w=900&q=80" alt="Small white cups of salsas on a wooden table"><figcaption><span data-l="en" lang="en">Stand in: salsas</span><span data-l="es" lang="es">Muestra: salsas</span></figcaption></figure>
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1724198218800-ef4be935d3a8?auto=format&fit=crop&w=700&q=80" alt="A glass of creamy horchata style drink with cinnamon on a wooden tray"><figcaption><span data-l="en" lang="en">Stand in: horchata</span><span data-l="es" lang="es">Muestra: horchata</span></figcaption></figure>
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1779414518295-b03b6c60921b?auto=format&fit=crop&w=700&q=80" alt="Carne asada with salsas, tortillas and pickled onions"><figcaption><span data-l="en" lang="en">Stand in: carne asada</span><span data-l="es" lang="es">Muestra: carne asada</span></figcaption></figure>
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1788601988443-9b859ba3fdf4?auto=format&fit=crop&w=900&q=80" alt="Two grilled chicken tacos with red onion and cilantro and a lime wedge"><figcaption><span data-l="en" lang="en">Stand in: pollo tacos</span><span data-l="es" lang="es">Muestra: tacos de pollo</span></figcaption></figure>
+      <figure class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?auto=format&fit=crop&w=1100&q=80" alt="Three tacos and a lime on a wooden plate"><figcaption><span data-l="en" lang="en">Stand in: a taco plate</span><span data-l="es" lang="es">Muestra: orden de tacos</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <span class="eyebrow" data-reveal><span data-l="en" lang="en">Google reviews</span><span data-l="es" lang="es">Reseñas de Google</span></span>
+    <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">5.0 stars from 16 Google reviews</span><span data-l="es" lang="es">5.0 estrellas en 16 reseñas de Google</span></h2>
+    <p class="lead" data-reveal style="--rd:140ms"><span data-l="en" lang="en">Word for word from Google, in the words customers used.</span><span data-l="es" lang="es">Tal cual aparecen en Google, en las palabras de los clientes.</span></p>
+    <div class="rev-grid">
+      <article class="rev big" data-reveal style="--rd:100ms">
+        <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#ffd27a"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#ffd27a"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#ffd27a"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#ffd27a"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="#ffd27a"/></svg></div>
+        <blockquote lang="en">"Absolute gem for legit Mexican food. The carne asada tacos were tender and super flavorful, and the salsa had that slow burn that sneaks up on you."</blockquote>
+        <div class="who"><b>Berniece</b><span><span data-l="en" lang="en">Google review</span><span data-l="es" lang="es">Reseña de Google</span></span></div>
+      </article>
+      <div class="rev-side">
+        <article class="rev" data-reveal style="--rd:180ms">
+          <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+          <blockquote lang="en">"Best food in town. Delicious flavor. And best tamales in town. Great people and service."</blockquote>
+          <div class="who"><b>Cristian Campos</b><span><span data-l="en" lang="en">Google review</span><span data-l="es" lang="es">Reseña de Google</span></span></div>
+        </article>
+        <article class="rev" data-reveal style="--rd:260ms">
+          <div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+          <blockquote lang="en">"Great street tacos!"</blockquote>
+          <div class="who"><b>Joey Koehn</b><span><span data-l="en" lang="en">Google review</span><span data-l="es" lang="es">Reseña de Google</span></span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow" data-reveal><span data-l="en" lang="en">Questions</span><span data-l="es" lang="es">Preguntas</span></span>
+      <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">Before your first visit</span><span data-l="es" lang="es">Antes de su primera visita</span></h2>
+      <p class="lead" data-reveal style="--rd:160ms"><span data-l="en" lang="en">Anything else, call (620) 290-1719 or send us a message on Facebook.</span><span data-l="es" lang="es">Para cualquier otra cosa, llame al (620) 290-1719 o escríbanos en Facebook.</span></p>
+    </div>
+    <div data-reveal style="--rd:120ms">
+      <details open><summary><span data-l="en" lang="en">When does the restaurant open?</span><span data-l="es" lang="es">¿Cuándo abre el restaurante?</span></summary><p><span data-l="en" lang="en">Our grand opening is January 1, 2027 at 305 E. Kansas Ave in Garden City.</span><span data-l="es" lang="es">La gran apertura es el 1 de enero de 2027 en 305 E. Kansas Ave, en Garden City.</span></p></details>
+      <details><summary><span data-l="en" lang="en">What are the hours?</span><span data-l="es" lang="es">¿Cuál es el horario?</span></summary><p><span data-l="en" lang="en">Please call (620) 290-1719 for hours. We will post them here once they are set.</span><span data-l="es" lang="es">Llame al (620) 290-1719 para el horario. Lo publicaremos aquí en cuanto esté listo.</span></p></details>
+      <details><summary><span data-l="en" lang="en">Where is the truck until then?</span><span data-l="es" lang="es">¿Dónde está la troca mientras tanto?</span></summary><p><span data-l="en" lang="en">The truck has been serving at 1620 E Fulton Plaza. Call before you head over to make sure we are there.</span><span data-l="es" lang="es">La troca ha estado en 1620 E Fulton Plaza. Llame antes de ir para confirmar que estamos ahí.</span></p></details>
+      <details><summary><span data-l="en" lang="en">Do you have tamales?</span><span data-l="es" lang="es">¿Tienen tamales?</span></summary><p><span data-l="en" lang="en">Yes. Tamales are on the menu, and one Google review calls them the best in town. Order by the dozen for the holidays.</span><span data-l="es" lang="es">Sí. Los tamales están en el menú, y una reseña de Google dice que son los mejores del pueblo. Pídalos por docena para las fiestas.</span></p></details>
+      <details><summary><span data-l="en" lang="en">Can I order in Spanish?</span><span data-l="es" lang="es">¿Puedo ordenar en español?</span></summary><p><span data-l="en" lang="en">Of course. Order in Spanish or English.</span><span data-l="es" lang="es">Claro que sí. Puede ordenar en español o en inglés.</span></p></details>
+      <details><summary><span data-l="en" lang="en">Do you cater parties?</span><span data-l="es" lang="es">¿Hacen comida para fiestas?</span></summary><p><span data-l="en" lang="en">Send a request with the form below with your date and head count, and our team will call you to confirm the menu and price.</span><span data-l="es" lang="es">Mande su solicitud con el formulario de abajo, con la fecha y cuántos invitados, y nuestro equipo le llama para confirmar el menú y el precio.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section request" id="request">
+  <div class="wrap">
+    <div class="req-card">
+      <div>
+        <span class="eyebrow" data-reveal><span data-l="en" lang="en">Catering request</span><span data-l="es" lang="es">Solicitud para eventos</span></span>
+        <h2 data-reveal style="--rd:80ms"><span data-l="en" lang="en">Tell us about your party</span><span data-l="es" lang="es">Cuéntenos de su fiesta</span></h2>
+        <p class="lead" data-reveal style="--rd:160ms"><span data-l="en" lang="en">Fill this in and tap send. It opens a text message to (620) 290-1719 with your details, ready to send from your phone.</span><span data-l="es" lang="es">Llene esto y toque enviar. Se abre un mensaje de texto al (620) 290-1719 con sus datos, listo para mandar desde su teléfono.</span></p>
+        <div class="req-contact" data-reveal style="--rd:220ms">
+          <a href="tel:+16202901719"><b><span data-l="en" lang="en">Call</span><span data-l="es" lang="es">Tel</span></b>(620) 290-1719</a>
+          <a href="mailto:tacoselborrego620@gmail.com"><b>Email</b>tacoselborrego620@gmail.com</a>
+          <a href="https://www.facebook.com/tacoselborrego620" target="_blank" rel="noopener"><b>Facebook</b>facebook.com/tacoselborrego620</a>
+        </div>
+      </div>
+      <form id="reqForm" data-reveal style="--rd:140ms" novalidate>
+        <label><span data-l="en" lang="en">Name</span><span data-l="es" lang="es">Nombre</span><input name="name" autocomplete="name" required data-ph-en="Your name" data-ph-es="Su nombre" placeholder="Your name"></label>
+        <label><span data-l="en" lang="en">Phone</span><span data-l="es" lang="es">Teléfono</span><input name="phone" type="tel" autocomplete="tel" required data-ph-en="(620) 555 0100" data-ph-es="(620) 555 0100" placeholder="(620) 555 0100"></label>
+        <label><span data-l="en" lang="en">Event date</span><span data-l="es" lang="es">Fecha del evento</span><input name="date" type="date"></label>
+        <label><span data-l="en" lang="en">Guests</span><span data-l="es" lang="es">Invitados</span><input name="guests" type="number" min="1" inputmode="numeric" data-ph-en="About how many?" data-ph-es="¿Cuántos más o menos?" placeholder="About how many?"></label>
+        <label class="full"><span data-l="en" lang="en">Package</span><span data-l="es" lang="es">Paquete</span>
+          <select name="pkg">
+            <option data-en="Taco bar" data-es="Taquiza">Taco bar</option>
+            <option data-en="Party trays" data-es="Charolas para fiesta">Party trays</option>
+            <option data-en="Big celebration" data-es="Fiesta grande">Big celebration</option>
+            <option data-en="Not sure yet" data-es="Todavía no sé">Not sure yet</option>
+          </select>
+        </label>
+        <label class="full"><span data-l="en" lang="en">Notes</span><span data-l="es" lang="es">Notas</span><textarea name="notes" data-ph-en="Meats you want, pickup or delivery, anything else" data-ph-es="Carnes que quiere, para recoger o entrega, cualquier otro detalle" placeholder="Meats you want, pickup or delivery, anything else"></textarea></label>
+        <button class="btn btn-mari" type="submit"><span data-l="en" lang="en">Send by text</span><span data-l="es" lang="es">Enviar por mensaje</span> <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <p class="form-note"><span data-l="en" lang="en">Nothing is sent until you press send in your messages app.</span><span data-l="es" lang="es">No se envía nada hasta que usted toque enviar en sus mensajes.</span></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#hero"><i class="mark"></i>Tacos El Borrego</a>
+        <p><span data-l="en" lang="en">Mexican street food in Garden City, Kansas, from the truck to our own restaurant.</span><span data-l="es" lang="es">Comida callejera mexicana en Garden City, Kansas, de la troca a nuestro propio restaurante.</span></p>
+      </div>
+      <div>
+        <h4><span data-l="en" lang="en">Visit</span><span data-l="es" lang="es">Visítenos</span></h4>
+        <ul><li>305 E. Kansas Ave</li><li><span data-l="en" lang="en">Opens Jan 1, 2027</span><span data-l="es" lang="es">Abre el 1 ene 2027</span></li><li><span data-l="en" lang="en">Truck: 1620 E Fulton Plaza</span><span data-l="es" lang="es">Troca: 1620 E Fulton Plaza</span></li><li><span data-l="en" lang="en">Call for hours</span><span data-l="es" lang="es">Llame para el horario</span></li></ul>
+      </div>
+      <div>
+        <h4><span data-l="en" lang="en">Contact</span><span data-l="es" lang="es">Contacto</span></h4>
+        <ul><li><a href="tel:+16202901719">(620) 290-1719</a></li><li><a href="mailto:tacoselborrego620@gmail.com">tacoselborrego620@gmail.com</a></li><li><a href="https://www.facebook.com/tacoselborrego620" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.google.com/maps/search/Tacos+El+Borrego+Garden+City+KS" target="_blank" rel="noopener">Google Maps</a></li></ul>
+      </div>
+      <div>
+        <h4><span data-l="en" lang="en">On this page</span><span data-l="es" lang="es">En esta página</span></h4>
+        <ul><li><a href="#menu"><span data-l="en" lang="en">Menu</span><span data-l="es" lang="es">Menú</span></a></li><li><a href="#restaurant"><span data-l="en" lang="en">New restaurant</span><span data-l="es" lang="es">Restaurante nuevo</span></a></li><li><a href="#catering"><span data-l="en" lang="en">Catering</span><span data-l="es" lang="es">Eventos</span></a></li><li><a href="#request"><span data-l="en" lang="en">Plan a party</span><span data-l="es" lang="es">Planear una fiesta</span></a></li></ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; <span class="yr">2026</span> Tacos El Borrego, Garden City, KS</span>
+      <span><span data-l="en" lang="en">Preview built by Diland for Tacos El Borrego. Some details are sample content.</span><span data-l="es" lang="es">Vista previa hecha por Diland para Tacos El Borrego. Algunos detalles son contenido de muestra.</span></span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<div class="pill" id="pill" role="note">
+  <span><span data-l="en" lang="en">Preview built by Diland for Tacos El Borrego. Some details are sample content.</span><span data-l="es" lang="es">Vista previa hecha por Diland para Tacos El Borrego. Algunos detalles son contenido de muestra.</span></span>
+  <button type="button" aria-label="Close note">&times;</button>
+</div>
+
+<script type="module">
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+/* ---------- language ---------- */
+const TITLES = {
+  en: 'Tacos El Borrego | Garden City, KS | From the truck to our own restaurant',
+  es: 'Tacos El Borrego | Garden City, KS | De la troca a nuestro propio restaurante'
+};
+function setLang(l) {
+  if (l !== 'en' && l !== 'es') l = 'en';
+  const html = document.documentElement;
+  html.dataset.lang = l;
+  html.lang = l;
+  document.title = TITLES[l];
+  $$('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === l)));
+  $$('[data-ph-en]').forEach(el => { el.placeholder = el.dataset['ph' + (l === 'en' ? 'En' : 'Es')]; });
+  $$('option[data-en]').forEach(o => { o.textContent = o.dataset[l]; });
+  try { localStorage.setItem('teb-lang', l); } catch (e) { /* storage blocked */ }
+}
+$$('[data-set-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.setLang)));
+let saved = null;
+try { saved = localStorage.getItem('teb-lang'); } catch (e) { saved = null; }
+setLang(saved || 'en');
+
+/* ---------- year ---------- */
+$$('.yr').forEach(e => { e.textContent = String(new Date().getFullYear()); });
+
+/* ---------- header ---------- */
+const top = $('#top');
+const onScrollHeader = () => top.classList.toggle('solid', window.scrollY > 8);
+onScrollHeader();
+addEventListener('scroll', onScrollHeader, { passive: true });
+const mbtn = $('.menu-btn'), mnav = $('#mnav');
+mbtn.addEventListener('click', () => {
+  const open = !mnav.classList.contains('open');
+  mnav.classList.toggle('open', open);
+  mbtn.setAttribute('aria-expanded', String(open));
+  if (open) top.classList.add('solid');
+});
+$$('#mnav a').forEach(a => a.addEventListener('click', () => { mnav.classList.remove('open'); mbtn.setAttribute('aria-expanded', 'false'); }));
+
+/* ---------- preview pill ---------- */
+const pill = $('#pill');
+$('#pill button').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+
+/* ---------- menu tabs ---------- */
+const tabs = $$('.tab');
+tabs.forEach(t => t.addEventListener('click', () => {
+  tabs.forEach(x => x.setAttribute('aria-selected', String(x === t)));
+  $$('.menu-panel').forEach(p => p.classList.toggle('on', p.id === t.getAttribute('aria-controls')));
+}));
+
+/* ---------- reveal ---------- */
+const reveals = $$('[data-reveal]');
+if (reduce || !('IntersectionObserver' in window)) {
+  reveals.forEach(e => e.classList.add('in'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  reveals.forEach(e => io.observe(e));
+}
+
+/* ---------- catering form to sms ---------- */
+$('#reqForm').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const f = ev.target;
+  const es = document.documentElement.dataset.lang === 'es';
+  const v = n => (f.elements[n].value || '').trim();
+  const L = es
+    ? ['Hola, quiero pedir comida para un evento.', 'Nombre', 'Teléfono', 'Fecha', 'Invitados', 'Paquete', 'Notas']
+    : ['Hi, I would like to ask about catering.', 'Name', 'Phone', 'Date', 'Guests', 'Package', 'Notes'];
+  if (!v('name') || !v('phone')) {
+    alert(es ? 'Por favor escriba su nombre y teléfono.' : 'Please add your name and phone number.');
+    return;
+  }
+  const lines = [L[0], `${L[1]}: ${v('name')}`, `${L[2]}: ${v('phone')}`];
+  if (v('date')) lines.push(`${L[3]}: ${v('date')}`);
+  if (v('guests')) lines.push(`${L[4]}: ${v('guests')}`);
+  lines.push(`${L[5]}: ${f.elements.pkg.options[f.elements.pkg.selectedIndex].textContent}`);
+  if (v('notes')) lines.push(`${L[6]}: ${v('notes')}`);
+  window.location.href = 'sms:+16202901719?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---------- smooth scroll (Lenis) ---------- */
+let lenis = null;
+if (!reduce) {
+  import('https://unpkg.com/lenis@1.3.23/dist/lenis.mjs').then(mod => {
+    const Lenis = mod.default;
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.5 });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      const el = id.length > 1 ? document.querySelector(id) : null;
+      if (el) { e.preventDefault(); lenis.scrollTo(el, { offset: -76 }); }
+    }));
+  }).catch(() => { /* native smooth scroll stays */ });
+}
+
+/* ---------- ember scene (WebGL) ---------- */
+const canvas = $('.ember-canvas');
+function hasWebGL() {
+  try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; }
+}
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+function sample(stops, p) {
+  if (p <= stops[0].p) return stops[0].v;
+  for (let i = 0; i < stops.length - 1; i++) {
+    const a = stops[i], b = stops[i + 1];
+    if (p <= b.p) { let t = (p - a.p) / (b.p - a.p); t = t * t * (3 - 2 * t); return a.v + (b.v - a.v) * t; }
+  }
+  return stops[stops.length - 1].v;
+}
+/* scroll keyframes: the ember bed enters huge and low, then shrinks and swings side to side */
+const STOPS_X = [{ p: 0, v: 0 }, { p: 0.32, v: -0.46 }, { p: 0.64, v: 0.48 }, { p: 1, v: 0 }];
+const STOPS_Y = [{ p: 0, v: -1.12 }, { p: 0.32, v: -0.4 }, { p: 0.64, v: -0.44 }, { p: 1, v: -0.6 }];
+const STOPS_S = [{ p: 0, v: 1.62 }, { p: 0.32, v: 0.62 }, { p: 0.64, v: 0.58 }, { p: 1, v: 0.86 }];
+
+const FRAG = `
+precision highp float;
+uniform float uTime; uniform vec2 uRes; uniform vec2 uPos; uniform float uScale; uniform float uScroll;
+varying vec2 vUv;
+float hash(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p,p+45.32); return fract(p.x*p.y); }
+float noise(vec2 p){ vec2 i=floor(p), f=fract(p); vec2 u=f*f*(3.0-2.0*f);
+  return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),u.x), mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),u.x), u.y); }
+float fbm(vec2 p){ float v=0.0, a=0.5; mat2 m=mat2(1.6,1.2,-1.2,1.6);
+  for(int i=0;i<5;i++){ v+=a*noise(p); p=m*p; a*=0.5; } return v; }
+vec3 warp3d(vec3 pos, float t){ float curv=.8,a=1.9,b=0.7; pos*=2.;
+  pos.x+=curv*sin(t+a*pos.y)+t*b; pos.y+=curv*cos(t+a*pos.x);
+  pos.y+=curv*sin(t+a*pos.z)+t*b; pos.z+=curv*cos(t+a*pos.y);
+  pos.z+=curv*sin(t+a*pos.x)+t*b; pos.x+=curv*cos(t+a*pos.z);
+  return 0.5+0.5*cos(pos.xyz+vec3(1,2,4)); }
+void main(){
+  float asp = uRes.x/uRes.y;
+  vec2 p = (vUv-0.5)*vec2(asp,1.0);
+  float t = uTime;
+  /* sunset sky */
+  vec3 top = vec3(0.07,0.04,0.035);
+  vec3 mid = vec3(0.36,0.12,0.07);
+  vec3 low = vec3(0.80,0.36,0.10);
+  vec3 sky = mix(low, mid, smoothstep(0.0,0.5,vUv.y));
+  sky = mix(sky, top, smoothstep(0.42,1.0,vUv.y));
+  sky *= mix(1.0, 0.55, uScroll);
+  /* glowing charcoal bed */
+  vec2 c = uPos; float R = 0.55*uScale;
+  vec2 q = p - c; float d = length(q);
+  float inside = 1.0 - smoothstep(R-0.006, R+0.006, d);
+  float outer = max(d-R, 0.0);
+  float g = exp(-outer*3.0/max(uScale,0.35));
+  vec3 col = sky + vec3(1.0,0.56,0.16)*g*0.5 + vec3(0.85,0.24,0.08)*g*g*0.45;
+  vec2 cq = q/max(uScale,0.3)*7.5;
+  float n = fbm(cq + vec2(0.0, t*0.06));
+  float cell = noise(cq*1.7 - vec2(t*0.08, t*0.05));
+  float heat = n*0.75 + cell*0.45 + 0.12*sin(t*1.4 + n*7.0) - 0.28;
+  heat = clamp(heat, 0.0, 1.0);
+  heat *= 0.7 + 0.3*(1.0 - d/max(R,0.001));
+  vec3 coal = mix(vec3(0.05,0.03,0.025), vec3(0.6,0.09,0.03), smoothstep(0.15,0.5,heat));
+  coal = mix(coal, vec3(1.0,0.6,0.16), smoothstep(0.45,0.8,heat));
+  coal = mix(coal, vec3(1.0,0.9,0.66), smoothstep(0.78,1.0,heat)*0.7);
+  float rim = smoothstep(R*0.86, R, d)*inside;
+  coal += vec3(1.0,0.48,0.14)*rim*0.55;
+  col = mix(col, coal, inside);
+  /* rising smoke lit from below */
+  vec2 sp = p*2.3; sp.y -= t*0.085; sp.x += 0.22*sin(p.y*2.2 + t*0.25);
+  float s = fbm(sp + 1.3*fbm(sp*1.4 + vec2(t*0.03, -t*0.05)));
+  float above = p.y - (c.y + R*0.75);
+  float sm = smoothstep(-0.05, 0.25, above) * (1.0 - smoothstep(0.35, 1.25, above));
+  sm *= exp(-abs(q.x)/(R*1.3+0.35));
+  vec3 smokeCol = mix(vec3(0.42,0.34,0.30), vec3(1.0,0.62,0.30), clamp(g*1.2,0.0,1.0));
+  col = mix(col, smokeCol, smoothstep(0.42,0.82,s)*sm*0.5*(1.0-inside));
+  /* corner flame wash from the spec, in marigold and terracotta */
+  vec2 uv2 = 2.0*vUv - 1.0;
+  vec3 w = pow(warp3d(vec3(uv2.x, sin(uv2.y), uv2.y), t*0.6), vec3(1.5));
+  vec3 flame = 1.5*vec3(0.95,0.45,0.08)*w.x; flame *= w.y; flame += vec3(0.64,0.26,0.16)*w.z;
+  flame *= smoothstep(0.25, 1.0, abs(uv2.y));
+  float md = smoothstep(-0.7, 1.0, -uv2.y*uv2.x); flame *= md*md;
+  col += flame*0.15;
+  /* vignette and grain */
+  col *= 1.0 - 0.32*length(uv2*vec2(0.8,1.0));
+  col += (hash(vUv*uRes + fract(t)) - 0.5)*0.025;
+  gl_FragColor = vec4(max(col, 0.0), 1.0);
+}`;
+const VERT_Q = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
+const VERT_S = `
+attribute vec4 aSeed;
+uniform float uTime; uniform vec2 uPos; uniform float uScale; uniform vec2 uRes; uniform float uPR;
+varying float vA; varying float vHeat;
+void main(){
+  float life = 3.0 + aSeed.x*3.5;
+  float tt = mod(uTime*(0.55+aSeed.y*0.6) + aSeed.z*life, life)/life;
+  float R = 0.55*uScale;
+  float ang = (aSeed.w*2.0-1.0)*1.15;
+  vec2 start = uPos + vec2(sin(ang)*R*0.92, cos(ang)*R*0.86);
+  vec2 pos = start + vec2(0.0, tt*(0.75+aSeed.y*0.95));
+  pos.x += sin(tt*6.0 + aSeed.z*20.0)*0.05*tt + (aSeed.x-0.5)*0.3*tt + sin(uTime*0.7 + pos.y*3.0)*0.035;
+  float asp = uRes.x/uRes.y;
+  gl_Position = vec4(pos.x/(asp*0.5), pos.y/0.5, 0.0, 1.0);
+  float fade = smoothstep(0.0,0.05,tt)*(1.0-smoothstep(0.5,1.0,tt));
+  float flick = 0.55 + 0.45*sin(uTime*(14.0+aSeed.y*16.0) + aSeed.x*50.0);
+  vA = fade*flick; vHeat = 1.0-tt;
+  gl_PointSize = max((1.4 + aSeed.y*3.6)*uPR*(1.0-tt*0.5)*uRes.y/900.0, 1.0);
+}`;
+const FRAG_S = `
+precision highp float;
+varying float vA; varying float vHeat;
+void main(){
+  float d = length(gl_PointCoord-0.5); if(d>0.5) discard;
+  float core = smoothstep(0.5,0.0,d);
+  vec3 c = mix(vec3(0.9,0.28,0.07), vec3(1.0,0.86,0.5), vHeat);
+  gl_FragColor = vec4(c*core*vA, core*vA);
+}`;
+
+async function startScene() {
+  if (!hasWebGL()) { canvas.style.display = 'none'; return; }
+  let THREE;
+  try { THREE = await import('https://unpkg.com/three@0.160.0/build/three.module.js'); }
+  catch (e) { canvas.style.display = 'none'; return; }
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, powerPreference: 'high-performance' }); }
+  catch (e) { canvas.style.display = 'none'; return; }
+  const small = innerWidth < 700;
+  const PR = Math.min(devicePixelRatio || 1, small ? 1.5 : 1.75);
+  renderer.setPixelRatio(PR);
+  const scene = new THREE.Scene();
+  const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  const uni = {
+    uTime: { value: 0 }, uRes: { value: new THREE.Vector2(1, 1) }, uPos: { value: new THREE.Vector2(0, -1) },
+    uScale: { value: 1.6 }, uScroll: { value: 0 }, uPR: { value: PR }
+  };
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: uni, vertexShader: VERT_Q, fragmentShader: FRAG, depthTest: false, depthWrite: false }));
+  quad.frustumCulled = false; scene.add(quad);
+  const N = small ? 220 : 480;
+  const seeds = new Float32Array(N * 4); const posArr = new Float32Array(N * 3);
+  for (let i = 0; i < N * 4; i++) seeds[i] = Math.random();
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(posArr, 3));
+  geo.setAttribute('aSeed', new THREE.BufferAttribute(seeds, 4));
+  const sparks = new THREE.Points(geo, new THREE.ShaderMaterial({ uniforms: uni, vertexShader: VERT_S, fragmentShader: FRAG_S, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending }));
+  sparks.frustumCulled = false; sparks.renderOrder = 2; scene.add(sparks);
+
+  const resize = () => { renderer.setSize(innerWidth, innerHeight, false); uni.uRes.value.set(innerWidth, innerHeight); };
+  resize(); addEventListener('resize', resize);
+
+  let curP = 0, curX = 0, curY = STOPS_Y[0].v, curS = STOPS_S[0].v, last = performance.now(), entry = 0;
+  const ENTRY_DUR = 1.9, ENTRY_START = -0.9;
+  let running = true;
+  document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) { last = performance.now(); requestAnimationFrame(frame); } });
+  function frame(now) {
+    if (!running) return;
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    const pT = clamp(scrollY / max, 0, 1);
+    curP += (pT - curP) * Math.min(1, dt * 4.5);
+    const side = clamp(innerWidth / 1200, 0.5, 1) * Math.min(innerWidth / innerHeight, 1.6);
+    const k = Math.min(1, dt * 3.2);
+    curX += (sample(STOPS_X, curP) * side - curX) * k;
+    curY += (sample(STOPS_Y, curP) - curY) * k;
+    curS += (sample(STOPS_S, curP) - curS) * k;
+    let entryY = 0;
+    if (!reduce && entry < ENTRY_DUR) { entry += dt; const e = Math.min(1, entry / ENTRY_DUR); entryY = ENTRY_START * Math.pow(1 - e, 3); }
+    uni.uPos.value.set(curX, curY + entryY);
+    uni.uScale.value = curS;
+    uni.uScroll.value = curP;
+    uni.uTime.value += reduce ? dt * 0.25 : dt;
+    renderer.render(scene, cam);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(t => { last = t; frame(t); canvas.classList.add('ready'); });
+}
+startScene().catch(() => { canvas.style.display = 'none'; });
+</script>
+</body>
+</html>
