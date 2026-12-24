@@ -84,7 +84,7 @@ html.js:not(.force) [data-rv]:not(.in){opacity:0;transform:translateY(1.4rem)}
 html:not(.js) #preloader{display:none}
 
 /* header */
-.site-head{position:fixed;inset-inline:0;top:0;z-index:50;width:100%;transition:background-color 300ms,border-color 300ms;border-bottom:1px solid transparent}
+.site-head{position:fixed;inset-inline:0;top:0;z-index:50;width:100%;transition:none;border-bottom:1px solid transparent}
 .site-head.scrolled{background:#f7f3ec;border-bottom-color:var(--line)}
 .site-head nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem var(--gutter)}
 .logo{display:flex;align-items:center;gap:0.75rem;min-width:0}
@@ -95,6 +95,7 @@ html:not(.js) #preloader{display:none}
 .nav-links a::after{content:"";position:absolute;bottom:-0.3rem;left:0;height:1px;width:0;background:var(--accent);transition:width 340ms ease-out}
 .nav-links a:hover{color:var(--foreground)}.nav-links a:hover::after{width:100%}
 .head-call{display:none}
+.nav-links a.head-call{color:#f7f3ec;letter-spacing:0.08em}.nav-links a.head-call::after{display:none}.nav-links a.head-call:hover{color:#f7f3ec}
 .mob-act{display:flex;align-items:center;gap:0.5rem}
 .mob-call{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 1rem;border-radius:9999px;background:var(--ink);color:#f7f3ec;font-size:0.85rem;font-weight:600}
 .burger{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:9999px;border:1px solid var(--line-strong);background:var(--background)}
@@ -188,6 +189,7 @@ html.js:not(.force) .hero:not(.go) .ch>span{transform:translateY(100%);opacity:0
 
 /* generic section */
 .sec{padding:var(--section) var(--gutter)}
+#request.sec{padding-top:calc(var(--section) * 0.5)}
 .sec-head{display:flex;flex-direction:column;gap:1.25rem}
 .sec-head .dh{margin-top:1.25rem}
 @media (min-width:640px){.sec-head{flex-direction:row;align-items:flex-end;justify-content:space-between}}
@@ -500,7 +502,7 @@ form.rf .sub small{color:#b9b4a8;font-size:0.85rem;max-width:30ch}
         <p class="cat">Holiday and seasonal decor</p>
       </article></li>
       <li data-rv style="--d:120ms"><article class="card">
-        <figure class="liq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1777351396220-9a3801de44df?auto=format&fit=crop&w=1000&q=80" alt="Basket filled with colorful wooden building blocks"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in photo</span></figure>
+        <figure class="liq" data-scale="28"><img loading="lazy" src="https://images.unsplash.com/photo-1777351396220-9a3801de44df?auto=format&fit=crop&w=1000&q=80" alt="Bowl of wooden toy cars and blocks"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in photo</span></figure>
         <div class="row"><div><h3>Kids toys and candy</h3><p>Melissa and Doug toys in a great range for all ages, plus old fashioned candies for the ride home.</p></div><p class="meta">Category 04<b>$2 to $60</b></p></div>
         <p class="cat">Toys, games and sweets</p>
       </article></li>
@@ -515,7 +517,7 @@ form.rf .sub small{color:#b9b4a8;font-size:0.85rem;max-width:30ch}
     <div class="bar">
       <div class="bar-pics" data-rv>
         <figure class="liq" data-scale="22"><img loading="lazy" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Glass of iced latte on a tabletop"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in photo</span></figure>
-        <figure class="liq" data-scale="22"><img loading="lazy" src="https://images.unsplash.com/photo-1759428981568-9748d27b85c7?auto=format&fit=crop&w=700&q=80" alt="Two colorful fruit smoothies in glasses with straws"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in photo</span></figure>
+        <figure class="liq" data-scale="22"><img loading="lazy" src="https://images.unsplash.com/photo-1759428981568-9748d27b85c7?auto=format&fit=crop&w=700&q=80" alt="Green smoothie with a straw beside a potted plant"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in photo</span></figure>
       </div>
       <div class="menu-wrap">
         <div class="menu-group" data-rv>
@@ -553,11 +555,11 @@ form.rf .sub small{color:#b9b4a8;font-size:0.85rem;max-width:30ch}
     </div>
     <div class="gal">
       <figure class="g1" data-rv><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1764009971892-6bf11e43f210?auto=format&fit=crop&w=1200&q=80" alt="Wooden ladder shelf styled with decorative items and books"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: styled ladder shelf</span></div></figure>
-      <figure class="g2" data-rv style="--d:80ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1643716991951-285e23e35961?auto=format&fit=crop&w=900&q=80" alt="Candle and a book resting on a soft blanket"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: candles and throws</span></div></figure>
+      <figure class="g2" data-rv style="--d:80ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1695755114252-a310bcca1886?auto=format&fit=crop&w=900&q=80" alt="Lit candle in a glass jar on an open book, with a knit throw over a chair"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: candles and throws</span></div></figure>
       <figure class="g3" data-rv style="--d:160ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1784870520542-fe320de986f3?auto=format&fit=crop&w=900&q=80" alt="Candy jars, including red licorice, on a wooden shelf"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: old fashioned candy</span></div></figure>
       <figure class="g4" data-rv><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1789654498632-451035cb98dc?auto=format&fit=crop&w=800&q=80" alt="Grey and orange ceramic pumpkins on rope hung wooden shelves"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: fall decor</span></div></figure>
       <figure class="g5" data-rv style="--d:80ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1757969704802-4d0050f038d7?auto=format&fit=crop&w=800&q=80" alt="Cozy armchair with a white blanket draped over it"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: cozy corner</span></div></figure>
-      <figure class="g6" data-rv style="--d:160ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=800&q=80" alt="Purple berry smoothie in a glass jar with fresh fruit"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: berry smoothie</span></div></figure>
+      <figure class="g6" data-rv style="--d:160ms"><div class="liq" data-scale="24"><img loading="lazy" src="https://images.unsplash.com/photo-1757597738356-11d378869593?auto=format&fit=crop&w=800&q=80" alt="Top view of a berry smoothie topped with fresh mint leaves"><span class="veil"></span><span class="glow"></span><span class="vig"></span><span class="stand">Stand in: berry smoothie</span></div></figure>
     </div>
   </section>
 
@@ -657,7 +659,7 @@ form.rf .sub small{color:#b9b4a8;font-size:0.85rem;max-width:30ch}
     <div class="fbar">
       <div>
         <p class="fsig">Ortello Dale</p>
-        <p class="tag">421 S 9th Ave, Broken Bow, NE 68822. (308) 872-2727</p>
+        <p class="tag">421 S 9th Ave, Broken Bow, NE 68822. <span style="white-space:nowrap">(308) 872-2727</span></p>
       </div>
       <nav aria-label="Links"><ul class="flinks">
         <li><a href="https://www.facebook.com/ortellodale" target="_blank" rel="noreferrer noopener">Facebook</a></li>

@@ -68,7 +68,7 @@ html:not(.gl-on) .gl-only{display:none!important}
 .l-count{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--esp2);font-weight:700;font-variant-numeric:tabular-nums}
 
 /* ---------- header ---------- */
-header.top{position:fixed;top:0;left:0;right:0;width:100%;z-index:30;height:76px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;opacity:0;transform:translateY(-16px);transition:opacity .8s var(--ease),transform .8s var(--ease),background-color .3s,box-shadow .3s;background-color:transparent}
+header.top{position:fixed;top:0;left:0;right:0;width:100%;z-index:30;height:76px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;opacity:0;transform:translateY(-16px);transition:opacity .8s var(--ease),transform .8s var(--ease);background-color:transparent}
 body.revealed header.top{opacity:1;transform:none}
 header.top.scrolled{background-color:#efe4cf;box-shadow:0 1px 0 rgba(36,23,15,.1),0 10px 30px -20px rgba(36,23,15,.35)}
 .wordmark{display:flex;flex-direction:column;line-height:1;min-width:0}
@@ -82,6 +82,9 @@ nav.links a:hover{opacity:.6}
 .roundbtn:hover{background:#fff}
 .pill{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 20px;border-radius:999px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.2);border-top-color:rgba(255,255,255,.9);border-bottom-color:rgba(255,255,255,.85);box-shadow:var(--glass-shadow);font-family:var(--font-raleway);font-weight:700;font-size:14px;min-height:44px;white-space:nowrap}
 header.top.scrolled .pill{background:#fff;border-color:rgba(36,23,15,.1)}
+.wordmark{padding:8px 12px;margin-left:-12px;border-radius:12px;transition:none}
+header.top:not(.scrolled) .wordmark{background:rgba(239,228,207,.82);box-shadow:0 6px 18px -10px rgba(36,23,15,.35)}
+header.top:not(.scrolled) .wordmark small{color:var(--ink)}
 .orb{width:32px;height:32px;border-radius:50%;background:var(--orb);display:grid;place-items:center;color:#fff;transition:transform .35s var(--ease);box-shadow:0 6px 16px -6px rgba(85,128,15,.8);flex:none}
 .pill:hover .orb{transform:scale(1.07)}
 .hdr-book{display:none}
@@ -390,7 +393,7 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
 @media(min-width:768px){.fbody{padding:90px 48px 24px}}
 @media(min-width:1100px){.fbody{grid-template-columns:5fr 7fr;gap:48px}}
 .flab{font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45)}
-.fcta h2{font-family:var(--font-raleway);font-weight:500;font-size:clamp(2.1rem,8vw,3.6rem);line-height:1;letter-spacing:-.04em;margin:18px 0 28px;padding-bottom:.06em}
+.fcta h2{text-wrap:balance;font-family:var(--font-raleway);font-weight:500;font-size:clamp(2.1rem,8vw,3.6rem);line-height:1;letter-spacing:-.04em;margin:18px 0 28px;padding-bottom:.06em}
 .mailpill{display:inline-flex;align-items:center;gap:14px;padding:8px 8px 8px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);font-family:var(--font-raleway);font-weight:500;font-size:15px;transition:background .3s;max-width:100%}
 .mailpill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mailpill:hover{background:rgba(255,255,255,.1)}
@@ -624,7 +627,7 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
       </div>
       <div class="mphotos">
         <figure class="rv"><img src="https://images.unsplash.com/photo-1761673930163-8d3d6d73cd7a?auto=format&fit=crop&w=900&q=80" alt="Iced coffee with ice cubes and a dusting of cinnamon" loading="lazy"><figcaption class="cap">Iced coffee, stock stand in</figcaption></figure>
-        <figure class="rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=900&q=80" alt="Red drink over ice in a clear glass with a lemon slice" loading="lazy"><figcaption class="cap">Mocktail, stock stand in</figcaption></figure>
+        <figure class="rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?auto=format&fit=crop&w=900&q=80" alt="Two red mocktails over ice with thyme and orange slices" loading="lazy"><figcaption class="cap">Mocktail, stock stand in</figcaption></figure>
         <figure class="wide rv"><img src="https://images.unsplash.com/photo-1507281549113-040fcfef650e?auto=format&fit=crop&w=1100&q=80" alt="Sparkling lemonade with fresh mint beside sliced lemons" loading="lazy"><figcaption class="cap">Mint lemonade, stock stand in</figcaption></figure>
       </div>
     </div>
@@ -730,7 +733,7 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
       </div>
     </div>
     <div class="ev-row">
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1750178942865-ba5449475e91?auto=format&fit=crop&w=1000&q=80" alt="Drinks and refreshments set up on a table outdoors" loading="lazy"><figcaption class="cap">Event drink table, stock stand in</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1683424316816-9941def6ada6?auto=format&fit=crop&w=1000&q=80" alt="Two glass drink dispensers of iced tea on a white table outdoors" loading="lazy"><figcaption class="cap">Event drink table, stock stand in</figcaption></figure>
       <div class="addons rv" style="--d:.06s">
         <h3>Add ons</h3>
         <p class="note-s">Priced per event</p>
@@ -757,9 +760,9 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
     <div class="gal">
       <figure class="big rv"><img src="https://images.unsplash.com/photo-1670805534579-59efb3ddd832?auto=format&fit=crop&w=1400&q=80" alt="Coffee trailer parked in an open field under a wide sky" loading="lazy"><figcaption class="cap">Coffee trailer at a field event, stand in</figcaption></figure>
       <figure class="rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1533007716222-4b465613a984?auto=format&fit=crop&w=800&q=80" alt="Ice cube dropping into a cup, close up" loading="lazy"><figcaption class="cap">Fresh ice, stand in</figcaption></figure>
-      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1771210849472-84a07b2e793a?auto=format&fit=crop&w=800&q=80" alt="Iced coffee with cream and a straw on a wooden table" loading="lazy"><figcaption class="cap">Iced coffee, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1771210849472-84a07b2e793a?auto=format&fit=crop&w=800&q=80" alt="Iced black coffee with a straw on a wooden table" loading="lazy"><figcaption class="cap">Iced coffee, stand in</figcaption></figure>
       <figure class="rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1634496064950-02f043806b09?auto=format&fit=crop&w=800&q=80" alt="Lime and mint mocktail over crushed ice with bendy straws" loading="lazy"><figcaption class="cap">Mocktails, stand in</figcaption></figure>
-      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=800&q=80" alt="Sliced lemon beside two glasses of lemonade" loading="lazy"><figcaption class="cap">Lemonade, stand in</figcaption></figure>
+      <figure class="rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=800&q=80" alt="Glasses of lemonade with lemon slices and yellow flowers" loading="lazy"><figcaption class="cap">Lemonade, stand in</figcaption></figure>
       <figure class="wide rv"><img src="https://images.unsplash.com/photo-1674122120854-5abff7aaa8f7?auto=format&fit=crop&w=1200&q=80" alt="Clear water washing over a sandy beach, close up" loading="lazy"><figcaption class="cap">Beach day, stand in</figcaption></figure>
       <figure class="wide rv" style="--d:.06s"><img src="https://images.unsplash.com/photo-1764298490445-6add12301888?auto=format&fit=crop&w=1200&q=80" alt="Iced coffee with milk and ice in a glass" loading="lazy"><figcaption class="cap">Iced latte, stand in</figcaption></figure>
     </div>
@@ -863,7 +866,7 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
           <a class="cbtn ol" href="sms:+13082894261">Send a text</a>
           <a class="cbtn ol" href="mailto:savedbtwell@gmail.com">Email</a>
         </div>
-        <figure class="cc-ph"><img src="https://images.unsplash.com/photo-1792015939228-93d1e2474983?auto=format&fit=crop&w=1000&q=80" alt="Long dining table with a white tablecloth and clear chairs set on a green lawn" loading="lazy"><figcaption class="cap">Lawn reception, stock stand in</figcaption></figure>
+        <figure class="cc-ph"><img src="https://images.unsplash.com/photo-1758810742940-892122ccdcf1?auto=format&fit=crop&w=1000&q=80" alt="Wooden farm table set with flowers, lemons and glassware on a shaded lawn" loading="lazy"><figcaption class="cap">Lawn reception, stock stand in</figcaption></figure>
         <div class="wo">Women owned, per the Google profile<br>622 NE-61, Ogallala, NE 69153</div>
       </div>
     </div>
@@ -877,7 +880,7 @@ footer{position:relative;z-index:10;background:#1e130d;color:#fff;border-radius:
   <div class="fbody">
     <div class="fcta rv">
       <div class="flab">[ Plan your event ]</div>
-      <h2>A wedding, a grad party<br>or a lake day?</h2>
+      <h2>A wedding, a grad party or a lake day?</h2>
       <a class="mailpill" href="mailto:savedbtwell@gmail.com"><span>savedbtwell@gmail.com</span><span class="orb"><svg class="ico" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
     </div>
     <div class="fcols">
