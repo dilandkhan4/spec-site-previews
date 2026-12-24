@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruby's | Soup, sandwiches and sweets in Tahlequah, OK</title>
+<meta name="description" content="Ruby's in Tahlequah: homemade soups, sandwiches on house sourdough, daily quiche and pasta, cupcakes and sweets. 1102 S Muskogee Ave. Call (918) 453-0486.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fff6e4;
+  --paper:#fffdf7;
+  --ruby:#b3302c;
+  --ruby-dk:#8e211e;
+  --butter:#f4cd55;
+  --sage:#6f8a5c;
+  --ink:#2b201b;
+  --muted:#6a5a50;
+  --board:#25322b;
+  --chalk:#f3efe4;
+  --line:#e6d6bb;
+  --display:"Bitter", Georgia, serif;
+  --text:"Rubik", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;overflow-wrap:break-word}
+h2{font-size:clamp(1.9rem,4.2vw,2.8rem);font-weight:800;color:var(--ink)}
+h3{font-size:1.3rem;font-weight:700}
+p{margin:0 0 1rem}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.3rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;font-family:var(--text)}
+.btn-ruby{background:var(--ruby);color:#fff}
+.btn-ruby:hover{background:var(--ruby-dk)}
+.btn-butter{background:var(--butter);color:var(--ink)}
+.btn-butter:hover{background:#ebbf3a}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+
+/* Header: solid ruby bar */
+.top{position:sticky;top:0;z-index:50;background:var(--ruby);color:#fff;border-bottom:4px solid var(--butter)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:1.7rem;text-decoration:none;color:#fff;white-space:nowrap}
+.brand small{font-family:var(--text);font-weight:400;font-size:.85rem;margin-left:.6rem;opacity:.9}
+.top nav{display:flex;gap:1.4rem;font-weight:500}
+.top nav a{text-decoration:none;color:#fff}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.top .btn{min-height:44px;padding:.5rem 1rem}
+
+/* Hero */
+.hero{padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.5rem,5vw,4rem)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero .wrap>*{min-width:0}
+.where{font-weight:500;color:var(--ruby-dk);margin-bottom:.6rem}
+.hero h1{font-size:clamp(4rem,11vw,7.5rem);font-weight:800;color:var(--ruby);letter-spacing:-.01em;padding-bottom:.05em}
+.lede{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.5;margin:.8rem 0 1.4rem;max-width:32ch}
+.facts{list-style:none;padding:0;margin:0 0 1.6rem;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.facts b{font-weight:600}
+.facts span{color:var(--muted);text-align:right}
+.facts a{font-weight:600;text-decoration:none;color:var(--ruby-dk)}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-photo{position:relative;margin:0}
+.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--butter);border-radius:4px;z-index:0}
+.hero-photo img{position:relative;z-index:1;width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:4px}
+.hero-photo figcaption{position:relative;z-index:1;margin-top:1.6rem;font-size:.95rem;color:var(--muted)}
+
+/* Soup board (signature) */
+.soups{background:var(--sage);padding:clamp(3rem,6vw,5rem) 0}
+.soups .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(1.5rem,3vw,2.5rem);align-items:center}
+.soups .wrap>*{min-width:0}
+.board-wrap{position:relative;padding-bottom:22px}
+.board{
+  position:relative;color:var(--chalk);
+  background:
+    radial-gradient(ellipse 60% 40% at 25% 30%, rgba(255,255,255,.06), transparent 70%),
+    radial-gradient(ellipse 50% 35% at 80% 75%, rgba(255,255,255,.05), transparent 70%),
+    var(--board);
+  border:16px solid #8a5a34;
+  border-image:linear-gradient(135deg,#a06a3e,#6f4424 40%,#9a6439 60%,#5e391e) 1;
+  box-shadow:0 14px 30px rgba(0,0,0,.25), inset 0 0 40px rgba(0,0,0,.35);
+  padding:clamp(1.4rem,3.5vw,2.6rem);
+}
+.board h2{color:var(--chalk);font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800;text-shadow:0 0 1px rgba(243,239,228,.7);transform:rotate(-1.2deg);display:inline-block}
+.squiggle{display:block;width:min(320px,80%);height:18px;margin:.3rem 0 1.3rem}
+.board .date{font-family:var(--display);font-weight:500;color:#d9d3c3;margin:-.4rem 0 1.2rem}
+.board-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2.2rem}
+.board-grid>*{min-width:0}
+.board h3{font-size:1.05rem;font-weight:700;color:var(--butter);margin-bottom:.5rem;text-shadow:0 0 1px rgba(244,205,85,.6)}
+.chalk-list{list-style:none;margin:0;padding:0}
+.chalk-list li{display:flex;align-items:baseline;gap:.5rem;font-family:var(--display);font-weight:700;font-size:1.25rem;padding:.35rem 0;text-shadow:0 0 1px rgba(243,239,228,.6)}
+.chalk-list li .dots{flex:1;border-bottom:2px dotted rgba(243,239,228,.45);transform:translateY(-.3em);min-width:1rem}
+.chalk-list li .pr{color:var(--butter);font-size:1.05rem;white-space:nowrap}
+.chalk-list small{display:block;font-family:var(--text);font-weight:400;font-size:.9rem;color:#cfc9b9;text-shadow:none}
+.chalk-list li.stack{display:block}
+.board .note{margin:1.6rem 0 0;padding-top:1rem;border-top:2px dashed rgba(243,239,228,.3);font-size:.98rem;color:#e2dccd}
+.board .note a{color:var(--butter);font-weight:600}
+.tray{position:absolute;left:6%;right:6%;bottom:0;height:22px;background:linear-gradient(#7a4b28,#5a3519);border-radius:0 0 6px 6px;box-shadow:0 6px 10px rgba(0,0,0,.2)}
+.tray::before{content:"";position:absolute;left:18%;top:5px;width:54px;height:9px;border-radius:5px;background:#f6f2e6;transform:rotate(-3deg)}
+.tray::after{content:"";position:absolute;left:30%;top:6px;width:30px;height:8px;border-radius:4px;background:#f4cd55;transform:rotate(4deg)}
+.soup-side{color:#fff}
+.soup-side img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;margin-bottom:1.2rem}
+.soup-side p{color:#f3f6ee}
+.soup-side a{color:#fff;font-weight:600}
+
+/* Menu: printed menu sheet */
+.menu{padding:clamp(3.5rem,7vw,5.5rem) 0}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.menu-head p{max-width:46ch;color:var(--muted);margin:0}
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;margin-bottom:.5rem}
+.strip img{width:100%;height:clamp(180px,24vw,300px);object-fit:cover}
+.stock{font-size:.85rem;color:var(--muted);margin:0 0 2rem}
+.sheet{background:var(--paper);border:1px solid var(--line);padding:clamp(1.4rem,4vw,3rem);display:grid;grid-template-columns:repeat(3,1fr);gap:2rem clamp(1.5rem,3vw,3rem)}
+.sheet>*{min-width:0}
+.sheet h3{color:var(--ruby);font-size:1.5rem;padding-bottom:.4rem;border-bottom:2px solid var(--ink);margin-bottom:.4rem}
+.sheet .sub{font-size:.92rem;color:var(--muted);margin:0 0 .6rem}
+.item{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.item .row{display:flex;align-items:baseline;gap:.5rem;font-weight:600}
+.item .row .dots{flex:1;border-bottom:1px dotted #bba98d;transform:translateY(-.3em);min-width:.8rem}
+.item p{margin:.15rem 0 0;font-size:.93rem;color:var(--muted);line-height:1.45}
+.sheet-note{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem}
+
+/* Story band */
+.story{background:var(--butter)}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0}
+.story .wrap>*{min-width:0}
+.story-text{padding:clamp(2.5rem,6vw,4.5rem) clamp(1rem,4vw,3.5rem) clamp(2.5rem,6vw,4.5rem) 0}
+.story-text p{font-size:1.1rem;max-width:44ch}
+.story-photos{display:grid;grid-template-rows:1fr 1fr;gap:6px}
+.story-photos img{width:100%;height:100%;min-height:200px;object-fit:cover}
+
+/* Catering: order ticket */
+.catering{padding:clamp(3.5rem,7vw,5.5rem) 0}
+.catering .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.catering .wrap>*{min-width:0}
+.catering img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px;margin-top:1.4rem}
+.ticket{background:var(--paper);border:1px solid var(--line);border-top:8px solid var(--ruby);padding:1.6rem clamp(1.2rem,3vw,2rem) 1.4rem;font-variant-numeric:tabular-nums}
+.ticket h3{font-size:1.4rem;margin-bottom:.2rem}
+.ticket .tsub{color:var(--muted);font-size:.93rem;margin-bottom:1rem}
+.ticket table{width:100%;border-collapse:collapse}
+.ticket td{padding:.7rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ticket td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:1rem}
+.ticket td small{display:block;color:var(--muted);font-size:.88rem}
+.ticket .tfoot{margin:1rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* Reviews */
+.reviews{background:var(--paper);border-block:1px solid var(--line);padding:clamp(3.5rem,7vw,5.5rem) 0}
+.reviews .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.5rem,4vw,4rem)}
+.reviews .wrap>*{min-width:0}
+.rating-line{font-size:1.1rem;margin:.6rem 0 1.8rem}
+.rating-line b{color:var(--ruby)}
+blockquote{margin:0;padding:0 0 0 1.4rem;border-left:5px solid var(--butter)}
+blockquote p{font-family:var(--display);font-weight:500;font-size:clamp(1.2rem,2.1vw,1.5rem);line-height:1.5;color:var(--ink)}
+blockquote footer{font-size:.95rem;color:var(--muted)}
+.themes h3{margin-bottom:.4rem}
+.themes>p{color:var(--muted);font-size:.95rem}
+.themes ul{list-style:none;padding:0;margin:0 0 1.2rem}
+.themes li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.themes li span{color:var(--muted);white-space:nowrap}
+
+/* Visit */
+.visit{padding:clamp(3.5rem,7vw,5.5rem) 0}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.visit .wrap>*{min-width:0}
+.visit dl{margin:1.2rem 0 1.5rem}
+.visit dt{font-weight:600;margin-top:.9rem}
+.visit dd{margin:0;color:var(--muted)}
+.visit dd a{color:var(--ruby-dk);font-weight:600;text-decoration:none}
+.map{border:1px solid var(--line);background:#eee;min-height:360px}
+.map iframe{display:block;width:100%;height:420px;border:0}
+
+/* FAQ */
+.faq{background:var(--paper);border-block:1px solid var(--line);padding:clamp(3rem,6vw,4.5rem) 0}
+.faq .wrap{max-width:820px}
+.faq h2{margin-bottom:1.2rem}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:1rem 2rem 1rem 0;font-weight:600;font-size:1.08rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:.3rem;top:.75rem;font-family:var(--display);font-size:1.5rem;color:var(--ruby)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);margin:0 0 1rem;max-width:62ch}
+
+/* Order form */
+.order{background:var(--ruby);color:#fff;padding:clamp(3.5rem,7vw,5.5rem) 0}
+.order .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.order .wrap>*{min-width:0}
+.order h2{color:#fff}
+.order p{color:#fbe9e7}
+.order a{color:#fff;font-weight:600}
+form{background:var(--paper);color:var(--ink);padding:clamp(1.2rem,3vw,2rem);border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form>*{min-width:0}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:.7rem .8rem;border:1.5px solid #cdbb9e;border-radius:6px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--butter);outline-offset:1px;border-color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.form-note{font-size:.88rem;color:var(--muted);margin:0}
+
+/* Footer */
+footer.site{background:var(--ink);color:#eadfd2;padding:2.8rem 0 5rem}
+footer.site .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem}
+footer.site .wrap>*{min-width:0}
+footer.site .fname{font-family:var(--display);font-weight:800;font-size:1.8rem;color:#fff;margin-bottom:.3rem}
+footer.site a{color:#fff;text-decoration:none;word-break:break-word}
+footer.site a:hover{text-decoration:underline}
+footer.site p{margin:0 0 .4rem}
+footer.site .credit{grid-column:1/-1;border-top:1px solid #4a3c34;padding-top:1.2rem;font-size:.9rem;color:#bfb2a5}
+
+/* Preview pill */
+.pill{position:fixed;left:14px;bottom:14px;z-index:60;max-width:min(330px,calc(100% - 28px));background:#1d1612;color:#f5ede3;font-size:.8rem;line-height:1.4;padding:.55rem .6rem .55rem .85rem;border-radius:8px;display:flex;gap:.6rem;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:opacity .5s ease, transform .5s ease}
+.pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pill button{background:none;border:0;color:#f5ede3;font-size:1.1rem;cursor:pointer;line-height:1;padding:.2rem .35rem;min-width:28px;min-height:28px}
+
+/* gentle one time fade */
+.js .fade{opacity:0;transform:translateY(14px);transition:opacity .5s ease, transform .5s ease}
+.js .fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.js .fade{opacity:1;transform:none;transition:none}}
+
+@media (max-width: 960px){
+  .top nav{display:none}
+  .soups .wrap,.catering .wrap,.reviews .wrap,.visit .wrap,.order .wrap{grid-template-columns:1fr}
+  .sheet{grid-template-columns:1fr 1fr}
+  .soup-side img{aspect-ratio:16/10}
+  .story .wrap{grid-template-columns:1fr}
+  .story-text{padding-right:0}
+  .story-photos{grid-template-rows:none;grid-template-columns:1fr 1fr;margin-bottom:0}
+  .story-photos img{height:240px}
+  footer.site .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 720px){
+  body{font-size:16px}
+  .brand small{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-photo{order:-1;margin-right:18px}
+  .hero-photo img{aspect-ratio:16/11}
+  .hero-photo figcaption{display:none}
+  .board-grid{grid-template-columns:1fr}
+  .board{border-width:11px}
+  .sheet{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip img:first-child{grid-column:1/-1}
+  form{grid-template-columns:1fr}
+  .map iframe{height:320px}
+  footer.site .wrap{grid-template-columns:1fr}
+  .ctas .btn{flex:1 1 auto}
+}
+@media (max-width: 420px){
+  .top .btn{padding:.5rem .75rem;font-size:.92rem}
+  .brand{font-size:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#hero">Ruby's<small>Tahlequah, OK</small></a>
+    <nav aria-label="Main">
+      <a href="#soups">Soups</a>
+      <a href="#menu">Menu</a>
+      <a href="#catering">Big orders</a>
+      <a href="#visit">Visit</a>
+      <a href="#order">Order ahead</a>
+    </nav>
+    <a class="btn btn-butter" href="tel:+19184530486">Call (918) 453-0486</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <p class="where">1102 S Muskogee Ave, Tahlequah</p>
+      <h1>Ruby's</h1>
+      <p class="lede">Homemade soups, sandwiches on our own sourdough, a daily quiche and pasta, and a case full of cupcakes and sweets.</p>
+      <ul class="facts">
+        <li><b>Phone</b><a href="tel:+19184530486">(918) 453-0486</a></li>
+        <li><b>Hours</b><span>Opens 11 AM. Call for full hours.</span></li>
+        <li><b>Eat here or pick up</b><span>Dine in and in store pickup</span></li>
+      </ul>
+      <div class="ctas">
+        <a class="btn btn-ruby" href="tel:+19184530486">Call to order</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/Ruby's+1102+S+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=1100&q=80" alt="Bowls of orange squash soup topped with crumbled cheese and seeds on a table" width="1100" height="1210" fetchpriority="high">
+      <figcaption>Ruby was a grandmother and a great cook, and the cafe carries the name.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="soups" id="soups" aria-label="Today's soups">
+  <div class="wrap">
+    <div class="board-wrap fade">
+      <div class="board">
+        <h2>Today's soups</h2>
+        <svg class="squiggle" viewBox="0 0 320 18" aria-hidden="true" preserveAspectRatio="none"><path d="M3 11 C 30 3, 52 16, 80 9 S 130 4, 160 10 S 214 16, 240 8 S 290 5, 317 10" fill="none" stroke="#f3efe4" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg>
+        <p class="date">Sample board, from a recent day at Ruby's</p>
+        <div class="board-grid">
+          <div>
+            <h3>Soups</h3>
+            <ul class="chalk-list">
+              <li>Corn chowder<span class="dots"></span><span class="pr">cup 4.50</span></li>
+              <li>Baked potato soup<span class="dots"></span><span class="pr">bowl 6.75</span></li>
+              <li class="stack">Non dairy soup<small>Ask at the counter which soup is dairy free today.</small></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Also on the board</h3>
+            <ul class="chalk-list">
+              <li class="stack">Breakfast sausage and pepper jack quiche<small>Slice with a side salad, 8.50</small></li>
+              <li class="stack">Spinach penne Alfredo<small>Pasta special, 8.95</small></li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">Soups change every day, and prices here are samples. Check <a href="https://www.facebook.com/rubystahlequah/" target="_blank" rel="noopener">our Facebook page</a> for today's soups before you head over.</p>
+      </div>
+      <div class="tray" aria-hidden="true"></div>
+    </div>
+    <div class="soup-side fade">
+      <img src="https://images.unsplash.com/photo-1761936763596-4bcb3c7a22e7?auto=format&fit=crop&w=800&q=80" alt="A steaming bowl of soup on a wooden table" width="800" height="1000" loading="lazy">
+      <h3>A cup or a bowl at lunch</h3>
+      <p>We post the day's soups and specials on Facebook. Pair any soup with half a sandwich, or call ahead and we'll have it bagged when you get here.</p>
+      <p><a href="tel:+19184530486">Call (918) 453-0486</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head fade">
+      <h2>Sandwiches, salads and sweets</h2>
+      <p>Sandwiches come on sourdough we bake here. Portions are big, so half a sandwich with a cup of soup fills most people up.</p>
+    </div>
+    <div class="strip fade">
+      <img src="https://images.unsplash.com/photo-1655279562015-047c3da9a271?auto=format&fit=crop&w=900&q=80" alt="A sandwich cut in half showing its layers" width="900" height="600" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="A bowl of fresh vegetable salad" width="700" height="600" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="Brown cookies piled in a round bowl" width="700" height="600" loading="lazy">
+    </div>
+    <p class="stock">Stock photos for this preview.</p>
+    <div class="sheet fade">
+      <div>
+        <h3>Sandwiches</h3>
+        <p class="sub">On house sourdough, with chips or a pickle</p>
+        <div class="item"><div class="row">Chicken salad<span class="dots"></span>9.25</div><p>Our chicken salad, lettuce and tomato.</p></div>
+        <div class="item"><div class="row">Turkey and Swiss club<span class="dots"></span>9.75</div><p>Turkey, bacon, Swiss, lettuce, tomato, mayo.</p></div>
+        <div class="item"><div class="row">Ham and pepper jack melt<span class="dots"></span>9.50</div><p>Pressed hot with honey mustard.</p></div>
+        <div class="item"><div class="row">BLT<span class="dots"></span>8.75</div><p>Thick bacon on toasted sourdough.</p></div>
+        <div class="item"><div class="row">Soup and half sandwich<span class="dots"></span>9.95</div><p>Any half sandwich with a cup of today's soup.</p></div>
+      </div>
+      <div>
+        <h3>Salads and specials</h3>
+        <p class="sub">Made to order</p>
+        <div class="item"><div class="row">Chef salad<span class="dots"></span>9.50</div><p>Turkey, ham, egg, cheddar, tomato, cucumber.</p></div>
+        <div class="item"><div class="row">Chicken salad plate<span class="dots"></span>9.25</div><p>A scoop on greens with fruit and crackers.</p></div>
+        <div class="item"><div class="row">Spinach and strawberry<span class="dots"></span>8.95</div><p>Pecans, feta, poppy seed dressing.</p></div>
+        <div class="item"><div class="row">Quiche of the day<span class="dots"></span>8.50</div><p>A slice with a side salad.</p></div>
+        <div class="item"><div class="row">Pasta of the day<span class="dots"></span>8.95</div><p>Changes daily. See the board.</p></div>
+      </div>
+      <div>
+        <h3>Sweets</h3>
+        <p class="sub">From the case by the register</p>
+        <div class="item"><div class="row">Cupcakes<span class="dots"></span>3.25</div><p>Flavors change through the week.</p></div>
+        <div class="item"><div class="row">Chocolate chip cookie<span class="dots"></span>1.75</div><p>Big and soft in the middle.</p></div>
+        <div class="item"><div class="row">Lemon bars<span class="dots"></span>2.75</div><p>Shortbread crust, powdered sugar.</p></div>
+        <div class="item"><div class="row">Brownies<span class="dots"></span>2.75</div><p>Fudgy, cut big.</p></div>
+        <div class="item"><div class="row">Hot or cold tea<span class="dots"></span>2.25</div><p>Sweet or unsweet.</p></div>
+      </div>
+      <p class="sheet-note">Prices and some items on this page are samples for the preview. Ask at the counter for the real menu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-label="About Ruby's">
+  <div class="wrap">
+    <div class="story-text fade">
+      <h2>Named for a grandmother who could cook</h2>
+      <p style="margin-top:1rem">Ruby was the family's great cook, and the cafe on Muskogee Avenue is named for Ruby. That home cooking is still what the kitchen goes by, from the soup pot to the sweets case.</p>
+      <p>Come in for lunch, sit a while, and take a few cupcakes home for later. It's easy to spot from the road.</p>
+    </div>
+    <div class="story-photos">
+      <img src="https://images.unsplash.com/photo-1767201364709-6081f4be46cc?auto=format&fit=crop&w=900&q=80" alt="A bright small cafe counter with baked goods on display" width="900" height="600" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=80" alt="Three frosted cupcakes on a white wooden table" width="900" height="600" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="catering" id="catering">
+  <div class="wrap">
+    <div class="fade">
+      <h2>Feeding a crowd?</h2>
+      <p style="margin-top:1rem">Office lunches, team meetings, church groups and family get togethers. Call or text a couple of days ahead and we'll have soup, sandwich trays and sweets ready for pickup.</p>
+      <a class="btn btn-ruby" href="#order">Ask about a big order</a>
+      <img src="https://images.unsplash.com/photo-1540713434306-58505cf1b6fc?auto=format&fit=crop&w=900&q=80" alt="A stacked club sandwich cut into pieces" width="900" height="720" loading="lazy">
+    </div>
+    <div class="ticket fade">
+      <h3>Large order sheet</h3>
+      <p class="tsub">Sample items and prices</p>
+      <table>
+        <tr><td>Soup by the gallon<small>Serves 12 to 14, with bread</small></td><td>38.00</td></tr>
+        <tr><td>Sandwich tray<small>12 halves on sourdough, mixed</small></td><td>55.00</td></tr>
+        <tr><td>Chicken salad by the pound<small>With a sourdough loaf, sliced</small></td><td>14.00</td></tr>
+        <tr><td>Whole quiche<small>Order a day ahead</small></td><td>24.00</td></tr>
+        <tr><td>Cupcakes by the dozen<small>Pick up to three flavors</small></td><td>34.00</td></tr>
+        <tr><td>Cookie and bar tray<small>24 pieces</small></td><td>30.00</td></tr>
+      </table>
+      <p class="tfoot">Two days notice helps for big trays. Call (918) 453-0486 to check the date.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="fade">
+      <h2>What people say</h2>
+      <p class="rating-line"><b>4.5 stars</b> from 203 Google reviews.</p>
+      <blockquote>
+        <p>"I've been looking for a good soup, salad, and sandwich place in Tahlequah since Kelly's closed. This is it! Sandwich portion sizes are big. They have non-dairy soup options. Daily specials. Staff was personable and attentive. Hot and cold tea. Sweets GALORE! Easy to see from the road. Very cute on the inside too. Can't wait to come back!"</p>
+        <footer>Shelby Stewart, Local Guide, 5 stars on Google</footer>
+      </blockquote>
+    </div>
+    <div class="themes fade">
+      <h3>What reviewers bring up most</h3>
+      <p>Topics Google pulls from the reviews, with how many mention each.</p>
+      <ul>
+        <li>Sourdough bread<span>27 reviews</span></li>
+        <li>Potato soup<span>21 reviews</span></li>
+        <li>Cupcakes<span>20 reviews</span></li>
+        <li>Chicken salad sandwich<span>6 reviews</span></li>
+      </ul>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/Ruby's+1102+S+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Read reviews on Google</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="fade">
+      <h2>Come by for lunch</h2>
+      <dl>
+        <dt>Address</dt>
+        <dd><a href="https://www.google.com/maps/search/Ruby's+1102+S+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">1102 S Muskogee Ave, Tahlequah, OK 74464</a></dd>
+        <dt>Hours</dt>
+        <dd>Opens at 11 AM. Holiday hours can change, so call for full hours.</dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:+19184530486">(918) 453-0486</a></dd>
+        <dt>Getting in</dt>
+        <dd>Wheelchair accessible entrance. Dine in or pick up at the counter.</dd>
+      </dl>
+      <div class="ctas">
+        <a class="btn btn-ruby" href="https://www.google.com/maps/search/Ruby's+1102+S+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Directions</a>
+        <a class="btn btn-line" href="tel:+19184530486">Call</a>
+      </div>
+    </div>
+    <div class="map fade">
+      <iframe title="Map to Ruby's, 1102 S Muskogee Ave, Tahlequah" src="https://maps.google.com/maps?q=1102%20S%20Muskogee%20Ave%2C%20Tahlequah%2C%20OK%2074464&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Good to know</h2>
+    <details>
+      <summary>How do I find out today's soups?</summary>
+      <p>We post the day's soups, quiche and pasta on our Facebook page. You can also call (918) 453-0486 and ask.</p>
+    </details>
+    <details>
+      <summary>Is there a non dairy soup?</summary>
+      <p>Reviewers mention non dairy soup options. Ask at the counter or call ahead to check which one it is today.</p>
+    </details>
+    <details>
+      <summary>Can I call ahead and pick up?</summary>
+      <p>Yes. Call, or use the order form below to text us, and we'll have it ready at the counter.</p>
+    </details>
+    <details>
+      <summary>Do you do big orders for offices or events?</summary>
+      <p>Yes. Soup by the gallon, sandwich trays and sweets by the dozen. A couple of days notice helps.</p>
+    </details>
+    <details>
+      <summary>Can I sit and eat there?</summary>
+      <p>Yes. Ruby's has seating for dine in, and the entrance is wheelchair accessible.</p>
+    </details>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <div class="fade">
+      <h2>Order ahead by text</h2>
+      <p style="margin-top:1rem">Fill this in and your phone opens a text to Ruby's with the details. Nothing goes out until you press send. We'll text back to confirm.</p>
+      <p>Rather talk? <a href="tel:+19184530486">Call (918) 453-0486</a></p>
+    </div>
+    <form id="orderForm" class="fade" novalidate>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-phone">Your phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div><label for="f-type">Order type</label>
+        <select id="f-type" name="type">
+          <option>Lunch pickup today</option>
+          <option>Large order or catering</option>
+          <option>Cupcakes or sweets by the dozen</option>
+          <option>Whole quiche</option>
+        </select></div>
+      <div><label for="f-time">Pickup day and time</label><input id="f-time" name="time" placeholder="Today, 12:15"></div>
+      <div class="full"><label for="f-items">What would you like?</label><textarea id="f-items" name="items" placeholder="2 bowls of potato soup, 1 chicken salad on sourdough, 4 cupcakes"></textarea></div>
+      <div class="full"><button class="btn btn-ruby" type="submit">Open text to Ruby's</button></div>
+      <p class="form-note full">Opens your messages app with a text to (918) 453-0486.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <p class="fname">Ruby's</p>
+      <p>Soup, sandwiches and sweets in Tahlequah.</p>
+    </div>
+    <div>
+      <p><a href="https://www.google.com/maps/search/Ruby's+1102+S+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">1102 S Muskogee Ave<br>Tahlequah, OK 74464</a></p>
+      <p><a href="tel:+19184530486">(918) 453-0486</a></p>
+    </div>
+    <div>
+      <p><a href="mailto:rubystahlequah@gmail.com">rubystahlequah@gmail.com</a></p>
+      <p><a href="https://www.facebook.com/rubystahlequah/" target="_blank" rel="noopener">Facebook: today's soups</a></p>
+    </div>
+    <p class="credit">Preview built by Diland for Ruby's. Some details are sample content.</p>
+  </div>
+</footer>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Ruby's. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note" id="pillClose">&times;</button>
+</div>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var pill = document.getElementById('pill');
+  document.getElementById('pillClose').addEventListener('click', function(){ pill.classList.add('hide'); });
+  setTimeout(function(){ pill.classList.add('hide'); }, 6000);
+
+  var items = document.querySelectorAll('.fade');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function(el){ io.observe(el); });
+    setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 4000);
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  var form = document.getElementById('orderForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var v = function(id){ return (document.getElementById(id).value || '').trim(); };
+    var body = 'Hi Ruby\'s, order request.\n' +
+      'Name: ' + (v('f-name') || 'not given') + '\n' +
+      'Phone: ' + (v('f-phone') || 'not given') + '\n' +
+      'Type: ' + v('f-type') + '\n' +
+      'Pickup: ' + (v('f-time') || 'Not set') + '\n' +
+      'Order: ' + (v('f-items') || 'not given');
+    var sep = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent) ? '&' : '?';
+    window.location.href = 'sms:+19184530486' + sep + 'body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

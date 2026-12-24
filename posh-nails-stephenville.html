@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posh Nails Spa | Nail salon in Stephenville, TX</title>
+<meta name="description" content="Posh Nails Spa on W Washington St in Stephenville, TX. Manicures, pedicures, gel, Gel X extensions, acrylic, dip powder, nail art and brow waxing. Walk ins welcome. Call (254) 221-0909.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#fbf6f3;
+  --white:#fffdfc;
+  --blush:#f4e1da;
+  --nude:#e8c9bb;
+  --plum:#3d1d2e;
+  --berry:#9e2f5b;
+  --berry-dk:#7f2148;
+  --gold:#b48d55;
+  --muted:#73606a;
+  --line:#e6d5ce;
+  --board:#efe6e2;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--porcelain);color:var(--plum);font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--berry)}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.12;margin:0;overflow-wrap:break-word}
+h2{font-size:clamp(2rem,5vw,3rem);padding-bottom:.06em}
+h3{font-size:1.35rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;border:2px solid var(--berry);cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn-solid{background:var(--berry);color:#fff}
+.btn-solid:hover{background:var(--berry-dk);border-color:var(--berry-dk)}
+.btn-line{background:transparent;color:var(--berry)}
+.btn-line:hover{background:var(--berry);color:#fff}
+.note{font-size:.9rem;color:var(--muted)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--porcelain);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{font-family:"Rozha One",Georgia,serif;font-size:1.55rem;color:var(--plum);text-decoration:none;line-height:1}
+.brand small{font-family:"Hanken Grotesk",sans-serif;font-size:.8rem;color:var(--muted);margin-left:.45rem;font-weight:500}
+.top nav{display:flex;gap:1.5rem}
+.top nav a{color:var(--plum);text-decoration:none;font-weight:500;font-size:.98rem}
+.top nav a:hover{color:var(--berry)}
+.top .btn{min-height:42px;padding:.45rem 1.1rem;font-size:.95rem}
+
+/* hero */
+.hero{background:var(--blush);padding:clamp(3rem,7vw,5.5rem) 0 0;text-align:center}
+.hero h1{font-size:clamp(3.4rem,10vw,7rem);color:var(--plum);padding-bottom:.04em}
+.hero .town{font-size:clamp(1.1rem,2.4vw,1.35rem);font-weight:600;color:var(--berry);margin:.6rem 0 1rem}
+.hero .lede{max-width:40rem;margin:0 auto 1.6rem;font-size:1.12rem;color:#5b4450}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.hero .phone{display:block;margin:1.2rem 0 0;font-size:1.25rem;font-weight:700;color:var(--plum);text-decoration:none}
+.hero .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.6rem;margin:1.1rem 0 0;padding:0;list-style:none;font-size:.98rem;color:#5b4450}
+.hero .facts li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:.55rem;vertical-align:middle}
+.strip{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:14px;margin-top:clamp(2.5rem,5vw,3.5rem);transform:translateY(40px)}
+.strip figure{margin:0;min-width:0}
+.strip img{width:100%;height:clamp(220px,30vw,360px);object-fit:cover;border-radius:3px}
+.strip figure:nth-child(1) img,.strip figure:nth-child(3) img{height:clamp(180px,24vw,290px);margin-top:clamp(40px,6vw,70px)}
+.strip-note{text-align:right;margin-top:52px}
+
+/* swatch wall */
+section{scroll-margin-top:80px}
+.menu{padding:clamp(4.5rem,9vw,7rem) 0 clamp(3.5rem,7vw,5rem)}
+.menu-head{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:2rem}
+.menu-head>*{min-width:0}
+.menu-head p{color:#5b4450;margin:0}
+.board{background:var(--board);border:1px solid var(--line);border-radius:6px;padding:clamp(1.2rem,3vw,2.2rem)}
+.rail{display:grid;grid-template-columns:170px 1fr;gap:1.4rem;padding:1.4rem 0;border-top:1px solid #dfcfc8}
+.rail:first-child{border-top:0;padding-top:.4rem}
+.rail>*{min-width:0}
+.rail h3{padding-top:.4rem}
+.rail h3 span{display:block;font-family:"Hanken Grotesk",sans-serif;font-size:.9rem;color:var(--muted);margin-top:.3rem;line-height:1.4}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:1.4rem 1rem}
+.sw{text-align:center;min-width:0}
+.tip{position:relative;width:62px;height:88px;margin:0 auto .2rem;border-radius:50% 50% 12px 12px / 40% 40% 12px 12px;background:var(--c,#d9a5a0);box-shadow:inset 0 -6px 10px rgba(0,0,0,.12),0 2px 0 rgba(61,29,46,.08)}
+.tip::after{content:"";position:absolute;left:12px;top:10px;width:10px;height:48px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,0));transform:rotate(-8deg)}
+.tip::before{content:"";position:absolute;left:50%;bottom:-16px;width:8px;height:16px;transform:translateX(-50%);background:#d8cbc5;border-radius:0 0 3px 3px}
+.tip.french{background:linear-gradient(180deg,#fbf9f6 0 30%,#f0d3cf 31% 100%)}
+.tip.chrome{background:linear-gradient(135deg,#f3f1f3 0%,#b9b3bb 35%,#f6f4f6 55%,#9c94a0 80%,#e9e5ea 100%)}
+.tip.shimmer{background:linear-gradient(160deg,#ecd3a4,#c49a5b 45%,#efdcb6 70%,#b48d55)}
+.tip.art{background:radial-gradient(circle at 34% 40%,#fff 0 5px,transparent 6px),radial-gradient(circle at 62% 62%,#fff 0 4px,transparent 5px),radial-gradient(circle at 48% 24%,#f6c9d8 0 4px,transparent 5px),#9e2f5b}
+.tip.milky{background:#f1e6e3}
+.sw b{display:block;margin-top:1.3rem;font-weight:600;font-size:.98rem;line-height:1.3}
+.sw .price{display:block;font-family:"Rozha One",Georgia,serif;font-size:1.35rem;color:var(--berry);line-height:1.2;margin-top:.15rem}
+.sw small{display:block;font-size:.84rem;color:var(--muted);line-height:1.35;margin-top:.15rem}
+.board-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem;margin-top:1.4rem}
+.board-foot p{margin:0}
+
+/* gel x */
+.gelx{background:var(--plum);color:#f6ebef;padding:0}
+.gelx .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:0;align-items:stretch;width:100%;max-width:none}
+.gelx .wrap>*{min-width:0}
+.gelx figure{margin:0;min-height:420px}
+.gelx figure img{width:100%;height:100%;object-fit:cover}
+.gelx .txt{padding:clamp(2.5rem,6vw,5rem) clamp(1.5rem,5vw,5rem);align-self:center;max-width:640px}
+.gelx h2{color:#fff}
+.gelx .posted{display:inline-block;margin:0 0 1rem;padding:.25rem .8rem;border:1px solid #8b5a72;border-radius:999px;font-size:.88rem;color:#f0d6e1}
+.gelx p{color:#ead9e1}
+.gelx ul{margin:0 0 1.4rem;padding:0;list-style:none}
+.gelx li{padding:.6rem 0;border-top:1px solid #5b3348;display:flex;justify-content:space-between;gap:1rem}
+.gelx li:last-child{border-bottom:1px solid #5b3348}
+.gelx li span:last-child{font-weight:700;color:#fff;white-space:nowrap}
+.gelx .btn-solid{background:#fff;color:var(--plum);border-color:#fff}
+.gelx .btn-solid:hover{background:var(--blush);border-color:var(--blush)}
+.gelx .note{color:#c9aebb}
+
+/* events */
+.events{padding:clamp(4rem,8vw,6.5rem) 0}
+.events .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.events .wrap>*{min-width:0}
+.events .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.events .pair figure{margin:0;min-width:0}
+.events .pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.events .pair figure:last-child{margin-top:48px}
+.events ol{margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.events ol li{position:relative;padding:.75rem 0 .75rem 2.6rem;border-top:1px solid var(--line)}
+.events ol li:last-child{border-bottom:1px solid var(--line)}
+.events ol li::before{content:"";position:absolute;left:.5rem;top:.95rem;width:13px;height:19px;border-radius:50% 50% 4px 4px / 40% 40% 4px 4px;background:var(--nude)}
+.purple{display:inline-flex;gap:6px;vertical-align:middle;margin-left:.3rem}
+.purple i{width:14px;height:20px;border-radius:50% 50% 4px 4px / 40% 40% 4px 4px;background:#4f2d7f}
+.purple i+i{background:#fff;border:1px solid #cfc3d8}
+
+/* reviews */
+.reviews{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(4rem,8vw,6rem) 0}
+.reviews .rating{font-size:1.15rem;margin:.6rem 0 2.2rem;color:#5b4450}
+.reviews .rating strong{color:var(--plum)}
+.quotes{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(1.5rem,4vw,3.5rem)}
+.quotes>*{min-width:0}
+blockquote{margin:0;padding:0 0 0 1.4rem;border-left:3px solid var(--nude)}
+blockquote p{font-size:1.08rem;line-height:1.65}
+blockquote footer{font-weight:700}
+blockquote footer span{font-weight:400;color:var(--muted)}
+.looks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:3rem}
+.looks figure{margin:0;min-width:0}
+.looks img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.looks-note{margin-top:.7rem}
+
+/* visit */
+.visit{padding:clamp(4rem,8vw,6rem) 0}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(2rem,5vw,4rem)}
+.visit .wrap>*{min-width:0}
+.visit dl{margin:1.4rem 0 1.6rem;display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.4rem}
+.visit dt{font-weight:700}
+.visit dd{margin:0;color:#5b4450}
+.visit .links{display:flex;flex-wrap:wrap;gap:.7rem}
+.map{border:1px solid var(--line);border-radius:6px;overflow:hidden;min-height:380px;background:var(--board)}
+.map iframe{display:block;width:100%;height:100%;min-height:380px;border:0}
+
+/* faq */
+.faq{background:var(--blush);padding:clamp(4rem,8vw,6rem) 0}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4rem)}
+.faq .wrap>*{min-width:0}
+details{border-top:1px solid #dcc3b9;padding:1rem 0}
+details:last-child{border-bottom:1px solid #dcc3b9}
+summary{cursor:pointer;font-weight:700;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--berry)}
+details[open] summary::after{content:"\2212"}
+details p{margin:.7rem 0 0;color:#5b4450}
+
+/* form */
+.ask{padding:clamp(4rem,8vw,6rem) 0}
+.ask .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.ask .wrap>*{min-width:0}
+.ticket{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:clamp(1.3rem,3vw,2rem);display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ticket>*{min-width:0}
+.ticket .full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.35rem}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--plum);background:var(--porcelain);border:1px solid #d9c6be;border-radius:6px;padding:.7rem .8rem;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--berry);outline-offset:1px}
+
+/* footer */
+footer.site{background:var(--plum);color:#e9d8e0;padding:3rem 0 5.5rem;font-size:.96rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem 3rem}
+footer.site a{color:#fff}
+footer.site .fname{font-family:"Rozha One",Georgia,serif;font-size:1.6rem;color:#fff;margin:0 0 .3rem}
+footer.site p{margin:0 0 .4rem}
+
+/* preview pill */
+.pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:10px;max-width:min(400px,calc(100% - 28px));background:#2a1520;color:#f5e6ec;font-size:13px;line-height:1.35;padding:8px 9px 8px 13px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .4s}
+.pill button{flex:0 0 auto;background:none;border:1px solid #7a5566;color:#f5e6ec;width:26px;height:26px;border-radius:4px;cursor:pointer;font-size:15px;line-height:1}
+.pill.hide{opacity:0;pointer-events:none}
+
+/* one time fade */
+.js .fade{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .fade.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .top nav{display:none}
+  .menu-head,.events .wrap,.visit .wrap,.faq .wrap,.ask .wrap,.quotes{grid-template-columns:1fr}
+  .gelx .wrap{grid-template-columns:1fr}
+  .gelx figure{min-height:300px;max-height:380px}
+  .rail{grid-template-columns:1fr;gap:.8rem}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .brand small{display:none}
+  .strip{grid-template-columns:1fr 1fr;transform:translateY(30px)}
+  .strip figure:nth-child(3){display:none}
+  .strip figure:nth-child(1) img{margin-top:30px}
+  .strip-note{margin-top:42px}
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .looks{grid-template-columns:repeat(2,1fr)}
+  .ticket{grid-template-columns:1fr}
+  .events .pair figure:last-child{margin-top:28px}
+  .visit dl{grid-template-columns:1fr;gap:.2rem}
+  .visit dd{margin-bottom:.6rem}
+  .hero .ctas .btn{flex:1 1 160px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .fade{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Posh Nails Spa<small>Stephenville, TX</small></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#gelx">Gel X</a>
+      <a href="#events">Events</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-solid" href="tel:+12542210909">Call us</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Posh Nails Spa">
+  <div class="wrap">
+    <h1>Posh Nails Spa</h1>
+    <p class="town">Nail salon in Stephenville, Texas</p>
+    <p class="lede">Manicures, pedicures, gel, acrylic, dip and the new Gel X extensions, on West Washington Street a short drive from Tarleton. Walk ins are welcome, and every drink is on the house.</p>
+    <div class="ctas">
+      <a class="btn btn-solid" href="tel:+12542210909">Call (254) 221-0909</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/Posh+Nail+Spa+2853+W+Washington+St+Stephenville+TX" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <ul class="facts">
+      <li>Walk ins welcome</li>
+      <li>Complimentary drinks</li>
+      <li>2853 W Washington St</li>
+    </ul>
+    <div class="strip">
+      <figure><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=80" alt="Close up of a fresh pink manicure" loading="eager"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1693776529070-2cdea397595b?auto=format&fit=crop&w=1100&q=80" alt="A client getting a manicure at a salon table" loading="eager"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1619607146034-5a05296c8f9a?auto=format&fit=crop&w=700&q=80" alt="Rows of nail polish bottles on wall shelves" loading="eager"></figure>
+    </div>
+  </div>
+</section>
+<div class="wrap"><p class="note strip-note">Stock photos for this preview.</p></div>
+
+<section class="menu fade" id="services">
+  <div class="wrap">
+    <div class="menu-head">
+      <h2>Services and sample prices</h2>
+      <p>Our swatch wall, one tip per service. Walk in for most of these, or call ahead for a full set or a group so we can have chairs ready.</p>
+    </div>
+    <div class="board">
+      <div class="rail">
+        <h3>Hands<span>Shaping, cuticle care, polish</span></h3>
+        <div class="swatches">
+          <div class="sw"><div class="tip" style="--c:#e3b7ab"></div><b>Classic manicure</b><span class="price">$22</span><small>Regular polish</small></div>
+          <div class="sw"><div class="tip" style="--c:#c2405f"></div><b>Gel manicure</b><span class="price">$38</span><small>Lasts two weeks or more</small></div>
+          <div class="sw"><div class="tip french"></div><b>French tips</b><span class="price">+$8</span><small>On any manicure</small></div>
+          <div class="sw"><div class="tip" style="--c:#f2c5cf"></div><b>Kids manicure</b><span class="price">$15</span><small>Ages 12 and under</small></div>
+        </div>
+      </div>
+      <div class="rail">
+        <h3>Feet<span>Soak, scrub, massage</span></h3>
+        <div class="swatches">
+          <div class="sw"><div class="tip" style="--c:#d4574a"></div><b>Classic pedicure</b><span class="price">$35</span><small>Soak, trim, polish</small></div>
+          <div class="sw"><div class="tip" style="--c:#8e4f7a"></div><b>Spa pedicure</b><span class="price">$50</span><small>Sugar scrub, mask, hot towel</small></div>
+          <div class="sw"><div class="tip" style="--c:#2f3a63"></div><b>Gel pedicure</b><span class="price">$50</span><small>Gel color on toes</small></div>
+          <div class="sw"><div class="tip" style="--c:#b8516e"></div><b>Gel mani pedi</b><span class="price">$75</span><small>Gel on hands and feet</small></div>
+        </div>
+      </div>
+      <div class="rail">
+        <h3>Sets and extensions<span>Length, shape, strength</span></h3>
+        <div class="swatches">
+          <div class="sw"><div class="tip milky"></div><b>Gel X full set</b><span class="price">$60</span><small>New this month</small></div>
+          <div class="sw"><div class="tip" style="--c:#e9cfc6"></div><b>Builder gel overlay</b><span class="price">$50</span><small>On natural nails</small></div>
+          <div class="sw"><div class="tip" style="--c:#a62b3b"></div><b>Acrylic full set</b><span class="price">$45</span><small>Any shape, any length</small></div>
+          <div class="sw"><div class="tip" style="--c:#c98d86"></div><b>Acrylic fill</b><span class="price">$35</span><small>Every two to three weeks</small></div>
+          <div class="sw"><div class="tip" style="--c:#7a3b5e"></div><b>Dip powder</b><span class="price">$45</span><small>Add tips for $10</small></div>
+        </div>
+      </div>
+      <div class="rail">
+        <h3>Finishing touches<span>Art, effects, brows</span></h3>
+        <div class="swatches">
+          <div class="sw"><div class="tip art"></div><b>Nail art</b><span class="price">from $5</span><small>Per nail, bring a picture</small></div>
+          <div class="sw"><div class="tip chrome"></div><b>Chrome or cat eye</b><span class="price">+$10</span><small>On gel or sets</small></div>
+          <div class="sw"><div class="tip shimmer"></div><b>Soak off</b><span class="price">$10</span><small>Gel, dip or acrylic</small></div>
+          <div class="sw"><div class="tip" style="--c:#c9a58f"></div><b>Brow wax</b><span class="price">$12</span><small>Clean, shaped brows</small></div>
+        </div>
+      </div>
+      <div class="board-foot">
+        <p class="note">Prices on this page are sample prices for this preview. Call for today's prices.</p>
+        <a href="tel:+12542210909">Ask about a service: (254) 221-0909</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gelx" id="gelx" aria-label="New Gel X system">
+  <div class="wrap">
+    <figure><img src="https://images.unsplash.com/photo-1770210257340-dc2b0f44642a?auto=format&fit=crop&w=1100&q=80" alt="Hand with long almond shaped gold nails" loading="lazy"></figure>
+    <div class="txt fade">
+      <span class="posted">Shared on our Facebook, Dec 23</span>
+      <h2>New this week: Gel X extensions</h2>
+      <p>We just brought in a new gel nail extension system: Gel X with builder gel. Soft gel tips cover the whole nail and are set with gel, so you get real length that feels light, looks natural at the cuticle and soaks off without drilling down your own nails.</p>
+      <ul>
+        <li><span>Gel X full set, short or medium</span><span>$60</span></li>
+        <li><span>Gel X full set, long</span><span>$70</span></li>
+        <li><span>Builder gel overlay on natural nails</span><span>$50</span></li>
+      </ul>
+      <a class="btn btn-solid" href="#ask">Ask for a Gel X set</a>
+      <p class="note" style="margin-top:1rem">Sample prices. Stock photo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="events fade" id="events">
+  <div class="wrap">
+    <div>
+      <h2>Graduation, wedding and birthday nails</h2>
+      <p>Walking the stage at Tarleton, standing up in a wedding or just turning another year older, we can match your nails to the day. Want purple and white <span class="purple" aria-hidden="true"><i></i><i></i></span> for graduation? Bring the idea and we will match it.</p>
+      <ol aria-label="How to plan event nails">
+        <li>Save a picture of the set you want, or a few you like.</li>
+        <li>Call or text us with the date so we can plan the time it needs.</li>
+        <li>Come in a day or two before the big day so the set is fresh.</li>
+      </ol>
+      <a class="btn btn-solid" href="#ask">Plan your event nails</a>
+    </div>
+    <div class="pair">
+      <figure><img src="https://images.unsplash.com/photo-1772322586785-3a34772cbc61?auto=format&fit=crop&w=700&q=80" alt="White nails with purple and black marbled tips" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1777287216954-2b4b22bb6bf2?auto=format&fit=crop&w=700&q=80" alt="Long metallic stiletto nails with jewel accents" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews fade" id="reviews">
+  <div class="wrap">
+    <h2>What clients say on Google</h2>
+    <p class="rating"><strong>4.7 out of 5</strong> from 320 Google reviews.</p>
+    <div class="quotes">
+      <blockquote>
+        <p>I had a great 1st experience at Posh this week! I will definitely be going back. The chair felt clean and was very cozy. Received a gel mani pedi and was perfect. I appreciated being able to communicate with the nail tech Alice (Alex?) so she could deliver exactly what I wanted. Maybe on the pricier side but likely average. Well worth it!!! Was not rushed and they were well staffed so I could be served immediately as a walk in (Monday mid afternoon).</p>
+        <footer>Crystal Kubala<span>, 5 stars on Google</span></footer>
+      </blockquote>
+      <blockquote>
+        <p>I came in the get my graduation nails and my nail tech did incredible, he matched everything perfectly and was so sweet. I had put together a pretty elaborate set and it’s just perfect. All i did was show them my picture and they gave me an amazing price! i spend $135 on these nails and left a tip and i wish i would have left more! i’m so happy and my experience was just over all amazing!! thank you so so much!!</p>
+        <footer>Marlee Clark<span>, 5 stars on Google</span></footer>
+      </blockquote>
+    </div>
+    <div class="looks">
+      <figure><img src="https://images.unsplash.com/photo-1778098221994-015e8abb4336?auto=format&fit=crop&w=600&q=80" alt="Pedicure with dark blue polish" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1637851362556-46d07c374023?auto=format&fit=crop&w=600&q=80" alt="Red gel manicure" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1754799670410-b282791342c3?auto=format&fit=crop&w=600&q=80" alt="White nails with small pink hearts" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Shimmer polish going on over pink nails" loading="lazy"></figure>
+    </div>
+    <p class="note looks-note">Stock photos for this preview. Your own sets from Facebook and Instagram would go here.</p>
+  </div>
+</section>
+
+<section class="visit fade" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Find us on West Washington</h2>
+      <dl>
+        <dt>Address</dt><dd>2853 W Washington St<br>Stephenville, TX 76401</dd>
+        <dt>Phone</dt><dd><a href="tel:+12542210909">(254) 221-0909</a></dd>
+        <dt>Hours</dt><dd>Opens at 9 AM. Call for full hours, holiday hours can change.</dd>
+        <dt>Walk ins</dt><dd>Welcome. Call ahead for full sets or groups.</dd>
+        <dt>Access</dt><dd>Wheelchair accessible entrance</dd>
+        <dt>Drinks</dt><dd>All drinks are complimentary</dd>
+      </dl>
+      <div class="links">
+        <a class="btn btn-solid" href="tel:+12542210909">Call us</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/Posh+Nail+Spa+2853+W+Washington+St+Stephenville+TX" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map to Posh Nails Spa" src="https://maps.google.com/maps?q=2853%20W%20Washington%20St%2C%20Stephenville%2C%20TX%2076401&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="faq fade" id="faq">
+  <div class="wrap">
+    <div>
+      <h2>Questions we hear a lot</h2>
+      <p>Anything else, just give us a call.</p>
+    </div>
+    <div>
+      <details open><summary>Do I need an appointment?</summary><p>No. Walk ins are welcome for most services. For a full set, Gel X, or a group like a bridal party, call ahead so we can have time and chairs ready for you.</p></details>
+      <details><summary>What is Gel X, and how is it different from acrylic?</summary><p>Gel X uses soft gel tips that cover the whole nail and are set with gel. It feels lighter than acrylic, looks thinner and soaks off with no heavy filing. Acrylic is still great if you want extra strength or very long shapes.</p></details>
+      <details><summary>Can I bring a picture of the nails I want?</summary><p>Please do. Show us the photo and we will match it and tell you the price before we start.</p></details>
+      <details><summary>How long does a full set take?</summary><p>Plan on about an hour for a full set and a little longer with detailed nail art. A gel mani pedi takes about an hour and a half.</p></details>
+      <details><summary>Do you do brows too?</summary><p>Yes, we do brow waxing. Ask for it with any nail service or on its own.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="ask fade" id="ask">
+  <div class="wrap">
+    <div>
+      <h2>Ask for a time</h2>
+      <p>Fill this in and it opens a text to the salon with your details. We will text back to confirm a time.</p>
+      <p>Rather talk? Call <a href="tel:+12542210909">(254) 221-0909</a>.</p>
+    </div>
+    <form class="ticket" id="askForm">
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-phone">Your phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      <div class="full"><label for="f-service">Service</label>
+        <select id="f-service" name="service">
+          <option>Gel manicure</option>
+          <option>Gel mani pedi</option>
+          <option>Spa pedicure</option>
+          <option>Gel X full set</option>
+          <option>Acrylic full set</option>
+          <option>Acrylic fill</option>
+          <option>Dip powder</option>
+          <option>Graduation or event nails</option>
+          <option>Brow wax</option>
+          <option>Something else</option>
+        </select></div>
+      <div><label for="f-date">Day</label><input id="f-date" name="date" type="date"></div>
+      <div><label for="f-time">Time</label><input id="f-time" name="time" type="time"></div>
+      <div class="full"><label for="f-notes">Anything we should know</label><textarea id="f-notes" name="notes" placeholder="Length, shape, colors, how many people"></textarea></div>
+      <div class="full"><button class="btn btn-solid" type="submit">Text my request</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <p class="fname">Posh Nails Spa</p>
+      <p>2853 W Washington St, Stephenville, TX 76401</p>
+      <p><a href="tel:+12542210909">(254) 221-0909</a> &nbsp; <a href="mailto:Poshnailspatx@gmail.com">Poshnailspatx@gmail.com</a></p>
+    </div>
+    <div>
+      <p><a href="https://www.facebook.com/poshnailspatx76401/" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="https://www.instagram.com/poshnailspastephenville/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>Preview built by Diland for Posh Nails Spa. Some details are sample content.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Posh Nails Spa. Some details are sample content.</span>
+  <button type="button" aria-label="Close note" id="pillClose">&times;</button>
+</div>
+
+<script type="module">
+const pill = document.getElementById('pill');
+const hidePill = () => pill.classList.add('hide');
+document.getElementById('pillClose').addEventListener('click', hidePill);
+setTimeout(hidePill, 6000);
+
+const fades = document.querySelectorAll('.fade');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  fades.forEach((el) => io.observe(el));
+} else {
+  fades.forEach((el) => el.classList.add('in'));
+}
+setTimeout(() => fades.forEach((el) => el.classList.add('in')), 4000);
+
+document.getElementById('askForm').addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const f = ev.target;
+  const v = (n) => (f.elements[n].value || '').trim();
+  const lines = [
+    'Hi Posh Nails Spa, I would like to ask for a time.',
+    'Name: ' + v('name'),
+    'Phone: ' + v('phone'),
+    'Service: ' + v('service'),
+    v('date') ? 'Day: ' + v('date') : '',
+    v('time') ? 'Time: ' + v('time') : '',
+    v('notes') ? 'Notes: ' + v('notes') : ''
+  ].filter(Boolean);
+  window.location.href = 'sms:+12542210909?&body=' + encodeURIComponent(lines.join('\n'));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan's Bakery &amp; Cafe | Tahlequah, OK | Since 1948</title>
+<meta name="description" content="Morgan's Bakery &amp; Cafe, a family owned old fashioned bakery on N Muskogee Ave in downtown Tahlequah since 1948. Tiger Cookies, donuts, cream horns and big cookie orders. Call (918) 456-3731.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7f0e1;
+  --paper:#fffaf0;
+  --kraft:#e9dcc2;
+  --red:#9c2f24;
+  --red-dk:#7d241b;
+  --brown:#3a2a1f;
+  --ink:#2b211a;
+  --muted:#6b5a4b;
+  --butter:#e6b450;
+  --mint:#5f8f85;
+  --rule:#d8c8ab;
+  --serif:"Vollkorn", Georgia, "Times New Roman", serif;
+  --sans:"Karla", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12;margin:0 0 .5em;color:var(--brown);overflow-wrap:break-word}
+h2{font-size:clamp(30px,4.4vw,48px)}
+h3{font-size:clamp(21px,2.2vw,25px)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:12px 22px;border:2px solid currentColor;font-family:var(--sans);font-weight:700;font-size:16px;text-decoration:none;border-radius:4px;cursor:pointer;transition:background .2s,color .2s}
+.btn-solid{background:var(--butter);border-color:var(--butter);color:var(--brown)}
+.btn-solid:hover{background:#f0c565;border-color:#f0c565}
+.btn-line{background:transparent;color:var(--cream)}
+.btn-line:hover{background:var(--cream);color:var(--red)}
+.btn-red{background:var(--red);border-color:var(--red);color:var(--cream)}
+.btn-red:hover{background:var(--red-dk);border-color:var(--red-dk)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:3px double var(--red)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:66px}
+.brand{font-family:var(--serif);font-weight:900;font-size:23px;color:var(--red);text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:var(--sans);font-weight:500;font-size:13px;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:24px}
+.nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--brown)}
+.nav a:hover{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.top .btn{min-height:42px;padding:8px 16px;font-size:15px}
+
+/* hero */
+.hero{background:var(--red);color:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.hero h1{color:var(--cream);font-size:clamp(44px,6.6vw,84px);font-weight:900;letter-spacing:-.01em;margin-bottom:.25em}
+.since{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.6vw,30px);color:var(--butter);margin-bottom:18px}
+.hero p.lede{font-size:clamp(17px,1.6vw,19px);max-width:34em;color:#f4e6d3}
+.hero .phone{display:inline-block;font-family:var(--serif);font-weight:700;font-size:clamp(26px,3vw,34px);color:var(--cream);text-decoration:none;margin:6px 0 20px;border-bottom:2px solid var(--butter)}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(247,240,225,.35);font-size:15px;color:#f1dfca}
+.snap{background:var(--paper);padding:12px 12px 14px;transform:rotate(1.2deg);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.snap img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.snap figcaption{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:15px;padding-top:9px;text-align:center}
+
+/* tiger cookie */
+.tiger{background:var(--kraft);padding:88px 0}
+.tiger .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+.card{position:relative;background:#fffdf7;padding:30px 30px 26px;transform:rotate(-1.4deg);box-shadow:0 1px 0 #cdbb98,0 10px 24px rgba(58,42,31,.12);
+  background-image:linear-gradient(to bottom,transparent 0,transparent 74px,#c9443a 74px,#c9443a 76px,transparent 76px),repeating-linear-gradient(to bottom,transparent 0,transparent 33px,#b9cde0 33px,#b9cde0 34px);background-position:0 0,0 76px;background-repeat:no-repeat,repeat}
+.card .no{position:absolute;top:18px;right:22px;font-family:var(--serif);font-size:14px;color:var(--muted)}
+.card .ttl{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(30px,3.4vw,40px);color:var(--red);line-height:1;margin:0 0 36px;height:44px}
+.card dl{margin:0;font-size:16.5px;line-height:34px}
+.card dl div{display:flex;gap:10px}
+.card dt{font-weight:700;color:var(--brown);flex:0 0 auto}
+.card dd{margin:0;font-family:var(--serif);font-style:italic;color:#34465c}
+.card .from{margin:0;font-family:var(--serif);font-style:italic;color:var(--muted);font-size:15px;line-height:34px;text-align:right}
+.card::after{content:"";position:absolute;right:34px;bottom:46px;width:84px;height:84px;border-radius:50%;border:5px solid rgba(140,96,54,.13);border-left-color:rgba(140,96,54,.05);transform:rotate(30deg)}
+.cookiepic{margin-top:34px}
+.cookiepic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.cookiepic figcaption{font-size:14px;color:var(--muted);padding-top:8px}
+.favs h2{margin-bottom:.35em}
+.favs .intro{font-size:18px;color:#4a3a2d;max-width:32em}
+.plist{list-style:none;margin:26px 0 8px;padding:0;border-top:2px solid var(--brown)}
+.plist li{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.plist .nm{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--brown)}
+.plist .ds{display:block;font-size:15px;color:var(--muted);font-family:var(--sans);font-weight:400}
+.plist .dots{flex:1;border-bottom:2px dotted #b9a684;transform:translateY(-6px);min-width:20px}
+.plist .pr{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--red);white-space:nowrap}
+.note{font-size:14px;color:var(--muted);margin:10px 0 0}
+
+/* menu */
+.menu{padding:88px 0;background:var(--cream)}
+.menu-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:34px}
+.menu-head p{max-width:30em;color:#4a3a2d;margin:0}
+.strip{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-bottom:46px}
+.strip img{width:100%;height:clamp(220px,30vw,360px);object-fit:cover}
+.board{background:var(--paper);border:1px solid var(--rule);outline:6px solid var(--paper);outline-offset:0;box-shadow:0 0 0 7px var(--rule);padding:40px 44px;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.board h3{font-style:italic;color:var(--red);border-bottom:2px solid var(--red);padding-bottom:8px;margin-bottom:6px}
+.board table{width:100%;border-collapse:collapse;margin-bottom:26px}
+.board td{padding:11px 0;border-bottom:1px solid #eadfc9;vertical-align:baseline}
+.board td:last-child{text-align:right;font-family:var(--serif);font-weight:700;color:var(--brown);white-space:nowrap;padding-left:14px}
+.board td span{display:block;font-size:14.5px;color:var(--muted)}
+.board .item{font-weight:700;color:var(--brown)}
+.board .foot{grid-column:1/-1;text-align:center;font-family:var(--serif);font-style:italic;color:var(--muted);margin:4px 0 0}
+
+/* orders */
+.orders{background:var(--brown);color:#efe3d0}
+.orders .split{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.orders .pic{position:relative}
+.orders .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.orders .txt{padding:80px clamp(24px,5vw,72px)}
+.orders h2{color:var(--cream)}
+.orders .txt > p{color:#e3d5bf;max-width:34em}
+.ledger{width:100%;border-collapse:collapse;margin:22px 0 28px;font-size:16px}
+.ledger th{text-align:left;font-family:var(--serif);font-weight:700;color:var(--butter);font-size:17px;padding:0 0 10px;border-bottom:1px solid #6d5747}
+.ledger th:last-child,.ledger td:last-child{text-align:right}
+.ledger td{padding:12px 0;border-bottom:1px solid #574436;vertical-align:top}
+.ledger td:first-child{color:var(--cream);font-weight:700;padding-right:12px}
+.ledger td:nth-child(2){color:#cdbda6;padding-right:12px}
+.ledger td:last-child{font-family:var(--serif);font-weight:700;color:var(--cream);white-space:nowrap}
+.seasons{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.seasons li{border-left:3px solid var(--butter);padding-left:14px;font-size:15.5px;color:#e3d5bf}
+.seasons b{display:block;font-family:var(--serif);font-size:19px;color:var(--cream)}
+.orders .note{color:#bfae96}
+
+/* reviews */
+.reviews{padding:88px 0 76px;background:var(--paper)}
+.reviews .head{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;border-bottom:2px solid var(--brown);padding-bottom:18px;margin-bottom:38px}
+.reviews .head h2{margin:0}
+.rating{font-size:17px;color:#4a3a2d;margin:0;text-align:right}
+.rating b{font-family:var(--serif);font-size:30px;color:var(--red)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+blockquote{margin:0}
+blockquote p{font-family:var(--serif);font-size:clamp(21px,2.2vw,26px);line-height:1.42;color:var(--brown);font-weight:500}
+blockquote p::before{content:"\201C";color:var(--red);font-weight:900;margin-right:2px}
+blockquote p::after{content:"\201D";color:var(--red);font-weight:900}
+blockquote footer{font-size:15px;color:var(--muted)}
+blockquote footer b{color:var(--ink)}
+.reviews .more{margin-top:38px;font-size:15px;color:var(--muted)}
+.reviews .more a{color:var(--red);font-weight:700}
+
+/* visit */
+.visit{padding:88px 0;background:var(--cream)}
+.visit .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:stretch}
+.addr{font-family:var(--serif);font-size:clamp(24px,2.6vw,30px);font-weight:700;color:var(--brown);line-height:1.25;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse;margin:18px 0 22px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--rule)}
+.hours td:first-child{font-weight:700;color:var(--brown);padding-right:16px;white-space:nowrap}
+.visit .btns{display:flex;flex-wrap:wrap;gap:12px}
+.visit .btn-line{color:var(--red)}
+.visit .btn-line:hover{background:var(--red);color:var(--cream)}
+.mapbox{min-height:380px;border:1px solid var(--rule);background:var(--kraft)}
+.mapbox iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+.counter{margin-top:26px}
+.counter img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.counter figcaption{font-size:14px;color:var(--muted);padding-top:8px}
+
+/* faq */
+.faq{padding:80px 0;background:var(--kraft)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+.faq details{border-top:1px solid #c8b38f;padding:16px 0}
+.faq details:last-child{border-bottom:1px solid #c8b38f}
+.faq summary{cursor:pointer;font-family:var(--serif);font-weight:700;font-size:20px;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:10px 0 0;color:#4a3a2d}
+
+/* order form */
+.order{padding:88px 0;background:var(--red);color:var(--cream)}
+.order .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+.order h2{color:var(--cream)}
+.order .side p{color:#f1dfca}
+.order .side a{color:var(--butter);font-weight:700}
+form{background:var(--paper);color:var(--ink);padding:34px;border-top:6px solid var(--butter)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.row > *{min-width:0}
+label{display:block;font-weight:700;font-size:15px;color:var(--brown);margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 13px;font:inherit;font-weight:400;font-size:16px;color:var(--ink);background:#fff;border:1px solid #cbb999;border-radius:3px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;margin-top:6px}
+form .small{font-size:14px;color:var(--muted);margin:12px 0 0}
+
+/* footer */
+.foot{background:var(--brown);color:#d9c9b2;padding:46px 0 34px;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+.foot .brand{color:var(--cream)}
+.foot .brand small{color:#bba78d}
+.foot a{color:var(--cream)}
+.foot .fine{grid-column:1/-1;border-top:1px solid #574436;padding-top:18px;color:#bba78d;font-size:14px}
+
+/* preview pill */
+.pill{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:10px;max-width:min(420px,calc(100% - 28px));background:#221912;color:#f3e8d6;font-size:13px;line-height:1.35;padding:9px 10px 9px 14px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .4s}
+.pill button{flex:0 0 auto;background:none;border:1px solid #6d5747;color:#f3e8d6;width:26px;height:26px;border-radius:4px;cursor:pointer;font-size:15px;line-height:1}
+.pill.hide{opacity:0;pointer-events:none}
+
+/* one time fade */
+.js .fade{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .fade{opacity:1;transform:none;transition:none}}
+
+@media (max-width:980px){
+  .hero .wrap,.tiger .wrap,.visit .grid,.order .wrap,.faq .wrap{grid-template-columns:1fr}
+  .hero .wrap{gap:36px;padding:48px 0 56px}
+  .snap{max-width:520px;transform:rotate(.8deg)}
+  .snap img{aspect-ratio:4/3}
+  .orders .split{grid-template-columns:1fr;min-height:0}
+  .orders .pic{min-height:340px}
+  .orders .txt{padding:60px 20px}
+  .board{grid-template-columns:1fr;padding:30px 26px}
+  .quotes{grid-template-columns:1fr;gap:36px}
+  .foot .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav a:not(.btn){display:none}
+  .tiger,.menu,.reviews,.visit,.order{padding:64px 0}
+  .faq{padding:60px 0}
+  .strip{grid-template-columns:1fr}
+  .reviews .head{grid-template-columns:1fr}
+  .rating{text-align:left}
+  .seasons{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:0}
+  form{padding:24px 18px}
+  .card{padding:30px 20px 22px}
+  .foot .wrap{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .brand{font-size:20px}
+  .brand small{display:none}
+  .wrap{width:calc(100% - 32px)}
+  .card dl div{flex-direction:column;gap:0}
+  .card dl{line-height:34px}
+  .card dt{line-height:34px}
+  .card dd{line-height:34px;margin-top:-0px}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Morgan's Bakery<small>Tahlequah, since 1948</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#tiger">Tiger Cookies</a>
+      <a href="#menu">The case</a>
+      <a href="#orders">Orders</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-red" href="tel:+19184563731">Call (918) 456-3731</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home" aria-label="Morgan's Bakery and Cafe">
+  <div class="wrap">
+    <div>
+      <h1>Morgan's Bakery &amp; Cafe</h1>
+      <p class="since">Since 1948, on Muskogee Avenue</p>
+      <p class="lede">A family owned, old fashioned bakery in downtown Tahlequah, Oklahoma. Tiger Cookies, donuts and donut holes, cream horns, butter cream cookies, pastries and a hot cup of coffee.</p>
+      <a class="phone" href="tel:+19184563731">(918) 456-3731</a>
+      <div class="btns">
+        <a class="btn btn-solid" href="tel:+19184563731">Call the bakery</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/Morgan's+Bakery+131+N+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="facts">
+        <span>131 N Muskogee Ave, Tahlequah</span>
+        <span>Opens 7:30 AM</span>
+        <span>In store pickup</span>
+      </div>
+    </div>
+    <figure class="snap">
+      <img src="https://images.unsplash.com/photo-1773492136203-7d3decae79aa?auto=format&fit=crop&w=1000&q=80" alt="Trays of assorted donuts in a glass bakery case" width="1000" height="1250" fetchpriority="high">
+      <figcaption>The morning case</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="tiger" id="tiger">
+  <div class="wrap">
+    <div class="fade">
+      <div class="card" role="group" aria-label="Recipe card: Tiger Cookies">
+        <span class="no">Card no. 1948</span>
+        <p class="ttl">Tiger Cookies</p>
+        <dl>
+          <div><dt>From:</dt><dd>the ovens at 131 N Muskogee</dd></div>
+          <div><dt>Baked:</dt><dd>fresh in the morning</dd></div>
+          <div><dt>Sold:</dt><dd>one at a time, or by the dozen</dd></div>
+          <div><dt>Goes with:</dt><dd>a cup of coffee from the cafe</dd></div>
+          <div><dt>Big order?</dt><dd>call 918 456 3731 to reserve</dd></div>
+        </dl>
+        <p class="from">A family bakery since 1948</p>
+      </div>
+      <figure class="cookiepic">
+        <img src="https://images.unsplash.com/photo-1582623201359-74e936ed48c4?auto=format&fit=crop&w=1000&q=80" alt="Fresh baked cookies cooling on a metal rack" loading="lazy" width="1000" height="625">
+        <figcaption>Stock photo for this preview.</figcaption>
+      </figure>
+    </div>
+    <div class="favs fade">
+      <h2>The Tiger Cookie, and the rest of the favorites</h2>
+      <p class="intro">Tiger Cookies are the one people ask for by name. Some folks grew up on them and still come back for a sack whenever they are in town. Here is what usually goes first from the case.</p>
+      <ul class="plist">
+        <li><span class="nm">Tiger Cookie<span class="ds">The signature. Ask for a dozen.</span></span><span class="dots"></span><span class="pr">$1.75</span></li>
+        <li><span class="nm">Glazed donut<span class="ds">Light, warm and shiny, made fresh most mornings</span></span><span class="dots"></span><span class="pr">$1.25</span></li>
+        <li><span class="nm">Donut holes<span class="ds">A paper sack of twelve</span></span><span class="dots"></span><span class="pr">$3.50</span></li>
+        <li><span class="nm">Cream horn<span class="ds">Flaky pastry with a sweet cream filling</span></span><span class="dots"></span><span class="pr">$2.50</span></li>
+        <li><span class="nm">Butter cream cookie<span class="ds">Soft sugar cookie with a thick swirl of icing</span></span><span class="dots"></span><span class="pr">$2.25</span></li>
+        <li><span class="nm">A dozen Tiger Cookies<span class="ds">Boxed and ready to take to work</span></span><span class="dots"></span><span class="pr">$18.00</span></li>
+      </ul>
+      <p class="note">Prices on this page are sample prices for this preview. Call for today's prices.</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head fade">
+      <h2>What's in the case today</h2>
+      <p>The bakery case fills up early and the coffee is always on. This is a sample of a regular morning at the counter.</p>
+    </div>
+    <div class="strip fade">
+      <img src="https://images.unsplash.com/photo-1543876604-b8ac0e7ded00?auto=format&fit=crop&w=1200&q=80" alt="Fresh glazed doughnuts on a baking tray" loading="lazy" width="1200" height="700">
+      <img src="https://images.unsplash.com/photo-1695020384056-09c9a49e537c?auto=format&fit=crop&w=900&q=80" alt="A glass display case filled with pastries" loading="lazy" width="900" height="700">
+    </div>
+    <div class="board fade">
+      <div>
+        <h3>From the bakery case</h3>
+        <table>
+          <tr><td class="item">Glazed or chocolate iced donut<span>Plain, iced or with sprinkles</span></td><td>$1.25</td></tr>
+          <tr><td class="item">Long john<span>Chocolate or maple, cream filled on request</span></td><td>$2.00</td></tr>
+          <tr><td class="item">Apple fritter<span>Big, crisp edges, glazed</span></td><td>$3.00</td></tr>
+          <tr><td class="item">Cinnamon roll<span>With a white icing drizzle</span></td><td>$3.25</td></tr>
+          <tr><td class="item">Cream horn<span>Flaky and filled</span></td><td>$2.50</td></tr>
+          <tr><td class="item">Kolache<span>Sausage, or sausage and cheese</span></td><td>$2.75</td></tr>
+          <tr><td class="item">Assorted dozen donuts<span>Our pick, boxed</span></td><td>$12.00</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>From the cafe</h3>
+        <table>
+          <tr><td class="item">Cup of coffee<span>Regular or decaf, free refills at the counter</span></td><td>$1.75</td></tr>
+          <tr><td class="item">Coffee to go<span>Large</span></td><td>$2.25</td></tr>
+          <tr><td class="item">Hot chocolate<span>Topped with whipped cream</span></td><td>$2.50</td></tr>
+          <tr><td class="item">Cold milk<span>White or chocolate</span></td><td>$1.75</td></tr>
+          <tr><td class="item">Iced tea<span>Sweet or unsweet</span></td><td>$2.00</td></tr>
+          <tr><td class="item">Coffee and a donut<span>Any donut from the case</span></td><td>$2.75</td></tr>
+          <tr><td class="item">Box of joe<span>Coffee for the office, about 10 cups</span></td><td>$16.00</td></tr>
+        </table>
+      </div>
+      <p class="foot">Sample menu. What is in the case changes by the day, so call ahead for something special.</p>
+    </div>
+  </div>
+</section>
+
+<section class="orders" id="orders">
+  <div class="split">
+    <div class="pic">
+      <img src="https://images.unsplash.com/photo-1604413191066-4dd20bedf486?auto=format&fit=crop&w=1100&q=80" alt="A pink and white cake decorated with piped flowers" loading="lazy" width="1100" height="1300">
+    </div>
+    <div class="txt fade">
+      <h2>Big cookies, cakes and orders by the dozen</h2>
+      <p>Birthdays, office mornings, church socials, ball team parties. Call ahead and the bakery will have it boxed and waiting at the counter.</p>
+      <table class="ledger">
+        <thead><tr><th>Order</th><th>Notice</th><th>Sample price</th></tr></thead>
+        <tbody>
+          <tr><td>Big decorated cookie</td><td>2 days, serves 12 to 16</td><td>$24</td></tr>
+          <tr><td>Tiger Cookies, by the dozen</td><td>1 day for 3 dozen or more</td><td>$18 a dozen</td></tr>
+          <tr><td>Iced sugar cookies</td><td>3 days, your colors</td><td>$26 a dozen</td></tr>
+          <tr><td>Donut tray</td><td>1 day, 2 dozen assorted</td><td>$23</td></tr>
+          <tr><td>8 inch layer cake</td><td>3 days, butter cream</td><td>$34</td></tr>
+          <tr><td>Half sheet cake</td><td>4 days, serves about 40</td><td>$58</td></tr>
+        </tbody>
+      </table>
+      <ul class="seasons">
+        <li><b>Christmas</b>Cut out cookies and cookie trays. Order early in December.</li>
+        <li><b>Valentine's Day</b>Heart cookies and big cookies with a message.</li>
+        <li><b>Easter</b>Iced egg and bunny cookies by the dozen.</li>
+        <li><b>Graduation</b>Cakes and big cookies in your school colors.</li>
+      </ul>
+      <a class="btn btn-solid" href="#order-form">Send an order request</a>
+      <p class="note">Order times and prices shown are samples for this preview.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="head fade">
+      <h2>What folks say</h2>
+      <p class="rating"><b>4.5</b> stars from 258 Google reviews</p>
+    </div>
+    <div class="quotes fade">
+      <blockquote>
+        <p>This bakery is great! They have a really good variety of baked goods, and their signature Tiger Cookies are my absolute favorite. Everything we’ve had has been delicious, and I definitely recommend giving them a try.</p>
+        <footer><b>Gregory C.</b>, Google review</footer>
+      </blockquote>
+      <blockquote>
+        <p>Came for the childhood memories of Tiger Cookies. Did not disappoint. All their other goodies are so cute. Can't wait to take my kiddos back so they can experience the atmosphere and treats.</p>
+        <footer><b>Crystal Thomas</b>, Google review</footer>
+      </blockquote>
+    </div>
+    <p class="more fade">Read them all on <a href="https://www.google.com/maps/search/Morgan's+Bakery+131+N+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Google Maps</a>.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div class="fade">
+      <h2>Come by the bakery</h2>
+      <p class="addr">131 N Muskogee Ave<br>Tahlequah, OK 74464</p>
+      <p>Downtown on Muskogee Avenue. The entrance is wheelchair accessible, and orders are picked up in the store.</p>
+      <table class="hours">
+        <tr><td>Opens</td><td>7:30 AM</td></tr>
+        <tr><td>Full hours</td><td>Call (918) 456-3731 for the full week</td></tr>
+        <tr><td>Holidays</td><td>Hours can change, so call ahead</td></tr>
+      </table>
+      <div class="btns">
+        <a class="btn btn-red" href="tel:+19184563731">Call (918) 456-3731</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/Morgan's+Bakery+131+N+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <figure class="counter">
+        <img src="https://images.unsplash.com/photo-1583564345817-9735ebbc0569?auto=format&fit=crop&w=1000&q=80" alt="A glass bakery display counter filled with baked goods" loading="lazy" width="1000" height="563">
+        <figcaption>Stock photos for this preview.</figcaption>
+      </figure>
+    </div>
+    <div class="mapbox fade">
+      <iframe title="Map to Morgan's Bakery and Cafe, 131 N Muskogee Ave, Tahlequah" src="https://maps.google.com/maps?q=131%20N%20Muskogee%20Ave%2C%20Tahlequah%2C%20OK%2074464&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="fade">
+      <h2>Questions we hear at the counter</h2>
+      <p>Anything else, just call. Someone at the bakery will be glad to help.</p>
+    </div>
+    <div class="fade">
+      <details>
+        <summary>How much notice do you need for a big cookie?</summary>
+        <p>A couple of days is best, and more around the holidays. Call (918) 456-3731 to get yours reserved.</p>
+      </details>
+      <details>
+        <summary>Can I order Tiger Cookies by the dozen?</summary>
+        <p>Yes. A dozen or two is usually fine from the case. For a bigger order, call the day before so there are plenty.</p>
+      </details>
+      <details>
+        <summary>Do you deliver?</summary>
+        <p>Orders are picked up at the bakery on Muskogee Avenue. Call to ask about anything special.</p>
+      </details>
+      <details>
+        <summary>What time do you open?</summary>
+        <p>Google lists a 7:30 AM opening. Hours can change on holidays, so call for the full week.</p>
+      </details>
+      <details>
+        <summary>Is the bakery wheelchair accessible?</summary>
+        <p>Yes, the entrance is wheelchair accessible.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order-form">
+  <div class="wrap">
+    <div class="side fade">
+      <h2>Ask about an order</h2>
+      <p>Fill this in and press send. It opens a text message to the bakery with your details, so you can check it before it goes.</p>
+      <p>Rather talk? Call <a href="tel:+19184563731">(918) 456-3731</a>.</p>
+    </div>
+    <form id="orderForm" class="fade" novalidate>
+      <div class="row">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label>What would you like?
+          <select name="item">
+            <option>Tiger Cookies by the dozen</option>
+            <option>Big decorated cookie</option>
+            <option>Iced sugar cookies</option>
+            <option>Donut tray</option>
+            <option>Layer cake</option>
+            <option>Sheet cake</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>How many?<input name="qty" inputmode="numeric" placeholder="2 dozen"></label>
+      </div>
+      <label>Pickup date<input name="date" type="date"></label>
+      <label>Anything else (colors, writing, flavors)<textarea name="notes" placeholder="Blue and white, Happy Birthday Sam"></textarea></label>
+      <button class="btn btn-red" type="submit">Text this to the bakery</button>
+      <p class="small">Opens your phone's messages app. Nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home">Morgan's Bakery &amp; Cafe<small>Family owned in downtown Tahlequah since 1948</small></a>
+    </div>
+    <div>
+      131 N Muskogee Ave<br>Tahlequah, OK 74464<br>
+      <a href="tel:+19184563731">(918) 456-3731</a><br>
+      <a href="mailto:morgansbakery@att.net">morgansbakery@att.net</a>
+    </div>
+    <div>
+      <a href="https://www.facebook.com/morgansbakery/" target="_blank" rel="noopener">Facebook</a><br>
+      <a href="https://www.google.com/maps/search/Morgan's+Bakery+131+N+Muskogee+Ave+Tahlequah+OK" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+    <p class="fine">Preview built by Diland for Morgan's Bakery &amp; Cafe. Some details are sample content.</p>
+  </div>
+</footer>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Morgan's Bakery &amp; Cafe. Some details are sample content.</span>
+  <button type="button" aria-label="Close note" id="pillClose">&times;</button>
+</div>
+
+<script type="module">
+const root = document.documentElement;
+root.classList.add('js');
+
+const items = [...document.querySelectorAll('.fade')];
+const showAll = () => items.forEach(el => el.classList.add('in'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+  items.forEach(el => io.observe(el));
+  setTimeout(showAll, 4000);
+} else {
+  showAll();
+}
+
+const pill = document.getElementById('pill');
+const hidePill = () => pill.classList.add('hide');
+document.getElementById('pillClose').addEventListener('click', hidePill);
+setTimeout(hidePill, 6000);
+
+const form = document.getElementById('orderForm');
+form.addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const d = new FormData(form);
+  const v = (k) => String(d.get(k) || '').trim();
+  const lines = [
+    'Hi, I would like to ask about an order.',
+    'Name: ' + (v('name') || 'not given'),
+    'Phone: ' + (v('phone') || 'not given'),
+    'Order: ' + v('item') + (v('qty') ? ' (' + v('qty') + ')' : ''),
+    'Pickup: ' + (v('date') || 'flexible'),
+  ];
+  if (v('notes')) lines.push('Notes: ' + v('notes'));
+  const body = encodeURIComponent(lines.join('\n'));
+  window.location.href = 'sms:+19184563731?body=' + body;
+});
+</script>
+</body>
+</html>
