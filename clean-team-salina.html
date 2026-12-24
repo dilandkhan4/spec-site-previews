@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clean Team | Family Owned House and Office Cleaning in Salina, KS</title>
+<meta name="description" content="Clean Team is a family owned and operated cleaning service serving Salina, KS for over 20 years. House cleaning, deep cleaning, move in and move out, carpet cleaning, janitorial and electrostatic disinfection. Rated 5.0 from 30 Google reviews. Call (785) 643-4300.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<style>
+:root{
+  --f-display:"Bricolage Grotesque",system-ui,sans-serif;
+  --f-body:"Figtree",system-ui,sans-serif;
+  --f-mono:"DM Mono",ui-monospace,monospace;
+  --navy:#0f2747; --navy2:#183a66; --navy3:#24508a;
+  --aqua:#5fd3cf; --aqua-d:#16908c; --aqua-s:#ddf6f4; --aqua-xs:#f1fbfa;
+  --lemon:#ffe14d; --lemon-d:#f2c400; --lemon-s:#fff7c7;
+  --ink:#0f2747; --muted:#4a5d78; --soft:#7b8ba3; --line:#e2ebf1;
+  --white:#ffffff;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --r:22px;
+  --pad:clamp(20px,5vw,64px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;overflow-x:clip}
+html{scroll-padding-top:84px}
+body{color:var(--ink);background:#f4fbfb;font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,h4,p{margin:0;overflow-wrap:break-word}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(15,39,71,.2);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:rgba(15,39,71,.34)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mono{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua-d)}
+.tag::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--lemon-d)}
+.display{font-family:var(--f-display);font-weight:600;letter-spacing:-.035em;line-height:1.02;padding-bottom:.06em}
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15.5px;white-space:nowrap;transition:transform .35s var(--ease),background .25s,box-shadow .35s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-lemon{background:var(--lemon);color:var(--navy);box-shadow:0 10px 28px -10px rgba(242,196,0,.75),inset 0 -2px 0 rgba(15,39,71,.08)}
+.btn-lemon:hover{background:#ffe866}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 12px 30px -14px rgba(15,39,71,.6)}
+.btn-navy:hover{background:var(--navy2)}
+.btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn .dot{width:30px;height:30px;margin-right:-14px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--lemon);font-size:15px;line-height:1}
+.btn-navy .dot{background:var(--lemon);color:var(--navy)}
+
+/* ---------- fixed layers ---------- */
+#bg{position:fixed;inset:0;z-index:-10;transition:background 1.2s cubic-bezier(.65,0,.35,1);background:radial-gradient(circle at 62% 45%,#ffffff 0%,#eafaf8 38%,#bfeeea 100%)}
+#bg[data-stage="1"]{background:radial-gradient(circle at 50% 55%,#ffffff 0%,#fffbe3 38%,#fff0a3 100%)}
+#bg[data-stage="2"]{background:radial-gradient(circle at 60% 55%,#ffffff 0%,#eef3fb 38%,#c9d7ee 100%)}
+#stage{position:fixed;inset:0;z-index:0;pointer-events:none;transition:opacity .5s}
+#stage canvas{display:block;width:100%;height:100%}
+#stage.off{opacity:0}
+#fallback{position:fixed;inset:0;z-index:0;pointer-events:none;display:none;background:#dfeeee url("https://images.unsplash.com/photo-1633505899118-4ca6bd143043?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat}
+#fallback::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.86) 44%,rgba(241,251,250,.35) 100%)}
+html.no-gl #fallback{display:block}
+html:not(.gl-on) .gl-only{display:none!important}
+
+/* ---------- loader ---------- */
+#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:radial-gradient(circle at 50% 42%,#ffffff 0%,#effaf9 45%,#d3f2ef 100%);transition:opacity .55s cubic-bezier(.65,0,.35,1)}
+#loader.leaving{opacity:0;pointer-events:none}
+#loader.gone{display:none}
+#loader > *{opacity:0;transform:translateY(18px);filter:blur(6px);animation:ldIn .9s var(--ease) forwards}
+#loader > *:nth-child(1){animation-delay:.1s}
+#loader > *:nth-child(2){animation-delay:.26s}
+#loader > *:nth-child(3){animation-delay:.42s}
+@keyframes ldIn{to{opacity:1;transform:none;filter:none}}
+.ld-status{font-family:var(--f-mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#4f8a91}
+.ld-track{width:clamp(180px,32vw,280px);height:2px;border-radius:99px;background:rgba(22,144,140,.16);overflow:hidden}
+.ld-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--aqua) 0%,var(--navy2) 100%);box-shadow:0 0 14px rgba(95,211,207,.6);transition:width .45s var(--ease)}
+.ld-count{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;font-weight:500;color:var(--navy);font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+#hdr{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--pad);background:transparent;border-bottom:1px solid transparent;transition:background .3s,border-color .3s,box-shadow .3s;opacity:0;transform:translateY(-16px)}
+html.ready #hdr{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease),background .3s,border-color .3s,box-shadow .3s}
+#hdr.solid{background:#ffffff;border-bottom-color:var(--line);box-shadow:0 8px 24px -18px rgba(15,39,71,.35)}
+.brand{display:flex;flex-direction:column;line-height:1;gap:5px}
+.brand b{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:-.03em;color:var(--navy)}
+.brand b i{font-style:normal;color:var(--aqua-d)}
+.brand small{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.nav{display:flex;gap:30px;font-size:14.5px;font-weight:500;color:var(--navy)}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--lemon-d);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.hdr-cta{display:flex;align-items:center;gap:10px}
+.hdr-call{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(15,39,71,.16);background:#fff;font-weight:600;font-size:14.5px;white-space:nowrap}
+.hdr-quote{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;background:var(--navy);color:#fff;font-weight:600;font-size:14.5px;white-space:nowrap}
+.hdr-quote:hover{background:var(--navy2)}
+.menu-btn{display:none;height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(15,39,71,.16);background:#fff;font-weight:600;font-size:14px}
+#mnav{position:fixed;top:76px;left:0;right:0;z-index:29;background:#ffffff;border-bottom:1px solid var(--line);padding:10px var(--pad) 20px;display:none;box-shadow:0 18px 30px -20px rgba(15,39,71,.35)}
+#mnav.open{display:block}
+#mnav a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:17px}
+#mnav .mrow{display:flex;gap:10px;margin-top:16px}
+#mnav .mrow .btn{flex:1;min-width:0;padding:0 12px}
+@media (max-width:1100px){.nav{gap:20px;font-size:14px}}
+@media (max-width:980px){.nav{display:none}.menu-btn{display:inline-flex;align-items:center}.hdr-quote{display:none}}
+@media (max-width:520px){#hdr{height:66px}#mnav{top:66px}.brand b{font-size:19px}.brand small{font-size:8.5px;letter-spacing:.2em}.hdr-call{height:40px;padding:0 14px;font-size:14px}.hdr-call .long{display:none}.menu-btn{height:40px;padding:0 13px}}
+@media (min-width:521px){.hdr-call .short{display:none}}
+
+/* ---------- story sections (over the 3D field) ---------- */
+.ss{position:relative;z-index:10;min-height:100vh;min-height:100svh}
+
+/* hero */
+#hero{display:flex;align-items:center;padding:110px 0 120px}
+#hero .wrap{display:flex;flex-direction:column;align-items:flex-start}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:999px;background:#ffffff;border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(15,39,71,.4);font-size:13px;font-weight:600;color:var(--navy)}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--lemon);box-shadow:0 0 0 4px var(--lemon-s)}
+.h-hero{font-size:clamp(2.7rem,7.2vw,6.6rem);max-width:11.5ch;margin-top:26px;color:var(--navy)}
+.h-hero em{font-style:normal;color:var(--aqua-d);position:relative;white-space:nowrap}
+.h-hero em::after{content:"";position:absolute;left:-.04em;right:-.04em;bottom:.1em;height:.16em;background:var(--lemon);border-radius:.1em;z-index:-1}
+.hero-lead{max-width:34rem;margin-top:24px;font-size:clamp(16.5px,1.4vw,19px);line-height:1.55;color:var(--muted)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-rate{display:flex;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap}
+.stars{color:var(--lemon-d);letter-spacing:2px;font-size:18px;line-height:1}
+.hero-rate b{font-family:var(--f-display);font-size:26px;letter-spacing:-.02em}
+.hero-rate span{color:var(--muted);font-size:14.5px}
+.hero-strip{position:absolute;left:0;right:0;bottom:28px}
+@media (max-width:640px){.hero-strip{display:none}}
+.hero-strip .wrap{flex-direction:row!important;flex-wrap:wrap;gap:10px 34px;align-items:center}
+.hero-strip span{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);display:inline-flex;gap:10px;align-items:center}
+.hero-strip span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--aqua)}
+.hin{opacity:0;transform:translateY(var(--y,18px))}
+html.ready .hin{opacity:1;transform:none;transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}
+
+/* drop / proof */
+#proof{padding:130px 0 34vh;display:flex;align-items:flex-start}
+.proof-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:end}
+.proof-top > *{min-width:0}
+.h-sec{font-size:clamp(2.3rem,5.4vw,4.9rem);color:var(--navy);margin-top:18px}
+.p-sec{font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:46px}
+.stat{min-width:0;background:#ffffff;border:1px solid rgba(15,39,71,.08);border-radius:20px;padding:20px 20px 18px;box-shadow:0 18px 40px -26px rgba(15,39,71,.45);transition:transform .35s var(--ease)}
+.stat:hover{transform:translateY(-3px)}
+.stat .k{display:flex;justify-content:space-between;align-items:center;font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.stat .k i{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px var(--aqua-s)}
+.stat .v{font-family:var(--f-display);font-weight:700;font-size:clamp(34px,3.6vw,48px);letter-spacing:-.04em;line-height:1;margin-top:14px;color:var(--navy)}
+.stat .v small{font-size:.42em;letter-spacing:0;font-weight:600;color:var(--muted);margin-left:4px}
+.stat p{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.4}
+.stat.lem{background:var(--lemon)}
+.stat.lem .k,.stat.lem p{color:rgba(15,39,71,.72)}
+.stat.lem .k i{background:var(--navy);box-shadow:0 0 0 4px rgba(15,39,71,.12)}
+.hint{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 15px;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid rgba(15,39,71,.08);font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hint::before{content:"";width:8px;height:8px;border-radius:50%;border:2px solid var(--aqua-d)}
+
+/* stack / included */
+#included{padding:120px 0 90px;display:flex;align-items:center}
+.inc-grid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:40px}
+.inc-grid > *{min-width:0}
+.inc-card{margin-top:30px;background:#ffffff;border-radius:26px;border:1px solid rgba(15,39,71,.08);box-shadow:0 30px 60px -36px rgba(15,39,71,.5);padding:10px 10px 22px}
+.tabs{display:flex;gap:6px;padding:6px;background:var(--aqua-xs);border-radius:18px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:11px 14px;border-radius:13px;font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap;transition:background .25s,color .25s}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff}
+.panel{padding:18px 18px 0}
+.panel[hidden]{display:none}
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.checks li{position:relative;padding-left:30px;font-size:15px;line-height:1.4;color:var(--ink)}
+.checks li::before{content:"";position:absolute;left:0;top:1px;width:19px;height:19px;border-radius:50%;background:var(--aqua-s)}
+.checks li::after{content:"";position:absolute;left:6.5px;top:5px;width:5px;height:9px;border:solid var(--aqua-d);border-width:0 2.2px 2.2px 0;transform:rotate(45deg)}
+.inc-note{margin:16px 18px 0;font-size:13px;color:var(--soft)}
+
+/* release */
+#release{display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 0}
+.h-rel{font-size:clamp(2.6rem,7vw,6rem);color:var(--navy);margin-top:20px}
+.h-rel span{color:var(--aqua-d)}
+#release .p-sec{max-width:36rem;margin:24px auto 0}
+#release .hero-ctas{justify-content:center}
+.rel-small{margin-top:18px;font-size:13.5px;color:var(--soft)}
+
+/* ---------- solid blocks ---------- */
+.blk{position:relative;z-index:10;background:#ffffff;padding:clamp(70px,9vw,120px) 0}
+.blk.tint{background:var(--aqua-xs)}
+.blk.navy{background:var(--navy);color:#fff}
+.blk-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:30px 50px;align-items:end;margin-bottom:46px}
+.blk-head > *{min-width:0}
+.h-blk{font-size:clamp(2.1rem,4.6vw,4rem);color:var(--navy);margin-top:16px}
+.navy .h-blk{color:#fff}
+.navy .tag{color:var(--aqua)}
+.note{font-size:13px;color:var(--soft)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc{min-width:0;display:flex;flex-direction:column;background:#ffffff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(15,39,71,.45)}
+.svc figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--aqua-s)}
+.svc figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.svc:hover figure img{transform:scale(1.04)}
+.svc .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc h3{font-family:var(--f-display);font-weight:650;font-size:23px;letter-spacing:-.02em;line-height:1.15}
+.svc p{font-size:15px;color:var(--muted);line-height:1.5}
+.svc .price{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.svc .price b{font-family:var(--f-display);font-size:26px;letter-spacing:-.03em;color:var(--navy)}
+.svc .price span{font-size:12.5px;color:var(--soft);text-align:right}
+.svc .flag{align-self:flex-start;font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;background:var(--lemon-s);color:#6b5600;padding:5px 9px;border-radius:6px}
+
+/* how */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:50px;align-items:center}
+.how > *{min-width:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid rgba(15,39,71,.1)}
+.steps li:last-child{border-bottom:1px solid rgba(15,39,71,.1)}
+.steps .n{font-family:var(--f-display);font-weight:700;font-size:44px;letter-spacing:-.04em;line-height:1;color:var(--aqua-d)}
+.steps h3{font-family:var(--f-display);font-weight:650;font-size:22px;letter-spacing:-.02em}
+.steps p{font-size:15.5px;color:var(--muted);margin-top:6px}
+.how-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--aqua-s)}
+.how-photo img{width:100%;height:100%;object-fit:cover}
+.how-photo figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:#ffffff;border-radius:16px;padding:14px 16px;font-size:14px;color:var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.how-photo figcaption b{font-family:var(--f-display);font-size:18px;letter-spacing:-.02em}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:150px;gap:14px}
+.gal figure{position:relative;margin:0;border-radius:20px;overflow:hidden;background:var(--aqua-s);min-width:0}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);background:#ffffff;color:var(--navy);font-size:13px;font-weight:600;padding:7px 11px;border-radius:10px}
+.g1{grid-column:span 5;grid-row:span 3}
+.g2{grid-column:span 4;grid-row:span 2}
+.g3{grid-column:span 3;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 2}
+.g5{grid-column:span 4;grid-row:span 2}
+.g6{grid-column:span 5;grid-row:span 1}
+.gal-note{margin-top:16px}
+
+/* reviews */
+.rev-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end;margin-bottom:44px}
+.rev-top > *{min-width:0}
+.score{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 22px}
+.score b{font-family:var(--f-display);font-size:54px;letter-spacing:-.04em;line-height:1;color:var(--lemon)}
+.score span{display:block;font-size:14px;color:rgba(255,255,255,.75)}
+.score .stars{font-size:17px;color:var(--lemon)}
+.revs{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.rev{min-width:0;margin:0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:20px}
+.rev:first-child{background:var(--lemon);color:var(--navy);border-color:var(--lemon)}
+.rev blockquote{margin:0;font-family:var(--f-display);font-weight:500;font-size:clamp(18px,1.6vw,22px);letter-spacing:-.015em;line-height:1.35}
+.rev figcaption{margin-top:auto;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px}
+.rev figcaption b{font-weight:700}
+.rev figcaption span{opacity:.7;font-size:13px}
+.rev .stars{font-size:15px}
+.rev:not(:first-child) .stars{color:var(--lemon)}
+.rev:first-child .stars{color:var(--navy)}
+.rev-foot{margin-top:22px;color:rgba(255,255,255,.7);font-size:14px}
+.rev-foot a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* area */
+.area{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:stretch}
+.area > *{min-width:0}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.towns span{padding:10px 16px;border-radius:999px;background:#ffffff;border:1px solid var(--line);font-weight:600;font-size:14.5px}
+.towns span.main{background:var(--navy);color:#fff;border-color:var(--navy)}
+.area-facts{margin-top:28px;display:grid;gap:12px}
+.area-facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.area-facts div span{color:var(--muted)}
+.area-facts div b{text-align:right}
+.map{border-radius:26px;overflow:hidden;min-height:420px;background:var(--aqua-s);border:1px solid var(--line);display:flex;flex-direction:column}
+.map iframe{flex:1;width:100%;min-height:380px;border:0;display:block}
+.map a{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#ffffff;font-weight:600;font-size:14.5px;border-top:1px solid var(--line)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px}
+.faq > *{min-width:0}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-family:var(--f-display);font-weight:600;font-size:clamp(18px,1.6vw,21px);letter-spacing:-.015em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--aqua-s);color:var(--aqua-d);font-family:var(--f-body);font-size:20px;font-weight:500;transition:transform .3s var(--ease)}
+.qa details[open] summary::after{transform:rotate(45deg);background:var(--lemon);color:var(--navy)}
+.qa p{padding:0 50px 22px 0;color:var(--muted);font-size:15.5px}
+
+/* quote */
+.quote{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.quote > *{min-width:0}
+.q-side .h-blk{color:#fff}
+.q-side p{color:rgba(255,255,255,.78);margin-top:18px;font-size:16.5px}
+.q-contact{margin-top:30px;display:grid;gap:10px}
+.q-contact a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font-weight:600}
+.q-contact a span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua)}
+.form{background:#ffffff;color:var(--ink);border-radius:28px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form .full{grid-column:1/-1}
+.form label{display:grid;gap:7px;font-size:13.5px;font-weight:600;color:var(--navy);min-width:0}
+.form input,.form select,.form textarea{width:100%;min-width:0;min-height:50px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fbfdfe;font-size:16px;font-weight:500;outline:none;transition:border-color .2s,box-shadow .2s}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--aqua-d);box-shadow:0 0 0 4px var(--aqua-s)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{display:inline-flex}
+.pills input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.pills span{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.pills input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff}
+.pills input:focus-visible + span{box-shadow:0 0 0 4px var(--aqua-s)}
+.form .btn{width:100%}
+.form .fnote{font-size:12.5px;color:var(--soft);text-align:center}
+
+/* footer */
+footer{position:relative;z-index:10;background:var(--navy);color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.08)}
+footer .glow1,footer .glow2{position:absolute;border-radius:50%;filter:blur(30px);pointer-events:none}
+footer .glow1{width:28rem;height:28rem;right:-8rem;top:-10rem;background:radial-gradient(circle,rgba(95,211,207,.35) 0%,transparent 65%)}
+footer .glow2{width:32rem;height:32rem;left:-12rem;bottom:-14rem;background:radial-gradient(circle,rgba(255,225,77,.18) 0%,transparent 65%)}
+.marquee{border-bottom:1px solid rgba(255,255,255,.1);padding:20px 0;overflow:hidden;position:relative}
+.mq-track{display:inline-flex;white-space:nowrap;animation:mq 26s linear infinite;will-change:transform}
+.mq-track span{display:inline-flex;align-items:center;gap:56px;padding-right:56px;font-family:var(--f-display);font-weight:500;font-size:clamp(28px,5.5vw,60px);letter-spacing:-.03em;color:rgba(255,255,255,.92)}
+.mq-track span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--lemon)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.f-body{position:relative;padding:70px 0 34px}
+.f-grid{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,.6fr));gap:40px}
+.f-grid > *{min-width:0}
+.f-cta h2{font-family:var(--f-display);font-weight:600;font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:-.035em;line-height:1.02;padding-bottom:.06em;margin-top:14px}
+.f-cta .btn{margin-top:26px}
+.f-col h4{font-family:var(--f-mono);font-weight:400;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:16px}
+.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.f-col a{color:rgba(255,255,255,.8);font-size:15px;transition:color .2s}
+.f-col a:hover{color:#fff}
+.f-col .mail{word-break:break-all}
+.f-bottom{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px 30px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.55)}
+.f-bottom b{font-family:var(--f-display);font-size:18px;color:#fff;letter-spacing:-.02em;margin-right:10px}
+
+/* preview pill */
+#pill{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px);padding:7px 8px 7px 12px;border-radius:999px;background:#0b1b33;color:#e8f1ff;font-size:11.5px;line-height:1.3;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);transition:opacity .6s,transform .6s var(--ease)}
+#pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+#pill button{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:1;display:grid;place-items:center}
+
+/* reveal */
+html.js .rv{opacity:0;transform:translateY(24px)}
+html.js .rv.in{opacity:1;transform:none;transition:opacity .7s var(--ease) var(--d,0s),transform .7s var(--ease) var(--d,0s)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .revs{grid-template-columns:1fr 1fr}
+  .rev:first-child{grid-column:1/-1}
+  .f-grid{grid-template-columns:1fr 1fr 1fr}
+  .f-cta{grid-column:1/-1}
+}
+@media (max-width:900px){
+  .proof-top,.inc-grid,.how,.area,.faq,.quote,.blk-head,.rev-top{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .how-photo{aspect-ratio:16/11}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+  .g1,.g2,.g3,.g4,.g5,.g6{grid-column:span 1;grid-row:span 1}
+  .g1,.g6{grid-column:1/-1;grid-row:span 2}
+  .g6{grid-row:span 1}
+  #fallback::after{background:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,.9) 55%,rgba(255,255,255,.97) 100%)}
+}
+@media (max-width:640px){
+  #hero{align-items:flex-end;padding:96px 0 84px}
+  #hero > .wrap{margin:0 12px;width:calc(100% - 24px);padding:22px 18px 22px;background:rgba(255,255,255,.93);border:1px solid rgba(15,39,71,.06);border-radius:26px;box-shadow:0 24px 50px -30px rgba(15,39,71,.45)}
+  .h-hero{margin-top:18px}
+  .hero-lead{margin-top:16px;font-size:16px}
+  .hero-ctas{margin-top:22px}
+  .hero-rate{margin-top:20px}
+  .hero-strip{bottom:22px}
+  .hero-strip .wrap{gap:8px 20px}
+  .hero-strip span{font-size:10px}
+  .hero-ctas .btn{flex:1 1 100%}
+  #proof{padding:100px 0 30vh}
+  .stats{gap:10px}
+  .stat{padding:16px 14px}
+  .stat p{font-size:12.5px}
+  #included{padding:96px 0 70px}
+  .checks{grid-template-columns:minmax(0,1fr)}
+  .svc-grid,.revs{grid-template-columns:minmax(0,1fr)}
+  .form{grid-template-columns:minmax(0,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .qa p{padding-right:0}
+  .steps li{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .steps .n{font-size:34px}
+  .score b{font-size:44px}
+  .map{min-height:340px}
+  .map iframe{min-height:300px}
+  .f-bottom{flex-direction:column;padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .mq-track{animation:none}
+}
+</style>
+<noscript><style>#loader{display:none!important}.hin,#hdr{opacity:1!important;transform:none!important}#hdr{background:#fff}#stage{display:none}#fallback{display:block}</style></noscript>
+<script>setTimeout(function(){var d=document.documentElement,l=document.getElementById('loader');if(!d.classList.contains('ready')){d.classList.add('ready');if(l){l.style.display='none';}}},7500);</script>
+</head>
+<body>
+<div id="bg" data-stage="0" aria-hidden="true"></div>
+<div id="fallback" aria-hidden="true"></div>
+<div id="stage" aria-hidden="true"><canvas id="gl"></canvas></div>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-status" id="ldStatus">Rinsing and wringing</div>
+  <div class="ld-track"><div class="ld-fill" id="ldFill"></div></div>
+  <div class="ld-count" id="ldCount">000%</div>
+</div>
+
+<header id="hdr">
+  <a class="brand" href="#hero" aria-label="Clean Team, back to top"><b>Clean<i> Team</i></b><small>Salina, Kansas</small></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#included">What is included</a>
+    <a href="#how">How it works</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#area">Service area</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hdr-cta">
+    <a class="hdr-call" href="tel:+17856434300"><span class="long">(785) 643-4300</span><span class="short">Call</span></a>
+    <a class="hdr-quote" href="#quote">Free quote</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+  </div>
+</header>
+<nav id="mnav" aria-label="Mobile">
+  <a href="#services">Services and prices</a>
+  <a href="#included">What is included</a>
+  <a href="#how">How it works</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#area">Service area</a>
+  <a href="#faq">FAQ</a>
+  <div class="mrow"><a class="btn btn-lemon" href="#quote">Free quote</a><a class="btn btn-navy" href="tel:+17856434300">Call now</a></div>
+</nav>
+
+<main>
+<!-- 01 hero: the field floats -->
+<section class="ss" id="hero">
+  <div class="wrap">
+    <span class="chip hin" style="--d:.12s;--y:14px"><i></i>Family owned in Salina for over 20 years</span>
+    <h1 class="display h-hero hin" style="--d:.26s;--y:22px">Walk in to <em>sparkling.</em></h1>
+    <p class="hero-lead hin" style="--d:.4s">House cleaning, deep cleans, move in and move out cleaning and office janitorial for Salina and the surrounding area. Residential or commercial, our team shows up as scheduled and leaves it spotless.</p>
+    <div class="hero-ctas hin" style="--d:.5s">
+      <a class="btn btn-lemon" href="#quote">Get a free quote <span class="dot">&#8599;</span></a>
+      <a class="btn btn-navy" href="tel:+17856434300">Call (785) 643-4300</a>
+    </div>
+    <div class="hero-rate hin" style="--d:.6s">
+      <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <b>5.0</b>
+      <span>from 30 Google reviews</span>
+    </div>
+  </div>
+  <div class="hero-strip hin" style="--d:.75s">
+    <div class="wrap">
+      <span>Homes and offices</span>
+      <span>Electrostatic disinfection</span>
+      <span>Free quotes</span>
+    </div>
+  </div>
+</section>
+
+<!-- 02 drop: proof -->
+<section class="ss" id="proof" aria-label="Google rating and track record">
+  <div class="wrap">
+    <div class="proof-top">
+      <div>
+        <span class="tag rv">The proof</span>
+        <h2 class="display h-sec rv" style="--d:.08s">Thirty reviews in.<br>Every one a five.</h2>
+      </div>
+      <div>
+        <p class="p-sec rv" style="--d:.14s">Clean Team is a family owned and operated janitorial and house cleaning service. Customers mention the same things again and again: thorough cleans, a fantastic job and a team that shows up when it says it will.</p>
+        <span class="hint gl-only rv" style="--d:.2s">Scroll and watch the mess drop</span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat lem rv" style="--d:.1s"><div class="k">Google rating <i></i></div><div class="v">5.0</div><p>Perfect score on Google</p></div>
+      <div class="stat rv" style="--d:.16s"><div class="k">Reviews <i></i></div><div class="v">30</div><p>All 30 are five star</p></div>
+      <div class="stat rv" style="--d:.22s"><div class="k">In Salina <i></i></div><div class="v">20<small>+ yrs</small></div><p>Serving the Salina area</p></div>
+      <div class="stat rv" style="--d:.28s"><div class="k">Facebook <i></i></div><div class="v">100<small>%</small></div><p>Recommend, from 16 reviews</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 stack: what is included -->
+<section class="ss" id="included">
+  <div class="wrap">
+    <div class="inc-grid">
+      <div>
+        <span class="tag rv">What is included</span>
+        <h2 class="display h-sec rv" style="--d:.08s">From scattered to sorted.</h2>
+        <p class="p-sec rv" style="--d:.12s;margin-top:18px;max-width:30rem">Every visit follows a checklist, room by room, so nothing gets skipped and you walk in to the same spotless home each time.</p>
+        <div class="inc-card rv" style="--d:.18s">
+          <div class="tabs" role="tablist" aria-label="Rooms">
+            <button class="tab" role="tab" aria-selected="true" aria-controls="p-kitchen" id="t-kitchen">Kitchen</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="p-bath" id="t-bath" tabindex="-1">Bathrooms</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="p-living" id="t-living" tabindex="-1">Living and bedrooms</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="p-office" id="t-office" tabindex="-1">Offices</button>
+          </div>
+          <div class="panel" role="tabpanel" id="p-kitchen" aria-labelledby="t-kitchen">
+            <ul class="checks">
+              <li>Counters and backsplash wiped</li>
+              <li>Sink and faucet scrubbed and shined</li>
+              <li>Stovetop and appliance fronts</li>
+              <li>Microwave inside and out</li>
+              <li>Cabinet fronts spot cleaned</li>
+              <li>Floors vacuumed and mopped</li>
+            </ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-bath" aria-labelledby="t-bath" hidden>
+            <ul class="checks">
+              <li>Tub, shower and tile scrubbed</li>
+              <li>Toilet cleaned inside and out</li>
+              <li>Mirrors and glass streak free</li>
+              <li>Vanity and fixtures polished</li>
+              <li>Trash emptied</li>
+              <li>Floors washed by hand or mop</li>
+            </ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-living" aria-labelledby="t-living" hidden>
+            <ul class="checks">
+              <li>Dusting of reachable surfaces</li>
+              <li>Beds made, linens changed on request</li>
+              <li>Baseboards and sills wiped</li>
+              <li>Light switches and handles</li>
+              <li>Carpets and rugs vacuumed</li>
+              <li>Hard floors mopped</li>
+            </ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-office" aria-labelledby="t-office" hidden>
+            <ul class="checks">
+              <li>Desks and work surfaces wiped</li>
+              <li>Break room and kitchenette</li>
+              <li>Restrooms cleaned and restocked</li>
+              <li>Trash and recycling emptied</li>
+              <li>Entry glass and doors</li>
+              <li>Electrostatic disinfection on request</li>
+            </ul>
+          </div>
+          <p class="inc-note">Sample checklist for this preview. Your plan is set at the walkthrough.</p>
+        </div>
+      </div>
+      <div aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 release -->
+<section class="ss" id="release">
+  <div class="wrap">
+    <span class="tag rv">Then you get your time back</span>
+    <h2 class="display h-rel rv" style="--d:.1s">And then,<br><span>fresh air.</span></h2>
+    <p class="p-sec rv" style="--d:.18s">Hand off the scrubbing, the dusting and the floors. Come home, or open the office, to a space that is already done.</p>
+    <div class="hero-ctas rv" style="--d:.26s">
+      <a class="btn btn-lemon" href="#quote">Get a free quote <span class="dot">&#8599;</span></a>
+      <a class="btn btn-navy" href="tel:+17856434300">Call (785) 643-4300</a>
+    </div>
+    <p class="rel-small rv" style="--d:.3s">Residential and commercial. Free quotes.</p>
+  </div>
+</section>
+
+<!-- services -->
+<section class="blk" id="services">
+  <div class="wrap">
+    <div class="blk-head">
+      <div>
+        <span class="tag rv">Services and prices</span>
+        <h2 class="display h-blk rv" style="--d:.08s">One team for the house and the office.</h2>
+      </div>
+      <p class="p-sec rv" style="--d:.12s">Clean Team offers both commercial and residential cleaning as well as electrostatic disinfection. <span class="note">Prices below are examples for this preview. Call for your real quote.</span></p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <figure><img src="https://images.unsplash.com/photo-1758273238564-806f750a2cce?auto=format&fit=crop&w=900&q=80" alt="Cleaner mopping the floor of a bright modern home" loading="lazy"></figure>
+        <div class="body">
+          <h3>House cleaning</h3>
+          <p>Weekly, every other week or monthly visits. Kitchens, baths, dusting and floors, done the same way every time.</p>
+          <div class="price"><b>from $120</b><span>per visit, typical 3 bed home</span></div>
+        </div>
+      </article>
+      <article class="svc rv" style="--d:.06s">
+        <figure><img src="https://images.unsplash.com/photo-1791403367484-a3bf25af4666?auto=format&fit=crop&w=900&q=80" alt="Person scrubbing a pot with a blue sponge in a kitchen sink" loading="lazy"></figure>
+        <div class="body">
+          <h3>Deep cleaning</h3>
+          <p>The top to bottom reset: baseboards, cabinet fronts, built up grime in showers and around sinks.</p>
+          <div class="price"><b>from $260</b><span>one time, typical 3 bed home</span></div>
+        </div>
+      </article>
+      <article class="svc rv" style="--d:.12s">
+        <figure><img src="https://images.unsplash.com/photo-1721395286594-8913b06056eb?auto=format&fit=crop&w=900&q=80" alt="Empty room with a wood floor and white walls ready for move in" loading="lazy"></figure>
+        <div class="body">
+          <h3>Move in and move out</h3>
+          <p>An empty home cleaned for the next family or for your deposit walkthrough, inside cabinets and appliances included.</p>
+          <div class="price"><b>from $300</b><span>empty home, by size</span></div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <figure><img src="https://images.unsplash.com/photo-1742483359033-13315b247c74?auto=format&fit=crop&w=900&q=80" alt="Worker in a protective suit cleaning a carpet" loading="lazy"></figure>
+        <div class="body">
+          <span class="flag">Listed on Google</span>
+          <h3>Carpet cleaning</h3>
+          <p>Fresh carpets for living rooms, bedrooms and hallways. Add it to a deep clean or move out.</p>
+          <div class="price"><b>from $45</b><span>per room</span></div>
+        </div>
+      </article>
+      <article class="svc rv" style="--d:.06s">
+        <figure><img src="https://images.unsplash.com/photo-1765371514743-45bd8e6c0a28?auto=format&fit=crop&w=900&q=80" alt="Modern office interior with glass walls and plants" loading="lazy"></figure>
+        <div class="body">
+          <h3>Janitorial and office cleaning</h3>
+          <p>After hours cleaning for offices and small businesses: desks, restrooms, break rooms, trash and floors.</p>
+          <div class="price"><b>from $150</b><span>per visit, custom plan</span></div>
+        </div>
+      </article>
+      <article class="svc rv" style="--d:.12s">
+        <figure><img src="https://images.unsplash.com/photo-1668600418844-5b3d2e381e10?auto=format&fit=crop&w=900&q=80" alt="Gloved worker wiping down a metal surface" loading="lazy"></figure>
+        <div class="body">
+          <h3>Electrostatic disinfection</h3>
+          <p>A fine charged mist that wraps around handles, desks and high touch surfaces. For homes and workplaces.</p>
+          <div class="price"><b>from $90</b><span>add on, by square footage</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section class="blk tint" id="how">
+  <div class="wrap how">
+    <div>
+      <span class="tag rv">How it works</span>
+      <h2 class="display h-blk rv" style="--d:.08s">Four steps to a spotless place.</h2>
+      <ol class="steps" style="margin-top:34px">
+        <li class="rv"><span class="n">01</span><div><h3>Call or text for a free quote</h3><p>Tell us about your home or office, the rooms and how often you would like a clean.</p></div></li>
+        <li class="rv" style="--d:.06s"><span class="n">02</span><div><h3>We set the plan</h3><p>We agree on the checklist, the schedule and a fair price before any work starts.</p></div></li>
+        <li class="rv" style="--d:.12s"><span class="n">03</span><div><h3>Cleaning day</h3><p>Our team arrives as scheduled with the supplies and works through every room on the list.</p></div></li>
+        <li class="rv" style="--d:.18s"><span class="n">04</span><div><h3>Walk in to sparkling</h3><p>Same team, same standard, visit after visit. Something missed? Call and we will make it right.</p></div></li>
+      </ol>
+    </div>
+    <figure class="how-photo rv" style="--d:.1s">
+      <img src="https://images.unsplash.com/photo-1749705304144-6905847ad4a0?auto=format&fit=crop&w=1000&q=80" alt="Bright white kitchen with an island and bar stools" loading="lazy">
+      <figcaption><span>Stock photo, a stand in for a finished kitchen</span><b>Step 04</b></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- gallery -->
+<section class="blk" id="gallery">
+  <div class="wrap">
+    <div class="blk-head">
+      <div>
+        <span class="tag rv">Gallery</span>
+        <h2 class="display h-blk rv" style="--d:.08s">Rooms we leave behind.</h2>
+      </div>
+      <p class="p-sec rv" style="--d:.12s">Kitchens, bathrooms, bedrooms and offices across Salina. <span class="note">Stock photos used as stand ins for Clean Team's own work.</span></p>
+    </div>
+    <div class="gal">
+      <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1782898622997-4075ac39e363?auto=format&fit=crop&w=1100&q=80" alt="Modern kitchen with a clear white counter and light wood cabinets" loading="lazy"><figcaption>Kitchen counters, wiped and clear</figcaption></figure>
+      <figure class="g2 rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1774578342098-66adff9c1fe1?auto=format&fit=crop&w=900&q=80" alt="Bathroom vanity with two sinks and mirrors" loading="lazy"><figcaption>Double vanity, polished</figcaption></figure>
+      <figure class="g3 rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1512479373983-bd28a541041b?auto=format&fit=crop&w=700&q=80" alt="Man cleaning large glass mirrors" loading="lazy"><figcaption>Glass, streak free</figcaption></figure>
+      <figure class="g4 rv"><img src="https://images.unsplash.com/photo-1587527901949-ab0341697c1e?auto=format&fit=crop&w=700&q=80" alt="White toilet beside a glass shower with marble tile" loading="lazy"><figcaption>Shower glass and tile</figcaption></figure>
+      <figure class="g5 rv" style="--d:.05s"><img src="https://images.unsplash.com/photo-1718717621302-a359be21a111?auto=format&fit=crop&w=900&q=80" alt="Tidy bedroom with a made bed, a dresser and a window" loading="lazy"><figcaption>Bedroom, dusted and made</figcaption></figure>
+      <figure class="g6 rv" style="--d:.1s"><img src="https://images.unsplash.com/photo-1714647211902-bb711d643a17?auto=format&fit=crop&w=1100&q=80" alt="Woman moving boxes in a living room" loading="lazy"><figcaption>Move day, before the move out clean</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section class="blk navy" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div>
+        <span class="tag rv">Reviews</span>
+        <h2 class="display h-blk rv" style="--d:.08s">In their words.</h2>
+      </div>
+      <div class="score rv" style="--d:.12s">
+        <b>5.0</b>
+        <div><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>30 Google reviews, all five star</span></div>
+      </div>
+    </div>
+    <div class="revs">
+      <figure class="rev rv">
+        <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;They have been cleaning our home now for a few years. Very professional and show up as scheduled. Have been very satisfied after each cleaning. Will never take for granted walking into my home with it sparkling clean!&rdquo;</blockquote>
+        <figcaption><b>Kris Neff</b><span>Google review</span></figcaption>
+      </figure>
+      <figure class="rev rv" style="--d:.06s">
+        <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;I’ve been using this cleaning service for several years, and they consistently do an outstanding job. Every visit, my home is spotless, and I truly appreciate the care and attention to detail they put into their work.&rdquo;</blockquote>
+        <figcaption><b>Debra Gordon</b><span>Google review</span></figcaption>
+      </figure>
+      <figure class="rev rv" style="--d:.12s">
+        <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;Outstanding Cleaning Service! I couldn’t be happier with the service!&rdquo;</blockquote>
+        <figcaption><b>briz card</b><span>Google review</span></figcaption>
+      </figure>
+    </div>
+    <p class="rev-foot rv">Quotes copied word for word from Google. <a href="https://www.google.com/maps/search/Clean+Team+Salina+KS" target="_blank" rel="noopener">Read all reviews on Google Maps</a></p>
+  </div>
+</section>
+
+<!-- service area -->
+<section class="blk tint" id="area">
+  <div class="wrap area">
+    <div>
+      <span class="tag rv">Service area</span>
+      <h2 class="display h-blk rv" style="--d:.08s">Serving Salina and the surrounding area.</h2>
+      <p class="p-sec rv" style="--d:.12s;margin-top:18px">We come to you. Clean Team has been serving the Salina area for over 20 years, at homes and businesses across Saline County.</p>
+      <div class="towns rv" style="--d:.16s">
+        <span class="main">Salina</span><span>Saline County</span><span>Assaria</span><span>Gypsum</span><span>Brookville</span><span>Smolan</span><span>New Cambria</span><span>Bennington</span>
+      </div>
+      <p class="note rv" style="margin-top:12px">Towns beyond Salina are sample examples. Call to confirm your address.</p>
+      <div class="area-facts rv">
+        <div><span>Phone</span><b><a href="tel:+17856434300">(785) 643-4300</a></b></div>
+        <div><span>Hours</span><b>Opens 9 AM Thursday. Call for full hours.</b></div>
+        <div><span>Service type</span><b>Mobile, we come to you</b></div>
+      </div>
+    </div>
+    <div class="map rv" style="--d:.1s">
+      <iframe title="Map of Salina, Kansas" src="https://maps.google.com/maps?q=Salina%2C%20KS&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a href="https://www.google.com/maps/search/Clean+Team+Salina+KS" target="_blank" rel="noopener">Clean Team on Google Maps <span>&#8599;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section class="blk" id="faq">
+  <div class="wrap faq">
+    <div>
+      <span class="tag rv">FAQ</span>
+      <h2 class="display h-blk rv" style="--d:.08s">Good questions, quick answers.</h2>
+      <p class="note rv" style="margin-top:18px">Sample answers for this preview.</p>
+    </div>
+    <div class="qa rv" style="--d:.1s">
+      <details open><summary>Is Clean Team a local, family business?</summary><p>Yes. Clean Team is family owned and operated and has served the Salina area for over 20 years. It is not a franchise.</p></details>
+      <details><summary>Do you clean homes and businesses?</summary><p>Both. We offer residential cleaning for houses and apartments and commercial janitorial cleaning for offices and small businesses.</p></details>
+      <details><summary>What is electrostatic disinfection?</summary><p>An electrostatic sprayer gives the disinfectant a charge so the mist clings to and wraps around surfaces like door handles, desks and chairs. It is a fast way to treat high touch areas.</p></details>
+      <details><summary>Do I need to be home during the clean?</summary><p>No. Many customers give us a key or door code. You can also be home if you prefer, whatever is easier.</p></details>
+      <details><summary>Do you bring your own supplies?</summary><p>Yes, our team brings the supplies and equipment. If you have a product you prefer we use, just let us know.</p></details>
+      <details><summary>What happens if the weather is bad on my cleaning day?</summary><p>If ice or snow makes the roads unsafe we reach out ahead of time to move the visit, and we post updates on our Facebook page.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- quote -->
+<section class="blk navy" id="quote">
+  <div class="wrap quote">
+    <div class="q-side">
+      <span class="tag rv">Free quote</span>
+      <h2 class="display h-blk rv" style="--d:.08s">Tell us about the space.</h2>
+      <p class="rv" style="--d:.12s">Fill this in and your phone opens a text to Clean Team with the details. No account, no spam, just a reply with a quote.</p>
+      <div class="q-contact rv" style="--d:.16s">
+        <a href="tel:+17856434300">(785) 643-4300 <span>Call</span></a>
+        <a href="sms:+17856434300">Send a text <span>Text</span></a>
+      </div>
+    </div>
+    <form class="form rv" id="qform" style="--d:.1s" novalidate>
+      <label>Your name<input name="name" autocomplete="name" placeholder="First and last name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(785) 555 0123" required></label>
+      <div class="full">
+        <label style="margin-bottom:8px">Type of place</label>
+        <div class="pills" role="radiogroup" aria-label="Type of place">
+          <label><input type="radio" name="place" value="Home" checked><span>Home</span></label>
+          <label><input type="radio" name="place" value="Apartment"><span>Apartment</span></label>
+          <label><input type="radio" name="place" value="Office or business"><span>Office or business</span></label>
+        </div>
+      </div>
+      <label>Service
+        <select name="service">
+          <option>House cleaning</option>
+          <option>Deep cleaning</option>
+          <option>Move in or move out</option>
+          <option>Carpet cleaning</option>
+          <option>Janitorial or office cleaning</option>
+          <option>Electrostatic disinfection</option>
+        </select>
+      </label>
+      <label>How often
+        <select name="often">
+          <option>One time</option>
+          <option>Weekly</option>
+          <option>Every other week</option>
+          <option>Monthly</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Size<input name="size" placeholder="3 bed, 2 bath or 2,000 sq ft"></label>
+      <label>Town or area<input name="town" placeholder="Salina"></label>
+      <label class="full">Anything else<textarea name="notes" placeholder="Pets, problem areas, best days for you"></textarea></label>
+      <button class="btn btn-lemon full" type="submit">Text my quote request <span class="dot">&#8599;</span></button>
+      <p class="fnote full">Opens your messages app with the details filled in. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="glow1"></div><div class="glow2"></div>
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track">
+      <span>Sparkling clean</span><span>Family owned</span><span>Salina, Kansas</span><span>Free quotes</span>
+      <span>Sparkling clean</span><span>Family owned</span><span>Salina, Kansas</span><span>Free quotes</span>
+    </div>
+  </div>
+  <div class="wrap f-body">
+    <div class="f-grid">
+      <div class="f-cta">
+        <span class="tag" style="color:var(--aqua)">Ready when you are</span>
+        <h2>Let our team handle<br>the cleaning.</h2>
+        <a class="btn btn-lemon" href="tel:+17856434300">Call (785) 643-4300 <span class="dot">&#8599;</span></a>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">House cleaning</a></li>
+          <li><a href="#services">Deep cleaning</a></li>
+          <li><a href="#services">Move in and move out</a></li>
+          <li><a href="#services">Janitorial</a></li>
+          <li><a href="#services">Disinfection</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#included">What is included</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+17856434300">(785) 643-4300</a></li>
+          <li><a href="sms:+17856434300">Text us</a></li>
+          <li><a class="mail" href="mailto:bobbyhier@gmail.com">bobbyhier@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/cleanteamsalina/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.google.com/maps/search/Clean+Team+Salina+KS" target="_blank" rel="noopener">Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span><b>Clean Team</b>&copy; 2026 Clean Team, serving Salina, KS.</span>
+      <span>Preview built by Diland for Clean Team. Some details are sample content.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="pill" role="note"><span>Preview built by Diland for Clean Team. Some details are sample content.</span><button type="button" aria-label="Close preview note">&times;</button></div>
+
+<script type="module">
+const root = document.documentElement;
+root.classList.add('js');
+const isMobile = window.innerWidth < 768;
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- preview pill ---------- */
+const pill = document.getElementById('pill');
+pill.querySelector('button').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6500);
+
+/* ---------- header + mobile menu ---------- */
+const hdr = document.getElementById('hdr');
+const menuBtn = document.getElementById('menuBtn');
+const mnav = document.getElementById('mnav');
+menuBtn.addEventListener('click', () => {
+  const open = !mnav.classList.contains('open');
+  mnav.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.textContent = open ? 'Close' : 'Menu';
+  if (open) hdr.classList.add('solid');
+});
+mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mnav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = 'Menu';
+}));
+
+/* ---------- tabs ---------- */
+const tabs = [...document.querySelectorAll('.tab')];
+const selectTab = (t) => {
+  tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute('aria-selected', String(on));
+    x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+};
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => selectTab(t));
+  t.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+    selectTab(n); n.focus();
+  });
+});
+
+/* ---------- quote form to SMS ---------- */
+const form = document.getElementById('qform');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const d = new FormData(form);
+  const v = (k) => (d.get(k) || '').toString().trim();
+  const lines = [
+    'Hi Clean Team, I would like a free quote.',
+    v('name') && ('Name: ' + v('name')),
+    v('phone') && ('Phone: ' + v('phone')),
+    'Place: ' + v('place'),
+    'Service: ' + v('service'),
+    'How often: ' + v('often'),
+    v('size') && ('Size: ' + v('size')),
+    v('town') && ('Town: ' + v('town')),
+    v('notes') && ('Notes: ' + v('notes')),
+  ].filter(Boolean);
+  window.location.href = 'sms:+17856434300?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---------- reveal ---------- */
+const rvEls = [...document.querySelectorAll('.rv')];
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  rvEls.forEach(el => io.observe(el));
+} else {
+  rvEls.forEach(el => el.classList.add('in'));
+}
+
+/* ---------- smooth scroll (lerp 0.09) ---------- */
+const smooth = { target: window.scrollY, current: window.scrollY, active: false };
+const maxScroll = () => document.documentElement.scrollHeight - window.innerHeight;
+const fine = window.matchMedia('(pointer: fine)').matches;
+if (fine && !reduceMotion) {
+  window.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || mnav.classList.contains('open')) return;
+    if (e.target.closest && e.target.closest('iframe, textarea, select')) return;
+    e.preventDefault();
+    if (!smooth.active) { smooth.current = window.scrollY; smooth.target = window.scrollY; }
+    const dy = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY;
+    smooth.target = Math.max(0, Math.min(maxScroll(), smooth.target + dy));
+    if (!smooth.active) { smooth.active = true; requestAnimationFrame(smoothStep); }
+  }, { passive: false });
+}
+function smoothStep() {
+  smooth.current += (smooth.target - smooth.current) * 0.09;
+  if (Math.abs(smooth.target - smooth.current) < 0.5) { smooth.current = smooth.target; smooth.active = false; }
+  window.scrollTo(0, smooth.current);
+  if (smooth.active) requestAnimationFrame(smoothStep);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    const el = id.length > 1 ? document.querySelector(id) : null;
+    if (!el) return;
+    e.preventDefault();
+    const top = id === '#hero' ? 0 : el.getBoundingClientRect().top + window.scrollY - (hdr.offsetHeight - 1);
+    smooth.active = false;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion ? 'auto' : 'smooth' });
+    history.replaceState(null, '', id);
+  });
+});
+
+/* ---------- scroll progress (drives the scene) ---------- */
+const control = { progress: 0, started: false };
+const mousePos = { x: 99, y: 99, isDown: false };
+const bg = document.getElementById('bg');
+const storyIds = ['hero', 'proof', 'included', 'release'];
+const story = storyIds.map(id => document.getElementById(id));
+let ticking = false;
+const computeProgress = () => {
+  const y = window.scrollY;
+  let p = 0;
+  for (let i = 0; i < story.length; i++) {
+    const top = story[i].offsetTop;
+    const next = i < story.length - 1 ? story[i + 1].offsetTop : top + story[i].offsetHeight;
+    if (y < next || i === story.length - 1) { p = i + (y - top) / Math.max(1, next - top); break; }
+  }
+  control.progress = Math.max(0, p);
+  const stage = control.progress > 1.55 ? 2 : control.progress > 0.7 ? 1 : 0;
+  if (bg.dataset.stage !== String(stage)) bg.dataset.stage = String(stage);
+  hdr.classList.toggle('solid', y > 10 || mnav.classList.contains('open'));
+  ticking = false;
+};
+window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(computeProgress); } }, { passive: true });
+window.addEventListener('resize', () => { if (!ticking) { ticking = true; requestAnimationFrame(computeProgress); } });
+computeProgress();
+
+window.addEventListener('pointermove', (e) => {
+  mousePos.x = (e.clientX / window.innerWidth) * 2 - 1;
+  mousePos.y = -(e.clientY / window.innerHeight) * 2 + 1;
+});
+window.addEventListener('mousedown', () => { mousePos.isDown = true; });
+window.addEventListener('mouseup', () => { mousePos.isDown = false; });
+document.addEventListener('mouseleave', () => { mousePos.x = 99; mousePos.y = 99; });
+
+/* ---------- loader ---------- */
+const loader = document.getElementById('loader');
+const ldFill = document.getElementById('ldFill');
+const ldCount = document.getElementById('ldCount');
+const ldStatus = document.getElementById('ldStatus');
+let sceneReady = false;
+let loaderValue = 0;
+let loaderDone = false;
+let lastT = performance.now();
+const finishLoader = () => {
+  if (loaderDone) return;
+  loaderDone = true;
+  loaderValue = 100;
+  ldFill.style.width = '100%';
+  ldCount.textContent = '100%';
+  ldStatus.textContent = 'Fresh and ready';
+  setTimeout(() => {
+    loader.classList.add('leaving');
+    setTimeout(() => {
+      loader.classList.add('gone');
+      root.classList.add('ready');
+      control.started = true;
+    }, 520);
+  }, 140);
+};
+const loaderTick = (now) => {
+  if (loaderDone) return;
+  const dt = Math.min(0.05, (now - lastT) / 1000);
+  lastT = now;
+  if (!sceneReady) loaderValue += (92 - loaderValue) * 1.7 * dt;
+  else { loaderValue += (100 - loaderValue) * 6 * dt; if (loaderValue >= 99.4) loaderValue = 100; }
+  ldFill.style.width = loaderValue.toFixed(2) + '%';
+  ldCount.textContent = String(Math.floor(loaderValue)).padStart(3, '0') + '%';
+  if (loaderValue >= 99.9 && sceneReady) { finishLoader(); return; }
+  requestAnimationFrame(loaderTick);
+};
+requestAnimationFrame(loaderTick);
+setTimeout(() => { sceneReady = true; }, 4200);
+setTimeout(finishLoader, 6000); // hard stop: the page always shows
+
+const noGL = () => {
+  root.classList.add('no-gl');
+  root.classList.remove('gl-on');
+  document.getElementById('stage').style.display = 'none';
+  sceneReady = true;
+};
+
+/* ---------- WebGL scene: bubbles, sponges and spray bottles ---------- */
+function hasWebGL() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) { return false; }
+}
+
+async function initScene() {
+  const THREE = await import('three');
+  const { RoundedBoxGeometry } = await import('three/addons/geometries/RoundedBoxGeometry.js');
+  const container = document.getElementById('stage');
+  const canvas = document.getElementById('gl');
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
+  camera.position.set(0, 0, 11);
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2));
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const hemiLight = new THREE.HemisphereLight(0xffffff, new THREE.Color('#5fd3cf'), 1.6);
+  scene.add(hemiLight);
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.4);
+  keyLight.position.set(-6, 10, 8);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = isMobile ? 1024 : 2048;
+  keyLight.shadow.mapSize.height = isMobile ? 1024 : 2048;
+  keyLight.shadow.camera.near = 0.5;
+  keyLight.shadow.camera.far = 30;
+  keyLight.shadow.camera.left = -8;
+  keyLight.shadow.camera.right = 8;
+  keyLight.shadow.camera.top = 8;
+  keyLight.shadow.camera.bottom = -8;
+  keyLight.shadow.bias = -0.0003;
+  keyLight.shadow.radius = 12.0;
+  scene.add(keyLight);
+  const rimLight = new THREE.DirectionalLight(0xffffff, 1.25);
+  rimLight.position.set(8, 7, -8);
+  scene.add(rimLight);
+  const frontLight = new THREE.DirectionalLight(0xffffff, 0.4);
+  frontLight.position.set(0, 0, 11);
+  scene.add(frontLight);
+  const sideBounceLight = new THREE.DirectionalLight(0xffffff, 0.3);
+  sideBounceLight.position.set(-9, -2, 4);
+  scene.add(sideBounceLight);
+
+  let viewportWidth = 10;
+  let viewportHeight = 6;
+  const updateFrustumBounds = () => {
+    const fovRad = THREE.MathUtils.degToRad(camera.fov);
+    viewportHeight = 2 * Math.tan(fovRad / 2) * camera.position.z;
+    viewportWidth = viewportHeight * (container.clientWidth / container.clientHeight);
+  };
+  updateFrustumBounds();
+
+  /* palettes per scroll stage: aqua hero, lemon drop, navy stack */
+  const PAL = {
+    hero:  { body: '#ffe14d', scrub: '#2cb9b4', bottle: '#8fe3df', bubble: '#e4fbfa', head: '#0f2747' },
+    lemon: { body: '#ffd52a', scrub: '#16908c', bottle: '#fff0a0', bubble: '#fffbe6', head: '#183a66' },
+    navy:  { body: '#ffe14d', scrub: '#183a66', bottle: '#e3ecff', bubble: '#e9f0ff', head: '#0f2747' },
+  };
+  const toCol = (p) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k, new THREE.Color(v)]));
+  const palHero = toCol(PAL.hero), palLemon = toCol(PAL.lemon), palNavy = toCol(PAL.navy);
+  const ROLES = Object.keys(PAL.hero);
+  const curPal = Object.fromEntries(ROLES.map(r => [r, new THREE.Color()]));
+
+  /* procedural sponge pores (bump map), no image files */
+  const poreCanvas = document.createElement('canvas');
+  poreCanvas.width = poreCanvas.height = 256;
+  const pc = poreCanvas.getContext('2d');
+  pc.fillStyle = '#d8d8d8'; pc.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 1400; i++) {
+    const r = 0.8 + Math.random() * 3.2;
+    pc.fillStyle = `rgba(40,40,40,${0.25 + Math.random() * 0.5})`;
+    pc.beginPath(); pc.arc(Math.random() * 256, Math.random() * 256, r, 0, Math.PI * 2); pc.fill();
+  }
+  const poreTex = new THREE.CanvasTexture(poreCanvas);
+  poreTex.wrapS = poreTex.wrapT = THREE.RepeatWrapping;
+  poreTex.repeat.set(1.5, 1.5);
+
+  /* shared geometries */
+  const bubbleGeo = new THREE.SphereGeometry(1, 40, 40);
+  const spongeBodyGeo = new RoundedBoxGeometry(1.0, 0.28, 0.64, 3, 0.07);
+  const spongeScrubGeo = new RoundedBoxGeometry(1.0, 0.09, 0.64, 2, 0.035);
+  const prof = [[0, 0], [0.29, 0], [0.33, 0.04], [0.345, 0.16], [0.345, 0.86], [0.31, 0.99], [0.2, 1.1], [0.125, 1.16], [0.125, 1.27], [0, 1.27]]
+    .map(([x, y]) => new THREE.Vector2(x, y - 0.64));
+  const bottleBodyGeo = new THREE.LatheGeometry(prof, 48);
+  const capGeo = new THREE.CylinderGeometry(0.15, 0.15, 0.12, 32);
+  const headGeo = new RoundedBoxGeometry(0.52, 0.2, 0.25, 2, 0.06);
+  const nozzleGeo = new RoundedBoxGeometry(0.13, 0.1, 0.11, 2, 0.02);
+  const leverGeo = new RoundedBoxGeometry(0.07, 0.26, 0.13, 2, 0.025);
+  const tubeGeo = new THREE.CylinderGeometry(0.018, 0.018, 1.1, 8);
+
+  const counts = isMobile ? { sponge: 6, bottle: 4, bubble: 18 } : { sponge: 10, bottle: 6, bubble: 30 };
+  const rows = isMobile ? [3, 2, 1] : [4, 3, 2, 1];
+  const objs = [];
+  let id = 0;
+
+  const matte = (role) => new THREE.MeshPhysicalMaterial({
+    color: palHero[role], roughness: 0.82, metalness: 0, clearcoat: 0.05, clearcoatRoughness: 0.6,
+    bumpMap: poreTex, bumpScale: 1.2, emissive: palHero[role], emissiveIntensity: 0.06, transparent: true,
+  });
+  const plastic = (role, rough) => new THREE.MeshPhysicalMaterial({
+    color: palHero[role], roughness: rough, metalness: 0, clearcoat: 0.6, clearcoatRoughness: 0.2,
+    emissive: palHero[role], emissiveIntensity: 0.05, transparent: true,
+  });
+
+  const addObj = (o) => {
+    o.id = id++;
+    if (isMobile) o.size *= 0.8;
+    o.position = new THREE.Vector3();
+    o.velocity = new THREE.Vector3();
+    o.shapeTarget = new THREE.Vector3();
+    o.targetQuat = new THREE.Quaternion();
+    o.vis = o.size;
+    o.mass = Math.pow(o.size * o.cr, 3) * (o.kind === 'bubble' ? 0.35 : 1);
+    o.group.traverse(m => { if (m.isMesh) { m.castShadow = o.kind !== 'bubble'; m.receiveShadow = true; } });
+    o.group.scale.setScalar(o.size);
+    o.group.rotation.set(Math.random() * 6.28, Math.random() * 6.28, Math.random() * 6.28);
+    scene.add(o.group);
+    objs.push(o);
+  };
+
+  for (let i = 0; i < counts.sponge; i++) {
+    const g = new THREE.Group();
+    const mBody = matte('body'), mScrub = matte('scrub');
+    mScrub.roughness = 0.95; mScrub.bumpScale = 2.2;
+    const body = new THREE.Mesh(spongeBodyGeo, mBody); body.position.y = -0.045;
+    const scrub = new THREE.Mesh(spongeScrubGeo, mScrub); scrub.position.y = 0.14;
+    g.add(body, scrub);
+    addObj({ kind: 'sponge', group: g, size: 0.82 + Math.random() * 0.24, cr: 0.52,
+      mats: [[mBody, 'body'], [mScrub, 'scrub']] });
+  }
+  for (let i = 0; i < counts.bottle; i++) {
+    const g = new THREE.Group();
+    const mBody = new THREE.MeshPhysicalMaterial({
+      color: palHero.bottle, roughness: 0.22, metalness: 0, transmission: 0.55, thickness: 0.8, ior: 1.45,
+      clearcoat: 1, clearcoatRoughness: 0.08, emissive: palHero.bottle, emissiveIntensity: 0.08, transparent: true,
+    });
+    const mHead = plastic('head', 0.35);
+    const mWhite = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.3, clearcoat: 0.5, transparent: true });
+    const body = new THREE.Mesh(bottleBodyGeo, mBody);
+    const cap = new THREE.Mesh(capGeo, mWhite); cap.position.y = 0.69;
+    const head = new THREE.Mesh(headGeo, mHead); head.position.set(0.08, 0.85, 0);
+    const nozzle = new THREE.Mesh(nozzleGeo, mWhite); nozzle.position.set(0.39, 0.86, 0);
+    const lever = new THREE.Mesh(leverGeo, mHead); lever.position.set(0.23, 0.64, 0); lever.rotation.z = -0.35;
+    const tube = new THREE.Mesh(tubeGeo, mWhite); tube.position.set(0, 0.05, 0);
+    g.add(body, cap, head, nozzle, lever, tube);
+    addObj({ kind: 'bottle', group: g, size: 0.85 + Math.random() * 0.2, cr: 0.6,
+      mats: [[mBody, 'bottle'], [mHead, 'head'], [mWhite, null]] });
+  }
+  for (let i = 0; i < counts.bubble; i++) {
+    const g = new THREE.Group();
+    const r = Math.random() < 0.35 ? 0.16 + Math.random() * 0.12 : 0.3 + Math.random() * 0.2;
+    const m = new THREE.MeshPhysicalMaterial({
+      color: palHero.bubble, roughness: 0.02, metalness: 0, transmission: 1, thickness: 0.25, ior: 1.33,
+      iridescence: 1, iridescenceIOR: 1.3, iridescenceThicknessRange: [180, 620],
+      clearcoat: 1, clearcoatRoughness: 0.02, specularIntensity: 1, specularColor: new THREE.Color('#ffffff'),
+      emissive: palHero.bubble, emissiveIntensity: 0.05, transparent: true,
+    });
+    const mesh = new THREE.Mesh(bubbleGeo, m);
+    g.add(mesh);
+    addObj({ kind: 'bubble', group: g, size: r, cr: 1, mats: [[m, 'bubble']] });
+  }
+
+  /* the tidy stack: a sponge pyramid with bottles lined up on each side and bubbles floating above */
+  let stackK = 1;
+  const sponges = objs.filter(o => o.kind === 'sponge');
+  const bottles = objs.filter(o => o.kind === 'bottle');
+  const bubbles = objs.filter(o => o.kind === 'bubble');
+  const assignStackTargets = () => {
+    const SW = 1.06, SH = 0.375, BW = 0.8, gap = 0.28;
+    const perSide = Math.ceil(bottles.length / 2);
+    const units = rows[0] * SW + 2 * (perSide * BW + gap);
+    const desk = viewportWidth > viewportHeight * 1.05;
+    const avail = desk ? viewportWidth * 0.46 : viewportWidth * 0.92;
+    stackK = Math.max(0.34, Math.min(0.95, avail / units, (viewportHeight * 0.42) / (rows.length * SH + 1.9)));
+    const k = stackK;
+    const cx = desk ? viewportWidth * 0.235 : 0;
+    const baseY = desk ? -viewportHeight * 0.5 + viewportHeight * 0.16 : viewportHeight * 0.02;
+    let si = 0;
+    rows.forEach((n, r) => {
+      for (let j = 0; j < n; j++) {
+        const s = sponges[si++]; if (!s) return;
+        const x = cx + (j - (n - 1) / 2) * SW * k;
+        const y = baseY + (0.185 + r * SH) * k;
+        s.shapeTarget.set(x, y, 0);
+        s.targetQuat.setFromEuler(new THREE.Euler(0.12, (r % 2 ? 0.04 : -0.04), 0));
+      }
+    });
+    const half = (rows[0] * SW * k) / 2 + gap * k;
+    bottles.forEach((b, i) => {
+      const left = i % 2 === 0;
+      const slot = Math.floor(i / 2);
+      const x = cx + (left ? -1 : 1) * (half + (slot + 0.5) * BW * k);
+      b.shapeTarget.set(x, baseY + 0.64 * k, 0.15);
+      b.targetQuat.setFromEuler(new THREE.Euler(0.05, left ? -0.55 : Math.PI + 0.55, 0));
+    });
+    const topY = baseY + rows.length * SH * k;
+    const span = half + perSide * BW * k;
+    bubbles.forEach((b, i) => {
+      const t = (i + 0.5) / bubbles.length;
+      const a = Math.PI * (0.08 + 0.84 * t);
+      const ring = 0.55 + (i % 3) * 0.22;
+      const x = cx + Math.cos(a) * span * ring;
+      const y = topY + 0.45 * k + Math.sin(a) * (2.3 * k + (i % 3) * 0.5 * k);
+      b.shapeTarget.set(x, y, ((i * 0.37) % 1 - 0.5) * 0.8);
+      b.targetQuat.identity();
+    });
+  };
+  assignStackTargets();
+
+  const scatterFar = (withInwardVelocity) => {
+    const R = Math.max(viewportWidth, viewportHeight) * 1.5;
+    for (const b of objs) {
+      const a = Math.random() * Math.PI * 2;
+      const px = Math.cos(a) * R * 1.25;
+      const py = Math.sin(a) * R * 0.85;
+      const pz = (Math.random() - 0.5) * 4;
+      b.position.set(px, py, pz);
+      b.group.position.copy(b.position);
+      if (withInwardVelocity) b.velocity.set(-px, -py, -pz).normalize().multiplyScalar(0.08 + Math.random() * 0.05);
+      else b.velocity.set(0, 0, 0);
+    }
+  };
+  scatterFar(false);
+
+  const params = { rebound: -0.3, mouseRepelForce: 0.05, mouseRepelRadius: 4.4, damping: 0.91, centerAttractForce: 0.0035, bounciness: 0.02 };
+  const mouseProjVec = new THREE.Vector3();
+  const mouseWorld3D = new THREE.Vector3();
+  const updateMouse3D = () => {
+    mouseProjVec.set(mousePos.x, mousePos.y, 0.5);
+    mouseProjVec.unproject(camera);
+    const dir = mouseProjVec.sub(camera.position).normalize();
+    const distance = -camera.position.z / dir.z;
+    mouseWorld3D.copy(camera.position).add(dir.multiplyScalar(distance));
+  };
+
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+  const smoothstep = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+  const clock = new THREE.Clock();
+  let localStarted = false;
+  let entranceStart = 0;
+  let reportedReady = false;
+  let parked = false;
+  const diffVec = new THREE.Vector3();
+  const collideDiff = new THREE.Vector3();
+  const relVel = new THREE.Vector3();
+  const deltaPos = new THREE.Vector3();
+  const rotAxis = new THREE.Vector3();
+  const prevMouseWorld = new THREE.Vector3();
+  let mouseSpeed = 0;
+
+  const simulateAndRender = () => {
+    requestAnimationFrame(simulateAndRender);
+    const time = clock.getElapsedTime();
+    updateMouse3D();
+
+    if (control.started && !localStarted) { localStarted = true; entranceStart = time; scatterFar(true); }
+    if (!localStarted) {
+      renderer.render(scene, camera);
+      if (!reportedReady) { reportedReady = true; sceneReady = true; }
+      return;
+    }
+
+    const progress = control.progress;
+    /* past the release the field is gone: stop drawing until the visitor scrolls back */
+    if (progress > 3.75 && time - entranceStart > 3) {
+      if (!parked) { parked = true; container.classList.add('off'); }
+      return;
+    }
+    if (parked) { parked = false; container.classList.remove('off'); }
+
+    const heroF = 1 - smoothstep(0.30, 0.80, progress);
+    const dropRaw = smoothstep(0.40, 0.95, progress);
+    const flyF = smoothstep(2.7, 3.45, progress);
+    const shapeF = smoothstep(1.40, 2.05, progress) * (1 - smoothstep(2.55, 3.0, progress));
+    const dropF = dropRaw * (1 - smoothstep(1.25, 1.75, progress));
+
+    const bLemon = smoothstep(0.55, 1.05, progress);
+    const bNavy = smoothstep(1.40, 1.95, progress);
+    for (const role of ROLES) curPal[role].copy(palHero[role]).lerp(palLemon[role], bLemon).lerp(palNavy[role], bNavy);
+    hemiLight.groundColor.copy(curPal.scrub);
+
+    const entranceT = easeOutCubic(clamp01((time - entranceStart) / 2.2));
+    const attractionBoost = lerp(7.5, 1, entranceT);
+    const isMouseInteracting = Math.abs(mousePos.x) < 0.99 && Math.abs(mousePos.y) < 0.99;
+    mouseSpeed = isMouseInteracting ? mouseWorld3D.distanceTo(prevMouseWorld) : 0;
+    if (mouseSpeed > 3) mouseSpeed = 3;
+    prevMouseWorld.copy(mouseWorld3D);
+
+    let damping = 0.91;
+    damping = lerp(damping, 0.992, dropF);
+    damping = lerp(damping, 0.90, shapeF);
+    damping = lerp(damping, 0.985, flyF);
+
+    const camZ = camera.position.z;
+    const clusterActive = Math.max(heroF, entranceT < 1 ? 1 : 0);
+    const desk = viewportWidth > viewportHeight * 1.05;
+    const clusterX = desk ? viewportWidth * 0.24 : 0;
+    const clusterY = desk ? 0.1 : viewportHeight * 0.27;
+
+    for (let i = 0; i < objs.length; i++) {
+      const b = objs[i];
+      const bubble = b.kind === 'bubble';
+      if (heroF > 0.01) {
+        b.velocity.x += Math.sin(time * 0.4 + b.id * 1.5) * 0.0004 * b.size * heroF;
+        b.velocity.y += Math.cos(time * 0.5 + b.id * 1.2) * 0.0004 * b.size * heroF * (bubble ? 1.8 : 1);
+        b.velocity.z += Math.sin(time * 0.35 + b.id) * 0.0001 * heroF;
+      }
+      const clusterStrength = params.centerAttractForce * attractionBoost * clusterActive;
+      if (clusterStrength > 0.00001) {
+        b.velocity.x += (clusterX - b.position.x) * clusterStrength * (desk ? 0.9 : 0.6);
+        b.velocity.y += (clusterY - b.position.y) * clusterStrength * 1.85;
+        b.velocity.z += (0 - b.position.z) * clusterStrength * 1.8;
+      }
+      if (dropF > 0.001) b.velocity.y -= 0.011 * dropF * (bubble ? 0.28 : 1);
+      if (shapeF > 0.001) {
+        const k = 0.06 * shapeF;
+        const bob = bubble ? Math.sin(time * 1.1 + b.id) * 0.12 * stackK : 0;
+        b.velocity.x += (b.shapeTarget.x - b.position.x) * k;
+        b.velocity.y += (b.shapeTarget.y + bob - b.position.y) * k;
+        b.velocity.z += (b.shapeTarget.z - b.position.z) * k;
+      }
+      let pop = 1;
+      if (flyF > 0.001) {
+        const stagger = (b.id * 0.6180339887) % 1;
+        const local = smoothstep(stagger * 0.55, stagger * 0.55 + 0.45, flyF);
+        if (bubble) {
+          b.velocity.y += 0.012 * local;
+          b.velocity.x += Math.sin(time * 2 + b.id) * 0.002 * local;
+          pop = 1 - smoothstep(0.55, 0.9, local);
+        } else {
+          b.velocity.z += 0.05 * local;
+          b.velocity.x += b.position.x * 0.006 * local;
+          b.velocity.y += b.position.y * 0.006 * local;
+        }
+      }
+      if (isMouseInteracting && !parked) {
+        diffVec.subVectors(b.position, mouseWorld3D);
+        const rawDist = diffVec.length();
+        const down = mousePos.isDown;
+        const R = down ? params.mouseRepelRadius * 1.4 : params.mouseRepelRadius;
+        const F = down ? params.mouseRepelForce * 1.7 : params.mouseRepelForce;
+        if (rawDist < R && rawDist > 0.0001) {
+          const ratio = rawDist / R;
+          const smoothFactor = 1.0 - (ratio * ratio * (3.0 - 2.0 * ratio));
+          const push = smoothFactor * F * (1 + mouseSpeed * 3.2) * (bubble ? 1.3 : 1);
+          diffVec.normalize(); diffVec.z *= 0.12; diffVec.normalize();
+          b.velocity.addScaledVector(diffVec, push);
+        }
+      }
+      b.velocity.multiplyScalar(damping);
+      b.position.addScaledVector(b.velocity, 1);
+
+      for (const [mat, role] of b.mats) {
+        if (role) { mat.color.copy(curPal[role]); mat.emissive.copy(curPal[role]); }
+        mat.opacity = (flyF > 0.001 && !bubble) ? 1 - smoothstep(camZ - 2.6, camZ - 0.3, b.position.z) : 1;
+      }
+      const tidy = bubble ? b.size * stackK * 1.25 : stackK;
+      const targetVis = lerp(b.size, tidy, shapeF) * pop;
+      b.vis += (targetVis - b.vis) * 0.12;
+      b.group.scale.setScalar(Math.max(0.0001, b.vis));
+      b.group.visible = b.vis > 0.002;
+    }
+
+    const collideScale = 0.28 * (1 - 0.93 * shapeF) * (1 - flyF);
+    if (collideScale > 0.002) {
+      for (let step = 0; step < 4; step++) {
+        for (let i = 0; i < objs.length; i++) {
+          for (let j = i + 1; j < objs.length; j++) {
+            const b1 = objs[i], b2 = objs[j];
+            collideDiff.subVectors(b2.position, b1.position);
+            const dist = collideDiff.length();
+            const minDist = b1.vis * b1.cr + b2.vis * b2.cr;
+            if (dist < minDist && dist > 0.001) {
+              const overlap = minDist - dist;
+              collideDiff.multiplyScalar(1 / dist);
+              const total = b1.mass + b2.mass;
+              b1.position.addScaledVector(collideDiff, -overlap * (b2.mass / total) * collideScale);
+              b2.position.addScaledVector(collideDiff, overlap * (b1.mass / total) * collideScale);
+              relVel.subVectors(b2.velocity, b1.velocity);
+              const van = relVel.dot(collideDiff);
+              if (van < -0.0001) {
+                const impulse = -(1 + params.bounciness) * van / (1 / b1.mass + 1 / b2.mass);
+                b1.velocity.addScaledVector(collideDiff, -impulse / b1.mass);
+                b2.velocity.addScaledVector(collideDiff, impulse / b2.mass);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    const xBound = viewportWidth / 2 - 0.2;
+    const topY = viewportHeight / 2 - 0.05;
+    const floorY = -viewportHeight / 2 + 0.05;
+    const zBound = 2.0;
+    const restitution = 0.30 + 0.35 * dropF;
+    const contain = flyF < 0.5;
+    const zContain = flyF < 0.02;
+    const settle = 0.12 * shapeF;
+
+    for (let i = 0; i < objs.length; i++) {
+      const b = objs[i];
+      const bubble = b.kind === 'bubble';
+      const r = b.vis * b.cr;
+      if (contain) {
+        if (b.position.x < -xBound - r) { b.position.x = -xBound - r; b.velocity.x *= params.rebound; }
+        else if (b.position.x > xBound + r) { b.position.x = xBound + r; b.velocity.x *= params.rebound; }
+        if (b.position.y - r < floorY) {
+          b.position.y = floorY + r;
+          if (b.velocity.y < 0) b.velocity.y = -b.velocity.y * (bubble ? restitution + 0.2 : restitution);
+          if (dropF > 0.3) { b.velocity.x *= 0.86; b.velocity.z *= 0.86; }
+        }
+        if (!bubble || flyF < 0.02) {
+          if (b.position.y + r > topY) { b.position.y = topY - r; if (b.velocity.y > 0) b.velocity.y *= params.rebound; }
+        }
+      }
+      if (zContain) {
+        if (b.position.z < -zBound) { b.position.z = -zBound; b.velocity.z *= params.rebound; }
+        else if (b.position.z > zBound) { b.position.z = zBound; b.velocity.z *= params.rebound; }
+      }
+      deltaPos.copy(b.position).sub(b.group.position);
+      if (!bubble && deltaPos.lengthSq() > 0.000001 && shapeF < 0.98) {
+        rotAxis.set(deltaPos.y, -deltaPos.x, 0).normalize();
+        const rotAngle = (deltaPos.length() / Math.max(0.2, b.vis * b.cr)) * 0.95 * (1 - shapeF);
+        b.group.rotateOnWorldAxis(rotAxis, rotAngle);
+      }
+      if (settle > 0.001) b.group.quaternion.slerp(b.targetQuat, settle);
+      b.group.position.copy(b.position);
+    }
+
+    renderer.render(scene, camera);
+    if (!reportedReady) { reportedReady = true; sceneReady = true; }
+  };
+  simulateAndRender();
+
+  const handleResize = () => {
+    const width = container.clientWidth, height = container.clientHeight;
+    if (!width || !height) return;
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width, height);
+    updateFrustumBounds();
+    assignStackTargets();
+  };
+  new ResizeObserver(handleResize).observe(container);
+  root.classList.add('gl-on');
+}
+
+if (!hasWebGL()) noGL();
+else initScene().catch((err) => { console.warn('3D scene unavailable, showing photo fallback.', err); noGL(); });
+</script>
+</body>
+</html>

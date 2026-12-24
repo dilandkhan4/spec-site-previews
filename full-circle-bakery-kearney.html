@@ -1,0 +1,1995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Full Circle Bakery Cafe | Bakery and Cafe in Kearney, NE</title>
+<meta name="description" content="Full service bakery and cafe at 3324 2nd Ave, Kearney, NE. Pastries, pies, breakfast burritos, falafel plates and gluten free treats. Rated 4.9 on Google from 160 reviews. Call (308) 224-4302.">
+<meta name="theme-color" content="#21150d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('force-in')},6000);</script>
+<script type="importmap">{ "imports": { "lenis": "https://unpkg.com/lenis@1.3.19/dist/lenis.mjs" } }</script>
+<style>
+:root {
+  --hero-base: #21150d;
+  --heading: #fbf3e4;
+  --body-muted: #e3d3b8;
+  --on-media: #fff8ec;
+  --action-inverse: #fbf1dc;
+  --action-inverse-fg: #3b2416;
+  --glass-fill: rgba(255,244,222,0.10);
+  --glass-border: rgba(255,236,204,0.24);
+  --scrim: rgba(33,21,13,0.46);
+  --scrim-strong: rgba(33,21,13,0.66);
+  --scrim-soft: rgba(33,21,13,0.12);
+  --duration-fast: 150ms;
+  --ease-entrance: cubic-bezier(0.2, 0, 0, 1);
+
+  --flour: #fbf6ee;
+  --flour-2: #f4ebdc;
+  --card: #fffdf8;
+  --honey: #d9a441;
+  --honey-deep: #a8741f;
+  --honey-soft: #f7e6c2;
+  --cinnamon: #7b4a2a;
+  --cinnamon-deep: #4b2d1a;
+  --roast: #2a1a10;
+  --sage: #9db08a;
+  --sage-deep: #56684a;
+  --sage-soft: #e4ebdc;
+  --ink: #2c1e14;
+  --ink-muted: #6a5646;
+  --line: #e6d9c4;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { margin: 0; box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; }
+@media (max-width: 1440px) { html { font-size: max(15px, 1.111111vw); } }
+@media (max-width: 1024px) { html { font-size: max(15px, 1.5625vw); } }
+@media (max-width: 640px)  { html { font-size: min(4.444444vw, 17px); } }
+html, body { overflow-x: clip; }
+body { background: var(--flour); color: var(--ink); font-family: var(--sans); font-weight: 400; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; }
+.wrap { width: 100%; max-width: 76rem; margin: 0 auto; padding: 0 1.25rem; }
+@media (min-width: 640px) { .wrap { padding: 0 2.5rem; } }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+h2 { font-size: clamp(2rem, 6.4vw, 3.4rem); line-height: 1.08; padding-bottom: .08em; }
+.eyebrow { display: inline-block; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--honey-deep); margin-bottom: .9rem; }
+.lead { color: var(--ink-muted); font-size: 1.06rem; max-width: 38rem; }
+.note { font-size: .82rem; color: var(--ink-muted); font-style: italic; }
+
+/* shared pills */
+.pill { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; border-radius: 9999px; padding: 0 1.25rem; font-size: .95rem; font-weight: 500; white-space: nowrap; transition: background var(--duration-fast) var(--ease-entrance), color var(--duration-fast) var(--ease-entrance), border-color var(--duration-fast) var(--ease-entrance); }
+.pill-light { background: var(--action-inverse); color: var(--action-inverse-fg); box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+.pill-light:hover { background: #fff; }
+.pill-glass { border: 1px solid var(--glass-border); background: var(--glass-fill); color: var(--heading); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.pill-glass:hover { background: rgba(255,244,222,0.18); }
+.pill-honey { background: var(--honey); color: var(--roast); }
+.pill-honey:hover { background: #e4b354; }
+.pill-ink { background: var(--cinnamon-deep); color: var(--flour); }
+.pill-ink:hover { background: var(--cinnamon); }
+.pill-line { border: 1px solid var(--line); color: var(--ink); background: var(--card); }
+.pill-line:hover { border-color: var(--cinnamon); }
+
+/* ===== header ===== */
+.site-head { position: fixed; inset-inline: 0; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; color: var(--on-media); transition: background .25s ease, color .25s ease, padding .25s ease, box-shadow .25s ease; }
+@media (min-width: 640px) { .site-head { padding: 1.5rem 2.5rem; } }
+.site-head.solid { background: #fffaf2; color: var(--ink); box-shadow: 0 1px 0 var(--line), 0 6px 20px rgba(44,30,20,.06); padding-top: .75rem; padding-bottom: .75rem; }
+.brand { display: flex; align-items: center; gap: .6rem; font-family: var(--serif); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; white-space: nowrap; }
+@media (min-width: 640px) { .brand { font-size: 1.35rem; } }
+.brand-mark { width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid currentColor; position: relative; flex: none; }
+.brand-mark::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; background: var(--honey); }
+.brand .short { display: none; }
+@media (max-width: 420px) { .brand .long { display: none; } .brand .short { display: inline; } }
+.nav-pill { display: none; }
+@media (min-width: 900px) {
+  .nav-pill { position: absolute; left: 50%; transform: translateX(-50%); display: flex; height: 3rem; align-items: center; gap: 2rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: var(--glass-fill); padding: 0 1.75rem; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .nav-pill a { font-size: .95rem; color: var(--body-muted); white-space: nowrap; transition: color var(--duration-fast) var(--ease-entrance); }
+  .nav-pill a:hover { color: var(--heading); }
+  .site-head.solid .nav-pill { border-color: var(--line); background: var(--flour-2); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .site-head.solid .nav-pill a { color: var(--ink-muted); }
+  .site-head.solid .nav-pill a:hover { color: var(--ink); }
+}
+.head-cta { display: flex; gap: .5rem; align-items: center; }
+.head-call { display: none; }
+.site-head.solid .head-cta .pill-light { background: var(--cinnamon-deep); color: var(--flour); }
+@media (max-width: 640px) {
+  .head-cta .pill { min-height: 2.6rem; padding: 0 1rem; font-size: .9rem; }
+  .head-cta .order-btn { display: none; }
+  .head-call { display: inline-flex; }
+}
+
+/* ===== hero ===== */
+.hero { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; min-height: 100lvh; width: 100%; overflow: hidden; background: var(--hero-base); text-align: center; padding: 6.5rem 1.25rem 6rem; color: var(--heading); }
+@media (min-width: 640px) { .hero { padding: 6.5rem 2.5rem 5.5rem; } }
+.hero-swirl { position: absolute; inset: -18%; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(34% 40% at 24% 32%, rgba(246,226,186,.55), transparent 70%),
+    radial-gradient(30% 36% at 74% 66%, rgba(217,164,65,.6), transparent 70%),
+    radial-gradient(28% 32% at 66% 22%, rgba(158,82,36,.6), transparent 72%),
+    radial-gradient(26% 30% at 32% 76%, rgba(196,120,52,.5), transparent 72%),
+    conic-gradient(from 40deg at 52% 48%, rgba(246,226,186,.18), rgba(158,82,36,.28), rgba(217,164,65,.22), rgba(246,226,186,.18)),
+    linear-gradient(160deg, #3a2414 0%, #21150d 100%);
+  filter: blur(18px);
+  animation: swirl 26s ease-in-out infinite alternate; }
+@keyframes swirl { 0% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(8deg) scale(1.08) translate3d(-2%,1%,0); } 100% { transform: rotate(-6deg) scale(1.04) translate3d(2%,-1%,0); } }
+.hero-photo { position: absolute; inset: 0; z-index: 0; background: #21150d url("https://images.unsplash.com/photo-1783058890700-4aee307c36a9?auto=format&fit=crop&w=1800&q=70") center/cover no-repeat; opacity: 0; transition: opacity .8s ease; }
+.hero.no-gl .hero-photo { opacity: .55; }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0; transition: opacity 1.4s ease; }
+.hero.gl-on canvas { opacity: 1; }
+.hero-scrim { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(115% 95% at 50% 46%, var(--scrim-strong) 0%, var(--scrim-strong) 24%, var(--scrim) 52%, var(--scrim-soft) 100%); }
+.hero-col { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 22rem; }
+@media (min-width: 640px) { .hero-col { max-width: 40rem; } }
+@media (min-width: 1024px) { .hero-col { max-width: 54rem; } }
+.badge { display: inline-flex; align-items: center; gap: .5rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: var(--glass-fill); padding: .4rem .9rem; font-size: .78rem; color: var(--body-muted); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+@media (min-width: 640px) { .badge { font-size: .84rem; } }
+.badge b { color: var(--honey); font-weight: 600; }
+.hero h1 { margin-top: 1.4rem; max-width: 21rem; font-size: clamp(2.2rem, 9.6vw, 2.6rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.02em; color: var(--heading); padding-bottom: .12em; }
+@media (min-width: 640px) { .hero h1 { margin-top: 1.75rem; max-width: 36rem; font-size: 3.6rem; } }
+@media (min-width: 1024px) { .hero h1 { max-width: 50rem; font-size: 5.2rem; } }
+.hero h1 em { font-style: italic; color: #f2cf8a; }
+.hero .sub { margin-top: 1rem; max-width: 21rem; font-size: 1rem; line-height: 1.55; color: var(--body-muted); }
+@media (min-width: 640px) { .hero .sub { margin-top: 1.25rem; max-width: 36rem; font-size: 1.12rem; } }
+@media (min-width: 1024px) { .hero .sub { max-width: 44rem; font-size: 1.2rem; } }
+.hero-bar { margin-top: 2rem; display: flex; align-items: center; gap: .5rem; width: 40rem; max-width: 100%; min-height: 4rem; border-radius: 9999px; border: 1px solid var(--glass-border); background: var(--glass-fill); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: .4rem .4rem .4rem 1.5rem; }
+.hero-bar .call { flex: 1; min-width: 0; text-align: left; color: var(--heading); font-size: 1.02rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-bar .call span { color: var(--body-muted); }
+@media (max-width: 640px) {
+  .hero-bar { flex-direction: column; border-radius: 1.5rem; padding: .9rem; gap: .6rem; }
+  .hero-bar .call { text-align: center; white-space: normal; }
+  .hero-bar .pill { width: 100%; min-height: 3rem; }
+}
+.hero-foot { position: absolute; inset-inline: 0; bottom: 0; z-index: 20; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.5rem; padding: 1.25rem; font-size: .8rem; color: var(--body-muted); }
+/* hero reveals */
+.js .rv-h { opacity: 0; transform: translateY(1.25rem); transition: opacity .7s var(--ease-entrance), transform .7s var(--ease-entrance); }
+.js .site-head.rv-h { transform: translateY(-.75rem); }
+.js .rv-h.in, .force-in .rv-h { opacity: 1; transform: none; }
+.w { display: inline-block; opacity: 1; }
+.js .w { opacity: 0; transform: translateY(26px); transition: opacity .72s cubic-bezier(.33,1,.68,1), transform .72s cubic-bezier(.33,1,.68,1); }
+.js .sub .w { transform: translateY(14px); transition-duration: .6s; }
+.js .w.in, .force-in .w { opacity: 1; transform: none; }
+
+/* section reveals */
+.js .rv { opacity: 0; transform: translateY(18px); transition: opacity .55s var(--ease-entrance), transform .55s var(--ease-entrance); }
+.js .rv.in, .force-in .rv { opacity: 1; transform: none; }
+
+section.s { padding: 5.5rem 0; scroll-margin-top: 4rem; }
+@media (max-width: 640px) { section.s { padding: 4rem 0; } }
+
+/* ===== proof ===== */
+.proof { background: var(--honey-soft); padding: 4rem 0; }
+.proof-grid { display: grid; grid-template-columns: auto 1fr minmax(0, 22rem); gap: 3rem; align-items: center; }
+.proof-grid > * { min-width: 0; }
+.big-rate { font-family: var(--serif); font-weight: 500; font-size: clamp(5.5rem, 22vw, 9.5rem); line-height: .9; color: var(--cinnamon-deep); letter-spacing: -0.04em; padding-bottom: .05em; }
+.stars { position: relative; display: inline-block; font-size: 1.35rem; letter-spacing: .12em; color: rgba(123,74,42,.25); line-height: 1; }
+.stars::before { content: "\2605\2605\2605\2605\2605"; }
+.stars span { position: absolute; inset: 0 auto 0 0; overflow: hidden; white-space: nowrap; color: var(--honey-deep); }
+.stars span::before { content: "\2605\2605\2605\2605\2605"; }
+.proof-copy h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); margin: .6rem 0 1.4rem; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; border-top: 1px solid rgba(123,74,42,.22); padding-top: 1.25rem; }
+.facts b { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 500; color: var(--cinnamon-deep); line-height: 1.1; }
+.facts span { font-size: .9rem; color: var(--ink-muted); }
+.proof-photo { border-radius: 1.25rem; overflow: hidden; aspect-ratio: 4/5; background: var(--flour-2); }
+.proof-photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1000px) { .proof-grid { grid-template-columns: auto 1fr; } .proof-photo { display: none; } }
+@media (max-width: 680px) { .proof-grid { grid-template-columns: 1fr; gap: 1.25rem; } .facts { grid-template-columns: 1fr; gap: .9rem; } .facts b { display: inline; font-size: 1.5rem; margin-right: .4rem; } }
+
+/* ===== menu ===== */
+.menu-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3.5rem; align-items: start; margin-top: 2.75rem; }
+.menu-photo { position: sticky; top: 6rem; border-radius: 1.5rem; overflow: hidden; aspect-ratio: 4/5; background: var(--flour-2); }
+.menu-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
+.menu-photo img.on { opacity: 1; }
+.menu-photo figcaption { position: absolute; left: 1rem; bottom: 1rem; background: var(--card); color: var(--ink); font-size: .8rem; padding: .35rem .75rem; border-radius: 9999px; }
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
+.tab { border: 1px solid var(--line); background: var(--card); border-radius: 9999px; padding: .6rem 1.1rem; font-size: .95rem; font-weight: 500; min-height: 2.75rem; color: var(--ink-muted); }
+.tab[aria-selected="true"] { background: var(--cinnamon-deep); border-color: var(--cinnamon-deep); color: var(--flour); }
+.panel h3 { font-size: 1.6rem; margin-bottom: .3rem; }
+.panel > p { color: var(--ink-muted); margin-bottom: 1.1rem; font-size: .98rem; }
+.js .panel[hidden] { display: none; }
+.items { list-style: none; padding: 0; }
+.items li { display: grid; grid-template-columns: minmax(0, auto) 1fr auto; gap: .6rem; align-items: baseline; padding: .85rem 0; border-bottom: 1px dashed var(--line); }
+.items .nm { font-weight: 600; font-size: 1.02rem; }
+.items .nm small { display: block; font-weight: 400; color: var(--ink-muted); font-size: .88rem; margin-top: .15rem; }
+.items .dots { border-bottom: 2px dotted rgba(123,74,42,.3); transform: translateY(-.3rem); min-width: 1rem; }
+.items .pr { font-family: var(--serif); font-size: 1.15rem; color: var(--cinnamon); white-space: nowrap; }
+.tag { display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; background: var(--sage-soft); color: var(--sage-deep); border-radius: 9999px; padding: .12rem .5rem; margin-left: .35rem; vertical-align: middle; }
+@media (max-width: 860px) { .menu-grid { grid-template-columns: 1fr; gap: 2rem; } .menu-photo { position: relative; top: 0; aspect-ratio: 16/10; } }
+@media (max-width: 480px) { .items li { grid-template-columns: minmax(0,1fr) auto; } .items .dots { display: none; } }
+
+/* ===== custom orders (dark) ===== */
+.orders { background: var(--roast); color: var(--flour); }
+.orders .eyebrow { color: var(--honey); }
+.orders .lead { color: #dccbb1; }
+.orders-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem; align-items: end; }
+.orders-head .note { color: #cdb999; }
+.o-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+.o-card { background: #352217; border: 1px solid #4a3122; border-radius: 1.25rem; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.o-card .ph { aspect-ratio: 4/3; overflow: hidden; }
+.o-card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease-entrance); }
+.o-card:hover .ph img { transform: scale(1.04); }
+.o-card .bd { padding: 1.4rem 1.4rem 1.6rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
+.o-card h3 { font-size: 1.5rem; color: var(--flour); }
+.o-card .from { font-family: var(--serif); font-size: 1.05rem; color: var(--honey); }
+.o-card ul { list-style: none; padding: 0; border-top: 1px solid #4a3122; }
+.o-card li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid #4a3122; font-size: .93rem; color: #e6d7c0; }
+.o-card li b { font-weight: 500; color: var(--flour); white-space: nowrap; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #4a3122; }
+.steps div { min-width: 0; }
+.steps b { font-family: var(--serif); font-size: 2.4rem; font-weight: 500; color: var(--honey); line-height: 1; display: block; margin-bottom: .5rem; }
+.steps h3 { font-size: 1.2rem; margin-bottom: .3rem; }
+.steps p { color: #d6c4a8; font-size: .95rem; }
+.orders .cta-row { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: .75rem; }
+@media (max-width: 900px) { .orders-head { grid-template-columns: 1fr; } .o-cards { grid-template-columns: 1fr; max-width: 32rem; } .steps { grid-template-columns: 1fr; } }
+
+/* ===== gallery ===== */
+.gal { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); grid-auto-rows: 13rem; gap: 1rem; margin-top: 2.5rem; }
+.gal figure { position: relative; border-radius: 1.1rem; overflow: hidden; background: var(--flour-2); min-width: 0; }
+.gal img { width: 100%; height: 100%; object-fit: cover; }
+.gal figcaption { position: absolute; left: .75rem; bottom: .75rem; right: .75rem; width: fit-content; max-width: calc(100% - 1.5rem); background: var(--card); color: var(--ink); font-size: .78rem; line-height: 1.3; padding: .35rem .7rem; border-radius: .6rem; }
+.gal .g1 { grid-column: span 2; grid-row: span 2; }
+.gal .g4 { grid-row: span 2; }
+.gal .g6 { grid-column: span 2; }
+@media (max-width: 900px) { .gal { grid-template-columns: repeat(2, minmax(0,1fr)); grid-auto-rows: 11rem; } .gal .g4 { grid-row: span 1; } .gal .g6 { grid-column: span 2; } }
+@media (max-width: 520px) { .gal { grid-template-columns: 1fr; grid-auto-rows: 15rem; } .gal .g1, .gal .g6 { grid-column: span 1; } .gal .g1 { grid-row: span 1; } }
+
+/* ===== reviews ===== */
+.reviews { background: var(--flour-2); }
+.rev-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 3.5rem; align-items: start; }
+.rev-side .score { margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+.rev-side .score b { font-family: var(--serif); font-size: 3.2rem; font-weight: 500; color: var(--cinnamon-deep); line-height: 1; }
+.rev-side .score small { display: block; color: var(--ink-muted); font-size: .9rem; margin-top: .25rem; }
+.rev-side .pill { margin-top: 1.5rem; }
+.q-main { background: var(--card); border-radius: 1.5rem; padding: 2.25rem; border: 1px solid var(--line); }
+.q-main blockquote { font-family: var(--serif); font-size: clamp(1.25rem, 3.4vw, 1.75rem); line-height: 1.4; color: var(--ink); }
+.q-row { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+.q-row figure { background: var(--card); border-radius: 1.25rem; padding: 1.6rem; border: 1px solid var(--line); min-width: 0; }
+.q-row blockquote { font-family: var(--serif); font-size: 1.15rem; line-height: 1.45; }
+.who { margin-top: 1.1rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; color: var(--ink-muted); }
+.who b { color: var(--ink); font-weight: 600; }
+.who .stars { font-size: .9rem; }
+@media (max-width: 900px) { .rev-grid { grid-template-columns: 1fr; gap: 2rem; } }
+@media (max-width: 600px) { .q-row { grid-template-columns: 1fr; } .q-main { padding: 1.6rem; } }
+
+/* ===== visit ===== */
+.visit-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem; margin-top: 2.5rem; align-items: stretch; }
+.v-card { background: var(--card); border: 1px solid var(--line); border-radius: 1.5rem; padding: 2rem; min-width: 0; }
+.v-card h3 { font-size: 1.35rem; margin-bottom: .4rem; }
+.v-card address { font-style: normal; color: var(--ink-muted); }
+.hours { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: .98rem; }
+.hours td { padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.hours td:last-child { text-align: right; color: var(--ink-muted); }
+.hours tr.open td:first-child { font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 1.5rem; }
+.chips span { background: var(--sage-soft); color: var(--sage-deep); font-size: .82rem; font-weight: 500; border-radius: 9999px; padding: .3rem .75rem; }
+.v-card .btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+.map { border-radius: 1.5rem; overflow: hidden; min-height: 26rem; border: 1px solid var(--line); background: var(--flour-2); }
+.map iframe { width: 100%; height: 100%; min-height: 26rem; border: 0; display: block; }
+@media (max-width: 900px) { .visit-grid { grid-template-columns: 1fr; } .map, .map iframe { min-height: 20rem; } }
+@media (max-width: 480px) { .v-card { padding: 1.4rem; } .v-card .btns .pill { width: 100%; } }
+
+/* ===== faq ===== */
+.faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 3.5rem; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1.2rem 0; font-weight: 600; font-size: 1.05rem; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; font-family: var(--serif); font-size: 1.6rem; color: var(--honey-deep); line-height: 1; transition: transform .2s ease; flex: none; }
+.faq-list details[open] summary::after { transform: rotate(45deg); }
+.faq-list p { padding: 0 0 1.3rem; color: var(--ink-muted); max-width: 42rem; }
+@media (max-width: 900px) { .faq-grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+/* ===== order form ===== */
+.order { background: var(--sage-soft); }
+.order-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; align-items: start; }
+.order-side ol { margin: 1.5rem 0 0; padding: 0; list-style: none; counter-reset: k; }
+.order-side li { counter-increment: k; position: relative; padding: .7rem 0 .7rem 2.6rem; border-bottom: 1px solid rgba(86,104,74,.2); color: var(--ink); }
+.order-side li::before { content: counter(k); position: absolute; left: 0; top: .55rem; font-family: var(--serif); font-size: 1.4rem; color: var(--sage-deep); }
+.order-side .call-line { margin-top: 1.5rem; font-size: 1.05rem; }
+.order-side .call-line a { font-weight: 600; color: var(--cinnamon-deep); border-bottom: 1px solid currentColor; }
+form.req { background: var(--card); border-radius: 1.5rem; padding: 2rem; border: 1px solid #d5dfca; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem 1.1rem; }
+form.req label { display: flex; flex-direction: column; gap: .4rem; font-size: .88rem; font-weight: 600; color: var(--ink); min-width: 0; }
+form.req .full { grid-column: 1 / -1; }
+form.req input, form.req select, form.req textarea { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: var(--flour); border: 1px solid var(--line); border-radius: .8rem; padding: .8rem .9rem; min-height: 3rem; width: 100%; min-width: 0; }
+form.req textarea { min-height: 7rem; resize: vertical; }
+form.req input:focus, form.req select:focus, form.req textarea:focus { outline: 2px solid var(--honey); outline-offset: 1px; border-color: var(--honey); }
+form.req button { justify-self: start; min-height: 3.2rem; padding: 0 1.6rem; font-size: 1rem; }
+form.req .fine { grid-column: 1 / -1; font-size: .82rem; color: var(--ink-muted); }
+@media (max-width: 900px) { .order-grid { grid-template-columns: 1fr; gap: 2rem; } }
+@media (max-width: 560px) { form.req { grid-template-columns: 1fr; padding: 1.4rem; } form.req button { width: 100%; } }
+
+/* ===== footer ===== */
+footer.site-foot { background: var(--roast); color: #dccbb1; padding: 4rem 0 2rem; }
+.f-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.f-grid > div { min-width: 0; }
+.f-grid h4 { font-family: var(--sans); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--honey); margin-bottom: .9rem; font-weight: 600; }
+.f-grid p, .f-grid li { font-size: .94rem; line-height: 1.7; }
+.f-grid ul { list-style: none; padding: 0; }
+.f-grid a:hover { color: var(--flour); }
+.f-grid .brand { color: var(--flour); margin-bottom: .8rem; }
+.f-bottom { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #4a3122; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; font-size: .84rem; color: #bda98a; }
+@media (max-width: 900px) { .f-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 520px) { .f-grid { grid-template-columns: 1fr; } }
+
+/* ===== preview pill ===== */
+.pv { position: fixed; left: .75rem; bottom: .75rem; z-index: 60; display: flex; align-items: center; gap: .5rem; max-width: min(19rem, calc(100vw - 1.5rem)); background: #1d130c; color: #f5ead8; font-size: .72rem; line-height: 1.35; padding: .45rem .5rem .45rem .8rem; border-radius: .9rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); transition: opacity .5s ease, transform .5s ease; }
+.pv.hide { opacity: 0; transform: translateY(8px); pointer-events: none; }
+.pv button { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: rgba(255,255,255,.12); color: #f5ead8; font-size: 1rem; line-height: 1; }
+@media (prefers-reduced-motion: reduce) { .hero-swirl { animation: none; } .js .rv, .js .rv-h, .js .w { transition: none; opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+
+<header class="site-head rv-h" id="top">
+  <a class="brand" href="#hero" aria-label="Full Circle Bakery Cafe, back to top"><span class="brand-mark" aria-hidden="true"></span><span class="long">Full Circle Bakery Cafe</span><span class="short">Full Circle</span></a>
+  <nav class="nav-pill" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#orders">Custom orders</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <div class="head-cta">
+    <a class="pill pill-light order-btn" href="#order">Order ahead</a>
+    <a class="pill pill-light head-call" href="tel:+13082244302" aria-label="Call Full Circle Bakery Cafe">Call</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero" aria-label="Full Circle Bakery Cafe">
+  <div class="hero-swirl" aria-hidden="true"></div>
+  <div class="hero-photo" role="img" aria-label="Stock photo: trays of fresh cinnamon rolls in a bakery case"></div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-col">
+    <p class="badge rv-h" data-d="320"><b>4.9</b> on Google from 160 reviews</p>
+    <h1 class="split" data-d="480" data-st="85">Fresh from the oven, every morning on <em>2nd Avenue</em></h1>
+    <p class="sub split" data-d="1150" data-st="22">Pastries, pies, breakfast burritos and falafel plates, with gluten free treats in the case. A full service bakery and cafe in Kearney, open Tuesday to Saturday from 6 AM.</p>
+    <div class="hero-bar rv-h" data-d="1450">
+      <a class="call" href="tel:+13082244302"><span>Call ahead</span> (308) 224-4302</a>
+      <a class="pill pill-light" href="#menu">See the menu</a>
+      <a class="pill pill-glass" href="https://www.google.com/maps/search/Full+Circle+Bakery+Cafe+Kearney+NE" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+  <div class="hero-foot rv-h" data-d="1650">
+    <span>3324 2nd Ave, Kearney, NE 68847</span>
+    <span>Tue to Fri 6:00 to 1:30, Sat 6:00 to 12:00</span>
+  </div>
+</section>
+
+<section class="proof" aria-label="Google rating">
+  <div class="wrap proof-grid">
+    <div class="big-rate rv">4.9</div>
+    <div class="proof-copy rv">
+      <span class="stars" aria-label="4.9 out of 5 stars"><span style="width:98%"></span></span>
+      <h2>From 160 Google reviews, and the regulars keep coming back.</h2>
+      <div class="facts">
+        <div><b>149</b><span>of those 160 reviews are five stars</span></div>
+        <div><b>6 AM</b><span>doors open, Tuesday to Saturday</span></div>
+        <div><b>100%</b><span>recommend it on Facebook (26 reviews)</span></div>
+      </div>
+    </div>
+    <figure class="proof-photo rv"><img src="https://images.unsplash.com/photo-1793133350525-4035aab0d3df?auto=format&fit=crop&w=800&q=80" alt="Stock photo: fresh croissants and pastries at a warm bakery counter with staff working behind it" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="s" id="menu">
+  <div class="wrap">
+    <span class="eyebrow rv">The bakery case and the kitchen</span>
+    <h2 class="rv">Something sweet, then something hearty.</h2>
+    <p class="lead rv">A wide selection of pastries, pies, breakfast and lunch, made in house each morning. Breakfast burritos can sell out, so come early or call ahead.</p>
+    <div class="menu-grid">
+      <figure class="menu-photo rv" aria-live="polite">
+        <img class="on" data-for="case" src="https://images.unsplash.com/photo-1771498637378-c5ff74b70b52?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a wooden display case filled with baked goods">
+        <img data-for="breakfast" src="https://images.unsplash.com/photo-1635107420756-9f930ed6c97b?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a breakfast burrito on a plate beside a cup of coffee" loading="lazy">
+        <img data-for="lunch" src="https://images.unsplash.com/photo-1772795682257-ccb3ac896e4a?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a plate of falafel with vegetables and dips" loading="lazy">
+        <img data-for="coffee" src="https://images.unsplash.com/photo-1534687941688-651ccaafbff8?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a cafe latte with latte art" loading="lazy">
+        <figcaption>Stock photo stand in</figcaption>
+      </figure>
+      <div class="menu-body rv">
+        <div class="tabs" role="tablist" aria-label="Menu sections">
+          <button class="tab" role="tab" id="t-case" aria-controls="p-case" aria-selected="true">Bakery case</button>
+          <button class="tab" role="tab" id="t-breakfast" aria-controls="p-breakfast" aria-selected="false">Breakfast</button>
+          <button class="tab" role="tab" id="t-lunch" aria-controls="p-lunch" aria-selected="false">Lunch</button>
+          <button class="tab" role="tab" id="t-coffee" aria-controls="p-coffee" aria-selected="false">Coffee</button>
+        </div>
+        <div class="panel" role="tabpanel" id="p-case" aria-labelledby="t-case">
+          <h3>Bakery case</h3>
+          <p>Fills up at 6 AM and changes daily.</p>
+          <ul class="items">
+            <li><span class="nm">Fig and brie danish<small>Flaky pastry, fig jam, soft brie</small></span><span class="dots"></span><span class="pr">$4.75</span></li>
+            <li><span class="nm">Cinnamon roll<small>Big swirl, cream cheese icing</small></span><span class="dots"></span><span class="pr">$4.25</span></li>
+            <li><span class="nm">Butter croissant</span><span class="dots"></span><span class="pr">$3.50</span></li>
+            <li><span class="nm">Fruit hand pie<small>Seasonal filling</small></span><span class="dots"></span><span class="pr">$4.50</span></li>
+            <li><span class="nm">Pie by the slice<small>Rotating flavors, ask what is out today</small></span><span class="dots"></span><span class="pr">$4.95</span></li>
+            <li><span class="nm">Brownie<span class="tag">Gluten free</span></span><span class="dots"></span><span class="pr">$3.75</span></li>
+            <li><span class="nm">Muffin of the day<span class="tag">Gluten free</span></span><span class="dots"></span><span class="pr">$3.95</span></li>
+            <li><span class="nm">Scone of the day</span><span class="dots"></span><span class="pr">$3.50</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-breakfast" aria-labelledby="t-breakfast" hidden>
+          <h3>Breakfast</h3>
+          <p>Served from 6 AM until it runs out.</p>
+          <ul class="items">
+            <li><span class="nm">Breakfast burrito<small>Scrambled eggs, potatoes, cheese, house salsa</small></span><span class="dots"></span><span class="pr">$8.95</span></li>
+            <li><span class="nm">Add grilled chicken or extra veggies</span><span class="dots"></span><span class="pr">$2.00</span></li>
+            <li><span class="nm">Egg and cheese croissant<small>On a fresh butter croissant</small></span><span class="dots"></span><span class="pr">$7.50</span></li>
+            <li><span class="nm">Avocado toast<small>House bread, lemon, chili flakes, soft egg</small></span><span class="dots"></span><span class="pr">$8.25</span></li>
+            <li><span class="nm">Yogurt parfait<small>House granola, berries, honey</small></span><span class="dots"></span><span class="pr">$6.25</span></li>
+            <li><span class="nm">Biscuit and egg plate<small>Two eggs, buttered biscuit, fruit</small></span><span class="dots"></span><span class="pr">$9.50</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-lunch" aria-labelledby="t-lunch" hidden>
+          <h3>Lunch</h3>
+          <p>From late morning to close at 1:30.</p>
+          <ul class="items">
+            <li><span class="nm">Falafel salad<small>Greens, cucumber, tomato, pickled onion, tahini</small></span><span class="dots"></span><span class="pr">$11.50</span></li>
+            <li><span class="nm">Falafel plate<small>Hummus, salad, warm pita</small></span><span class="dots"></span><span class="pr">$12.50</span></li>
+            <li><span class="nm">Chicken salad croissant<small>With a side of fruit</small></span><span class="dots"></span><span class="pr">$10.75</span></li>
+            <li><span class="nm">Turkey and swiss<small>On house baked bread</small></span><span class="dots"></span><span class="pr">$10.50</span></li>
+            <li><span class="nm">Soup of the day<small>Cup or bowl</small></span><span class="dots"></span><span class="pr">$4.95 / $7.50</span></li>
+            <li><span class="nm">Swap to gluten free bread<span class="tag">Gluten free</span></span><span class="dots"></span><span class="pr">$1.50</span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="p-coffee" aria-labelledby="t-coffee" hidden>
+          <h3>Coffee and drinks</h3>
+          <p>To pair with whatever came out of the oven.</p>
+          <ul class="items">
+            <li><span class="nm">Drip coffee<small>Free refills when you dine in</small></span><span class="dots"></span><span class="pr">$2.50</span></li>
+            <li><span class="nm">Latte or cappuccino</span><span class="dots"></span><span class="pr">$4.50</span></li>
+            <li><span class="nm">Honey cinnamon latte</span><span class="dots"></span><span class="pr">$5.00</span></li>
+            <li><span class="nm">Chai latte</span><span class="dots"></span><span class="pr">$4.50</span></li>
+            <li><span class="nm">Hot chocolate</span><span class="dots"></span><span class="pr">$3.50</span></li>
+          </ul>
+        </div>
+        <p class="note" style="margin-top:1.25rem">Sample menu and prices for this preview. The real case changes every day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s orders" id="orders">
+  <div class="wrap">
+    <div class="orders-head">
+      <div>
+        <span class="eyebrow rv">Custom orders and catering</span>
+        <h2 class="rv">Cakes, pastry trays and breakfast for the whole crew.</h2>
+      </div>
+      <div class="rv">
+        <p class="lead">Birthdays, showers, office mornings and family gatherings. Tell us the date, the headcount and any gluten free needs, and the kitchen takes it from there.</p>
+        <p class="note" style="margin-top:.75rem">Example pricing for this preview.</p>
+      </div>
+    </div>
+    <div class="o-cards">
+      <article class="o-card rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1559373098-e1caaccae791?auto=format&fit=crop&w=800&q=80" alt="Stock photo: a three tier celebration cake with fresh pink flowers" loading="lazy"></div>
+        <div class="bd">
+          <h3>Celebration cakes</h3>
+          <span class="from">from $38</span>
+          <ul>
+            <li>6 inch, serves 8 to 10 <b>$38</b></li>
+            <li>8 inch, serves 14 to 18 <b>$52</b></li>
+            <li>Two tier, serves about 40 <b>$140</b></li>
+            <li>Gluten free cake <b>+$8</b></li>
+          </ul>
+        </div>
+      </article>
+      <article class="o-card rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1782444223810-cce4a10d5431?auto=format&fit=crop&w=800&q=80" alt="Stock photo: a tray of fruit filled pastries on a cooling rack" loading="lazy"></div>
+        <div class="bd">
+          <h3>Pastry trays and pies</h3>
+          <span class="from">from $26</span>
+          <ul>
+            <li>Whole pie, 9 inch <b>$26</b></li>
+            <li>Dozen assorted pastries <b>$36</b></li>
+            <li>Mini pastry tray, 24 pieces <b>$48</b></li>
+            <li>Dozen cinnamon rolls <b>$42</b></li>
+          </ul>
+        </div>
+      </article>
+      <article class="o-card rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1787276694528-93d3c38b2d03?auto=format&fit=crop&w=800&q=80" alt="Stock photo: golden brown buns and pastries lined up on bakery trays" loading="lazy"></div>
+        <div class="bd">
+          <h3>Breakfast catering</h3>
+          <span class="from">from $90</span>
+          <ul>
+            <li>Burrito box, 10 burritos <b>$90</b></li>
+            <li>Morning pastry box, 12 people <b>$54</b></li>
+            <li>Coffee carafe, about 10 cups <b>$22</b></li>
+            <li>Falafel salad tray, serves 10 <b>$95</b></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <div class="steps">
+      <div class="rv"><b>01</b><h3>Send the details</h3><p>Use the request form below or call (308) 224-4302 with your date and headcount.</p></div>
+      <div class="rv"><b>02</b><h3>Confirm the order</h3><p>Our team calls back to settle flavors, size and pickup time. Three to five days of notice works best.</p></div>
+      <div class="rv"><b>03</b><h3>Pick it up fresh</h3><p>Collect your order at 3324 2nd Ave, baked that morning.</p></div>
+    </div>
+    <div class="cta-row rv">
+      <a class="pill pill-honey" href="#order">Request a custom order</a>
+      <a class="pill pill-glass" href="tel:+13082244302">Call (308) 224-4302</a>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow rv">A look inside the case</span>
+    <h2 class="rv">Warm, flaky and made by hand.</h2>
+    <p class="lead rv">Stock photos stand in here for now. Real photos of the shop and the case can replace them.</p>
+    <div class="gal">
+      <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1775582662806-2972d4878175?auto=format&fit=crop&w=1100&q=80" alt="Stock photo: a tray of freshly baked cinnamon buns" loading="lazy"><figcaption>Stock stand in: cinnamon rolls</figcaption></figure>
+      <figure class="g2 rv"><img src="https://images.unsplash.com/photo-1786806568394-e9bb9389cf79?auto=format&fit=crop&w=700&q=80" alt="Stock photo: danish pastries topped with blackberries and crumble on a baking tray" loading="lazy"><figcaption>Stock stand in: fruit danish</figcaption></figure>
+      <figure class="g3 rv"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Stock photo: three rustic loaves of bread with seeds on wood" loading="lazy"><figcaption>Stock stand in: fresh bread</figcaption></figure>
+      <figure class="g4 rv"><img src="https://images.unsplash.com/photo-1465014925804-7b9ede58d0d7?auto=format&fit=crop&w=700&q=80" alt="Stock photo: a sunny side up egg with toasted bread on a plate" loading="lazy"><figcaption>Stock stand in: breakfast plate</figcaption></figure>
+      <figure class="g5 rv"><img src="https://images.unsplash.com/photo-1709689155464-90d6ca1e9f62?auto=format&fit=crop&w=700&q=80" alt="Stock photo: a sandwich cut in half on a white plate" loading="lazy"><figcaption>Stock stand in: lunch sandwich</figcaption></figure>
+      <figure class="g6 rv"><img src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=1000&q=80" alt="Stock photo: fresh bread in a glass display counter" loading="lazy"><figcaption>Stock stand in: the bakery counter</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s reviews" id="reviews">
+  <div class="wrap rev-grid">
+    <div class="rev-side rv">
+      <span class="eyebrow">Google reviews</span>
+      <h2>Kind people, amazing treats.</h2>
+      <div class="score"><b>4.9</b><div><span class="stars" aria-label="4.9 out of 5 stars"><span style="width:98%"></span></span><small>160 reviews on Google</small></div></div>
+      <a class="pill pill-line" href="https://www.google.com/maps/search/Full+Circle+Bakery+Cafe+Kearney+NE" target="_blank" rel="noopener">Read them on Google</a>
+    </div>
+    <div class="rev-quotes">
+      <figure class="q-main rv">
+        <blockquote>&ldquo;Absolutely the best, most kind people there are!! Absolutely the "will give you the shirt off their backs" type of people! The food and treats are amazing too! Hard to find good gluten free treats, but theses guys are 10 stars all the way around!&rdquo;</blockquote>
+        <figcaption class="who"><b>Alexis Carlson</b><span class="stars" aria-label="5 stars"><span style="width:100%"></span></span></figcaption>
+      </figure>
+      <div class="q-row">
+        <figure class="rv">
+          <blockquote>&ldquo;It was the sweetest and most welcoming service I have experienced. Such a beautiful little shop with many options for pastries and meals!&rdquo;</blockquote>
+          <figcaption class="who"><b>Pamela Gutierrez</b><span class="stars" aria-label="5 stars"><span style="width:100%"></span></span></figcaption>
+        </figure>
+        <figure class="rv">
+          <blockquote>&ldquo;It's always an excellent experience at Full circle bakery.&rdquo;</blockquote>
+          <figcaption class="who"><b>Jeremy Eggleston</b><span class="stars" aria-label="5 stars"><span style="width:100%"></span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="visit">
+  <div class="wrap">
+    <span class="eyebrow rv">Visit</span>
+    <h2 class="rv">Find us on 2nd Avenue in Kearney.</h2>
+    <div class="visit-grid">
+      <div class="v-card rv">
+        <h3>Full Circle Bakery Cafe</h3>
+        <address>3324 2nd Ave<br>Kearney, NE 68847</address>
+        <table class="hours" aria-label="Opening hours">
+          <tr class="open"><td>Tuesday to Friday</td><td>6:00 AM to 1:30 PM</td></tr>
+          <tr class="open"><td>Saturday</td><td>6:00 AM to 12:00 PM</td></tr>
+          <tr><td>Sunday and Monday</td><td>Not listed, call ahead</td></tr>
+        </table>
+        <div class="chips"><span>Dine in</span><span>Takeout</span><span>Wheelchair accessible entrance</span><span>Gluten free treats</span></div>
+        <div class="btns">
+          <a class="pill pill-ink" href="https://www.google.com/maps/search/Full+Circle+Bakery+Cafe+Kearney+NE" target="_blank" rel="noopener">Get directions</a>
+          <a class="pill pill-line" href="tel:+13082244302">Call (308) 224-4302</a>
+        </div>
+      </div>
+      <div class="map rv">
+        <iframe title="Map of Full Circle Bakery Cafe, 3324 2nd Ave, Kearney, NE" src="https://maps.google.com/maps?q=3324%202nd%20Ave%2C%20Kearney%2C%20NE%2068847&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="faq" style="padding-top:1rem">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="eyebrow">Good to know</span>
+      <h2>Questions, answered.</h2>
+      <p class="lead" style="margin-top:1rem">Anything else? Call (308) 224-4302 during open hours.</p>
+    </div>
+    <div class="faq-list rv">
+      <details open><summary>Do you have gluten free options?</summary><p>Yes. Gluten free treats are a regular part of the case, and gluten free bread can be swapped in at lunch. The kitchen also bakes with wheat flour, so mention any allergy when you order.</p></details>
+      <details><summary>Can I order ahead or reserve pastries?</summary><p>Call (308) 224-4302 to set items aside for pickup. For cakes, trays and larger orders, use the request form so our team has every detail.</p></details>
+      <details><summary>What should I get on a first visit?</summary><p>Regulars talk about the falafel salad, the fig and brie danish and the breakfast burritos. Burritos can sell out, so earlier is better.</p></details>
+      <details><summary>Is there seating?</summary><p>Yes. You can dine in or take your order to go, and the entrance is wheelchair accessible.</p></details>
+      <details><summary>How much notice do custom cakes need?</summary><p>Three to five days works best for most cakes and trays, and a little more for tiered cakes or big catering orders. Call if you are in a pinch.</p></details>
+      <details><summary>When are you open?</summary><p>Tuesday to Friday 6:00 AM to 1:30 PM and Saturday 6:00 AM to noon. Holiday hours can change, so call ahead around the holidays.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="s order" id="order">
+  <div class="wrap order-grid">
+    <div class="order-side rv">
+      <span class="eyebrow" style="color:var(--sage-deep)">Custom order request</span>
+      <h2>Tell us what you are celebrating.</h2>
+      <ol>
+        <li>Pick what you need and the date</li>
+        <li>Add the headcount and any gluten free needs</li>
+        <li>Press the button to open a text with your details filled in</li>
+      </ol>
+      <p class="call-line">Prefer to talk? Call <a href="tel:+13082244302">(308) 224-4302</a>.</p>
+    </div>
+    <form class="req rv" id="reqForm" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required placeholder="First and last name"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(308) 555 0123"></label>
+      <label>What would you like?
+        <select name="type">
+          <option>Celebration cake</option>
+          <option>Pastry tray</option>
+          <option>Whole pies</option>
+          <option>Dozen cinnamon rolls</option>
+          <option>Breakfast catering</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Date needed<input name="date" type="date"></label>
+      <label>How many people?<input name="count" type="number" min="1" inputmode="numeric" placeholder="12"></label>
+      <label>Gluten free?
+        <select name="gf"><option>No</option><option>Yes, all of it</option><option>Some of it</option></select>
+      </label>
+      <label class="full">Details<textarea name="details" placeholder="Flavors, colors, message on the cake, pickup time"></textarea></label>
+      <button class="pill pill-ink" type="submit">Text this request</button>
+      <p class="fine">Opens your texting app with a message to (308) 224-4302. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Full Circle Bakery Cafe</div>
+        <p>Full service bakery and cafe in Kearney, Nebraska. Pastries, pies, breakfast and lunch, with gluten free treats.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>3324 2nd Ave<br>Kearney, NE 68847</p>
+        <p>Tue to Fri 6:00 AM to 1:30 PM<br>Sat 6:00 AM to 12:00 PM</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13082244302">(308) 224-4302</a></li>
+          <li><a href="mailto:fullcirclebakerycafe@gmail.com">fullcirclebakerycafe@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/p/Full-Circle-Bakery-Cafe-100065230772865/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.google.com/maps/search/Full+Circle+Bakery+Cafe+Kearney+NE" target="_blank" rel="noopener">Google Maps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#orders">Custom orders</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#order">Order request</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>&copy; 2026 Full Circle Bakery Cafe, Kearney, NE</span>
+      <span>Preview built by Diland for Full Circle Bakery Cafe. Some details are sample content.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="pv" id="pv" role="note">
+  <span>Preview built by Diland for Full Circle Bakery Cafe. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note">&times;</button>
+</div>
+
+<script type="module">
+function fluidSimulation(canvas) {
+    canvas.width = canvas.clientWidth;
+    canvas.height = canvas.clientHeight;
+
+    let config = {
+        SIM_RESOLUTION: 200,
+        DYE_RESOLUTION: 512,
+        DENSITY_DISSIPATION: 0.972, // soft trails: cream and honey linger, then melt away
+        VELOCITY_DISSIPATION: 0.97,  // slow, syrupy motion
+        PRESSURE_DISSIPATION: 0.8,
+        PRESSURE_ITERATIONS: 20,
+        CURL: 22,                   // gentle swirls, like cinnamon folded into dough
+        SPLAT_RADIUS: 0.3,          // wide, soft ribbons of colour
+        SHADING: true,
+        COLORFUL: true,
+        PAUSED: false,
+        BACK_COLOR: { r: 33, g: 21, b: 13 }, // dark roast brown base
+        TRANSPARENT: false,
+        BLOOM: false,
+        BLOOM_ITERATIONS: 8,
+        BLOOM_RESOLUTION: 256,
+        BLOOM_INTENSITY: 0.8,
+        BLOOM_THRESHOLD: 0.8,
+        BLOOM_SOFT_KNEE: 0.7
+    }
+
+    function pointerPrototype() {
+        this.id = -1;
+        this.x = 0;
+        this.y = 0;
+        this.dx = 0;
+        this.dy = 0;
+        this.down = false;
+        this.moved = false;
+        this.color = [30, 0, 300];
+    }
+
+    let pointers = [];
+    let splatStack = [];
+    let bloomFramebuffers = [];
+    pointers.push(new pointerPrototype());
+
+    const { gl, ext } = getWebGLContext(canvas);
+
+    if (isMobile())
+        config.SHADING = false;
+    if (!ext.supportLinearFiltering) {
+        config.SHADING = false;
+        config.BLOOM = false;
+    }
+
+    function getWebGLContext(canvas) {
+        const params = { alpha: true, depth: false, stencil: false, antialias: false, preserveDrawingBuffer: false };
+
+        let gl = canvas.getContext('webgl2', params);
+        const isWebGL2 = !!gl;
+        if (!isWebGL2)
+            gl = canvas.getContext('webgl', params) || canvas.getContext('experimental-webgl', params);
+
+        let halfFloat;
+        let supportLinearFiltering;
+        if (isWebGL2) {
+            gl.getExtension('EXT_color_buffer_float');
+            supportLinearFiltering = gl.getExtension('OES_texture_float_linear');
+        } else {
+            halfFloat = gl.getExtension('OES_texture_half_float');
+            supportLinearFiltering = gl.getExtension('OES_texture_half_float_linear');
+        }
+
+        gl.clearColor(0.0, 0.0, 0.0, 1.0);
+
+        const halfFloatTexType = isWebGL2 ? gl.HALF_FLOAT : halfFloat.HALF_FLOAT_OES;
+        let formatRGBA;
+        let formatRG;
+        let formatR;
+
+        if (isWebGL2) {
+            formatRGBA = getSupportedFormat(gl, gl.RGBA16F, gl.RGBA, halfFloatTexType);
+            formatRG = getSupportedFormat(gl, gl.RG16F, gl.RG, halfFloatTexType);
+            formatR = getSupportedFormat(gl, gl.R16F, gl.RED, halfFloatTexType);
+        }
+        else {
+            formatRGBA = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+            formatRG = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+            formatR = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
+        }
+
+        return {
+            gl,
+            ext: {
+                formatRGBA,
+                formatRG,
+                formatR,
+                halfFloatTexType,
+                supportLinearFiltering
+            }
+        };
+    }
+
+    function getSupportedFormat(gl, internalFormat, format, type) {
+        if (!supportRenderTextureFormat(gl, internalFormat, format, type)) {
+            switch (internalFormat) {
+                case gl.R16F:
+                    return getSupportedFormat(gl, gl.RG16F, gl.RG, type);
+                case gl.RG16F:
+                    return getSupportedFormat(gl, gl.RGBA16F, gl.RGBA, type);
+                default:
+                    return null;
+            }
+        }
+
+        return {
+            internalFormat,
+            format
+        }
+    }
+
+    function supportRenderTextureFormat(gl, internalFormat, format, type) {
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, internalFormat, 4, 4, 0, format, type, null);
+
+        let fbo = gl.createFramebuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+
+        const status = gl.checkFramebufferStatus(gl.FRAMEBUFFER);
+        if (status != gl.FRAMEBUFFER_COMPLETE)
+            return false;
+        return true;
+    }
+
+    function clamp01(input) {
+        return Math.min(Math.max(input, 0), 1);
+    }
+
+    function isMobile() {
+        return /Mobi|Android/i.test(navigator.userAgent);
+    }
+
+    class GLProgram {
+        constructor(vertexShader, fragmentShader) {
+            this.uniforms = {};
+            this.program = gl.createProgram();
+
+            gl.attachShader(this.program, vertexShader);
+            gl.attachShader(this.program, fragmentShader);
+            gl.linkProgram(this.program);
+
+            if (!gl.getProgramParameter(this.program, gl.LINK_STATUS))
+                throw gl.getProgramInfoLog(this.program);
+
+            const uniformCount = gl.getProgramParameter(this.program, gl.ACTIVE_UNIFORMS);
+            for (let i = 0; i < uniformCount; i++) {
+                const uniformName = gl.getActiveUniform(this.program, i).name;
+                this.uniforms[uniformName] = gl.getUniformLocation(this.program, uniformName);
+            }
+        }
+
+        bind() {
+            gl.useProgram(this.program);
+        }
+    }
+
+    function compileShader(type, source) {
+        const shader = gl.createShader(type);
+        gl.shaderSource(shader, source);
+        gl.compileShader(shader);
+
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS))
+            throw gl.getShaderInfoLog(shader);
+
+        return shader;
+    };
+
+    const baseVertexShader = compileShader(gl.VERTEX_SHADER, `
+        precision highp float;
+        attribute vec2 aPosition;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform vec2 texelSize;
+        void main () {
+            vUv = aPosition * 0.5 + 0.5;
+            vL = vUv - vec2(texelSize.x, 0.0);
+            vR = vUv + vec2(texelSize.x, 0.0);
+            vT = vUv + vec2(0.0, texelSize.y);
+            vB = vUv - vec2(0.0, texelSize.y);
+            gl_Position = vec4(aPosition, 0.0, 1.0);
+        }
+    `);
+
+    const clearShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform float value;
+        void main () {
+            gl_FragColor = value * texture2D(uTexture, vUv);
+        }
+    `);
+
+    const colorShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        uniform vec4 color;
+        void main () {
+            gl_FragColor = color;
+        }
+    `);
+
+    const backgroundShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform float aspectRatio;
+        #define SCALE 25.0
+        void main () {
+            vec2 uv = floor(vUv * SCALE * vec2(aspectRatio, 1.0));
+            float v = mod(uv.x + uv.y, 2.0);
+            v = v * 0.1 + 0.8;
+            gl_FragColor = vec4(vec3(v), 1.0);
+        }
+    `);
+
+    const displayShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        void main () {
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayBloomShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform sampler2D uBloom;
+        uniform sampler2D uDithering;
+        uniform vec2 ditherScale;
+        void main () {
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            vec3 bloom = texture2D(uBloom, vUv).rgb;
+            vec3 noise = texture2D(uDithering, vUv * ditherScale).rgb;
+            noise = noise * 2.0 - 1.0;
+            bloom += noise / 800.0;
+            bloom = pow(bloom.rgb, vec3(1.0 / 2.2));
+            C += bloom;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayShadingShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform vec2 texelSize;
+        void main () {
+            vec3 L = texture2D(uTexture, vL).rgb;
+            vec3 R = texture2D(uTexture, vR).rgb;
+            vec3 T = texture2D(uTexture, vT).rgb;
+            vec3 B = texture2D(uTexture, vB).rgb;
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float dx = length(R) - length(L);
+            float dy = length(T) - length(B);
+            vec3 n = normalize(vec3(dx, dy, length(texelSize)));
+            vec3 l = vec3(0.0, 0.0, 1.0);
+            float diffuse = clamp(dot(n, l) + 0.7, 0.7, 1.0);
+            C.rgb *= diffuse;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const displayBloomShadingShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform sampler2D uBloom;
+        uniform sampler2D uDithering;
+        uniform vec2 ditherScale;
+        uniform vec2 texelSize;
+        void main () {
+            vec3 L = texture2D(uTexture, vL).rgb;
+            vec3 R = texture2D(uTexture, vR).rgb;
+            vec3 T = texture2D(uTexture, vT).rgb;
+            vec3 B = texture2D(uTexture, vB).rgb;
+            vec3 C = texture2D(uTexture, vUv).rgb;
+            float dx = length(R) - length(L);
+            float dy = length(T) - length(B);
+            vec3 n = normalize(vec3(dx, dy, length(texelSize)));
+            vec3 l = vec3(0.0, 0.0, 1.0);
+            float diffuse = clamp(dot(n, l) + 0.7, 0.7, 1.0);
+            C *= diffuse;
+            vec3 bloom = texture2D(uBloom, vUv).rgb;
+            vec3 noise = texture2D(uDithering, vUv * ditherScale).rgb;
+            noise = noise * 2.0 - 1.0;
+            bloom += noise / 800.0;
+            bloom = pow(bloom.rgb, vec3(1.0 / 2.2));
+            C += bloom;
+            float a = max(C.r, max(C.g, C.b));
+            gl_FragColor = vec4(C, a);
+        }
+    `);
+
+    const bloomPrefilterShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTexture;
+        uniform vec3 curve;
+        uniform float threshold;
+        void main () {
+            vec3 c = texture2D(uTexture, vUv).rgb;
+            float br = max(c.r, max(c.g, c.b));
+            float rq = clamp(br - curve.x, 0.0, curve.y);
+            rq = curve.z * rq * rq;
+            c *= max(rq, br - threshold) / max(br, 0.0001);
+            gl_FragColor = vec4(c, 0.0);
+        }
+    `);
+
+    const bloomBlurShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        void main () {
+            vec4 sum = vec4(0.0);
+            sum += texture2D(uTexture, vL);
+            sum += texture2D(uTexture, vR);
+            sum += texture2D(uTexture, vT);
+            sum += texture2D(uTexture, vB);
+            sum *= 0.25;
+            gl_FragColor = sum;
+        }
+    `);
+
+    const bloomFinalShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uTexture;
+        uniform float intensity;
+        void main () {
+            vec4 sum = vec4(0.0);
+            sum += texture2D(uTexture, vL);
+            sum += texture2D(uTexture, vR);
+            sum += texture2D(uTexture, vT);
+            sum += texture2D(uTexture, vB);
+            sum *= 0.25;
+            gl_FragColor = sum * intensity;
+        }
+    `);
+
+    const splatShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uTarget;
+        uniform float aspectRatio;
+        uniform vec3 color;
+        uniform vec2 point;
+        uniform float radius;
+        void main () {
+            vec2 p = vUv - point.xy;
+            p.x *= aspectRatio;
+            vec3 splat = exp(-dot(p, p) / radius) * color;
+            vec3 base = texture2D(uTarget, vUv).xyz;
+            gl_FragColor = vec4(base + splat, 1.0);
+        }
+    `);
+
+    const advectionManualFilteringShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uSource;
+        uniform vec2 texelSize;
+        uniform vec2 dyeTexelSize;
+        uniform float dt;
+        uniform float dissipation;
+        vec4 bilerp (sampler2D sam, vec2 uv, vec2 tsize) {
+            vec2 st = uv / tsize - 0.5;
+            vec2 iuv = floor(st);
+            vec2 fuv = fract(st);
+            vec4 a = texture2D(sam, (iuv + vec2(0.5, 0.5)) * tsize);
+            vec4 b = texture2D(sam, (iuv + vec2(1.5, 0.5)) * tsize);
+            vec4 c = texture2D(sam, (iuv + vec2(0.5, 1.5)) * tsize);
+            vec4 d = texture2D(sam, (iuv + vec2(1.5, 1.5)) * tsize);
+            return mix(mix(a, b, fuv.x), mix(c, d, fuv.x), fuv.y);
+        }
+        void main () {
+            vec2 coord = vUv - dt * bilerp(uVelocity, vUv, texelSize).xy * texelSize;
+            gl_FragColor = dissipation * bilerp(uSource, coord, dyeTexelSize);
+            gl_FragColor.a = 1.0;
+        }
+    `);
+
+    const advectionShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uSource;
+        uniform vec2 texelSize;
+        uniform float dt;
+        uniform float dissipation;
+        void main () {
+            vec2 coord = vUv - dt * texture2D(uVelocity, vUv).xy * texelSize;
+            gl_FragColor = dissipation * texture2D(uSource, coord);
+            gl_FragColor.a = 1.0;
+        }
+    `);
+
+    const divergenceShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uVelocity;
+        void main () {
+            float L = texture2D(uVelocity, vL).x;
+            float R = texture2D(uVelocity, vR).x;
+            float T = texture2D(uVelocity, vT).y;
+            float B = texture2D(uVelocity, vB).y;
+            vec2 C = texture2D(uVelocity, vUv).xy;
+            if (vL.x < 0.0) { L = -C.x; }
+            if (vR.x > 1.0) { R = -C.x; }
+            if (vT.y > 1.0) { T = -C.y; }
+            if (vB.y < 0.0) { B = -C.y; }
+            float div = 0.5 * (R - L + T - B);
+            gl_FragColor = vec4(div, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const curlShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uVelocity;
+        void main () {
+            float L = texture2D(uVelocity, vL).y;
+            float R = texture2D(uVelocity, vR).y;
+            float T = texture2D(uVelocity, vT).x;
+            float B = texture2D(uVelocity, vB).x;
+            float vorticity = R - L - T + B;
+            gl_FragColor = vec4(0.5 * vorticity, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const vorticityShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision highp float;
+        precision highp sampler2D;
+        varying vec2 vUv;
+        varying vec2 vL;
+        varying vec2 vR;
+        varying vec2 vT;
+        varying vec2 vB;
+        uniform sampler2D uVelocity;
+        uniform sampler2D uCurl;
+        uniform float curl;
+        uniform float dt;
+        void main () {
+            float L = texture2D(uCurl, vL).x;
+            float R = texture2D(uCurl, vR).x;
+            float T = texture2D(uCurl, vT).x;
+            float B = texture2D(uCurl, vB).x;
+            float C = texture2D(uCurl, vUv).x;
+            vec2 force = 0.5 * vec2(abs(T) - abs(B), abs(R) - abs(L));
+            force /= length(force) + 0.0001;
+            force *= curl * C;
+            force.y *= -1.0;
+            vec2 vel = texture2D(uVelocity, vUv).xy;
+            gl_FragColor = vec4(vel + force * dt, 0.0, 1.0);
+        }
+    `);
+
+    const pressureShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uPressure;
+        uniform sampler2D uDivergence;
+        vec2 boundary (vec2 uv) {
+            return uv;
+        }
+        void main () {
+            float L = texture2D(uPressure, boundary(vL)).x;
+            float R = texture2D(uPressure, boundary(vR)).x;
+            float T = texture2D(uPressure, boundary(vT)).x;
+            float B = texture2D(uPressure, boundary(vB)).x;
+            float C = texture2D(uPressure, vUv).x;
+            float divergence = texture2D(uDivergence, vUv).x;
+            float pressure = (L + R + B + T - divergence) * 0.25;
+            gl_FragColor = vec4(pressure, 0.0, 0.0, 1.0);
+        }
+    `);
+
+    const gradientSubtractShader = compileShader(gl.FRAGMENT_SHADER, `
+        precision mediump float;
+        precision mediump sampler2D;
+        varying highp vec2 vUv;
+        varying highp vec2 vL;
+        varying highp vec2 vR;
+        varying highp vec2 vT;
+        varying highp vec2 vB;
+        uniform sampler2D uPressure;
+        uniform sampler2D uVelocity;
+        vec2 boundary (vec2 uv) {
+            return uv;
+        }
+        void main () {
+            float L = texture2D(uPressure, boundary(vL)).x;
+            float R = texture2D(uPressure, boundary(vR)).x;
+            float T = texture2D(uPressure, boundary(vT)).x;
+            float B = texture2D(uPressure, boundary(vB)).x;
+            vec2 velocity = texture2D(uVelocity, vUv).xy;
+            velocity.xy -= vec2(R - L, T - B);
+            gl_FragColor = vec4(velocity, 0.0, 1.0);
+        }
+    `);
+
+    const blit = (() => {
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, -1, 1, 1, 1, 1, -1]), gl.STATIC_DRAW);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array([0, 1, 2, 0, 2, 3]), gl.STATIC_DRAW);
+        gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+        gl.enableVertexAttribArray(0);
+
+        return (destination) => {
+            gl.bindFramebuffer(gl.FRAMEBUFFER, destination);
+            gl.drawElements(gl.TRIANGLES, 6, gl.UNSIGNED_SHORT, 0);
+        }
+    })();
+
+    let simWidth;
+    let simHeight;
+    let dyeWidth;
+    let dyeHeight;
+    let density;
+    let velocity;
+    let divergence;
+    let curl;
+    let pressure;
+    let bloom;
+
+    let ditheringTexture = createNoiseTexture(256);
+
+    const clearProgram = new GLProgram(baseVertexShader, clearShader);
+    const colorProgram = new GLProgram(baseVertexShader, colorShader);
+    const backgroundProgram = new GLProgram(baseVertexShader, backgroundShader);
+    const displayProgram = new GLProgram(baseVertexShader, displayShader);
+    const displayBloomProgram = new GLProgram(baseVertexShader, displayBloomShader);
+    const displayShadingProgram = new GLProgram(baseVertexShader, displayShadingShader);
+    const displayBloomShadingProgram = new GLProgram(baseVertexShader, displayBloomShadingShader);
+    const bloomPrefilterProgram = new GLProgram(baseVertexShader, bloomPrefilterShader);
+    const bloomBlurProgram = new GLProgram(baseVertexShader, bloomBlurShader);
+    const bloomFinalProgram = new GLProgram(baseVertexShader, bloomFinalShader);
+    const splatProgram = new GLProgram(baseVertexShader, splatShader);
+    const advectionProgram = new GLProgram(baseVertexShader, ext.supportLinearFiltering ? advectionShader : advectionManualFilteringShader);
+    const divergenceProgram = new GLProgram(baseVertexShader, divergenceShader);
+    const curlProgram = new GLProgram(baseVertexShader, curlShader);
+    const vorticityProgram = new GLProgram(baseVertexShader, vorticityShader);
+    const pressureProgram = new GLProgram(baseVertexShader, pressureShader);
+    const gradienSubtractProgram = new GLProgram(baseVertexShader, gradientSubtractShader);
+
+    function initFramebuffers() {
+        let simRes = getResolution(config.SIM_RESOLUTION);
+        let dyeRes = getResolution(config.DYE_RESOLUTION);
+
+        simWidth = simRes.width;
+        simHeight = simRes.height;
+        dyeWidth = dyeRes.width;
+        dyeHeight = dyeRes.height;
+
+        const texType = ext.halfFloatTexType;
+        const rgba = ext.formatRGBA;
+        const rg = ext.formatRG;
+        const r = ext.formatR;
+        const filtering = ext.supportLinearFiltering ? gl.LINEAR : gl.NEAREST;
+
+        if (density == null)
+            density = createDoubleFBO(dyeWidth, dyeHeight, rgba.internalFormat, rgba.format, texType, filtering);
+        else
+            density = resizeDoubleFBO(density, dyeWidth, dyeHeight, rgba.internalFormat, rgba.format, texType, filtering);
+
+        if (velocity == null)
+            velocity = createDoubleFBO(simWidth, simHeight, rg.internalFormat, rg.format, texType, filtering);
+        else
+            velocity = resizeDoubleFBO(velocity, simWidth, simHeight, rg.internalFormat, rg.format, texType, filtering);
+
+        divergence = createFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+        curl = createFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+        pressure = createDoubleFBO(simWidth, simHeight, r.internalFormat, r.format, texType, gl.NEAREST);
+
+        initBloomFramebuffers();
+    }
+
+    function initBloomFramebuffers() {
+        let res = getResolution(config.BLOOM_RESOLUTION);
+
+        const texType = ext.halfFloatTexType;
+        const rgba = ext.formatRGBA;
+        const filtering = ext.supportLinearFiltering ? gl.LINEAR : gl.NEAREST;
+
+        bloom = createFBO(res.width, res.height, rgba.internalFormat, rgba.format, texType, filtering);
+
+        bloomFramebuffers.length = 0;
+        for (let i = 0; i < config.BLOOM_ITERATIONS; i++) {
+            let width = res.width >> (i + 1);
+            let height = res.height >> (i + 1);
+
+            if (width < 2 || height < 2) break;
+
+            let fbo = createFBO(width, height, rgba.internalFormat, rgba.format, texType, filtering);
+            bloomFramebuffers.push(fbo);
+        }
+    }
+
+    function createFBO(w, h, internalFormat, format, type, param) {
+        gl.activeTexture(gl.TEXTURE0);
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, param);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, param);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texImage2D(gl.TEXTURE_2D, 0, internalFormat, w, h, 0, format, type, null);
+
+        let fbo = gl.createFramebuffer();
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+        gl.viewport(0, 0, w, h);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+
+        return {
+            texture,
+            fbo,
+            width: w,
+            height: h,
+            attach(id) {
+                gl.activeTexture(gl.TEXTURE0 + id);
+                gl.bindTexture(gl.TEXTURE_2D, texture);
+                return id;
+            }
+        };
+    }
+
+    function createDoubleFBO(w, h, internalFormat, format, type, param) {
+        let fbo1 = createFBO(w, h, internalFormat, format, type, param);
+        let fbo2 = createFBO(w, h, internalFormat, format, type, param);
+
+        return {
+            get read() { return fbo1; },
+            set read(value) { fbo1 = value; },
+            get write() { return fbo2; },
+            set write(value) { fbo2 = value; },
+            swap() {
+                let temp = fbo1;
+                fbo1 = fbo2;
+                fbo2 = temp;
+            }
+        }
+    }
+
+    function resizeFBO(target, w, h, internalFormat, format, type, param) {
+        let newFBO = createFBO(w, h, internalFormat, format, type, param);
+        clearProgram.bind();
+        gl.uniform1i(clearProgram.uniforms.uTexture, target.attach(0));
+        gl.uniform1f(clearProgram.uniforms.value, 1);
+        blit(newFBO.fbo);
+        return newFBO;
+    }
+
+    function resizeDoubleFBO(target, w, h, internalFormat, format, type, param) {
+        target.read = resizeFBO(target.read, w, h, internalFormat, format, type, param);
+        target.write = createFBO(w, h, internalFormat, format, type, param);
+        return target;
+    }
+
+    // Procedural noise for dithering (replaces the external LDR texture).
+    function createNoiseTexture(size) {
+        const data = new Uint8Array(size * size * 3);
+        for (let i = 0; i < data.length; i++)
+            data[i] = Math.floor(Math.random() * 256);
+        let texture = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, size, size, 0, gl.RGB, gl.UNSIGNED_BYTE, data);
+        return {
+            texture,
+            width: size,
+            height: size,
+            attach(id) {
+                gl.activeTexture(gl.TEXTURE0 + id);
+                gl.bindTexture(gl.TEXTURE_2D, texture);
+                return id;
+            }
+        };
+    }
+
+    initFramebuffers();
+    // Strong entrance: a dense burst plus several rapid follow-up waves
+    // (drained one-per-frame by input() via splatStack).
+    multipleSplats(14);
+    for (let i = 0; i < 4; i++)
+        splatStack.push(3 + parseInt(Math.random() * 4));
+
+    let lastColorChangeTime = Date.now();
+    let virtualSeeded = false;
+    let orbitAngle = 0;
+    let vPrevX = 0, vPrevY = 0;
+    let virtualColor = null;
+    let lastVColorTime = 0;
+    const engineStart = Date.now();
+    const ORBIT_RADIUS = 300;      // px : the auto-cursor circles the centre at this radius
+    const ORBIT_SPEED = 0.008;     // rad/frame (~13 s per loop, slow warm drift)
+    const ORBIT_START_DELAY = 700; // ms after load before the auto-cursor begins (burst plays first)
+
+    let rafHandle = 0;
+    let destroyed = false;
+
+    update();
+
+    function update() {
+        if (destroyed) return;
+        resizeCanvas();
+        driveVirtualPointer();
+        if (canvas.dataset.paused === '1') { rafHandle = requestAnimationFrame(update); return; }
+        input();
+        if (!config.PAUSED)
+            step(0.016);
+        render(null);
+        rafHandle = requestAnimationFrame(update);
+    }
+
+    // An invisible auto-cursor orbits the centre FOREVER, independent of the real
+    // pointer, splatting bright ink along a gently breathing orbit. Starts a beat
+    // after load so the burst plays first.
+    function driveVirtualPointer() {
+        if (Date.now() - engineStart < ORBIT_START_DELAY)
+            return;
+        const cx = canvas.width / 2;
+        const cy = canvas.height / 2;
+        const base = Math.min(ORBIT_RADIUS, canvas.width * 0.35, canvas.height * 0.35);
+        const r = base * (0.72 + 0.28 * Math.sin(orbitAngle * 0.37));
+        orbitAngle += ORBIT_SPEED;
+        const x = cx + Math.cos(orbitAngle) * r;
+        const y = cy + Math.sin(orbitAngle) * r;
+        if (!virtualSeeded) {
+            virtualSeeded = true;
+            vPrevX = x;
+            vPrevY = y;
+            return;
+        }
+        if (!virtualColor || Date.now() - lastVColorTime > 120) {
+            virtualColor = generateColor();
+            virtualColor.r *= 0.85;
+            virtualColor.g *= 0.85;
+            virtualColor.b *= 0.85;
+            lastVColorTime = Date.now();
+        }
+        const dx = (x - vPrevX) * 6.0;
+        const dy = (y - vPrevY) * 6.0;
+        vPrevX = x;
+        vPrevY = y;
+        splat(x, y, dx, dy, virtualColor);
+    }
+
+    function input() {
+        if (splatStack.length > 0)
+            multipleSplats(splatStack.pop());
+
+        for (let i = 0; i < pointers.length; i++) {
+            const p = pointers[i];
+            if (p.moved) {
+                splat(p.x, p.y, p.dx, p.dy, p.color);
+                p.moved = false;
+            }
+        }
+
+        if (!config.COLORFUL)
+            return;
+
+        if (lastColorChangeTime + 100 < Date.now()) {
+            lastColorChangeTime = Date.now();
+            for (let i = 0; i < pointers.length; i++) {
+                const p = pointers[i];
+                p.color = generateColor();
+            }
+        }
+    }
+
+    function step(dt) {
+        gl.disable(gl.BLEND);
+        gl.viewport(0, 0, simWidth, simHeight);
+
+        curlProgram.bind();
+        gl.uniform2f(curlProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(curlProgram.uniforms.uVelocity, velocity.read.attach(0));
+        blit(curl.fbo);
+
+        vorticityProgram.bind();
+        gl.uniform2f(vorticityProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(vorticityProgram.uniforms.uVelocity, velocity.read.attach(0));
+        gl.uniform1i(vorticityProgram.uniforms.uCurl, curl.attach(1));
+        gl.uniform1f(vorticityProgram.uniforms.curl, config.CURL);
+        gl.uniform1f(vorticityProgram.uniforms.dt, dt);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        divergenceProgram.bind();
+        gl.uniform2f(divergenceProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(divergenceProgram.uniforms.uVelocity, velocity.read.attach(0));
+        blit(divergence.fbo);
+
+        clearProgram.bind();
+        gl.uniform1i(clearProgram.uniforms.uTexture, pressure.read.attach(0));
+        gl.uniform1f(clearProgram.uniforms.value, config.PRESSURE_DISSIPATION);
+        blit(pressure.write.fbo);
+        pressure.swap();
+
+        pressureProgram.bind();
+        gl.uniform2f(pressureProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(pressureProgram.uniforms.uDivergence, divergence.attach(0));
+        for (let i = 0; i < config.PRESSURE_ITERATIONS; i++) {
+            gl.uniform1i(pressureProgram.uniforms.uPressure, pressure.read.attach(1));
+            blit(pressure.write.fbo);
+            pressure.swap();
+        }
+
+        gradienSubtractProgram.bind();
+        gl.uniform2f(gradienSubtractProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        gl.uniform1i(gradienSubtractProgram.uniforms.uPressure, pressure.read.attach(0));
+        gl.uniform1i(gradienSubtractProgram.uniforms.uVelocity, velocity.read.attach(1));
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        advectionProgram.bind();
+        gl.uniform2f(advectionProgram.uniforms.texelSize, 1.0 / simWidth, 1.0 / simHeight);
+        if (!ext.supportLinearFiltering)
+            gl.uniform2f(advectionProgram.uniforms.dyeTexelSize, 1.0 / simWidth, 1.0 / simHeight);
+        let velocityId = velocity.read.attach(0);
+        gl.uniform1i(advectionProgram.uniforms.uVelocity, velocityId);
+        gl.uniform1i(advectionProgram.uniforms.uSource, velocityId);
+        gl.uniform1f(advectionProgram.uniforms.dt, dt);
+        gl.uniform1f(advectionProgram.uniforms.dissipation, config.VELOCITY_DISSIPATION);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        gl.viewport(0, 0, dyeWidth, dyeHeight);
+
+        if (!ext.supportLinearFiltering)
+            gl.uniform2f(advectionProgram.uniforms.dyeTexelSize, 1.0 / dyeWidth, 1.0 / dyeHeight);
+        gl.uniform1i(advectionProgram.uniforms.uVelocity, velocity.read.attach(0));
+        gl.uniform1i(advectionProgram.uniforms.uSource, density.read.attach(1));
+        gl.uniform1f(advectionProgram.uniforms.dissipation, config.DENSITY_DISSIPATION);
+        blit(density.write.fbo);
+        density.swap();
+    }
+
+    function render(target) {
+        if (config.BLOOM)
+            applyBloom(density.read, bloom);
+
+        if (target == null || !config.TRANSPARENT) {
+            gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+            gl.enable(gl.BLEND);
+        }
+        else {
+            gl.disable(gl.BLEND);
+        }
+
+        let width = target == null ? gl.drawingBufferWidth : dyeWidth;
+        let height = target == null ? gl.drawingBufferHeight : dyeHeight;
+
+        gl.viewport(0, 0, width, height);
+
+        if (!config.TRANSPARENT) {
+            colorProgram.bind();
+            let bc = config.BACK_COLOR;
+            gl.uniform4f(colorProgram.uniforms.color, bc.r / 255, bc.g / 255, bc.b / 255, 1);
+            blit(target);
+        }
+
+        if (target == null && config.TRANSPARENT) {
+            backgroundProgram.bind();
+            gl.uniform1f(backgroundProgram.uniforms.aspectRatio, canvas.width / canvas.height);
+            blit(null);
+        }
+
+        if (config.SHADING) {
+            let program = config.BLOOM ? displayBloomShadingProgram : displayShadingProgram;
+            program.bind();
+            gl.uniform2f(program.uniforms.texelSize, 1.0 / width, 1.0 / height);
+            gl.uniform1i(program.uniforms.uTexture, density.read.attach(0));
+            if (config.BLOOM) {
+                gl.uniform1i(program.uniforms.uBloom, bloom.attach(1));
+                gl.uniform1i(program.uniforms.uDithering, ditheringTexture.attach(2));
+                let scale = getTextureScale(ditheringTexture, width, height);
+                gl.uniform2f(program.uniforms.ditherScale, scale.x, scale.y);
+            }
+        }
+        else {
+            let program = config.BLOOM ? displayBloomProgram : displayProgram;
+            program.bind();
+            gl.uniform1i(program.uniforms.uTexture, density.read.attach(0));
+            if (config.BLOOM) {
+                gl.uniform1i(program.uniforms.uBloom, bloom.attach(1));
+                gl.uniform1i(program.uniforms.uDithering, ditheringTexture.attach(2));
+                let scale = getTextureScale(ditheringTexture, width, height);
+                gl.uniform2f(program.uniforms.ditherScale, scale.x, scale.y);
+            }
+        }
+
+        blit(target);
+    }
+
+    function applyBloom(source, destination) {
+        if (bloomFramebuffers.length < 2)
+            return;
+
+        let last = destination;
+
+        gl.disable(gl.BLEND);
+        bloomPrefilterProgram.bind();
+        let knee = config.BLOOM_THRESHOLD * config.BLOOM_SOFT_KNEE + 0.0001;
+        let curve0 = config.BLOOM_THRESHOLD - knee;
+        let curve1 = knee * 2;
+        let curve2 = 0.25 / knee;
+        gl.uniform3f(bloomPrefilterProgram.uniforms.curve, curve0, curve1, curve2);
+        gl.uniform1f(bloomPrefilterProgram.uniforms.threshold, config.BLOOM_THRESHOLD);
+        gl.uniform1i(bloomPrefilterProgram.uniforms.uTexture, source.attach(0));
+        gl.viewport(0, 0, last.width, last.height);
+        blit(last.fbo);
+
+        bloomBlurProgram.bind();
+        for (let i = 0; i < bloomFramebuffers.length; i++) {
+            let dest = bloomFramebuffers[i];
+            gl.uniform2f(bloomBlurProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+            gl.uniform1i(bloomBlurProgram.uniforms.uTexture, last.attach(0));
+            gl.viewport(0, 0, dest.width, dest.height);
+            blit(dest.fbo);
+            last = dest;
+        }
+
+        gl.blendFunc(gl.ONE, gl.ONE);
+        gl.enable(gl.BLEND);
+
+        for (let i = bloomFramebuffers.length - 2; i >= 0; i--) {
+            let baseTex = bloomFramebuffers[i];
+            gl.uniform2f(bloomBlurProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+            gl.uniform1i(bloomBlurProgram.uniforms.uTexture, last.attach(0));
+            gl.viewport(0, 0, baseTex.width, baseTex.height);
+            blit(baseTex.fbo);
+            last = baseTex;
+        }
+
+        gl.disable(gl.BLEND);
+        bloomFinalProgram.bind();
+        gl.uniform2f(bloomFinalProgram.uniforms.texelSize, 1.0 / last.width, 1.0 / last.height);
+        gl.uniform1i(bloomFinalProgram.uniforms.uTexture, last.attach(0));
+        gl.uniform1f(bloomFinalProgram.uniforms.intensity, config.BLOOM_INTENSITY);
+        gl.viewport(0, 0, destination.width, destination.height);
+        blit(destination.fbo);
+    }
+
+    function splat(x, y, dx, dy, color) {
+        gl.viewport(0, 0, simWidth, simHeight);
+        splatProgram.bind();
+        gl.uniform1i(splatProgram.uniforms.uTarget, velocity.read.attach(0));
+        gl.uniform1f(splatProgram.uniforms.aspectRatio, canvas.width / canvas.height);
+        gl.uniform2f(splatProgram.uniforms.point, x / canvas.width, 1.0 - y / canvas.height);
+        gl.uniform3f(splatProgram.uniforms.color, dx, -dy, 1.0);
+        gl.uniform1f(splatProgram.uniforms.radius, config.SPLAT_RADIUS / 100.0);
+        blit(velocity.write.fbo);
+        velocity.swap();
+
+        gl.viewport(0, 0, dyeWidth, dyeHeight);
+        gl.uniform1i(splatProgram.uniforms.uTarget, density.read.attach(0));
+        gl.uniform3f(splatProgram.uniforms.color, color.r, color.g, color.b);
+        blit(density.write.fbo);
+        density.swap();
+    }
+
+    function multipleSplats(amount) {
+        for (let i = 0; i < amount; i++) {
+            const color = generateColor();
+            color.r *= 3.0;
+            color.g *= 3.0;
+            color.b *= 3.0;
+            const x = canvas.width * Math.random();
+            const y = canvas.height * Math.random();
+            const dx = 560 * (Math.random() - 0.5);
+            const dy = 560 * (Math.random() - 0.5);
+            splat(x, y, dx, dy, color);
+        }
+    }
+
+    function resizeCanvas() {
+        if (canvas.width != canvas.clientWidth || canvas.height != canvas.clientHeight) {
+            canvas.width = canvas.clientWidth;
+            canvas.height = canvas.clientHeight;
+            initFramebuffers();
+        }
+    }
+
+    // The canvas renders BEHIND page content, so pointer data is read from window
+    // events and mapped into canvas space via its bounding rect. Listeners are
+    // passive and never preventDefault, so page scroll is untouched.
+    function pointerPos(clientX, clientY) {
+        const rect = canvas.getBoundingClientRect();
+        return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+
+    const teardown = [];
+    function on(target, type, handler, opts) {
+        target.addEventListener(type, handler, opts);
+        teardown.push(() => target.removeEventListener(type, handler, opts));
+    }
+
+    on(window, 'mousemove', e => {
+        const { x, y } = pointerPos(e.clientX, e.clientY);
+        const p = pointers[0];
+        if (!p.everMoved) {
+            p.everMoved = true;
+            p.x = x;
+            p.y = y;
+            p.down = true;
+            return;
+        }
+        p.down = true;
+        p.moved = true;
+        p.dx = (x - p.x) * 5.0;
+        p.dy = (y - p.y) * 5.0;
+        p.x = x;
+        p.y = y;
+        p.color = generateColor();
+    });
+
+    on(window, 'touchmove', e => {
+        const touches = e.targetTouches;
+        for (let i = 0; i < touches.length; i++) {
+            if (i >= pointers.length)
+                pointers.push(new pointerPrototype());
+            const p = pointers[i];
+            const { x, y } = pointerPos(touches[i].clientX, touches[i].clientY);
+            p.down = true;
+            p.moved = p.everMoved === true;
+            p.everMoved = true;
+            p.dx = (x - p.x) * 8.0;
+            p.dy = (y - p.y) * 8.0;
+            p.x = x;
+            p.y = y;
+        }
+    }, { passive: true });
+
+    on(window, 'touchstart', e => {
+        const touches = e.targetTouches;
+        for (let i = 0; i < touches.length; i++) {
+            if (i >= pointers.length)
+                pointers.push(new pointerPrototype());
+            const p = pointers[i];
+            const { x, y } = pointerPos(touches[i].clientX, touches[i].clientY);
+            p.id = touches[i].identifier;
+            p.down = true;
+            p.x = x;
+            p.y = y;
+            p.color = generateColor();
+        }
+    }, { passive: true });
+
+    on(window, 'mouseup', () => {
+        pointers[0].down = false;
+    });
+
+    on(window, 'touchend', e => {
+        const touches = e.changedTouches;
+        for (let i = 0; i < touches.length; i++)
+            for (let j = 0; j < pointers.length; j++)
+                if (touches[i].identifier == pointers[j].id)
+                    pointers[j].down = false;
+    });
+
+    return function destroy() {
+        destroyed = true;
+        if (rafHandle) cancelAnimationFrame(rafHandle);
+        for (const off of teardown) off();
+    };
+
+    function generateColor() {
+        // Bakery palette: sweet cream, honey gold and cinnamon brown, with a
+        // little jitter so the swirls never look flat.
+        const P = [
+            { r: 0.96, g: 0.88, b: 0.72, w: 0.40 }, // sweet cream
+            { r: 0.90, g: 0.62, b: 0.22, w: 0.34 }, // honey gold
+            { r: 0.62, g: 0.32, b: 0.14, w: 0.26 }  // cinnamon
+        ];
+        let t = Math.random(), k = 0;
+        while (k < P.length - 1 && t > P[k].w) { t -= P[k].w; k++; }
+        const j = (0.86 + Math.random() * 0.2) * 0.5;
+        return { r: P[k].r * j, g: P[k].g * j, b: P[k].b * j };
+    }
+
+    function HSVtoRGB(h, s, v) {
+        let r, g, b, i, f, p, q, t;
+        i = Math.floor(h * 6);
+        f = h * 6 - i;
+        p = v * (1 - s);
+        q = v * (1 - f * s);
+        t = v * (1 - (1 - f) * s);
+
+        switch (i % 6) {
+            case 0: r = v, g = t, b = p; break;
+            case 1: r = q, g = v, b = p; break;
+            case 2: r = p, g = v, b = t; break;
+            case 3: r = p, g = q, b = v; break;
+            case 4: r = t, g = p, b = v; break;
+            case 5: r = v, g = p, b = q; break;
+        }
+        return { r, g, b };
+    }
+
+    function getResolution(resolution) {
+        let aspectRatio = gl.drawingBufferWidth / gl.drawingBufferHeight;
+        if (aspectRatio < 1)
+            aspectRatio = 1.0 / aspectRatio;
+
+        let max = Math.round(resolution * aspectRatio);
+        let min = Math.round(resolution);
+
+        if (gl.drawingBufferWidth > gl.drawingBufferHeight)
+            return { width: max, height: min };
+        else
+            return { width: min, height: max };
+    }
+
+    function getTextureScale(texture, width, height) {
+        return { x: width / texture.width, y: height / texture.height };
+    }
+}
+
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+// ---- word split for the hero heading and sub-line
+$$('.split').forEach((el) => {
+  const base = +el.dataset.d || 0, st = +el.dataset.st || 40;
+  let i = 0;
+  const walk = (node) => {
+    Array.from(node.childNodes).forEach((n) => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+          const s = document.createElement('span');
+          s.className = 'w'; s.textContent = part;
+          s.style.transitionDelay = (base + i * st) + 'ms'; i++;
+          frag.appendChild(s);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) { walk(n); }
+    });
+  };
+  walk(el);
+});
+
+// ---- hero stagger on load
+const head = $('.site-head');
+head.dataset.d = 150;
+requestAnimationFrame(() => {
+  $$('.rv-h').forEach((el) => { el.style.transitionDelay = (+el.dataset.d || 0) + 'ms'; el.classList.add('in'); });
+  $$('.w').forEach((w) => w.classList.add('in'));
+  setTimeout(() => { $$('.rv-h').forEach((el) => { el.style.transitionDelay = '0ms'; }); }, 2600);
+});
+
+// ---- section reveals
+const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => {
+  es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 }) : null;
+$$('.rv').forEach((el) => io ? io.observe(el) : el.classList.add('in'));
+
+// ---- solid header once past the hero
+const hero = $('#hero');
+const onScroll = () => { head.classList.toggle('solid', window.scrollY > Math.min(hero.offsetHeight * 0.55, 420)); };
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// ---- fluid hero (falls back to the CSS swirl and a photo)
+const canvas = $('#hero canvas');
+let glOk = false;
+try {
+  const test = document.createElement('canvas');
+  glOk = !!(test.getContext('webgl2') || test.getContext('webgl'));
+} catch (e) { glOk = false; }
+if (glOk && canvas) {
+  try {
+    fluidSimulation(canvas);
+    hero.classList.add('gl-on');
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((es) => { canvas.dataset.paused = es[0].isIntersecting ? '0' : '1'; }).observe(hero);
+    }
+  } catch (e) {
+    hero.classList.remove('gl-on');
+    hero.classList.add('no-gl');
+  }
+} else {
+  hero.classList.add('no-gl');
+}
+
+// ---- menu tabs
+const tabs = $$('.tab');
+const photos = $$('.menu-photo img');
+tabs.forEach((t) => t.addEventListener('click', () => {
+  const key = t.id.replace('t-', '');
+  tabs.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+  $$('.panel').forEach((p) => { p.hidden = p.id !== 'p-' + key; });
+  photos.forEach((img) => img.classList.toggle('on', img.dataset.for === key));
+}));
+
+// ---- custom order form opens a text to the bakery
+$('#reqForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const v = (k) => String(f.get(k) || '').trim();
+  const lines = [
+    'Hi Full Circle Bakery Cafe, I would like to request a custom order.',
+    'Name: ' + (v('name') || 'not given'),
+    v('phone') ? 'Phone: ' + v('phone') : '',
+    'Order: ' + v('type'),
+    v('date') ? 'Date needed: ' + v('date') : '',
+    v('count') ? 'People: ' + v('count') : '',
+    'Gluten free: ' + v('gf'),
+    v('details') ? 'Details: ' + v('details') : ''
+  ].filter(Boolean);
+  window.location.href = 'sms:+13082244302?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+// ---- preview note: auto hides after about 6 seconds
+const pv = $('#pv');
+pv.querySelector('button').addEventListener('click', () => pv.classList.add('hide'));
+setTimeout(() => pv.classList.add('hide'), 6000);
+
+// ---- smooth scroll (optional, never blocks the page)
+import('lenis').then(({ default: Lenis }) => {
+  const lenis = new Lenis({ smoothWheel: true });
+  document.documentElement.style.scrollBehavior = 'auto';
+  $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (ev) => {
+    const id = a.getAttribute('href');
+    if (id.length < 2) return;
+    const tgt = document.querySelector(id);
+    if (tgt) { ev.preventDefault(); lenis.scrollTo(tgt, { offset: -64 }); }
+  }));
+  function raf(t) { lenis.raf(t); requestAnimationFrame(raf); }
+  requestAnimationFrame(raf);
+}).catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Days Cakes and Confections | Custom Cakes in Duncan, OK</title>
+<meta name="description" content="Special Days Cakes and Confections makes custom celebration cakes, wedding and grooms cakes, cupcakes, cookies, cake pops and dessert tables at 982 W Willow Ave in Duncan, Oklahoma. Call (580) 251-1047.">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('ready')},6000);</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap');
+:root{
+  --butter:#f7eedd; --butter2:#fbf6ec; --butter3:#efe2c9;
+  --rose:#c99391; --rose-d:#9c5f62; --rose-dd:#7a4447; --blush:#efd8d3; --blush2:#f6e7e3;
+  --sage:#a3b296; --sage-l:#dfe6d6; --sage-d:#5f7058; --sage-dd:#4a5945;
+  --cocoa:#3b2b2b; --cocoa2:#4a3736; --ink:#3a2c2b; --muted:#76625f;
+  --gold:#b8893b; --gold-l:#e6cc8a; --gold-d:#94692a;
+  --foil:linear-gradient(100deg,#8f6526 0%,#c99a45 14%,#f1dc9e 26%,#b98a3c 40%,#f6e7b8 54%,#a87a30 68%,#e3c37c 84%,#93692a 100%);
+  --serif:'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --sans:'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ease:cubic-bezier(0.05, 0.9, 0.1, 1);
+  --soft:cubic-bezier(0.16, 1, 0.3, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--butter);color:var(--ink);font-family:var(--sans);font-size:1.02rem;line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+.wrap{width:min(1200px, calc(100% - 44px));margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- pill buttons with pulsing gold dot (spec button) ---------- */
+.btn{font-family:var(--sans);font-size:1.02rem;font-weight:500;letter-spacing:.04em;color:var(--butter2);background:var(--cocoa);border:1px solid var(--cocoa);padding:1.05rem 2.1rem;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;gap:.85rem;cursor:pointer;text-decoration:none;transition:all .3s var(--soft);box-shadow:0 6px 24px rgba(59,43,43,.18);min-height:50px;white-space:nowrap}
+.btn:hover{background:var(--butter2);color:var(--cocoa);border-color:var(--cocoa);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.line{background:transparent;color:var(--cocoa);border-color:rgba(59,43,43,.35);box-shadow:none}
+.btn.line:hover{background:var(--cocoa);color:var(--butter2)}
+.btn.rose{background:var(--rose-d);border-color:var(--rose-d)}
+.btn.rose:hover{background:var(--butter2);color:var(--rose-dd);border-color:var(--butter2)}
+.btn.light{background:var(--butter2);color:var(--cocoa);border-color:var(--butter2)}
+.btn.light:hover{background:transparent;color:var(--butter2);border-color:rgba(251,246,236,.6)}
+.dot{width:10px;height:10px;background:var(--gold-l);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.dot::after{content:'';position:absolute;inset:-5px;background:rgba(230,204,138,.45);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.5;transform:scale(.85);box-shadow:0 0 4px rgba(230,204,138,.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(230,204,138,.95)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* ---------- sticky header (solid once scrolled) ---------- */
+.bar{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;background:#fbf6ec;border-bottom:1px solid #e3d3b4;box-shadow:0 6px 20px rgba(59,43,43,.07);transform:translateY(-110%);transition:transform .35s var(--soft)}
+.bar.on{transform:translateY(0)}
+.bar-in{width:min(1200px, calc(100% - 32px));margin:0 auto;height:66px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.55rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;line-height:1;color:var(--cocoa)}
+.brand small{display:block;font-family:var(--sans);font-style:normal;font-weight:500;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d);margin-top:.28rem}
+.bar nav{display:flex;gap:1.9rem}
+.bar nav a{font-size:.9rem;text-decoration:none;color:var(--muted);letter-spacing:.06em}
+.bar nav a:hover{color:var(--rose-d)}
+.bar-cta{display:flex;gap:.55rem;align-items:center}
+.bar .btn{padding:.6rem 1.2rem;font-size:.88rem;min-height:44px;box-shadow:none;gap:.6rem}
+@media (max-width:1000px){.bar nav{display:none}}
+@media (max-width:560px){.bar .btn.order-b{display:none}.brand small{display:none}.brand{font-size:1.4rem}}
+
+/* ---------- HERO: the spec's footer hero moment, re-set as a cake dome ---------- */
+.hero{position:relative;min-height:max(100vh, 760px);min-height:max(100svh, 760px);display:flex;flex-direction:column;background:radial-gradient(90% 60% at 50% 0%, #fdf8ee 0%, var(--butter) 60%);overflow:hidden;isolation:isolate}
+.hero-top{position:relative;z-index:4;width:min(1200px, calc(100% - 40px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:22px 0 6px}
+.hero-top nav{display:flex;gap:2rem}
+.hero-top nav a,.hero-top .tp{font-size:.9rem;letter-spacing:.06em;text-decoration:none;color:var(--muted)}
+.hero-top nav a:hover,.hero-top .tp:hover{color:var(--rose-d)}
+.hero-top .tp{font-weight:500;color:var(--cocoa);white-space:nowrap}
+@media (max-width:900px){.hero-top nav{display:none}}
+.hero-content{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(14px, 3.5vh, 40px);width:94%;max-width:1060px;margin:0 auto}
+.eyebrow{font-size:.78rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--rose-d);margin-bottom:1rem;display:inline-flex;align-items:center;gap:.8rem}
+.eyebrow::before,.eyebrow::after{content:'';width:30px;height:1px;background:var(--foil)}
+.hero-title{font-family:var(--serif);font-weight:500;font-size:clamp(2.5rem, 5.6vw, 4.9rem);line-height:1.02;letter-spacing:-.01em;color:var(--cocoa);margin-bottom:1rem}
+.hero-title em{font-style:italic;color:var(--rose-d);font-weight:500}
+.hero-sub{max-width:34rem;color:var(--muted);font-size:1.05rem;margin-bottom:1.6rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.18em;margin-bottom:-.18em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(20px);animation:word-reveal-mask .8s var(--ease) forwards}
+@keyframes word-reveal-mask{0%{opacity:0;transform:translateY(105%);filter:blur(20px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+html.ready .hero-title .word-inner,html.ready .mark .letter-inner{opacity:1;transform:none;filter:none}
+
+/* dome stage (stands in for the spec's background video) */
+.stage{position:relative;z-index:1;flex:1 1 auto;min-height:330px;margin-top:clamp(18px, 3vh, 34px);width:min(1240px, calc(100% - 28px));margin-left:auto;margin-right:auto}
+.dome{position:absolute;inset:0 0 0 0;border-radius:50% 50% 0 0 / 100% 100% 0 0;overflow:hidden;background:linear-gradient(180deg,#eadbc0,#d9c3a2)}
+.dome img{width:100%;height:115%;object-fit:cover;object-position:center 38%;animation:drift 24s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes drift{0%{transform:scale(1.03) translate3d(0,0,0)}100%{transform:scale(1.13) translate3d(-1.5%,-4%,0)}}
+.dome::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(70% 55% at 50% 0%, rgba(247,238,221,.92) 0%, rgba(247,238,221,.55) 40%, rgba(247,238,221,0) 72%)}
+.dome::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg, rgba(247,238,221,0) 55%, rgba(247,238,221,.55) 82%, var(--butter) 100%)}
+.dome-rim{position:absolute;inset:-1px;border-radius:50% 50% 0 0 / 100% 100% 0 0;border:1px solid transparent;border-bottom:none;background:var(--foil) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.8;z-index:2}
+.stand-in{position:absolute;right:13%;top:46%;z-index:3;font-size:.72rem;letter-spacing:.08em;background:#3b2b2b;color:#fbf6ec;padding:.25rem .7rem;border-radius:999px}
+
+/* ribbon band (the spec's centered footer block) */
+.ribbon{position:absolute;left:50%;bottom:clamp(64px, 8vw, 120px);transform:translateX(-50%);z-index:4;width:min(960px, 84%);background:#fbf6ec;border:1px solid #e2cf9f;border-radius:22px;padding:1.05rem 1.6rem 1.05rem;box-shadow:0 18px 50px rgba(59,43,43,.16)}
+.rib-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding:0 4px}
+.rib-title{font-family:var(--serif);font-size:1.45rem;font-weight:500;letter-spacing:-.005em;color:var(--cocoa);line-height:1.1}
+.rib-title.quote{font-style:italic;color:var(--rose-d)}
+.ribbon hr{border:none;height:1px;background:var(--foil);opacity:.75;margin:.8rem 0}
+.rib-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 4px}
+.rib-rating{flex:1;font-size:.92rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.rib-rating strong{font-family:var(--serif);font-weight:600;font-size:1.3rem;color:var(--cocoa);margin-right:.2rem}
+.rib-links{display:flex;gap:2.2rem;justify-content:center;flex:2}
+.rib-links a{font-size:.93rem;text-decoration:none;letter-spacing:.05em;color:var(--cocoa);transition:opacity .3s ease, transform .3s ease}
+.rib-links a:hover{opacity:.7;transform:translateY(-1px)}
+.rib-phone{flex:1;text-align:right;font-size:.93rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.rib-phone:hover{color:var(--rose-d)}
+
+/* giant gold foil wordmark */
+.mark-wrap{position:relative;z-index:3;width:100%;padding:0 20px 18px;margin-top:calc(-1 * clamp(34px, 5.2vw, 84px));display:flex;justify-content:center;pointer-events:none}
+.mark{display:inline-block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:14vw;line-height:.92;letter-spacing:-.025em;white-space:nowrap;text-align:center;color:var(--gold);background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding:0 .06em .04em}
+.mark.split{background:none;-webkit-text-fill-color:initial}
+.mark .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.92;padding:.04em .05em .12em;margin:0 -.05em -.08em}
+.mark .letter-inner{display:inline-block;color:var(--gold);background:var(--foil);background-size:900% 100%;background-position:var(--fp, 0%) 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:0;transform:translateX(-105%);filter:blur(20px);animation:letter-reveal-mask .8s var(--ease) forwards}
+@keyframes letter-reveal-mask{0%{opacity:0;transform:translateX(-105%);filter:blur(20px)}25%{opacity:1}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+.mark.shine .letter-inner{animation:foil 7s ease-in-out infinite alternate;opacity:1;transform:none;filter:none}
+@keyframes foil{0%{background-position:var(--fp, 0%) 0}100%{background-position:calc(var(--fp, 0%) + 30%) 0}}
+
+/* custom cursor: instant ring + lagging pill (hero only, fine pointers) */
+.cursor-ring{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(59,43,43,.45);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft), border-color .4s ease}
+.cursor-ring.active{opacity:1}
+.cursor-ring.expanded{border-color:rgba(156,95,98,.3)}
+.glass{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(59,43,43,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1);border-radius:9999px;box-shadow:inset 0 1px 0 0 rgba(255,255,255,.08);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft)}
+.glass.active{opacity:1}
+.glass span{font-size:.8rem;font-weight:500;letter-spacing:.14em;color:var(--gold-l);text-transform:uppercase;white-space:nowrap;text-shadow:0 0 8px rgba(230,204,138,.4)}
+.glass span b{color:#fff;font-weight:500;text-shadow:none}
+@media (hover:none), (pointer:coarse){.cursor-ring,.glass{display:none}}
+
+/* ---------- shared ---------- */
+section{position:relative}
+.sec{padding:clamp(4rem, 8vw, 6.4rem) 0}
+.kicker{font-size:.76rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--rose-d);margin-bottom:.9rem;display:flex;align-items:center;gap:.75rem}
+.kicker::before{content:'';width:26px;height:1px;background:var(--foil);flex:none}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.1rem, 4.6vw, 3.7rem);line-height:1.04;letter-spacing:-.01em;color:var(--cocoa)}
+.h2 em{font-style:italic;color:var(--rose-d)}
+.lead{font-size:1.06rem;color:var(--muted);max-width:36rem;margin-top:1rem}
+.note{font-size:.82rem;color:var(--muted);margin-top:1rem;font-style:italic}
+.center{text-align:center}
+.center .kicker{justify-content:center}
+.center .kicker::after{content:'';width:26px;height:1px;background:var(--foil)}
+.center .lead{margin-left:auto;margin-right:auto}
+html.js .rv{opacity:0;transform:translateY(16px);transition:opacity .5s var(--soft), transform .5s var(--soft)}
+html.js .rv.in,html.ready .rv{opacity:1;transform:none}
+
+/* ---------- proof ribbon ---------- */
+.proof{background:var(--blush);padding:clamp(3.2rem, 6vw, 4.8rem) 0}
+.proof-row{display:grid;grid-template-columns:1.25fr 1fr 1fr;align-items:stretch}
+.proof-row > *{min-width:0}
+.pc{padding:.4rem clamp(1rem, 3vw, 2.6rem)}
+.pc + .pc{border-left:1px solid rgba(148,105,42,.45)}
+.pc:first-child{padding-left:0}
+.pnum{font-family:var(--serif);font-weight:500;font-size:clamp(3.6rem, 7.5vw, 6.2rem);line-height:.9;letter-spacing:-.03em;color:var(--cocoa)}
+.pnum sup{font-size:.32em;color:var(--rose-d);vertical-align:top;position:relative;top:.5em;margin-left:.08em;letter-spacing:0;font-style:italic}
+.plabel{font-size:.95rem;color:var(--muted);margin-top:.6rem}
+.plabel a{color:var(--rose-dd);text-underline-offset:3px}
+.proof-tags{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(148,105,42,.35);display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.proof-tags p{font-size:.85rem;letter-spacing:.06em;color:var(--muted);margin-right:.4rem}
+.tag{font-size:.88rem;padding:.35rem .9rem;border-radius:999px;background:var(--butter2);color:var(--cocoa);border:1px solid #e2cbbf}
+
+/* ---------- what they make ---------- */
+.make{background:var(--butter)}
+.make-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem;align-items:end}
+.treats{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:clamp(1.4rem, 3vw, 2.4rem);margin-top:3rem}
+.treat{min-width:0;display:flex;flex-direction:column}
+.treat .ph{aspect-ratio:4/5;border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--butter3);position:relative}
+.treat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--soft)}
+.treat:hover .ph img{transform:scale(1.05)}
+.treat .body{padding:1.1rem .2rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px solid rgba(148,105,42,.3);padding-bottom:1rem}
+.treat .body > *{min-width:0}
+.treat h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.1;color:var(--cocoa)}
+.treat p{font-size:.93rem;color:var(--muted);margin-top:.3rem}
+.price{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--rose-d);white-space:nowrap;text-align:right;line-height:1.15}
+.price small{display:block;font-family:var(--sans);font-style:normal;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.treat:nth-child(3n+2){margin-top:2.4rem}
+.case{margin-top:3.4rem;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(1.5rem, 4vw, 3.5rem);background:var(--sage-dd);color:var(--butter2);border-radius:28px;padding:clamp(1.6rem, 4vw, 3rem)}
+.case > *{min-width:0}
+.case h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem, 3.4vw, 2.6rem);line-height:1.05}
+.case h3 em{font-style:italic;color:var(--gold-l)}
+.case .cp{color:rgba(251,246,236,.75);margin-top:.8rem;font-size:.98rem}
+.case ul{list-style:none;display:grid;grid-template-columns:repeat(2, minmax(0,1fr));column-gap:2.4rem}
+.case li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px dotted rgba(251,246,236,.3);min-width:0}
+.case li span:first-child{min-width:0}
+.case li b{font-weight:500}
+.case li i{display:block;font-style:normal;font-size:.82rem;color:rgba(251,246,236,.6)}
+.case li .cpz{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--gold-l);white-space:nowrap}
+
+/* ---------- how ordering works ---------- */
+.how{background:var(--sage-l)}
+.how-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem, 6vw, 5rem);align-items:start}
+.how-grid > *{min-width:0}
+.how-side{position:sticky;top:96px}
+.lead-table{margin-top:2rem;background:var(--butter2);border-radius:20px;padding:1.3rem 1.5rem;border:1px solid #cfd8c4}
+.lead-table h3{font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-d);font-weight:500;margin-bottom:.4rem}
+.lt{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid #e6dcc7;font-size:.96rem}
+.lt:last-child{border-bottom:none}
+.lt b{font-weight:500;color:var(--cocoa);white-space:nowrap}
+.steps{list-style:none;counter-reset:s}
+.step{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:1.2rem;padding:1.7rem 0;border-top:1px solid rgba(74,89,69,.25)}
+.step:last-child{border-bottom:1px solid rgba(74,89,69,.25)}
+.step-n{font-family:var(--serif);font-style:italic;font-size:3.4rem;line-height:.9;color:var(--sage-d)}
+.step h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;line-height:1.1;color:var(--cocoa)}
+.step p{color:#5a5550;margin-top:.45rem}
+.step .chip{display:inline-block;margin-top:.7rem;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;background:var(--sage-dd);color:var(--butter2);padding:.28rem .8rem;border-radius:999px}
+
+/* ---------- gallery (masonry columns) ---------- */
+.gallery{background:var(--butter2)}
+.mason{columns:3;column-gap:18px;margin-top:2.6rem}
+.mason figure{break-inside:avoid;margin:0 0 18px;position:relative;border-radius:18px;overflow:hidden;background:var(--butter3)}
+.mason img{width:100%;height:auto;transition:transform 1.2s var(--soft)}
+.mason figure:hover img{transform:scale(1.04)}
+.mason figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.mason figcaption span{background:#3b2b2b;color:#fbf6ec;font-size:.8rem;padding:.32rem .8rem;border-radius:999px}
+.mason figcaption em{background:#fbf6ec;color:var(--muted);font-size:.7rem;font-style:normal;letter-spacing:.06em;padding:.25rem .65rem;border-radius:999px}
+.mason .txt{background:var(--rose-d);color:var(--butter2);padding:1.6rem 1.5rem}
+.mason .txt p{font-family:var(--serif);font-style:italic;font-size:1.65rem;line-height:1.15}
+.mason .txt span{display:block;font-size:.85rem;color:rgba(251,246,236,.78);margin-top:.8rem}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--cocoa);color:var(--butter2)}
+.reviews .kicker{color:var(--gold-l)}
+.reviews .h2{color:var(--butter2)}
+.reviews .h2 em{color:var(--blush)}
+.feature{max-width:980px;margin:2.8rem auto 0;text-align:center}
+.stars{color:var(--gold-l);letter-spacing:.25em;font-size:1rem}
+.feature p{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.6rem, 3.1vw, 2.5rem);line-height:1.25;margin-top:1rem}
+.who{margin-top:1.2rem;font-size:.92rem;letter-spacing:.08em;color:rgba(251,246,236,.7)}
+.who b{color:var(--butter2);font-weight:500;letter-spacing:.04em}
+.pair{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:clamp(1.4rem, 3vw, 2.4rem);margin-top:3.4rem}
+.pair blockquote{min-width:0;background:var(--cocoa2);border:1px solid #5c4847;border-radius:22px;padding:1.8rem}
+.pair blockquote p{font-family:var(--serif);font-size:1.35rem;line-height:1.35;margin-top:.7rem}
+.rev-foot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem 1.6rem;margin-top:2.6rem;font-size:.95rem;color:rgba(251,246,236,.75)}
+.rev-foot a{color:var(--gold-l);text-underline-offset:3px}
+
+/* ---------- visit ---------- */
+.visit{background:var(--butter)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1.6rem, 4vw, 3rem);align-items:stretch;margin-top:2.4rem}
+.visit-grid > *{min-width:0}
+.map{border-radius:28px;overflow:hidden;min-height:440px;background:var(--butter3);border:1px solid #e2cf9f}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;display:block;filter:saturate(.65) sepia(.12)}
+.card{background:var(--butter2);border-radius:28px;padding:clamp(1.5rem, 3vw, 2.2rem);border:1px solid #e8dabd;display:flex;flex-direction:column}
+.facts{list-style:none}
+.facts li{padding:1rem 0;border-bottom:1px solid #eadfc8}
+.facts li:first-child{padding-top:0}
+.facts span{display:block;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d);font-weight:500;margin-bottom:.2rem}
+.facts a{text-decoration:none;border-bottom:1px solid rgba(156,95,98,.4)}
+.facts a:hover{color:var(--rose-d)}
+.facts small{display:block;color:var(--muted);font-size:.88rem}
+.visit-ctas{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto;padding-top:1.4rem}
+.visit-ctas .btn{padding:.85rem 1.5rem;font-size:.95rem}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--blush2)}
+.faq-cols{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:0 clamp(1.5rem, 4vw, 3.5rem);margin-top:2.4rem}
+.faq-cols > div{min-width:0}
+details{border-bottom:1px solid rgba(122,68,71,.22)}
+details:first-child{border-top:1px solid rgba(122,68,71,.22)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.2;color:var(--cocoa)}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid rgba(122,68,71,.35);position:relative;transition:background .3s}
+summary i::before,summary i::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--rose-dd);transform:translate(-50%,-50%)}
+summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s var(--soft)}
+details[open] summary i{background:var(--rose-d);border-color:var(--rose-d)}
+details[open] summary i::before,details[open] summary i::after{background:#fff}
+details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+details p{padding:0 2.6rem 1.3rem 0;color:var(--muted)}
+
+/* ---------- order form ---------- */
+.order{background:var(--rose-d);color:var(--butter2);overflow:hidden}
+.order::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1581016327131-6cf17ab1f2c1?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;opacity:.16;mix-blend-mode:luminosity;pointer-events:none}
+.order-grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem, 5vw, 4.5rem);align-items:start}
+.order-grid > *{min-width:0}
+.order .kicker{color:var(--gold-l)}
+.order .h2{color:var(--butter2)}
+.order .h2 em{color:var(--gold-l)}
+.order .lead{color:rgba(251,246,236,.82)}
+.order-points{list-style:none;margin-top:1.8rem}
+.order-points li{padding:.85rem 0;border-bottom:1px solid rgba(251,246,236,.22);display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.6rem}
+.order-points b{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold-l);font-weight:500;line-height:1.3}
+.order-call{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.6rem}
+form.req{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:1rem;background:var(--butter2);color:var(--ink);border-radius:28px;padding:clamp(1.3rem, 3vw, 2.2rem);box-shadow:0 30px 70px rgba(59,23,25,.3)}
+form.req > *{min-width:0}
+form.req .full{grid-column:1 / -1}
+form.req h3{font-family:var(--serif);font-weight:500;font-size:1.8rem;line-height:1.1;color:var(--cocoa)}
+label{display:block;font-size:.76rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+input,select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #e2d4ba;border-radius:14px;padding:.8rem .95rem;font-size:1rem;min-height:50px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(201,147,145,.28)}
+form.req .btn{width:100%}
+.form-note{font-size:.82rem;color:var(--muted)}
+
+/* ---------- footer (spec band, closing) ---------- */
+.site-foot{background:var(--butter2);padding:3.6rem 0 2rem;border-top:1px solid #e8dabd}
+.fband-top{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap}
+.fband-top .rib-title{font-size:clamp(1.5rem, 2.6vw, 2rem)}
+.site-foot hr{border:none;height:1px;background:var(--foil);opacity:.7;margin:1.5rem 0}
+.fband-bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
+.fband-bottom > *{min-width:0}
+.f-contact{display:flex;flex-direction:column;gap:.15rem;font-size:.93rem;flex:1;min-width:220px}
+.f-contact a{text-decoration:none}
+.f-contact a:hover{color:var(--rose-d)}
+.f-links{display:flex;gap:1.8rem;justify-content:center;flex:2;flex-wrap:wrap}
+.f-links a{font-size:.93rem;text-decoration:none;letter-spacing:.05em}
+.f-links a:hover{color:var(--rose-d)}
+.f-copy{flex:1;text-align:right;font-size:.88rem;color:var(--muted);min-width:220px}
+.f-preview{margin-top:1.8rem;font-size:.82rem;color:var(--muted);text-align:center}
+
+/* preview pill */
+.pill{position:fixed;left:14px;bottom:14px;z-index:90;display:flex;align-items:center;gap:.5rem;max-width:min(340px, calc(100% - 28px));background:#2e2222;color:#fbf6ec;font-size:.74rem;line-height:1.35;padding:.45rem .5rem .45rem .85rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:opacity .6s ease, transform .6s ease}
+.pill.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+.pill button{flex:none;width:24px;height:24px;border-radius:50%;border:none;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font-size:.9rem;line-height:1}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .treats{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .treat:nth-child(3n+2){margin-top:0}
+  .treat:nth-child(2n){margin-top:2rem}
+  .case{grid-template-columns:minmax(0,1fr)}
+  .mason{columns:2}
+  .how-side{position:static}
+}
+@media (max-width:820px){
+  .proof-row{grid-template-columns:minmax(0,1fr)}
+  .pc{padding:1.2rem 0}
+  .pc + .pc{border-left:none;border-top:1px solid rgba(148,105,42,.45)}
+  .make-head,.how-grid,.visit-grid,.order-grid,.faq-cols{grid-template-columns:minmax(0,1fr)}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .ribbon{position:relative;left:auto;bottom:auto;transform:none;width:auto;margin:-70px 14px 0}
+  .stage{min-height:0;display:flex;flex-direction:column}
+  .dome{position:relative;inset:auto;height:clamp(260px, 62vw, 420px);flex:none}
+  .dome-rim{display:none}
+  .mark-wrap{margin-top:clamp(14px, 4vw, 26px)}
+  .stand-in{top:auto;bottom:90px;right:8%}
+  .rib-bottom{flex-wrap:wrap;justify-content:center;text-align:center}
+  .rib-links{order:3;flex-basis:100%;gap:1.4rem;flex-wrap:wrap}
+  .rib-rating,.rib-phone{flex:none;text-align:center}
+  .map,.map iframe{min-height:340px}
+}
+@media (max-width:600px){
+  .treats{grid-template-columns:minmax(0,1fr)}
+  .treat:nth-child(2n){margin-top:0}
+  .treat .ph{aspect-ratio:5/4;border-radius:200px 200px 18px 18px}
+  .case ul{grid-template-columns:minmax(0,1fr)}
+  .mason{columns:1}
+  .rib-top{flex-direction:column;align-items:center;text-align:center;gap:.2rem}
+  .rib-title{font-size:1.3rem}
+  .hero-ctas .btn{width:100%}
+  .hero-ctas{width:100%;max-width:340px}
+  .step{grid-template-columns:3.4rem minmax(0,1fr);gap:.8rem}
+  .step-n{font-size:2.6rem}
+  form.req{grid-template-columns:minmax(0,1fr)}
+  .f-copy{text-align:left}
+  .f-links{justify-content:flex-start}
+  details p{padding-right:0}
+  .hero{min-height:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <a class="brand" href="#hero" aria-label="Special Days Cakes and Confections, back to top">Special Days<small>Cakes and Confections</small></a>
+    <nav aria-label="Main">
+      <a href="#make">Menu</a>
+      <a href="#how">Ordering</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="bar-cta">
+      <a class="btn line" href="tel:+15802511047" aria-label="Call Special Days at (580) 251-1047">Call</a>
+      <a class="btn order-b" href="#order">Order a cake <span class="dot"></span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero" aria-label="Special Days Cakes and Confections, custom cakes in Duncan, Oklahoma">
+  <div class="hero-top">
+    <a class="brand" href="#hero">Special Days<small>Cakes and Confections</small></a>
+    <nav aria-label="Sections">
+      <a href="#make">Menu</a>
+      <a href="#how">Ordering</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="tp" href="tel:+15802511047">(580) 251-1047</a>
+  </div>
+
+  <main class="hero-content">
+    <p class="eyebrow">Custom cakes and desserts, Duncan OK</p>
+    <h1 class="hero-title">Cakes as lovely <br> as your <em>special&nbsp;day</em></h1>
+    <p class="hero-sub">Wedding and grooms cakes, birthday cakes, cupcakes, cookies and cake pops, made to order on West Willow Avenue.</p>
+    <div class="hero-ctas">
+      <a class="btn hero-btn" href="#order">Order a cake <span class="dot"></span></a>
+      <a class="btn line hero-btn" href="tel:+15802511047">Call (580) 251-1047</a>
+    </div>
+  </main>
+
+  <div class="stage">
+    <div class="dome">
+      <img src="https://images.unsplash.com/photo-1525257831700-183b9b8bf5c4?auto=format&fit=crop&w=2000&q=80" alt="Four tiered white fondant wedding cake decorated with flowers" fetchpriority="high">
+    </div>
+    <div class="dome-rim" aria-hidden="true"></div>
+    <span class="stand-in">Stock photo stand in</span>
+    <div class="ribbon">
+      <div class="rib-top">
+        <p class="rib-title">Order ahead, celebrate easy</p>
+        <p class="rib-title quote">Bake. Celebrate. Repeat.</p>
+      </div>
+      <hr>
+      <div class="rib-bottom">
+        <a class="rib-rating" href="https://www.google.com/maps/search/Special+Days+Cakes+and+Confections+Duncan+OK" target="_blank" rel="noopener"><strong>4.8</strong> from 54 Google reviews</a>
+        <nav class="rib-links" aria-label="Quick links">
+          <a href="#make">Menu</a>
+          <a href="#how">How to order</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit</a>
+        </nav>
+        <a class="rib-phone" href="https://www.google.com/maps/search/Special+Days+Cakes+and+Confections+Duncan+OK" target="_blank" rel="noopener">982 W Willow Ave</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mark-wrap" aria-hidden="true">
+    <p class="mark" id="mark">Special Days</p>
+  </div>
+</section>
+
+<div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+<div id="glass" class="glass" aria-hidden="true"><span><b>Say</b> Cake!</span></div>
+
+<!-- PROOF -->
+<section class="proof" aria-label="Ratings and reviews">
+  <div class="wrap">
+    <div class="proof-row">
+      <div class="pc rv">
+        <div class="pnum">4.8<sup>of 5</sup></div>
+        <p class="plabel">Google rating from 54 reviews. <a href="https://www.google.com/maps/search/Special+Days+Cakes+and+Confections+Duncan+OK" target="_blank" rel="noopener">Read them on Google</a></p>
+      </div>
+      <div class="pc rv">
+        <div class="pnum">98%</div>
+        <p class="plabel">recommend on Facebook, from 238 reviews</p>
+      </div>
+      <div class="pc rv">
+        <div class="pnum">6.7K</div>
+        <p class="plabel">Facebook followers keeping up with the dessert case</p>
+      </div>
+    </div>
+    <div class="proof-tags rv">
+      <p>Guests mention</p>
+      <span class="tag">Cupcakes</span>
+      <span class="tag">Wedding cakes</span>
+      <span class="tag">Grooms cakes</span>
+      <span class="tag">Cake pops</span>
+      <span class="tag">Cheesecake flavors</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE MAKE -->
+<section class="sec make" id="make" aria-labelledby="make-h">
+  <div class="wrap">
+    <div class="make-head">
+      <div>
+        <p class="kicker rv">What we make</p>
+        <h2 class="h2 rv" id="make-h">Custom cakes and <em>desserts</em>, made to order</h2>
+      </div>
+      <p class="lead rv">From a tiered wedding cake to a dozen cake pops for a birthday party, every order is baked and decorated for your date. Prices shown are sample starting points.</p>
+    </div>
+
+    <div class="treats">
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1545696563-af8f6ec2295a?auto=format&fit=crop&w=800&q=80" alt="Hand lighting candles on a white frosted birthday cake topped with berries"></div>
+        <div class="body"><div><h3>Celebration cakes</h3><p>Birthdays, showers and graduations, in your flavors and colors.</p></div><p class="price"><small>from</small>$45</p></div>
+      </article>
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1764269710986-0b69be00d7ca?auto=format&fit=crop&w=800&q=80" alt="Three tiered white wedding cake decorated with flowers"></div>
+        <div class="body"><div><h3>Wedding and grooms cakes</h3><p>Tiered cakes, fillings like lemon curd, and a matching grooms cake.</p></div><p class="price"><small>per serving</small>$4</p></div>
+      </article>
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1778904912387-f9d856a8526a?auto=format&fit=crop&w=800&q=80" alt="Cupcakes with pastel frosting and colorful sprinkles"></div>
+        <div class="body"><div><h3>Cupcakes</h3><p>By the dozen for parties, or a few from the case any day we are open.</p></div><p class="price"><small>per dozen</small>$30</p></div>
+      </article>
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1734180206659-ad037b2024fe?auto=format&fit=crop&w=800&q=80" alt="Table covered with iced and decorated sugar cookies"></div>
+        <div class="body"><div><h3>Cookies</h3><p>Decorated sugar cookies for favors, plus big cookies and cream cookies.</p></div><p class="price"><small>per dozen</small>$36</p></div>
+      </article>
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1778783384116-63e8ca436d06?auto=format&fit=crop&w=800&q=80" alt="Two tiered stand holding chocolate covered strawberries and cake pops"></div>
+        <div class="body"><div><h3>Cake pops</h3><p>Dipped and decorated to match your party colors.</p></div><p class="price"><small>per dozen</small>$30</p></div>
+      </article>
+      <article class="treat rv">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1774660811156-af780020091c?auto=format&fit=crop&w=800&q=80" alt="Dessert table set with a cake, cookies and chocolates"></div>
+        <div class="body"><div><h3>Dessert tables</h3><p>A styled spread of cake, cupcakes, cookies and pops for your guests.</p></div><p class="price"><small>from</small>$250</p></div>
+      </article>
+    </div>
+
+    <div class="case rv">
+      <div>
+        <h3>This week in the <em>dessert case</em></h3>
+        <p class="cp">No order needed. Walk in and choose from the case while it lasts. Flavors change often, so check Facebook for what is out today.</p>
+      </div>
+      <ul>
+        <li><span><b>Cheesecake slice</b><i>a creative flavor each week</i></span><span class="cpz">$5.50</span></li>
+        <li><span><b>Cookies and cream cookie</b><i>a local favorite</i></span><span class="cpz">$2.75</span></li>
+        <li><span><b>Pecan bar</b><i>buttery crust, toasted pecans</i></span><span class="cpz">$4.00</span></li>
+        <li><span><b>Cupcake</b><i>rotating flavors</i></span><span class="cpz">$3.50</span></li>
+        <li><span><b>Cinnamon roll</b><i>cream cheese icing</i></span><span class="cpz">$4.25</span></li>
+        <li><span><b>Cake pop</b><i>single, dipped to order</i></span><span class="cpz">$2.50</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOW ORDERING WORKS -->
+<section class="sec how" id="how" aria-labelledby="how-h">
+  <div class="wrap how-grid">
+    <div class="how-side">
+      <p class="kicker rv">How ordering works</p>
+      <h2 class="h2 rv" id="how-h">From first idea to <em>pickup day</em></h2>
+      <p class="lead rv">A simple path for custom orders. The timing below is a sample guide; the shop confirms dates when you reach out.</p>
+      <div class="lead-table rv">
+        <h3>Lead time guide</h3>
+        <div class="lt"><span>Cupcakes, cookies, cake pops</span><b>1 week</b></div>
+        <div class="lt"><span>Custom celebration cakes</span><b>2 weeks</b></div>
+        <div class="lt"><span>Dessert tables</span><b>3 weeks</b></div>
+        <div class="lt"><span>Wedding and grooms cakes</span><b>3 to 6 months</b></div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li class="step rv"><span class="step-n">i.</span><div><h3>Send your request</h3><p>Use the order form below or call. Share the date, servings, flavors and any photos or colors you love.</p><span class="chip">Takes 2 minutes</span></div></li>
+      <li class="step rv"><span class="step-n">ii.</span><div><h3>Talk through the design</h3><p>We follow up with ideas, a quote and a deposit to hold your date. Wedding couples can ask about a tasting to pick cake and filling flavors.</p><span class="chip">Ask about tastings</span></div></li>
+      <li class="step rv"><span class="step-n">iii.</span><div><h3>We bake and decorate</h3><p>Your cake is baked fresh for your date and finished by hand, from buttercream piping to sugar flowers.</p><span class="chip">Fresh for your date</span></div></li>
+      <li class="step rv"><span class="step-n">iv.</span><div><h3>Pick up and celebrate</h3><p>Pick up inside the historic Cordell Photography Studio building, or ask for curbside pickup when you arrive.</p><span class="chip">Curbside pickup</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec gallery" id="gallery" aria-labelledby="gal-h">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">Gallery</p>
+      <h2 class="h2 rv" id="gal-h">A taste of the <em>pretty things</em></h2>
+      <p class="lead rv">These are stock photos used as stand ins. On the finished site, this space holds photos of Special Days cakes.</p>
+    </div>
+    <div class="mason">
+      <figure class="rv"><img loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1771305145464-01a595836294?auto=format&fit=crop&w=800&h=1000&q=80" alt="Elegant white tiered wedding cake with calla lilies"><figcaption><span>Wedding cakes</span><em>Stand in</em></figcaption></figure>
+      <figure class="rv"><img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&h=600&q=80" alt="Six cupcakes with teal icing and sprinkles"><figcaption><span>Party cupcakes</span><em>Stand in</em></figcaption></figure>
+      <div class="txt rv"><p>Cupcakes come up in more Google reviews than anything else on the menu.</p><span>From the shop’s Google review topics</span></div>
+      <figure class="rv"><img loading="lazy" width="800" height="800" src="https://images.unsplash.com/photo-1779282833204-076de40e621f?auto=format&fit=crop&w=800&h=800&q=80" alt="Round cheesecake with dark berry topping and one slice missing"><figcaption><span>Cheesecake of the week</span><em>Stand in</em></figcaption></figure>
+      <figure class="rv"><img loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=800&h=1000&q=80" alt="Pink and white decorated celebration cake on a white plate"><figcaption><span>Birthday cakes</span><em>Stand in</em></figcaption></figure>
+      <figure class="rv"><img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1765946026563-4f9db06eb328?auto=format&fit=crop&w=800&h=600&q=80" alt="Dessert table set up outdoors under a tree for a party"><figcaption><span>Party dessert tables</span><em>Stand in</em></figcaption></figure>
+      <figure class="rv"><img loading="lazy" width="800" height="900" src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=800&h=900&q=80" alt="Fondant covered cake on a cake stand"><figcaption><span>Fondant finishes</span><em>Stand in</em></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">Reviews</p>
+      <h2 class="h2 rv" id="rev-h">Sweet words from <em>Duncan</em></h2>
+    </div>
+    <blockquote class="feature rv">
+      <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <p>“Beautiful and delicious cakes! They made our wedding and grooms cake. I absolutely loved the wedding cake! It was so elegant and one of my favorite things about the day. Bonus, the cakes tasted amazing! The lemon curd filling was my favorite. I can't thank Special Days enough for helping make my day special!!!”</p>
+      <footer class="who"><b>Margaret Davis</b>, Google review</footer>
+    </blockquote>
+    <div class="pair">
+      <blockquote class="rv">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“I take my 3 boys here at least a few times a month, it is our F A V O R I T E bakery in town by F A R!!!! I’m always so eager to see what creative cheesecake flavor they have and can never turn down a cookies and cream cookie!!! The owner is so sweet and welcoming. 10/10 recommend, you won’t be disappointed.”</p>
+        <footer class="who"><b>Jordan Dalton</b>, Google review</footer>
+      </blockquote>
+      <blockquote class="rv">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“We stopped in to satisfy our sweet tooth and this place didn't disappoint. It was mid afternoon and there was a good selection of items.”</p>
+        <footer class="who"><b>Treva Parrish</b>, Google review</footer>
+      </blockquote>
+    </div>
+    <div class="rev-foot rv">
+      <span>4.8 out of 5 from 54 Google reviews</span>
+      <span>98% recommend on Facebook (238 reviews)</span>
+      <a href="https://www.google.com/maps/search/Special+Days+Cakes+and+Confections+Duncan+OK" target="_blank" rel="noopener">See all reviews on Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <p class="kicker rv">Visit the shop</p>
+    <h2 class="h2 rv" id="visit-h">Inside a <em>historic</em> Duncan building</h2>
+    <div class="visit-grid">
+      <div class="map rv">
+        <iframe title="Map to Special Days Cakes and Confections, 982 W Willow Ave, Duncan, OK" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=982%20W%20Willow%20Ave%2C%20Duncan%2C%20OK%2073533&amp;z=13&amp;output=embed"></iframe>
+      </div>
+      <div class="card rv">
+        <ul class="facts">
+          <li><span>Address</span>982 W Willow Ave, Duncan, OK 73533<small>Inside the historic Cordell Photography Studio building</small></li>
+          <li><span>Phone</span><a href="tel:+15802511047">(580) 251-1047</a></li>
+          <li><span>Email</span><a href="mailto:specialdayscc@gmail.com">specialdayscc@gmail.com</a></li>
+          <li><span>Hours</span>Opens Thursday at 11 AM. Call for full hours.<small>Holiday hours are posted on Facebook.</small></li>
+          <li><span>Good to know</span>Wheelchair accessible entrance. Curbside pickup available.</li>
+        </ul>
+        <div class="visit-ctas">
+          <a class="btn" href="https://www.google.com/maps/search/Special+Days+Cakes+and+Confections+Duncan+OK" target="_blank" rel="noopener">Get directions <span class="dot"></span></a>
+          <a class="btn line" href="tel:+15802511047">Call the shop</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker rv">Questions</p>
+      <h2 class="h2 rv" id="faq-h">Good to know <em>before you order</em></h2>
+      <p class="note rv">Sample answers, to be confirmed with the shop.</p>
+    </div>
+    <div class="faq-cols">
+      <div>
+        <details class="rv"><summary>How far ahead should I order?<i></i></summary><p>About two weeks for a custom celebration cake, and three to six months for a wedding cake. Smaller orders like cupcakes or cake pops often need about a week. Call if your date is sooner and we will see what fits.</p></details>
+        <details class="rv"><summary>Do you offer wedding cake tastings?<i></i></summary><p>Ask when you call. Couples can talk through cake flavors and fillings, then plan the design and a matching grooms cake.</p></details>
+        <details class="rv"><summary>Can I walk in without an order?<i></i></summary><p>Yes. The dessert case has walk in treats like cheesecake slices, cupcakes, cookies, pecan bars and cake pops while they last.</p></details>
+      </div>
+      <div>
+        <details class="rv"><summary>Is curbside pickup available?<i></i></summary><p>Yes. Call when you arrive at 982 W Willow Ave and your order can be brought out to you.</p></details>
+        <details class="rv"><summary>Can you set up a dessert table?<i></i></summary><p>Ask when you send your request. Dessert tables are planned around your guest count, colors and venue.</p></details>
+        <details class="rv"><summary>What about allergies?<i></i></summary><p>Tell us about any allergies when you order so we can talk through options. Our kitchen works with common ingredients like nuts, dairy and wheat.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="sec order" id="order" aria-labelledby="order-h">
+  <div class="wrap order-grid">
+    <div>
+      <p class="kicker rv">Order request</p>
+      <h2 class="h2 rv" id="order-h">Tell us about your <em>special day</em></h2>
+      <p class="lead rv">Fill this in and your phone opens a text to the shop with the details. Nothing is charged; the shop replies to confirm the date and price.</p>
+      <ul class="order-points rv">
+        <li><b>1</b><span>Share the date, servings and occasion</span></li>
+        <li><b>2</b><span>Add flavors, colors or design ideas</span></li>
+        <li><b>3</b><span>Hear back with a quote and pickup time</span></li>
+      </ul>
+      <div class="order-call rv">
+        <a class="btn light" href="tel:+15802511047">Call (580) 251-1047</a>
+      </div>
+    </div>
+    <form class="req rv" id="req" novalidate>
+      <h3 class="full">Cake and dessert request</h3>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      <div><label for="f-what">What would you like?</label>
+        <select id="f-what" name="what">
+          <option>Celebration cake</option>
+          <option>Wedding cake</option>
+          <option>Grooms cake</option>
+          <option>Cupcakes</option>
+          <option>Cookies</option>
+          <option>Cake pops</option>
+          <option>Dessert table</option>
+          <option>Something else</option>
+        </select></div>
+      <div><label for="f-occ">Occasion</label>
+        <select id="f-occ" name="occasion">
+          <option>Birthday</option>
+          <option>Wedding</option>
+          <option>Baby or bridal shower</option>
+          <option>Graduation</option>
+          <option>Anniversary</option>
+          <option>Holiday</option>
+          <option>Other</option>
+        </select></div>
+      <div><label for="f-date">Date needed</label><input id="f-date" name="date" type="date"></div>
+      <div><label for="f-serv">Servings</label><input id="f-serv" name="servings" inputmode="numeric" placeholder="e.g. 24"></div>
+      <div class="full"><label for="f-notes">Flavors, colors and design ideas</label><textarea id="f-notes" name="notes" placeholder="Vanilla cake with lemon curd filling, blush and sage colors, fresh flowers..."></textarea></div>
+      <div class="full"><button class="btn rose" type="submit">Text my request <span class="dot"></span></button></div>
+      <p class="form-note full">Opens a text message to (580) 251-1047. You can review it before sending.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="fband-top">
+      <p class="rib-title">Stay sweet, Duncan</p>
+      <p class="rib-title quote">Bake. Celebrate. Repeat.</p>
+    </div>
+    <hr>
+    <div class="fband-bottom">
+      <div class="f-contact">
+        <a href="tel:+15802511047">(580) 251-1047</a>
+        <a href="mailto:specialdayscc@gmail.com">specialdayscc@gmail.com</a>
+        <span>982 W Willow Ave, Duncan, OK 73533</span>
+      </div>
+      <nav class="f-links" aria-label="Footer">
+        <a href="#make">Menu</a>
+        <a href="#how">Ordering</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+        <a href="https://www.facebook.com/p/Special-Days-Cakes-and-Confections-LLC-100057800613911/" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+      <div class="f-copy">© 2026 Special Days Cakes and Confections, LLC</div>
+    </div>
+    <p class="f-preview">Preview built by Diland for Special Days Cakes and Confections. Some details are sample content.</p>
+  </div>
+</footer>
+
+<div class="pill" id="pill" role="note">
+  <span>Preview built by Diland for Special Days Cakes and Confections. Some details are sample content.</span>
+  <button type="button" aria-label="Close preview note">×</button>
+</div>
+
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+/* headline: word by word slide up + un-blur from a mask (spec) */
+const heroTitle = $('.hero-title');
+if (heroTitle) {
+  const parts = heroTitle.innerHTML.split(/(<em>.*?<\/em>|\s+|<br\s*\/?>)/i).filter(p => p !== '');
+  heroTitle.innerHTML = '';
+  let i = 0;
+  const addWord = (text, parent) => {
+    const w = document.createElement('span');
+    w.className = 'word-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'word-inner';
+    inner.textContent = text;
+    inner.style.animationDelay = `${i * 0.07}s`;
+    i++;
+    w.appendChild(inner);
+    parent.appendChild(w);
+  };
+  parts.forEach(part => {
+    if (part.trim() === '') heroTitle.appendChild(document.createTextNode(' '));
+    else if (/^<br/i.test(part)) heroTitle.appendChild(document.createElement('br'));
+    else if (/^<em>/i.test(part)) {
+      const em = document.createElement('em');
+      addWord(part.replace(/<\/?em>/gi, '').replace(/&nbsp;/g, '\u00a0'), em);
+      heroTitle.appendChild(em);
+    } else addWord(part, heroTitle);
+  });
+}
+
+/* giant gold foil wordmark: letter by letter from the left (spec) */
+const mark = $('#mark');
+if (mark) {
+  const text = mark.textContent.trim();
+  mark.innerHTML = '';
+  mark.classList.add('split');
+  const n = text.length;
+  [...text].forEach((ch, idx) => {
+    const w = document.createElement('span');
+    w.className = 'letter-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'letter-inner';
+    inner.textContent = ch === ' ' ? '\u00a0' : ch;
+    inner.style.animationDelay = `${0.2 + idx * 0.06}s`;
+    inner.style.setProperty('--fp', `${(idx / (n - 1)) * 70}%`);
+    w.appendChild(inner);
+    mark.appendChild(w);
+  });
+  const fit = () => {
+    const avail = mark.parentElement.clientWidth - 40;
+    mark.style.fontSize = '100px';
+    const w = mark.scrollWidth;
+    if (w > 0) mark.style.fontSize = Math.min(avail / w * 100 * 0.96, 300) + 'px';
+  };
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit).catch(() => {});
+  let rt;
+  window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(fit, 120); });
+  setTimeout(() => mark.classList.add('shine'), 0.2 * 1000 + n * 60 + 900);
+}
+
+/* scroll reveals: fast, with a hard safety */
+const revealEls = $$('.rv');
+const revealAll = () => revealEls.forEach(el => el.classList.add('in'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.04 });
+  revealEls.forEach(el => io.observe(el));
+} else revealAll();
+setTimeout(revealAll, 6000);
+
+/* solid header once scrolled */
+const bar = $('#bar');
+const hero = $('#hero');
+const onScroll = () => { bar.classList.toggle('on', window.scrollY > Math.min(420, (hero ? hero.offsetHeight : 600) * 0.45)); };
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* custom cursor in the hero: instant ring + lagging pill (LERP 0.08, scale LERP 0.15) */
+const glass = $('#glass');
+const ring = $('#cursor-ring');
+const fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+if (glass && ring && hero && fine) {
+  let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, scale = 0, target = 0, ringScale = 0;
+  let first = true, inHero = false, overBtn = false;
+  const check = () => {
+    const r = hero.getBoundingClientRect();
+    inHero = my >= r.top && my <= r.bottom && !bar.classList.contains('on');
+  };
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    if (first) { cx = mx; cy = my; first = false; glass.classList.add('active'); ring.classList.add('active'); }
+    check();
+    overBtn = !!e.target.closest('a, button');
+    ring.classList.toggle('expanded', overBtn && inHero);
+    target = inHero && !overBtn ? 1 : 0;
+  });
+  document.addEventListener('mouseleave', () => { target = 0; inHero = false; });
+  window.addEventListener('scroll', () => { check(); if (!inHero) target = 0; }, { passive: true });
+  const tick = () => {
+    cx += (mx - cx) * 0.08;
+    cy += (my - cy) * 0.08;
+    scale += (target - scale) * 0.15;
+    const rt = inHero ? (ring.classList.contains('expanded') ? 1.6 : 1) : 0;
+    ringScale += (rt - ringScale) * 0.25;
+    glass.style.transform = `translate3d(${cx}px, ${cy}px, 0) translate(-50%, -50%) scale(${scale})`;
+    ring.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%) scale(${ringScale})`;
+    requestAnimationFrame(tick);
+  };
+  tick();
+}
+
+/* preview pill: auto hide after about 6 seconds, close button */
+const pill = $('#pill');
+if (pill) {
+  const hide = () => pill.classList.add('hide');
+  pill.querySelector('button').addEventListener('click', hide);
+  setTimeout(hide, 6000);
+}
+
+/* order form: opens a text to the shop */
+const form = $('#req');
+if (form) {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => (form.querySelector(id).value || '').trim();
+    const lines = [
+      'Hi Special Days, I would like to request an order.',
+      `Name: ${v('#f-name') || '(not given)'}`,
+      v('#f-phone') ? `Phone: ${v('#f-phone')}` : '',
+      `Order: ${v('#f-what')}`,
+      `Occasion: ${v('#f-occ')}`,
+      v('#f-date') ? `Date needed: ${v('#f-date')}` : '',
+      v('#f-serv') ? `Servings: ${v('#f-serv')}` : '',
+      v('#f-notes') ? `Ideas: ${v('#f-notes')}` : ''
+    ].filter(Boolean).join('\n');
+    window.location.href = `sms:+15802511047?&body=${encodeURIComponent(lines)}`;
+  });
+}
+</script>
+</body>
+</html>

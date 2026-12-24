@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twisted Scissors Hair Studio | Hair Salon in Enid, OK</title>
+<meta name="description" content="Twisted Scissors Hair Studio at 1002 W Maple Ave, Enid, OK. Cuts, color, highlights, balayage, blowouts, treatments and kids cuts. Rated 4.8 from 72 Google reviews. Call (580) 297-5144 to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#2A1A13;
+  --espresso-2:#1D120D;
+  --roast:#3B261C;
+  --copper:#B8703F;
+  --copper-hi:#E39A62;
+  --copper-glow:240,160,105;
+  --blush:#E8BDAC;
+  --blush-soft:#F6E3DA;
+  --ivory:#FBF5EC;
+  --ink:#2A1A13;
+  --ink-soft:#5E4638;
+  --serif:'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans:'Manrope', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --reveal:cubic-bezier(0.05, 0.9, 0.1, 1);
+  --soft:cubic-bezier(0.16, 1, 0.3, 1);
+  --wrap:1200px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--espresso);color:var(--ivory);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(var(--wrap),calc(100% - 40px));margin:0 auto}
+.eyebrow{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-hi)}
+.light .eyebrow{color:var(--copper)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.12;letter-spacing:-.015em;overflow-wrap:break-word;padding-bottom:.08em}
+.h2 em{font-style:italic;color:var(--copper-hi)}
+.light .h2 em{color:var(--copper)}
+.lede{font-size:1.05rem;color:rgba(251,245,236,.78);max-width:560px}
+.light .lede{color:var(--ink-soft)}
+section{position:relative}
+.light{background:var(--ivory);color:var(--ink)}
+.blush{background:var(--blush-soft);color:var(--ink)}
+
+/* buttons */
+.btn{font-family:var(--sans);font-weight:600;font-size:1rem;letter-spacing:.02em;display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:48px;padding:.9rem 1.7rem;border-radius:9999px;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:all .3s var(--soft)}
+.btn-dark{background:var(--espresso-2);color:var(--ivory);border-color:rgba(251,245,236,.22);box-shadow:0 4px 25px rgba(0,0,0,.35)}
+.btn-dark:hover{background:var(--ivory);color:var(--espresso);border-color:var(--ivory);transform:translateY(-2px)}
+.btn-copper{background:var(--copper);color:#fff}
+.btn-copper:hover{background:var(--copper-hi);color:var(--espresso-2);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ivory);border-color:rgba(251,245,236,.4)}
+.btn-line:hover{background:rgba(251,245,236,.12);transform:translateY(-2px)}
+.light .btn-line,.blush .btn-line{color:var(--ink);border-color:rgba(42,26,19,.35)}
+
+/* pulsing copper dot (spec status dot) */
+.dot{width:10px;height:10px;background:var(--copper-hi);border-radius:50%;position:relative;display:inline-block;flex:none;animation:pulse-glow 2s infinite ease-in-out}
+.dot::after{content:'';position:absolute;inset:-5px;background:rgba(var(--copper-glow),.45);border-radius:50%;animation:wave-expand 2s infinite ease-in-out}
+@keyframes pulse-glow{0%,100%{opacity:.55;transform:scale(.85);box-shadow:0 0 4px rgba(var(--copper-glow),.3)}50%{opacity:1;transform:scale(1.1);box-shadow:0 0 12px rgba(var(--copper-glow),.95)}}
+@keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;background:transparent;transition:background-color .25s ease,box-shadow .25s ease}
+.hdr.solid{background:#24160F;box-shadow:0 1px 0 rgba(251,245,236,.08),0 10px 30px rgba(0,0,0,.25)}
+.hdr-in{width:min(1320px,calc(100% - 32px));margin:0 auto;height:68px;display:flex;align-items:center;gap:20px}
+.brand{font-family:var(--serif);font-size:1.25rem;font-weight:500;text-decoration:none;white-space:nowrap;color:var(--ivory);letter-spacing:-.01em}
+.brand i{font-style:italic;color:var(--copper-hi)}
+.brand small{font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(251,245,236,.6);margin-left:8px;font-weight:600}
+.nav{display:flex;gap:26px;margin-left:auto;opacity:0;visibility:hidden;transition:opacity .25s ease}
+.hdr.solid .nav{opacity:1;visibility:visible}
+.nav a{font-size:.92rem;text-decoration:none;color:rgba(251,245,236,.85);letter-spacing:.02em}
+.nav a:hover{color:var(--copper-hi)}
+.hdr-cta{display:flex;gap:10px;margin-left:auto}
+.hdr.solid .hdr-cta{margin-left:20px}
+.hdr-cta .btn{min-height:42px;padding:.55rem 1.2rem;font-size:.9rem}
+.menu-btn{display:none;background:transparent;border:1px solid rgba(251,245,236,.35);color:var(--ivory);border-radius:9999px;min-height:42px;padding:0 16px;font:600 .88rem var(--sans);cursor:pointer}
+.mnav{display:none}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;background:var(--espresso);isolation:isolate}
+.film{position:absolute;left:0;right:0;bottom:0;height:90%;overflow:hidden;z-index:-1;background:linear-gradient(160deg,#4a2f22,#22150f)}
+.film img{position:absolute;inset:0;width:100%;height:110%;object-fit:cover;opacity:0;filter:saturate(.9) sepia(.12) brightness(.92);animation:film 21s infinite linear}
+.film img:nth-child(1){animation-delay:0s;opacity:1}
+.film img:nth-child(2){animation-delay:7s}
+.film img:nth-child(3){animation-delay:14s}
+@keyframes film{0%{opacity:0;transform:scale(1.1) translateY(0)}5%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1) translateY(-3%)}100%{opacity:0;transform:scale(1) translateY(-3%)}}
+.film::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(42,26,19,.92) 0%,rgba(42,26,19,.45) 28%,rgba(29,18,13,.42) 52%,rgba(29,18,13,.86) 78%,rgba(29,18,13,.97) 100%)}
+.fade-top{position:absolute;top:-30vh;left:0;width:100%;height:95vh;z-index:0;pointer-events:none;background:radial-gradient(ellipse 60% 55% at 50% 45%,rgba(42,26,19,.96) 0%,rgba(42,26,19,.7) 45%,rgba(42,26,19,0) 75%)}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(68px + 5vh);width:95%;max-width:1100px;margin:0 auto}
+.hero-eyebrow{margin-bottom:1.1rem}
+.hero-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,5vw,4.3rem);line-height:1.14;letter-spacing:-.015em;color:var(--ivory);margin-bottom:1.2rem;text-shadow:0 4px 30px rgba(0,0,0,.5);overflow-wrap:break-word}
+.hero-title em{font-style:italic;color:var(--blush)}
+.hero-title .word-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .02em .2em;margin-bottom:-.2em}
+.hero-title .word-inner{display:inline-block;opacity:0;transform:translateY(105%);filter:blur(16px);animation:word-reveal .85s var(--reveal) forwards}
+@keyframes word-reveal{0%{opacity:0;transform:translateY(105%);filter:blur(16px)}30%{opacity:1}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-sub{max-width:620px;color:rgba(251,245,236,.82);font-size:1.06rem;margin-bottom:1.8rem;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.hero-btns .btn{padding:1.1rem 2.1rem;font-size:1.04rem}
+.band{position:relative;z-index:3;margin-top:auto;padding:5vh 20px 0;width:100%}
+.band-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 5px}
+.band-title{font-family:var(--serif);font-size:1.35rem;font-weight:400;letter-spacing:-.01em;color:var(--ivory);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.band-title.q{font-style:italic;color:var(--blush)}
+.band hr{border:none;height:1px;background:rgba(251,245,236,.24);margin:1.2rem 0}
+.band-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 5px}
+.band-rate{display:flex;align-items:center;gap:10px;flex:1;font-size:.92rem;color:rgba(251,245,236,.8)}
+.band-rate b{font-family:var(--serif);font-size:1.4rem;font-weight:500;color:var(--ivory)}
+.stars{position:relative;display:inline-block;font-size:1rem;letter-spacing:2px;color:rgba(251,245,236,.28);line-height:1}
+.stars::before{content:'\2605\2605\2605\2605\2605'}
+.stars i{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:var(--copper-hi)}
+.stars i::before{content:'\2605\2605\2605\2605\2605'}
+.band-links{display:flex;gap:2.4rem;justify-content:center;flex:2}
+.band-links a{font-size:.95rem;text-decoration:none;letter-spacing:.03em;color:var(--ivory);transition:opacity .3s ease}
+.band-links a:hover{opacity:.7}
+.band-addr{flex:1;text-align:right;font-size:.92rem;color:rgba(251,245,236,.7)}
+.mark-wrap{position:relative;z-index:3;width:100%;padding:2.2vh 20px 16px;display:flex;justify-content:center;overflow:hidden}
+.mark{display:inline-block;font-family:var(--serif);font-style:italic;font-weight:300;font-size:11vw;letter-spacing:-.035em;line-height:.86;white-space:nowrap;color:var(--ivory);opacity:.95;pointer-events:none;padding:0 .04em .06em}
+.mark .letter-wrapper{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:.9;padding:0 .03em .08em;margin:0 -.03em}
+.mark .letter-inner{display:inline-block;opacity:0;transform:translateX(-105%);filter:blur(16px);animation:letter-reveal .8s var(--reveal) forwards}
+.mark .c{color:var(--copper-hi)}
+@keyframes letter-reveal{0%{opacity:0;transform:translateX(-105%);filter:blur(16px)}25%{opacity:1}100%{opacity:1;transform:translateX(0);filter:blur(0)}}
+
+/* custom cursor (spec) */
+.c-ring{position:fixed;top:0;left:0;width:48px;height:48px;border:1.5px solid rgba(251,245,236,.5);border-radius:50%;z-index:99998;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft),border-color .4s ease}
+.c-ring.active{opacity:1}
+.c-ring.expanded{border-color:rgba(var(--copper-glow),.5)}
+.c-ring.on-light{border-color:rgba(42,26,19,.45)}
+.c-pill{position:fixed;top:0;left:0;z-index:99999;pointer-events:none;padding:.7rem 1.4rem;background:rgba(251,245,236,.1);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(251,245,236,.2);border-radius:9999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);transform:translate(-50%,-50%) scale(0);opacity:0;will-change:transform,opacity;transition:opacity .4s var(--soft),background .35s var(--soft),border-color .35s var(--soft)}
+.c-pill.active{opacity:1}
+.c-pill.dark-mode{background:rgba(29,18,13,.85);border-color:rgba(251,245,236,.08)}
+.c-pill span{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:var(--copper-hi);text-shadow:0 0 8px rgba(var(--copper-glow),.45)}
+.c-pill b{color:var(--ivory);font-weight:700;text-shadow:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .55s var(--soft),transform .6s var(--soft)}
+.js .rv.in{opacity:1;transform:none}
+
+/* proof */
+.proof{padding:96px 0 90px}
+.proof-grid{display:grid;grid-template-columns:1.05fr .9fr 1fr;gap:44px;align-items:stretch}
+.proof-grid > *{min-width:0}
+.big-rate{display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.big-num{font-family:var(--serif);font-weight:300;font-size:clamp(6.5rem,13vw,11rem);line-height:.9;letter-spacing:-.04em;color:var(--ink);padding-bottom:.05em}
+.big-num sup{font-size:.28em;font-weight:500;vertical-align:top;margin-left:.1em;color:var(--copper);letter-spacing:0}
+.proof .stars{font-size:1.5rem;color:rgba(42,26,19,.18)}
+.proof .stars i{color:var(--copper)}
+.proof-cap{font-size:1.02rem;color:var(--ink-soft);max-width:330px}
+.proof-photo{position:relative;border-radius:22px;overflow:hidden;min-height:380px;background:var(--blush)}
+.proof-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.18) saturate(.92)}
+.tag{position:absolute;left:12px;bottom:12px;background:var(--espresso-2);color:var(--ivory);font-size:.72rem;font-weight:600;letter-spacing:.06em;padding:6px 11px;border-radius:9999px}
+.facts{list-style:none;display:flex;flex-direction:column;justify-content:center}
+.facts li{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(42,26,19,.14)}
+.facts li:last-child{border-bottom:1px solid rgba(42,26,19,.14)}
+.facts b{font-family:var(--serif);font-weight:400;font-size:2.3rem;line-height:1;color:var(--ink);letter-spacing:-.02em}
+.facts span{color:var(--ink-soft);font-size:.98rem}
+
+/* services */
+.services{padding:104px 0 96px;background:var(--espresso)}
+.sec-head{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.sec-head > *{min-width:0}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:54px}
+.trip figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/4.6;background:var(--roast);min-width:0}
+.trip img{width:100%;height:100%;object-fit:cover}
+.trip figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--espresso-2);border-radius:12px;padding:10px 14px;font-size:.88rem}
+.trip figcaption small{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(251,245,236,.55);white-space:nowrap}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--roast);border:1px solid rgba(251,245,236,.08);border-radius:20px;padding:28px 26px 24px;min-width:0;transition:border-color .3s ease,transform .3s var(--soft)}
+.card:hover{border-color:rgba(var(--copper-glow),.45);transform:translateY(-3px)}
+.card-top{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.card-n{font-family:var(--serif);font-style:italic;color:var(--copper-hi);font-size:1.05rem}
+.card h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;letter-spacing:-.01em;line-height:1.2}
+.card > p{color:rgba(251,245,236,.68);font-size:.94rem;margin-bottom:16px}
+.prices{list-style:none}
+.prices li{display:flex;align-items:baseline;gap:8px;padding:7px 0;font-size:.95rem}
+.prices li::after{content:'';order:2;flex:1;border-bottom:1px dotted rgba(251,245,236,.28);transform:translateY(-4px)}
+.prices li span:first-child{order:1}
+.prices li span:last-child{order:3;font-weight:700;color:var(--blush);white-space:nowrap}
+.extras{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.extra{border-radius:20px;padding:24px 26px;background:linear-gradient(120deg,#6b3f26,#3b261c);display:flex;justify-content:space-between;align-items:center;gap:20px;min-width:0}
+.extra h3{font-family:var(--serif);font-weight:500;font-size:1.3rem}
+.extra p{color:rgba(251,245,236,.75);font-size:.93rem}
+.extra .pr{font-weight:700;color:var(--blush);white-space:nowrap;text-align:right;font-size:.95rem}
+.note{margin-top:22px;font-size:.85rem;color:rgba(251,245,236,.55)}
+.light .note,.blush .note{color:var(--ink-soft)}
+
+/* how */
+.how{padding:100px 0 96px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px;position:relative}
+.steps::before{content:'';position:absolute;left:0;right:0;top:46px;height:1px;background:linear-gradient(90deg,var(--copper),rgba(184,112,63,.15))}
+.step{padding:0 34px 0 0;min-width:0}
+.step-n{font-family:var(--serif);font-weight:300;font-size:5.4rem;line-height:1;color:var(--copper);display:inline-block;background:var(--blush-soft);padding:0 14px 0 0;position:relative;letter-spacing:-.03em}
+.step h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:18px 0 8px;letter-spacing:-.01em}
+.step p{color:var(--ink-soft);font-size:.98rem;max-width:330px}
+.step a{color:var(--copper);font-weight:700;text-decoration:none}
+.how-foot{margin-top:46px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* gallery */
+.gallery{padding:100px 0 96px;background:var(--espresso-2)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:280px 280px;gap:14px}
+.bento figure{position:relative;border-radius:18px;overflow:hidden;background:var(--roast);min-width:0}
+.bento figure:nth-child(1){grid-column:1 / 3;grid-row:1 / 3}
+.bento figure:nth-child(4){grid-column:3 / 5}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--soft)}
+.bento figure:hover img{transform:scale(1.04)}
+.bento figcaption{position:absolute;left:12px;bottom:12px;right:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bento figcaption span{background:var(--espresso-2);color:var(--ivory);font-size:.84rem;padding:7px 12px;border-radius:9999px}
+.bento figcaption small{background:var(--blush);color:var(--espresso);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:9999px}
+
+/* reviews */
+.reviews{padding:100px 0 96px}
+.rev-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin-top:46px}
+.rev-grid > *{min-width:0}
+.quote{background:var(--ivory);border-radius:22px;padding:30px 30px 26px;display:flex;flex-direction:column;gap:18px;border:1px solid rgba(42,26,19,.08)}
+.quote blockquote{font-family:var(--serif);font-size:1.14rem;line-height:1.55;color:var(--ink)}
+.quote.big{background:var(--espresso);color:var(--ivory);justify-content:space-between;padding:40px 40px 34px}
+.quote.big blockquote{font-size:clamp(1.35rem,2.2vw,1.85rem);line-height:1.4;color:var(--ivory);font-weight:300}
+.quote.big blockquote::before{content:'\201C';display:block;font-size:4rem;line-height:.6;color:var(--copper-hi);margin-bottom:14px}
+.who{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:.9rem}
+.who b{font-weight:700}
+.who span{color:var(--copper);letter-spacing:2px}
+.quote.big .who span{color:var(--copper-hi)}
+.who small{display:block;color:var(--ink-soft);font-size:.8rem}
+.quote.big .who small{color:rgba(251,245,236,.6)}
+.rev-side{display:flex;flex-direction:column;gap:22px}
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rev-score{display:flex;align-items:center;gap:14px;background:var(--ivory);border-radius:9999px;padding:10px 20px 10px 12px}
+.rev-score b{font-family:var(--serif);font-size:1.6rem;font-weight:500;background:var(--espresso);color:var(--ivory);border-radius:9999px;padding:4px 14px}
+.rev-score .stars{color:rgba(42,26,19,.18)}
+.rev-score .stars i{color:var(--copper)}
+.rev-score span{font-size:.9rem;color:var(--ink-soft)}
+
+/* visit */
+.visit{padding:0}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.visit-grid > *{min-width:0}
+.map{position:relative;min-height:420px;background:#d9cbbd}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.25) saturate(.85)}
+.visit-info{padding:88px 6vw 80px 5vw;display:flex;flex-direction:column;justify-content:center}
+.dl{margin:30px 0 30px;display:grid;grid-template-columns:120px 1fr;gap:16px 20px;font-size:1rem}
+.dl dt{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);padding-top:4px}
+.dl dd{color:var(--ink);min-width:0;overflow-wrap:anywhere}
+.dl dd a{color:var(--ink);text-decoration-color:rgba(184,112,63,.6);text-underline-offset:3px}
+.dl dd small{display:block;color:var(--ink-soft);font-size:.88rem}
+.visit-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* faq */
+.faq{padding:100px 0 96px;background:var(--espresso)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq-grid > *{min-width:0}
+details{border-top:1px solid rgba(251,245,236,.14)}
+details:last-child{border-bottom:1px solid rgba(251,245,236,.14)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--serif);font-size:1.22rem;font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-family:var(--sans);font-size:1.5rem;font-weight:400;color:var(--copper-hi);transition:transform .3s var(--soft);flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 40px 22px 0;color:rgba(251,245,236,.75)}
+details a{color:var(--blush)}
+
+/* book */
+.book{padding:100px 0 104px;background:linear-gradient(150deg,#4a2c1e 0%,#2A1A13 55%,#1D120D 100%)}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.book-grid > *{min-width:0}
+.book-phone{display:inline-block;margin-top:26px;font-family:var(--serif);font-size:clamp(2rem,4vw,2.9rem);color:var(--ivory);text-decoration:none;letter-spacing:-.01em;border-bottom:1px solid rgba(var(--copper-glow),.6)}
+.book-meta{margin-top:24px;color:rgba(251,245,236,.7);font-size:.95rem}
+form{background:var(--ivory);color:var(--ink);border-radius:24px;padding:34px 32px 30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .full{grid-column:1 / -1}
+label{display:flex;flex-direction:column;gap:7px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);min-width:0}
+input,select,textarea{font:500 1rem var(--sans);color:var(--ink);background:#fff;border:1px solid rgba(42,26,19,.2);border-radius:12px;padding:13px 14px;min-height:48px;width:100%;text-transform:none;letter-spacing:0}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--copper);outline-offset:1px;border-color:transparent}
+form .btn{width:100%;margin-top:4px}
+.form-note{font-size:.82rem;color:var(--ink-soft)}
+
+/* footer */
+.foot{background:var(--espresso-2);padding:64px 0 34px;color:rgba(251,245,236,.75);font-size:.94rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.foot-grid > *{min-width:0}
+.foot h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--copper-hi);margin-bottom:12px}
+.foot a{text-decoration:none;color:rgba(251,245,236,.85);overflow-wrap:anywhere}
+.foot a:hover{color:var(--copper-hi)}
+.foot ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.foot-brand{font-family:var(--serif);font-size:1.6rem;color:var(--ivory);margin-bottom:8px}
+.foot-brand i{color:var(--copper-hi)}
+.foot-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(251,245,236,.1);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.84rem;color:rgba(251,245,236,.55)}
+
+/* preview pill */
+.pv{position:fixed;left:12px;bottom:12px;z-index:70;max-width:290px;display:flex;align-items:flex-start;gap:8px;background:#140C08;color:#F5ECE2;font-size:.74rem;line-height:1.4;padding:8px 8px 8px 12px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:opacity .5s ease,visibility .5s ease}
+.pv.hide{opacity:0;visibility:hidden;pointer-events:none}
+.pv button{flex:none;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:22px;height:22px;font-size:.85rem;line-height:22px;cursor:pointer}
+
+/* responsive */
+@media (max-width:1100px){
+  .nav{display:none}
+  .hdr.solid .hdr-cta{margin-left:auto}
+  .menu-btn{display:inline-flex;align-items:center}
+  .mnav{display:block;position:fixed;top:68px;left:0;right:0;z-index:59;background:#24160F;border-top:1px solid rgba(251,245,236,.08);padding:8px 20px 18px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:all .25s ease}
+  .mnav.open{transform:none;opacity:1;visibility:visible}
+  .mnav a{display:block;padding:13px 0;border-bottom:1px solid rgba(251,245,236,.08);text-decoration:none;font-size:1.02rem}
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-photo{grid-column:2;grid-row:1 / 3}
+  .board{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .band-top{flex-direction:column;align-items:flex-start;gap:4px}
+  .band-bottom{flex-direction:column;align-items:flex-start;gap:12px}
+  .band-links{gap:1.4rem;flex-wrap:wrap;justify-content:flex-start}
+  .band-addr{text-align:left}
+  .sec-head,.rev-grid,.visit-grid,.faq-grid,.book-grid,.extras{grid-template-columns:1fr}
+  .proof-grid{grid-template-columns:1fr;gap:30px}
+  .proof-photo{grid-column:auto;grid-row:auto;min-height:320px}
+  .trip{grid-template-columns:1fr;gap:14px}
+  .trip figure{aspect-ratio:4/3.4}
+  .board{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:34px}
+  .steps::before{display:none}
+  .step{padding:0}
+  .step-n{font-size:4.2rem}
+  .bento{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:320px}
+  .bento figure:nth-child(1),.bento figure:nth-child(4){grid-column:auto;grid-row:auto}
+  .visit-info{padding:64px 20px 64px}
+  .map{min-height:340px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .sec-head{gap:16px;margin-bottom:34px}
+  .proof,.services,.how,.gallery,.reviews,.faq,.book{padding-top:76px;padding-bottom:72px}
+}
+@media (max-width:600px){
+  .brand small{display:none}
+  .brand{font-size:1.12rem}
+  .hdr-cta .btn-copper{display:none}
+  .hdr-cta .btn-line{padding:.5rem 1rem}
+  .hero-content{padding-top:calc(68px + 3vh)}
+  .hero-btns{flex-direction:column;width:100%;max-width:340px}
+  .hero-btns .btn{width:100%}
+  .band{padding-top:4vh}
+  .band-top,.band-links{display:none}
+  .band hr{margin:0 0 1rem}
+  .band-bottom{flex-direction:row;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}
+  .band-rate,.band-addr{flex:none}
+  .quote.big{padding:30px 24px 26px}
+  .quote{padding:24px 22px 22px}
+  form{grid-template-columns:1fr;padding:26px 20px 22px}
+  .dl{grid-template-columns:1fr;gap:4px 0}
+  .dl dd{margin-bottom:12px}
+  .foot-grid{grid-template-columns:1fr}
+  .extra{flex-direction:column;align-items:flex-start}
+  .extra .pr{text-align:left}
+  .facts li{grid-template-columns:96px 1fr}
+  .facts b{font-size:1.9rem}
+  details p{padding-right:0}
+  .pv{max-width:250px;font-size:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .film img{animation:none}
+  .film img:nth-child(1){opacity:1}
+  .hero-title .word-inner,.mark .letter-inner{animation:none;opacity:1;transform:none;filter:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .dot,.dot::after{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a href="#top" class="brand" aria-label="Twisted Scissors Hair Studio, back to top">Twisted <i>Scissors</i><small>Hair Studio</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">Booking</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-line" href="tel:+15802975144">Call</a>
+      <a class="btn btn-copper" href="#book">Request a time</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <a href="#services">Services and prices</a>
+  <a href="#how">How booking works</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#visit">Visit and hours</a>
+  <a href="#faq">FAQ</a>
+  <a href="#book">Request a time</a>
+</nav>
+
+<main>
+<!-- Hero: looping film in the bottom 90%, top fade, word reveal, middle band, giant wordmark -->
+<section class="hero" id="top">
+  <div class="film" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1675034742143-151fc66c9d0b?auto=format&fit=crop&w=1800&q=80" alt="">
+    <img src="https://images.unsplash.com/photo-1717160675489-7779f2c91999?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1634449571017-5fecfd26ad76?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
+  </div>
+  <div class="fade-top" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="eyebrow hero-eyebrow">Hair studio on West Maple, Enid, Oklahoma</p>
+    <h1 class="hero-title" id="heroTitle">Your favorite stylist <br> is one call <em>away.</em></h1>
+    <p class="hero-sub">Cuts, color, highlights, balayage, blowouts, treatments and kids cuts from the whole Twisted Scissors crew. Rated 4.8 from 72 Google reviews.</p>
+    <div class="hero-btns">
+      <a class="btn btn-dark" href="tel:+15802975144" data-hot><span>Call to book (580) 297-5144</span><span class="dot" aria-hidden="true"></span></a>
+      <a class="btn btn-line" href="#book" data-hot>Request a time by text</a>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="band-top">
+      <p class="band-title">Twisted Scissors Hair Studio</p>
+      <p class="band-title q">Cut. Color. Glow. Repeat.</p>
+    </div>
+    <hr>
+    <div class="band-bottom">
+      <div class="band-rate"><b>4.8</b><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i style="width:96%"></i></span><span>72 Google reviews</span></div>
+      <nav class="band-links" aria-label="Sections">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <p class="band-addr">1002 W Maple Ave, Enid</p>
+    </div>
+  </div>
+
+  <div class="mark-wrap" aria-hidden="true">
+    <p class="mark" id="mark">Twisted Scissors</p>
+  </div>
+</section>
+
+<!-- Proof -->
+<section class="proof light" id="proof" data-light>
+  <div class="wrap proof-grid">
+    <div class="big-rate rv">
+      <p class="eyebrow">What Enid says</p>
+      <div>
+        <p class="big-num">4.8<sup>/5</sup></p>
+        <span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i style="width:96%"></i></span>
+      </div>
+      <p class="proof-cap">From 72 Google reviews, and 67 of them are five stars. Friendly staff is the thing reviewers mention most.</p>
+    </div>
+    <figure class="proof-photo rv">
+      <img src="https://images.unsplash.com/photo-1626383120723-2a941488860d?auto=format&fit=crop&w=1000&q=80" alt="A black and gray salon styling chair beside a white wall" loading="lazy">
+      <figcaption class="tag">Stock stand in: a styling station</figcaption>
+    </figure>
+    <ul class="facts rv">
+      <li><b>72</b><span>Google reviews, rated 4.8 overall</span></li>
+      <li><b>67</b><span>of those reviews give five full stars</span></li>
+      <li><b>100%</b><span>recommend the studio on Facebook, across 56 reviews</span></li>
+      <li><b>2.5K</b><span>people follow the studio on Facebook</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">The service menu</p>
+        <h2 class="h2">Six ways to leave <em>feeling new.</em></h2>
+      </div>
+      <p class="lede">From a quick bang trim to a full balayage, every visit starts with a chat about what you want and what keeps your hair healthy.</p>
+    </div>
+
+    <div class="trip">
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1785456411888-c2e842552820?auto=format&fit=crop&w=900&q=80" alt="A hand resting on long, wavy ombre hair with blended brunette tones" loading="lazy">
+        <figcaption>Soft blended balayage <small>Stock stand in</small></figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1485290334039-a3c69043e517?auto=format&fit=crop&w=900&q=80" alt="Woman with a short blonde pixie cut and pink lipstick" loading="lazy">
+        <figcaption>Precise pixie cuts <small>Stock stand in</small></figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1761819921345-a5c1cedd19c5?auto=format&fit=crop&w=900&q=80" alt="Back view of dark textured hair styled in twists with brown ends" loading="lazy">
+        <figcaption>Color for every texture <small>Stock stand in</small></figcaption>
+      </figure>
+    </div>
+
+    <div class="board">
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">01</span><h3>Cuts</h3></div>
+        <p>Fresh shapes, layers, pixies and clean trims, finished with a style.</p>
+        <ul class="prices">
+          <li><span>Women's cut and style</span><span>$35</span></li>
+          <li><span>Pixie cut and shape up</span><span>$30</span></li>
+          <li><span>Men's cut</span><span>$20</span></li>
+          <li><span>Bang trim</span><span>$8</span></li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">02</span><h3>Color</h3></div>
+        <p>Rich all over color, root touch ups, glosses and bold fashion shades.</p>
+        <ul class="prices">
+          <li><span>Root touch up</span><span>$60</span></li>
+          <li><span>All over color</span><span>from $75</span></li>
+          <li><span>Gloss or toner</span><span>$35</span></li>
+          <li><span>Vivid fashion color</span><span>from $95</span></li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">03</span><h3>Highlights &amp; balayage</h3></div>
+        <p>Foils and hand painted color, blended to look natural as it grows.</p>
+        <ul class="prices">
+          <li><span>Face framing foils</span><span>$55</span></li>
+          <li><span>Partial highlights</span><span>$80</span></li>
+          <li><span>Full highlights</span><span>$110</span></li>
+          <li><span>Balayage</span><span>from $130</span></li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">04</span><h3>Blowouts &amp; styling</h3></div>
+        <p>Smooth blowouts, curls and waves, and updos for the big days.</p>
+        <ul class="prices">
+          <li><span>Wash and blowout</span><span>$30</span></li>
+          <li><span>Curls or beach waves</span><span>$35</span></li>
+          <li><span>Updo or event style</span><span>$55</span></li>
+          <li><span>Bridal trial</span><span>from $65</span></li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">05</span><h3>Treatments</h3></div>
+        <p>Care that keeps color bright and bleached hair strong between visits.</p>
+        <ul class="prices">
+          <li><span>Deep conditioning</span><span>$20</span></li>
+          <li><span>Scalp treatment</span><span>$25</span></li>
+          <li><span>Bond repair treatment</span><span>$35</span></li>
+          <li><span>Smoothing treatment</span><span>from $150</span></li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <div class="card-top"><span class="card-n">06</span><h3>Kids cuts</h3></div>
+        <p>Google reviewers call the studio kid friendly, so bring the little ones.</p>
+        <ul class="prices">
+          <li><span>Kids cut, 10 and under</span><span>$15</span></li>
+          <li><span>First haircut</span><span>$12</span></li>
+          <li><span>Teen cut</span><span>$20</span></li>
+          <li><span>Kids bang trim</span><span>$5</span></li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="extras">
+      <div class="extra rv">
+        <div><h3>Waxing</h3><p>Brows, lip and chin, done while you are here.</p></div>
+        <p class="pr">Brow $12<br>Lip or chin $8</p>
+      </div>
+      <div class="extra rv">
+        <div><h3>Take home care</h3><p>A retail shelf of shampoos, stylers and little goodies to buy.</p></div>
+        <p class="pr">Ask your stylist</p>
+      </div>
+    </div>
+    <p class="note">Prices on this page are examples for the preview. Call the studio for your exact quote.</p>
+  </div>
+</section>
+
+<!-- How booking works -->
+<section class="how blush" id="how" data-light>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">How booking works</p>
+        <h2 class="h2">Three easy steps <em>to your chair.</em></h2>
+      </div>
+      <p class="lede">The studio books by appointment. A quick call is still the fastest way in, and the text form below works any time.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <span class="step-n">01</span>
+        <h3>Call or send a request</h3>
+        <p>Ring <a href="tel:+15802975144">(580) 297-5144</a> or fill in the request form. It opens a ready to send text to the studio.</p>
+      </div>
+      <div class="step rv">
+        <span class="step-n">02</span>
+        <h3>Pick your stylist and time</h3>
+        <p>Ask for your favorite stylist by name, or let the team match you with the right chair for your service.</p>
+      </div>
+      <div class="step rv">
+        <span class="step-n">03</span>
+        <h3>Talk it through, then relax</h3>
+        <p>Color starts with a real consultation about tone, upkeep and hair health. Then you sit back and enjoy it.</p>
+      </div>
+    </div>
+    <div class="how-foot rv">
+      <a class="btn btn-copper" href="tel:+15802975144" data-hot>Call (580) 297-5144</a>
+      <a class="btn btn-line" href="#book" data-hot>Use the request form</a>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Gallery</p>
+        <h2 class="h2">Color that <em>catches the light.</em></h2>
+      </div>
+      <p class="lede">These are stock photos standing in for the studio's own work. The live site would show real color, pixie and blowout photos from the Facebook page.</p>
+    </div>
+    <div class="bento">
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1628292180187-3bac5c5b3cb6?auto=format&fit=crop&w=1200&q=80" alt="Woman with dark brown hair and soft highlights looking at the camera" loading="lazy">
+        <figcaption><span>Dimensional brunette</span><small>Stock stand in</small></figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1709810529099-0ce6102692df?auto=format&fit=crop&w=700&q=80" alt="Woman with a full natural afro in front of a red backdrop" loading="lazy">
+        <figcaption><span>Natural volume</span><small>Stock stand in</small></figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1605980766335-d3a41c7332a1?auto=format&fit=crop&w=700&q=80" alt="Woman in a white shirt with bright blonde hair" loading="lazy">
+        <figcaption><span>Bright blonde</span><small>Stock stand in</small></figcaption>
+      </figure>
+      <figure class="rv">
+        <img src="https://images.unsplash.com/photo-1527203561188-dae1bc1a417f?auto=format&fit=crop&w=1200&q=80" alt="Profile of a woman with a sleek braided ponytail against a warm tan background" loading="lazy">
+        <figcaption><span>Sleek braided style</span><small>Stock stand in</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews blush" id="reviews" data-light>
+  <div class="wrap">
+    <div class="rev-head rv">
+      <div>
+        <p class="eyebrow">Reviews</p>
+        <h2 class="h2">Heard <em>in the chair.</em></h2>
+      </div>
+      <div class="rev-score"><b>4.8</b><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i style="width:96%"></i></span><span>72 Google reviews</span></div>
+    </div>
+    <div class="rev-grid">
+      <div class="quote big rv">
+        <blockquote>I absolutely love my hairdresser Ashley! I wear a pixie cut with highlights, and she always does an amazing job. My cut is precise, flattering, and easy to style, and my highlights are always beautifully blended and look so natural.</blockquote>
+        <div class="who"><div><b>Alicia Seiger</b><small>Google review</small></div><span aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      </div>
+      <div class="rev-side">
+        <div class="quote rv">
+          <blockquote>10/10 love Ashley at twisted scissors. She is always up to do some fun things with my hair, while also making sure my hair stays healthy and strong. I value her expertise and her friendly personality. She doesn’t just slap color or bleach on my head without a proper consultation, and that has been a breath of fresh air.</blockquote>
+          <div class="who"><div><b>Carson R</b><small>Google review</small></div><span aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+        </div>
+        <div class="quote rv">
+          <blockquote>I've gone to Twisted Scissors for a long time. Brandi Akin is the very best! She does my hair, waxes, colors etc. All those ladies are well qualified and have become my friends. It's a wonderful shop and I highly recommend any of the ladies to assist you in your styling needs.</blockquote>
+          <div class="who"><div><b>Patty Klassen</b><small>Google review</small></div><span aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Visit -->
+<section class="visit light" id="visit" data-light>
+  <div class="visit-grid">
+    <div class="map">
+      <iframe title="Map to Twisted Scissors Hair Studio, 1002 W Maple Ave, Enid, OK" src="https://maps.google.com/maps?q=1002%20W%20Maple%20Ave%2C%20Enid%2C%20OK%2073703&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="visit-info rv">
+      <p class="eyebrow">Visit the studio</p>
+      <h2 class="h2">Find us on <em>West Maple.</em></h2>
+      <dl class="dl">
+        <dt>Address</dt>
+        <dd>1002 W Maple Ave<br>Enid, OK 73703</dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:+15802975144">(580) 297-5144</a><small>Appointments by phone</small></dd>
+        <dt>Hours</dt>
+        <dd>Thursday: opens 10 AM<small>Call for full hours.</small></dd>
+        <dt>Access</dt>
+        <dd>Wheelchair accessible entrance</dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:twistedscissors1002@gmail.com">twistedscissors1002@gmail.com</a></dd>
+      </dl>
+      <div class="visit-btns">
+        <a class="btn btn-copper" href="https://www.google.com/maps/search/Twisted+Scissors+Hair+Studio+Enid+OK" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn btn-line" href="https://www.facebook.com/twistedscissorsenid/" target="_blank" rel="noopener">Facebook page</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h2">Good to know <em>before you come.</em></h2>
+      <p class="lede" style="margin-top:16px">Anything else? Call <a href="tel:+15802975144" style="color:var(--blush)">(580) 297-5144</a> and the crew will help.</p>
+    </div>
+    <div class="rv">
+      <details open>
+        <summary>How do I book an appointment?</summary>
+        <p>Call (580) 297-5144, or use the <a href="#book">request form</a> on this page. It opens a text to the studio with your details filled in.</p>
+      </details>
+      <details>
+        <summary>Can I ask for a specific stylist?</summary>
+        <p>Yes. The studio asks you to call for an appointment with your favorite stylist, so just say who you would like to see.</p>
+      </details>
+      <details>
+        <summary>Do you do highlights on short cuts and pixies?</summary>
+        <p>Yes. Pixie cuts with blended highlights come up in the reviews, along with color, bleach and waxing.</p>
+      </details>
+      <details>
+        <summary>Are kids welcome?</summary>
+        <p>Yes. Google reviewers describe the studio as kid friendly, and kids cuts are on the menu.</p>
+      </details>
+      <details>
+        <summary>Can I buy hair products there?</summary>
+        <p>Yes. The studio keeps retail products on hand, so you can take your favorites home.</p>
+      </details>
+      <details>
+        <summary>Is the entrance accessible?</summary>
+        <p>Google lists a wheelchair accessible entrance at 1002 W Maple Ave.</p>
+      </details>
+      <details>
+        <summary>Are the prices on this page real?</summary>
+        <p>They are examples for this preview. Call the studio for an exact quote on your service.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Booking request -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <p class="eyebrow">Request a time</p>
+      <h2 class="h2">Your next good hair day <em>starts here.</em></h2>
+      <p class="lede" style="margin-top:16px">Send your request and the studio gets a text with everything it needs. Prefer to talk? Call and book directly.</p>
+      <a class="book-phone" href="tel:+15802975144">(580) 297-5144</a>
+      <p class="book-meta">1002 W Maple Ave, Enid, OK 73703<br>Thursday opens 10 AM. Call for full hours.</p>
+    </div>
+    <form id="bookForm" class="rv" novalidate data-light>
+      <label>Your name<input name="name" type="text" autocomplete="name" placeholder="First and last name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(580) 555 0123" required></label>
+      <label>Service
+        <select name="service">
+          <option>Cut and style</option>
+          <option>Pixie cut</option>
+          <option>Color</option>
+          <option>Highlights or balayage</option>
+          <option>Blowout or styling</option>
+          <option>Treatment</option>
+          <option>Kids cut</option>
+          <option>Waxing</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Stylist (optional)<input name="stylist" type="text" placeholder="Anyone available"></label>
+      <label>Preferred day
+        <select name="day">
+          <option>Any day</option>
+          <option>Monday</option>
+          <option>Tuesday</option>
+          <option>Wednesday</option>
+          <option>Thursday</option>
+          <option>Friday</option>
+          <option>Saturday</option>
+        </select>
+      </label>
+      <label>Time of day
+        <select name="time">
+          <option>Any time</option>
+          <option>Morning</option>
+          <option>Midday</option>
+          <option>Afternoon</option>
+        </select>
+      </label>
+      <label class="full">Anything we should know?<textarea name="notes" placeholder="Current color, the look you want, or a photo you will bring"></textarea></label>
+      <button class="btn btn-copper full" type="submit" data-hot>Text my request</button>
+      <p class="form-note full" id="formNote">Opens a text message to (580) 297-5144 on your phone. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand">Twisted <i>Scissors</i></p>
+        <p>Hair studio in Enid, Oklahoma. Cuts, color, highlights, balayage, blowouts, treatments, kids cuts and waxing.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>1002 W Maple Ave</li>
+          <li>Enid, OK 73703</li>
+          <li><a href="https://www.google.com/maps/search/Twisted+Scissors+Hair+Studio+Enid+OK" target="_blank" rel="noopener">Google Maps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15802975144">(580) 297-5144</a></li>
+          <li><a href="mailto:twistedscissors1002@gmail.com">twistedscissors1002@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/twistedscissorsenid/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#book">Request a time</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>&copy; 2026 Twisted Scissors Hair Studio</p>
+      <p>Preview built by Diland for Twisted Scissors Hair Studio. Some details are sample content.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="pv" id="pv" role="note">
+  <span>Preview built by Diland for Twisted Scissors Hair Studio. Some details are sample content.</span>
+  <button type="button" id="pvClose" aria-label="Close preview note">&times;</button>
+</div>
+
+<div class="c-ring" id="cRing" aria-hidden="true"></div>
+<div class="c-pill" id="cPill" aria-hidden="true"><span><b>Book</b> a chair!</span></div>
+
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* preview pill: auto hide after 6s */
+const pv = $('#pv');
+const hidePv = () => pv && pv.classList.add('hide');
+setTimeout(hidePv, 6000);
+$('#pvClose')?.addEventListener('click', hidePv);
+
+/* hero headline: word by word reveal (spec), keeps <br> and <em> */
+try {
+  const title = $('#heroTitle');
+  if (title && !reduced) {
+    const nodes = [...title.childNodes];
+    title.innerHTML = '';
+    let i = 0;
+    const addWord = (word, italic) => {
+      const w = document.createElement('span');
+      w.className = 'word-wrapper';
+      const inner = document.createElement(italic ? 'em' : 'span');
+      inner.className = 'word-inner';
+      inner.textContent = word;
+      inner.style.animationDelay = `${i * 0.07}s`;
+      i++;
+      w.appendChild(inner);
+      title.appendChild(w);
+    };
+    nodes.forEach(n => {
+      if (n.nodeType === 1 && n.tagName === 'BR') { title.appendChild(document.createElement('br')); return; }
+      const italic = n.nodeType === 1 && n.tagName === 'EM';
+      const parts = n.textContent.split(/(\s+)/);
+      parts.forEach(p => {
+        if (!p) return;
+        if (p.trim() === '') title.appendChild(document.createTextNode(' '));
+        else addWord(p, italic);
+      });
+    });
+  }
+} catch (e) { /* headline stays as plain text */ }
+
+/* giant wordmark: letter by letter reveal from the left (spec) */
+const mark = $('#mark');
+try {
+  if (mark && !reduced) {
+    const text = mark.textContent.trim();
+    mark.innerHTML = '';
+    [...text].forEach((ch, idx) => {
+      const w = document.createElement('span');
+      w.className = 'letter-wrapper';
+      const inner = document.createElement('span');
+      inner.className = 'letter-inner' + (idx >= 8 ? ' c' : '');
+      inner.textContent = ch === ' ' ? '\u00A0' : ch;
+      inner.style.animationDelay = `${0.15 + idx * 0.045}s`;
+      w.appendChild(inner);
+      mark.appendChild(w);
+    });
+  }
+} catch (e) { /* wordmark stays as plain text */ }
+
+const fitMark = () => {
+  if (!mark) return;
+  mark.style.fontSize = '';
+  const wrap = mark.parentElement;
+  const avail = wrap.clientWidth - 40;
+  const w = mark.scrollWidth;
+  if (w > 0 && avail > 0 && Math.abs(w - avail) > 4) {
+    const cur = parseFloat(getComputedStyle(mark).fontSize);
+    mark.style.fontSize = Math.min(cur * avail / w, cur * 1.15, 240) + 'px';
+  }
+};
+fitMark();
+document.fonts?.ready.then(fitMark).catch(() => {});
+let rz;
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(fitMark, 120); });
+
+/* header: solid once scrolled */
+const hdr = $('#hdr');
+const onScroll = () => hdr.classList.toggle('solid', scrollY > 40);
+onScroll();
+addEventListener('scroll', onScroll, { passive: true });
+
+/* mobile menu */
+const menuBtn = $('#menuBtn');
+const mnav = $('#mnav');
+menuBtn?.addEventListener('click', () => {
+  const open = !mnav.classList.contains('open');
+  mnav.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.textContent = open ? 'Close' : 'Menu';
+  if (open) hdr.classList.add('solid'); else onScroll();
+});
+$$('#mnav a').forEach(a => a.addEventListener('click', () => {
+  mnav.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+  menuBtn.textContent = 'Menu';
+}));
+
+/* fast scroll reveals */
+document.documentElement.classList.add('js');
+const rv = $$('.rv');
+if ('IntersectionObserver' in window && !reduced) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+  rv.forEach(el => io.observe(el));
+  setTimeout(() => rv.forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top < innerHeight) el.classList.add('in');
+  }), 300);
+} else {
+  rv.forEach(el => el.classList.add('in'));
+}
+
+/* booking form: opens a text to the studio */
+const form = $('#bookForm');
+form?.addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(form);
+  const name = (d.get('name') || '').toString().trim();
+  const phone = (d.get('phone') || '').toString().trim();
+  const note = $('#formNote');
+  if (!name || !phone) {
+    note.textContent = 'Please add your name and phone so the studio can reply.';
+    return;
+  }
+  const lines = [
+    'Hi Twisted Scissors, I would like to request an appointment.',
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    `Service: ${d.get('service')}`,
+    `Stylist: ${(d.get('stylist') || '').toString().trim() || 'Anyone available'}`,
+    `Day: ${d.get('day')}, ${d.get('time')}`
+  ];
+  const notes = (d.get('notes') || '').toString().trim();
+  if (notes) lines.push(`Notes: ${notes}`);
+  note.textContent = 'Opening your text app. Press send to deliver the request.';
+  location.href = 'sms:+15802975144?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* custom cursor (spec): instant ring plus lagging glass pill, hidden over buttons */
+const pill = $('#cPill');
+const ring = $('#cRing');
+if (pill && ring && matchMedia('(pointer: fine)').matches && !reduced) {
+  document.body.classList.add('has-cursor');
+  let mx = innerWidth / 2, my = innerHeight / 2;
+  let px = mx, py = my;
+  let first = true, scale = 0, target = 0, hot = false;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    if (first) {
+      px = mx; py = my; first = false;
+      pill.classList.add('active'); ring.classList.add('active');
+    }
+    const t = e.target instanceof Element ? e.target : null;
+    hot = !!(t && t.closest('a, button, input, select, textarea, summary, iframe, [data-hot]'));
+    const onLight = !!(t && t.closest('[data-light]'));
+    pill.classList.toggle('dark-mode', onLight);
+    ring.classList.toggle('on-light', onLight);
+    ring.classList.toggle('expanded', hot);
+    target = hot ? 0 : 1;
+  });
+  document.addEventListener('mouseleave', () => { target = 0; });
+  document.addEventListener('mouseenter', () => { if (!hot) target = 1; });
+  const tick = () => {
+    px += (mx - px) * 0.08;
+    py += (my - py) * 0.08;
+    scale += (target - scale) * 0.15;
+    const ringScale = hot ? 1.6 : Math.max(scale, 0.001);
+    pill.style.transform = `translate3d(${px}px, ${py}px, 0) translate(-50%, -50%) scale(${scale})`;
+    ring.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%) scale(${first ? 0 : ringScale})`;
+    requestAnimationFrame(tick);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
