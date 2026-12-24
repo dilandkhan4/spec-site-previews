@@ -204,13 +204,14 @@ html.js .rv.in,html.ready .rv{opacity:1;transform:none}
 /* ---------- gallery (masonry columns) ---------- */
 .gallery{background:var(--butter2)}
 .mason{columns:3;column-gap:18px;margin-top:2.6rem}
+.mason>*{break-inside:avoid;-webkit-column-break-inside:avoid}
 .mason figure{break-inside:avoid;margin:0 0 18px;position:relative;border-radius:18px;overflow:hidden;background:var(--butter3)}
 .mason img{width:100%;height:auto;transition:transform 1.2s var(--soft)}
 .mason figure:hover img{transform:scale(1.04)}
 .mason figcaption{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
 .mason figcaption span{background:#3b2b2b;color:#fbf6ec;font-size:.8rem;padding:.32rem .8rem;border-radius:999px}
 .mason figcaption em{background:#fbf6ec;color:var(--muted);font-size:.7rem;font-style:normal;letter-spacing:.06em;padding:.25rem .65rem;border-radius:999px}
-.mason .txt{background:var(--rose-d);color:var(--butter2);padding:1.6rem 1.5rem}
+.mason .txt{margin:0 0 18px;border-radius:18px;background:var(--rose-d);color:var(--butter2);padding:1.6rem 1.5rem}
 .mason .txt p{font-family:var(--serif);font-style:italic;font-size:1.65rem;line-height:1.15}
 .mason .txt span{display:block;font-size:.85rem;color:rgba(251,246,236,.78);margin-top:.8rem}
 
@@ -547,7 +548,6 @@ form.req .btn{width:100%}
       <figure class="rv"><img loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1771305145464-01a595836294?auto=format&fit=crop&w=800&h=1000&q=80" alt="Elegant white tiered wedding cake with calla lilies"><figcaption><span>Wedding cakes</span><em>Stand in</em></figcaption></figure>
       <figure class="rv"><img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&h=600&q=80" alt="Six cupcakes with teal icing and sprinkles"><figcaption><span>Party cupcakes</span><em>Stand in</em></figcaption></figure>
       <div class="txt rv"><p>Cupcakes come up in more Google reviews than anything else on the menu.</p><span>From the shop’s Google review topics</span></div>
-      <figure class="rv"><img loading="lazy" width="800" height="800" src="https://images.unsplash.com/photo-1779282833204-076de40e621f?auto=format&fit=crop&w=800&h=800&q=80" alt="Round cheesecake with dark berry topping and one slice missing"><figcaption><span>Cheesecake of the week</span><em>Stand in</em></figcaption></figure>
       <figure class="rv"><img loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=800&h=1000&q=80" alt="Pink and white decorated celebration cake on a white plate"><figcaption><span>Birthday cakes</span><em>Stand in</em></figcaption></figure>
       <figure class="rv"><img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1765946026563-4f9db06eb328?auto=format&fit=crop&w=800&h=600&q=80" alt="Dessert table set up outdoors under a tree for a party"><figcaption><span>Party dessert tables</span><em>Stand in</em></figcaption></figure>
       <figure class="rv"><img loading="lazy" width="800" height="900" src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=800&h=900&q=80" alt="Fondant covered cake on a cake stand"><figcaption><span>Fondant finishes</span><em>Stand in</em></figcaption></figure>

@@ -88,8 +88,8 @@ html:not(.gl-on) .gl-only{display:none!important}
 .ld-count{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;font-weight:500;color:var(--navy);font-variant-numeric:tabular-nums}
 
 /* ---------- header ---------- */
-#hdr{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--pad);background:transparent;border-bottom:1px solid transparent;transition:background .3s,border-color .3s,box-shadow .3s;opacity:0;transform:translateY(-16px)}
-html.ready #hdr{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease),background .3s,border-color .3s,box-shadow .3s}
+#hdr{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--pad);background:transparent;border-bottom:1px solid transparent;transition:none;opacity:0;transform:translateY(-16px)}
+html.ready #hdr{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease)}
 #hdr.solid{background:#ffffff;border-bottom-color:var(--line);box-shadow:0 8px 24px -18px rgba(15,39,71,.35)}
 .brand{display:flex;flex-direction:column;line-height:1;gap:5px}
 .brand b{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:-.03em;color:var(--navy)}
@@ -589,7 +589,7 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .7s var(--ease) var(-
         </div>
       </article>
       <article class="svc rv">
-        <figure><img src="https://images.unsplash.com/photo-1742483359033-13315b247c74?auto=format&fit=crop&w=900&q=80" alt="Worker in a protective suit cleaning a carpet" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1758691030988-c7c55ab2ba18?auto=format&fit=crop&w=900&q=80" alt="Vacuum running over a striped area rug in a bright living room" loading="lazy"></figure>
         <div class="body">
           <span class="flag">Listed on Google</span>
           <h3>Carpet cleaning</h3>

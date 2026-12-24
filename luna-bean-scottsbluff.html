@@ -62,7 +62,7 @@ h2 em,h1 em{font-style:italic;color:var(--gold)}
 .btn-line:hover{background:rgba(245,237,217,.13);transform:translateY(-2px)}
 
 /* header */
-.site-head{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s ease,border-color .25s ease;border-bottom:1px solid transparent}
+.site-head{position:fixed;top:0;left:0;right:0;z-index:50;transition:none;border-bottom:1px solid transparent}
 .site-head.scrolled{background:#0a1128;border-bottom-color:rgba(232,198,110,.18)}
 .head-in{max-width:var(--maxw);margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;flex-direction:column;line-height:1}
@@ -148,7 +148,7 @@ h2 em,h1 em{font-style:italic;color:var(--gold)}
 .g-item{position:relative;border-radius:var(--radius);overflow:hidden;margin:0;background:var(--night-3)}
 .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .g-item:hover img{transform:scale(1.04)}
-.g1{grid-column:1/8;grid-row:span 2}.g2{grid-column:8/13}.g3{grid-column:8/11}.g4{grid-column:11/13}
+.g2{grid-column:1/8;grid-row:span 2}.g3{grid-column:8/13}.g4{grid-column:8/13}
 
 /* reviews */
 .rev-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:40px}
@@ -408,8 +408,7 @@ footer.foot{border-top:1px solid var(--line);background:#060b1d;padding:56px 0 4
       <h2 data-reveal style="--rd:80ms">Quiet tables, <em>warm cups</em></h2>
       <p class="note" data-reveal style="--rd:140ms">Stock photos shown as stand ins until the shop's own photos go in.</p>
       <div class="gallery-grid">
-        <figure class="g-item g1" data-reveal><img src="https://images.unsplash.com/photo-1645677020082-721a854c24f2?auto=format&fit=crop&w=1200&q=80" alt="Coffee shop counter with an espresso machine and warm hanging lights" loading="lazy"><figcaption>Stand in: the coffee bar</figcaption></figure>
-        <figure class="g-item g2" data-reveal style="--rd:80ms"><img src="https://images.unsplash.com/photo-1743389412243-7dbfdf6c48dd?auto=format&fit=crop&w=900&q=80" alt="Person working on a laptop with a coffee nearby" loading="lazy"><figcaption>Stand in: laptop corner</figcaption></figure>
+        <figure class="g-item g2" data-reveal style="--rd:80ms"><img src="https://images.unsplash.com/photo-1743389412243-7dbfdf6c48dd?auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.56&w=1200&h=900&q=80" alt="Hand holding a latte above a laptop keyboard on a wooden cafe table" loading="lazy"><figcaption>Stand in: laptop corner</figcaption></figure>
         <figure class="g-item g3" data-reveal style="--rd:140ms"><img src="https://images.unsplash.com/photo-1562447457-579fc34967fb?auto=format&fit=crop&w=700&q=80" alt="Milk pouring into a glass of iced coffee" loading="lazy"><figcaption>Stand in: iced coffee</figcaption></figure>
         <figure class="g-item g4" data-reveal style="--rd:200ms"><img src="https://images.unsplash.com/photo-1783374950121-4e58b6b7a839?auto=format&fit=crop&w=600&q=80" alt="Blueberry scones with white icing on a cooling rack" loading="lazy"><figcaption>Stand in: scones</figcaption></figure>
       </div>

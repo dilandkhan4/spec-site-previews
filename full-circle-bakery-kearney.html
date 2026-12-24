@@ -79,7 +79,7 @@ h2 { font-size: clamp(2rem, 6.4vw, 3.4rem); line-height: 1.08; padding-bottom: .
 .pill-line:hover { border-color: var(--cinnamon); }
 
 /* ===== header ===== */
-.site-head { position: fixed; inset-inline: 0; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; color: var(--on-media); transition: background .25s ease, color .25s ease, padding .25s ease, box-shadow .25s ease; }
+.site-head { position: fixed; inset-inline: 0; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; color: var(--on-media); transition: padding .25s ease; }
 @media (min-width: 640px) { .site-head { padding: 1.5rem 2.5rem; } }
 .site-head.solid { background: #fffaf2; color: var(--ink); box-shadow: 0 1px 0 var(--line), 0 6px 20px rgba(44,30,20,.06); padding-top: .75rem; padding-bottom: .75rem; }
 .brand { display: flex; align-items: center; gap: .6rem; font-family: var(--serif); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; white-space: nowrap; }
@@ -234,7 +234,6 @@ section.s { padding: 5.5rem 0; scroll-margin-top: 4rem; }
 .gal img { width: 100%; height: 100%; object-fit: cover; }
 .gal figcaption { position: absolute; left: .75rem; bottom: .75rem; right: .75rem; width: fit-content; max-width: calc(100% - 1.5rem); background: var(--card); color: var(--ink); font-size: .78rem; line-height: 1.3; padding: .35rem .7rem; border-radius: .6rem; }
 .gal .g1 { grid-column: span 2; grid-row: span 2; }
-.gal .g4 { grid-row: span 2; }
 .gal .g6 { grid-column: span 2; }
 @media (max-width: 900px) { .gal { grid-template-columns: repeat(2, minmax(0,1fr)); grid-auto-rows: 11rem; } .gal .g4 { grid-row: span 1; } .gal .g6 { grid-column: span 2; } }
 @media (max-width: 520px) { .gal { grid-template-columns: 1fr; grid-auto-rows: 15rem; } .gal .g1, .gal .g6 { grid-column: span 1; } .gal .g1 { grid-row: span 1; } }
@@ -373,7 +372,7 @@ footer.site-foot { background: var(--roast); color: #dccbb1; padding: 4rem 0 2re
         <div><b>100%</b><span>recommend it on Facebook (26 reviews)</span></div>
       </div>
     </div>
-    <figure class="proof-photo rv"><img src="https://images.unsplash.com/photo-1793133350525-4035aab0d3df?auto=format&fit=crop&w=800&q=80" alt="Stock photo: fresh croissants and pastries at a warm bakery counter with staff working behind it" loading="lazy"></figure>
+    <figure class="proof-photo rv"><img src="https://images.unsplash.com/photo-1711672284661-bd70e38f31b2?auto=format&fit=crop&w=800&q=80" alt="Stock photo: croissants, scones and loaves on a bright bakery counter" loading="lazy"></figure>
   </div>
 </section>
 
@@ -385,7 +384,7 @@ footer.site-foot { background: var(--roast); color: #dccbb1; padding: 4rem 0 2re
     <div class="menu-grid">
       <figure class="menu-photo rv" aria-live="polite">
         <img class="on" data-for="case" src="https://images.unsplash.com/photo-1771498637378-c5ff74b70b52?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a wooden display case filled with baked goods">
-        <img data-for="breakfast" src="https://images.unsplash.com/photo-1635107420756-9f930ed6c97b?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a breakfast burrito on a plate beside a cup of coffee" loading="lazy">
+        <img data-for="breakfast" src="https://images.unsplash.com/photo-1635107420756-9f930ed6c97b?auto=format&fit=crop&crop=bottom&w=900&h=1000&q=80" alt="Stock photo: a breakfast burrito cut in half on a green plate with lime" loading="lazy">
         <img data-for="lunch" src="https://images.unsplash.com/photo-1772795682257-ccb3ac896e4a?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a plate of falafel with vegetables and dips" loading="lazy">
         <img data-for="coffee" src="https://images.unsplash.com/photo-1534687941688-651ccaafbff8?auto=format&fit=crop&w=900&q=80" alt="Stock photo: a cafe latte with latte art" loading="lazy">
         <figcaption>Stock photo stand in</figcaption>
@@ -492,7 +491,7 @@ footer.site-foot { background: var(--roast); color: #dccbb1; padding: 4rem 0 2re
         </div>
       </article>
       <article class="o-card rv">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1787276694528-93d3c38b2d03?auto=format&fit=crop&w=800&q=80" alt="Stock photo: golden brown buns and pastries lined up on bakery trays" loading="lazy"></div>
+        <div class="ph"><img src="https://images.unsplash.com/photo-1672826979217-7156a305acf5?auto=format&fit=crop&w=800&q=80" alt="Stock photo: catering boxes of sandwiches with fresh croissants on a table" loading="lazy"></div>
         <div class="bd">
           <h3>Breakfast catering</h3>
           <span class="from">from $90</span>
@@ -528,7 +527,7 @@ footer.site-foot { background: var(--roast); color: #dccbb1; padding: 4rem 0 2re
       <figure class="g3 rv"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Stock photo: three rustic loaves of bread with seeds on wood" loading="lazy"><figcaption>Stock stand in: fresh bread</figcaption></figure>
       <figure class="g4 rv"><img src="https://images.unsplash.com/photo-1465014925804-7b9ede58d0d7?auto=format&fit=crop&w=700&q=80" alt="Stock photo: a sunny side up egg with toasted bread on a plate" loading="lazy"><figcaption>Stock stand in: breakfast plate</figcaption></figure>
       <figure class="g5 rv"><img src="https://images.unsplash.com/photo-1709689155464-90d6ca1e9f62?auto=format&fit=crop&w=700&q=80" alt="Stock photo: a sandwich cut in half on a white plate" loading="lazy"><figcaption>Stock stand in: lunch sandwich</figcaption></figure>
-      <figure class="g6 rv"><img src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=1000&q=80" alt="Stock photo: fresh bread in a glass display counter" loading="lazy"><figcaption>Stock stand in: the bakery counter</figcaption></figure>
+      
     </div>
   </div>
 </section>
