@@ -65,7 +65,7 @@ button,input,select,textarea{font:inherit}
 @keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
 
 /* Header */
-.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background .3s ease,box-shadow .3s ease}
+.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:none}
 .hdr-in{width:min(1400px,100% - 32px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
 .hdr.solid{background:#231F1C;box-shadow:0 1px 0 rgba(251,243,225,.12)}
 .brand{font-family:var(--sans);font-weight:800;font-size:1.3rem;letter-spacing:-.01em;color:var(--cream);text-decoration:none;font-variation-settings:'wdth' 118;white-space:nowrap}
@@ -155,7 +155,7 @@ button,input,select,textarea{font:inherit}
 /* Bakery menu */
 .bakery{padding:110px 0}
 .bakery-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-.bakery-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bakery-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:sticky;top:100px}
 .bakery-photos figure{position:relative;border-radius:18px;overflow:hidden;background:var(--cream-2);min-width:0}
 .bakery-photos figure:first-child{grid-column:1 / -1;aspect-ratio:4/3}
 .bakery-photos figure:not(:first-child){aspect-ratio:3/4}
@@ -309,6 +309,7 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
   .stat-row{grid-template-columns:1fr 1fr}
   .stat{border-right:none;padding-left:0;border-bottom:1px solid rgba(35,31,28,.2);padding-bottom:20px}
   .bakery-grid,.deli-head,.visit-grid,.faq-grid,.order-grid,.rev-grid{grid-template-columns:1fr}
+  .bakery-photos{position:static}
   .rev.big{grid-row:auto}
   .road-grid{grid-template-columns:1fr;gap:20px}
   .miles{grid-template-columns:1fr 1fr;row-gap:30px}
@@ -371,9 +372,8 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
 <section class="hero" id="top" data-dark>
   <div class="stage" aria-hidden="true">
     <div class="shot" style="background-image:url('https://images.unsplash.com/photo-1643944471768-2d2eac3afb6d?auto=format&fit=crop&w=1900&q=80')"></div>
-    <div class="shot" style="background-image:url('https://images.unsplash.com/photo-1759566926659-b1a9ec89cc82?auto=format&fit=crop&w=1900&q=80')"></div>
+    <div class="shot" style="background-image:url('https://images.unsplash.com/photo-1767379755386-1b213fb63c07?auto=format&fit=crop&w=1900&q=80')"></div>
     <div class="shot" style="background-image:url('https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=1900&q=80')"></div>
-    <div class="shot" style="background-image:url('https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?auto=format&fit=crop&w=1900&q=80')"></div>
   </div>
   <canvas id="dust" aria-hidden="true"></canvas>
   <div class="top-fade" aria-hidden="true"></div>
@@ -395,7 +395,7 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
     </div>
     <hr>
     <div class="band-bottom">
-      <div class="band-stat"><b>1,507</b><span>Google reviews, rated 4.5</span><span class="stars" role="img" aria-label="4.5 out of 5 stars"><i style="width:90%"></i></span></div>
+      <div class="band-stat"><b>1,507</b><span>Google reviews, rated 4.5</span></div>
       <nav class="band-links" aria-label="Sections">
         <a href="#bakery">Bakery</a>
         <a href="#deli">Deli</a>
@@ -420,7 +420,7 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
     </div>
     <div class="stat-row rv">
       <div class="stat"><b>1,507</b><span>Google reviews from locals and road trippers</span></div>
-      <div class="stat"><b>4.5</b><span class="stars" role="img" aria-label="4.5 out of 5 stars"><i style="width:90%"></i></span><span>Average Google rating</span></div>
+      <div class="stat"><b>4.5</b><span>Average Google rating</span></div>
       <div class="stat"><b>7.7K</b><span>Facebook followers</span></div>
       <div class="stat"><b>92%</b><span>recommend on Facebook, from 440 reviews</span></div>
     </div>
@@ -492,7 +492,7 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
     </div>
 
     <div class="panel rv" role="tabpanel" id="p-saus" aria-labelledby="t-saus">
-      <div class="panel-img"><img src="https://images.unsplash.com/photo-1695089028198-80245e2f5d06?auto=format&fit=crop&w=1100&q=80" alt="Four smoked sausages on a wooden cutting board" loading="lazy"></div>
+      <div class="panel-img"><img src="https://images.unsplash.com/photo-1695089028198-80245e2f5d06?auto=format&fit=crop&w=1100&q=80" alt="Smoked sausages on a wooden cutting board with sauerkraut" loading="lazy"></div>
       <div class="panel-body">
         <h3>Smoked sausages</h3>
         <p>Take some home for the grill or the cooler.</p>
@@ -504,7 +504,7 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
     </div>
 
     <div class="panel" role="tabpanel" id="p-cheese" aria-labelledby="t-cheese" hidden>
-      <div class="panel-img"><img src="https://images.unsplash.com/photo-1788601988339-3741cdab6fe9?auto=format&fit=crop&w=1100&q=80" alt="Large wheels of cheese cut into wedges on display" loading="lazy"></div>
+      <div class="panel-img"><img src="https://images.unsplash.com/photo-1770833255726-5db635f26abd?auto=format&fit=crop&w=1100&q=80" alt="Rows of sliced cheese wedges on a wooden board" loading="lazy"></div>
       <div class="panel-body">
         <h3>Cheese case</h3>
         <p>Fresh cheese variety, smoked cheeses and squeaky curds.</p>
@@ -576,12 +576,12 @@ form small{grid-column:1 / -1;font-size:.85rem;opacity:.8}
     </div>
   </div>
   <div class="strip" id="strip">
-    <figure><img src="https://images.unsplash.com/photo-1568688594515-8bba16fc4b37?auto=format&fit=crop&w=900&q=80" alt="Sweet breads topped with strawberries" loading="lazy"><figcaption>Sweet breads</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1694632288834-17d86b340745?auto=format&fit=crop&w=900&q=80" alt="A pan of iced cinnamon rolls fresh from the oven" loading="lazy"><figcaption>Cinnamon rolls</figcaption></figure>
     <figure><img src="https://images.unsplash.com/photo-1572383672419-ab35444a6934?auto=format&fit=crop&w=900&q=80" alt="A whole baked pie with a golden crust" loading="lazy"><figcaption>Whole pies</figcaption></figure>
     <figure><img src="https://images.unsplash.com/photo-1547424450-75ec164925ad?auto=format&fit=crop&w=900&q=80" alt="Sausages cooking on a grill" loading="lazy"><figcaption>Sausage on the grill</figcaption></figure>
     <figure><img src="https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&w=900&q=80" alt="Fudgy chocolate bars cut into squares" loading="lazy"><figcaption>Chocolate bars</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1561339367-f1b5744acb72?auto=format&fit=crop&w=900&q=80" alt="Berry pies with golden crusts" loading="lazy"><figcaption>Fruit pies</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1599125816289-736f5025fc05?auto=format&fit=crop&w=900&q=80" alt="A loaf of fresh baked bread on a dark wooden table" loading="lazy"><figcaption>Fresh bread</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1561339367-f1b5744acb72?auto=format&fit=crop&w=900&q=80" alt="Berry tarts with custard filling" loading="lazy"><figcaption>Fruit tarts</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1586765501019-cbe3973ef8fa?auto=format&fit=crop&w=900&q=80" alt="Two fresh baked loaves of bread on a wooden board" loading="lazy"><figcaption>Fresh bread</figcaption></figure>
     <figure><img src="https://images.unsplash.com/photo-1730203088610-cfc24cd049ba?auto=format&fit=crop&w=900&q=80" alt="A fresh pastry dusted with powdered sugar" loading="lazy"><figcaption>Fresh pastries</figcaption></figure>
   </div>
 </section>

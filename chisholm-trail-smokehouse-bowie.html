@@ -41,13 +41,13 @@ h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;line-height:1.12
    repeating-radial-gradient(circle at 60% 10%,transparent 0 40px,rgba(138,90,52,.07) 40px 41px);
   -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.35));mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.35))}
 .trail::after{content:"";position:absolute;z-index:-1;pointer-events:none;left:-10%;top:18%;width:120%;height:70%;
-  border-top:2px dashed rgba(238,106,44,.22);border-radius:50% 50% 0 0/38% 38% 0 0;transform:rotate(-4deg)}
+  border-top:0;display:none;border-radius:50% 50% 0 0/38% 38% 0 0;transform:rotate(-4deg)}
 .dark.trail::before{background:
    repeating-radial-gradient(ellipse 60% 45% at 85% 20%,transparent 0 26px,rgba(176,122,76,.10) 26px 27px),
    repeating-radial-gradient(ellipse 55% 60% at 10% 85%,transparent 0 30px,rgba(176,122,76,.08) 30px 31px)}
 
 /* header */
-.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.hdr{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:none;border-bottom:1px solid transparent}
 .hdr.solid{background:#121010;border-bottom-color:#2a231d}
 .hdr .in{display:flex;align-items:center;justify-content:space-between;height:72px;width:min(1240px,94%);margin:0 auto;gap:16px}
 .brand{font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
@@ -229,7 +229,7 @@ h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;line-height:1.12
 .glass-card span{font-family:'Big Shoulders Display',sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ember-l);white-space:nowrap}
 .glass-card span b{color:#fff;font-weight:700}
 .glass-card.on-light{background:rgba(18,16,16,.78);border-color:rgba(18,16,16,.3)}
-@media (pointer:fine){.has-cursor .hero, .has-cursor .hero a{cursor:none}}
+
 
 /* responsive */
 @media (max-width:1020px){
@@ -449,11 +449,11 @@ h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;line-height:1.12
     <h2 class="rv">Smoke, bark and full plates</h2>
     <div class="gal">
       <figure class="w2 h2 rv"><img src="https://images.unsplash.com/photo-1785302733826-820398044351?auto=format&fit=crop&w=1200&q=80" alt="Sliced brisket on crumpled paper with a cup of white sauce" loading="lazy"><figcaption>Stock photo stand in: sliced brisket</figcaption></figure>
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1741727443884-ea465766bdd9?auto=format&fit=crop&w=700&q=80" alt="A large smoker grill outdoors" loading="lazy"><figcaption>Stock: the smoker</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1783069725674-10cc42e96e54?auto=format&fit=crop&w=700&q=80" alt="An offset smoker with the lid open, brisket on the racks and a fire in the firebox" loading="lazy"><figcaption>Stock: the smoker</figcaption></figure>
       <figure class="rv"><img src="https://images.unsplash.com/photo-1773516035242-fad7fc6b263b?auto=format&fit=crop&w=700&q=80" alt="A plate of barbecued ribs with french fries and salad" loading="lazy"><figcaption>Stock: rib plate</figcaption></figure>
-      <figure class="w2 rv"><img src="https://images.unsplash.com/photo-1708388066828-af75608c3b2f?auto=format&fit=crop&w=1200&q=80" alt="A table spread with many barbecue dishes and sides" loading="lazy"><figcaption>Stock photo stand in: catering spread</figcaption></figure>
+      <figure class="w2 rv"><img src="https://images.unsplash.com/photo-1623174479658-79fb603acf60?auto=format&fit=crop&w=1200&q=80" alt="A tray piled with sliced brisket, ribs, sausage and sauce cups" loading="lazy"><figcaption>Stock photo stand in: a loaded tray</figcaption></figure>
       <figure class="w2 rv"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=1200&q=80" alt="A wooden board of smoked and grilled meats" loading="lazy"><figcaption>Stock photo stand in: mixed meat board</figcaption></figure>
-      <figure class="w2 rv"><img src="https://images.unsplash.com/photo-1642331831229-b1ee1341ffff?auto=format&fit=crop&w=1200&q=80" alt="A piece of smoked meat on a cutting board with a knife" loading="lazy"><figcaption>Stock photo stand in: on the cutting board</figcaption></figure>
+      <figure class="w2 rv"><img src="https://images.unsplash.com/photo-1606157715507-e106be6ab0b0?auto=format&fit=crop&w=1200&q=80" alt="Racks of ribs and a whole chicken coming off a smoker onto butcher paper" loading="lazy"><figcaption>Stock photo stand in: off the smoker</figcaption></figure>
     </div>
   </div>
 </section>

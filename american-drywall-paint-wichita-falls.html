@@ -92,7 +92,8 @@ h1,h2,h3{font-family:var(--head);font-stretch:82%;font-weight:700;line-height:1.
 .estbar{margin-top:2rem;display:flex;align-items:center;gap:.4rem;width:min(36rem,100%);padding:.4rem .4rem .4rem 1.2rem;border-radius:999px;background:var(--glass-fill);border:1px solid var(--glass-border);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .estbar input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;font-size:1rem;padding:.6rem 0}
 .estbar input::placeholder{color:#aab1bb}
-.estbar .btn{min-height:46px}
+.estbar .btn{min-height:46px;flex:0 0 auto;width:auto}
+.estbar input{flex:1 1 auto;min-width:12rem}
 .hero-call{margin-top:1.1rem;display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center}
 .hero-foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.2rem 2.2rem 1.6rem;font-size:.86rem;color:var(--fog-muted);position:relative;z-index:2}
 .hero-foot strong{color:#fff;font-weight:600}
@@ -292,7 +293,8 @@ footer{background:#161a20;color:#aeb5bf;padding:3.5rem 0 5rem;font-size:.92rem}
   .hero-in{padding:1.5rem 1.1rem 2.2rem}
   .hero h1{font-size:clamp(2.3rem,10.5vw,3.4rem)}
   .estbar{flex-direction:column;align-items:stretch;border-radius:1.2rem;padding:.6rem}
-  .estbar input{padding:.6rem .6rem}
+  .estbar input{padding:.6rem .6rem;min-width:0}
+  .estbar .btn{width:100%}
   .hero-call .btn{flex:1 1 100%}
   .hero-foot{padding:1rem 1.1rem 4rem;flex-direction:column;gap:.3rem}
   .facts{grid-template-columns:1fr}
@@ -434,7 +436,7 @@ footer{background:#161a20;color:#aeb5bf;padding:3.5rem 0 5rem;font-size:.92rem}
         <div class="pair">
           <div class="imgs">
             <img src="https://images.unsplash.com/photo-1616488312210-d0298a0d1c25?auto=format&fit=crop&w=600&q=80" alt="A white wall with a hole in the drywall" loading="lazy">
-            <img src="https://images.unsplash.com/photo-1628744876490-19b035ecf9c3?auto=format&fit=crop&w=600&q=80" alt="A freshly painted room with a gray couch and a green plant" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1628744876490-19b035ecf9c3?auto=format&fit=crop&w=600&q=80" alt="A freshly painted living room with a gray sectional and a linear fireplace" loading="lazy">
           </div>
           <p><b>Hole patch.</b> Cut, patch, texture and paint, usually in one or two visits.</p>
         </div>
@@ -457,7 +459,7 @@ footer{background:#161a20;color:#aeb5bf;padding:3.5rem 0 5rem;font-size:.92rem}
       <p class="eyebrow">How it works</p>
       <h2>Four steps, no surprises.</h2>
       <p class="lede">Clear communication through the whole job, which is something reviewers mention by name.</p>
-      <figure><img src="https://images.unsplash.com/photo-1715021927612-63269dacb5ea?auto=format&fit=crop&w=900&q=80" alt="A painter holding a paint roller in a room in front of a window" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1688372198189-de6a51777a81?auto=format&fit=crop&w=900&q=80" alt="A painter in red coveralls rolling yellow paint onto an interior wall" loading="lazy"></figure>
     </div>
     <ol class="steps rv">
       <li><span class="k">1</span><div><h3>Text or call</h3><p>Tell us what needs fixing. A quick photo of the wall or ceiling helps us plan the visit.</p></div></li>
