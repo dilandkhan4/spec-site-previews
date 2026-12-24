@@ -58,8 +58,8 @@ em.ac{font-family:var(--serif);font-style:italic;font-weight:400}
 .g12{display:grid;grid-template-columns:minmax(0,1fr);gap:3rem}
 .g12>*{min-width:0}
 @media (min-width:1024px){.g12{grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
-.sec{border-top:1px dashed var(--line);padding:5.5rem 1.5rem;scroll-margin-top:4.5rem}
-@media (min-width:1024px){.sec{padding:7rem 3rem}}
+.sec{border-top:1px dashed var(--line);padding:4rem 1.5rem;scroll-margin-top:4.5rem}
+@media (min-width:1024px){.sec{padding:4.5rem 3rem}}
 .bg-mist{background:var(--mist)}
 .dark{background:var(--graphite);color:var(--on-dark);border-top-color:var(--line-on-dark)}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:100}
@@ -115,7 +115,7 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
 @media (prefers-reduced-motion:reduce){html.js [data-rv],html.js .li,html.js .wi{opacity:1!important;transform:none!important;transition:none!important}}
 
 /* header */
-.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;border-bottom:1px solid transparent}
 .hdr.solid{background:#ffffff;border-bottom-color:rgba(22,25,28,.12)}
 .hdr-in{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;padding:1rem 1.5rem;max-width:120rem;margin-inline:auto}
 @media (min-width:1024px){.hdr-in{padding:1.1rem 3rem}}
@@ -132,7 +132,7 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
 .menu-btn span.bars{display:grid;gap:.35rem}
 .menu-btn span.bars i{display:block;width:1.4rem;height:2px;background:var(--ink)}
 @media (min-width:1024px){.nav{display:flex}.menu-btn{display:none}}
-@media (max-width:420px){.logo b{display:none}.hdr-call .t{display:none}}
+@media (max-width:560px){.logo b{display:none}.hdr-call .t{display:none}}
 @media (max-width:640px){.hdr-in{padding:.75rem 1rem}.menu-btn .t{display:none}}
 
 /* hero */
@@ -230,10 +230,9 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
 .gal>figure{min-width:0}
 @media (min-width:1024px){
   .gal{grid-template-columns:repeat(12,minmax(0,1fr));gap:3.5rem 2rem;margin-top:4.5rem}
-  .gal .ga{grid-column:1/span 7}
-  .gal .gb{grid-column:8/span 5;margin-top:6rem}
-  .gal .gc{grid-column:1/span 5}
-  .gal .gd{grid-column:6/span 7;margin-top:6rem}
+  .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gal>figure{grid-column:auto;margin-top:0}
+  .gal>figure .plate{aspect-ratio:4/5}
 }
 .gal .plate img{top:-3rem;bottom:-3rem;height:calc(100% + 6rem);will-change:transform}
 .gal figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;border-top:1px dashed var(--line);margin-top:1.25rem;padding-top:1rem}
@@ -422,7 +421,7 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
         <h2 id="svcT" data-split="lines" data-stagger="80">Clean lines, <em class="ac">fair</em> prices.</h2>
         <p class="lead" data-split="words" data-stagger="10" style="margin-top:1.5rem">Every cut gets a consult, a sharp outline and a neck clean up. Kids are welcome in every chair, first haircuts included.</p>
         <figure class="svc-fig">
-          <div class="plate r45" data-rv="plate"><img src="https://images.unsplash.com/photo-1521490683712-35a1cb235d1c?auto=format&fit=crop&w=800&q=80" alt="Black and white photo of a young boy getting a haircut" loading="lazy"></div>
+          <div class="plate r45" data-rv="plate"><img src="https://images.unsplash.com/photo-1704072650662-76df3af134a7?auto=format&fit=crop&w=800&q=80" alt="Young boy in a barber cape with a fresh side part haircut in a barbershop" loading="lazy"></div>
           <figcaption class="cap"><span>Kids cuts</span><span>Stock photo stand in</span></figcaption>
         </figure>
       </div>
@@ -478,7 +477,7 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
     </div>
     <div class="chairs">
       <article class="chair" data-rv>
-        <div class="plate r45"><img src="https://images.unsplash.com/photo-1686671805337-7d8aa64b965f?auto=format&fit=crop&w=800&q=80" alt="Barber giving a client a haircut" loading="lazy"></div>
+        <div class="plate r45"><img src="https://images.unsplash.com/photo-1635273051839-003bf06a8751?auto=format&fit=crop&w=800&q=80" alt="Barber fading the side of a client's head with clippers" loading="lazy"></div>
         <div class="chair-b"><span class="idx">01</span><h3>Fades and tapers</h3><p>Skin fades, drop fades and tapers blended tight, with a razor sharp line up.</p><span class="tag">Sample profile</span></div>
       </article>
       <article class="chair" data-rv style="--dl:100ms">
@@ -524,28 +523,16 @@ html.js:not(.rv-all) .in .li,html.js:not(.rv-all) .in .wi{transform:none;opacity
       <p class="note" data-rv>Stock photo stand ins. The Google listing already holds 234 photos of the shop and its cuts.</p>
     </div>
     <div class="gal">
-      <figure class="ga" data-rv="plate">
-        <div class="plate r32"><img class="plx" src="https://images.unsplash.com/photo-1781768526571-ef9c333279c7?auto=format&fit=crop&w=1200&q=80" alt="Busy barbershop interior with clients getting haircuts" loading="lazy"></div>
-        <figcaption><div><h3>A full shop</h3><p>Every chair working at once</p></div><span>Stand in</span></figcaption>
-      </figure>
       <figure class="gb" data-rv="plate" style="--dl:90ms">
         <div class="plate r45"><img class="plx" src="https://images.unsplash.com/photo-1787616291784-0de8970e3ad4?auto=format&fit=crop&w=900&q=80" alt="Barber styling curly hair with a shaved design on the side" loading="lazy"></div>
         <figcaption><div><h3>Design work</h3><p>Curls on top, a shaved design at the side</p></div><span>Stand in</span></figcaption>
       </figure>
-      <figure class="gc" data-rv="plate">
-        <div class="plate r45"><img class="plx" src="https://images.unsplash.com/photo-1703792685152-d13e206924d8?auto=format&fit=crop&w=900&q=80" alt="Barber cutting a young boy's hair in a barber shop" loading="lazy"></div>
-        <figcaption><div><h3>Kids cuts</h3><p>Patient hands for the youngest clients</p></div><span>Stand in</span></figcaption>
-      </figure>
       <figure class="gd" data-rv="plate" style="--dl:90ms">
-        <div class="plate r32"><img class="plx" src="https://images.unsplash.com/photo-1648221122279-5246dd0cf86c?auto=format&fit=crop&w=1200&q=80" alt="Man getting his hair cut by a barber" loading="lazy"></div>
-        <figcaption><div><h3>In the chair</h3><p>Clipper work, then the details</p></div><span>Stand in</span></figcaption>
-      </figure>
-      <figure class="ga" data-rv="plate">
-        <div class="plate r32"><img class="plx" src="https://images.unsplash.com/photo-1675599193741-e6f078a65fbd?auto=format&fit=crop&w=1200&q=80" alt="Barber shears laid out on a wooden table" loading="lazy"></div>
-        <figcaption><div><h3>The tools</h3><p>Shears cleaned, laid out and ready</p></div><span>Stand in</span></figcaption>
+        <div class="plate r32"><img class="plx" src="https://images.unsplash.com/photo-1648221122279-5246dd0cf86c?auto=format&fit=crop&w=1200&q=80" alt="Barber edging a client's neckline with a straight razor, towel over the head" loading="lazy"></div>
+        <figcaption><div><h3>In the chair</h3><p>Razor detail at the neckline</p></div><span>Stand in</span></figcaption>
       </figure>
       <figure class="gb" data-rv="plate" style="--dl:90ms">
-        <div class="plate r45"><img class="plx" src="https://images.unsplash.com/photo-1653875700315-9d7d5a3cfa5e?auto=format&fit=crop&w=900&q=80" alt="Client with a hot towel wrapped over the head" loading="lazy"></div>
+        <div class="plate r45"><img class="plx" src="https://images.unsplash.com/photo-1653875700315-9d7d5a3cfa5e?auto=format&fit=crop&w=900&q=80" alt="Client reclined in a barber chair with a hot towel over the face" loading="lazy"></div>
         <figcaption><div><h3>Hot towel</h3><p>The finish that makes it a shave</p></div><span>Stand in</span></figcaption>
       </figure>
     </div>

@@ -58,7 +58,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 @keyframes wave-expand{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.3);opacity:0}}
 
 /* ---------- header ---------- */
-.bar{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:background .3s ease,box-shadow .3s ease}
+.bar{position:fixed;top:0;left:0;right:0;width:100%;z-index:50;transition:box-shadow .3s ease}
 .bar.solid{background:#141110;box-shadow:0 1px 0 rgba(255,243,220,.08),0 10px 30px rgba(0,0,0,.35)}
 .bar-in{width:min(1360px, calc(100% - 40px));margin:0 auto;height:72px;display:flex;align-items:center;gap:28px}
 .brand{font-family:var(--display);font-size:1.45rem;letter-spacing:.01em;text-decoration:none;color:var(--cream);line-height:1;white-space:nowrap}
@@ -240,8 +240,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .cater .h2 em{color:var(--mustard)}
 .cater-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:40px}
 .cater-top .lead{color:rgba(255,243,220,.78)}
-.cater-photos{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-bottom:40px}
-.cater-photos figure{position:relative;border-radius:22px;overflow:hidden;height:340px;background:var(--char2)}
+.cater-photos{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:40px}
+.cater-photos figure{position:relative;border-radius:22px;overflow:hidden;height:380px;background:var(--char2)}
+.cater-photos img{object-position:center 62%}
 .cater-photos img{width:100%;height:100%;object-fit:cover}
 .cater-photos figcaption{position:absolute;left:14px;bottom:14px;font-family:var(--cond);font-weight:600;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;background:var(--griddle);padding:.35rem .7rem;border-radius:8px}
 .packs{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:18px}
@@ -438,7 +439,7 @@ footer{background:var(--griddle);color:var(--cream);padding:72px 0 34px;overflow
 <!-- HERO -->
 <section class="hero" id="hero" aria-label="Dippy's Burger Shack, smash burger food truck in Pratt, Kansas">
   <div class="stage" aria-hidden="true">
-    <img src="https://images.unsplash.com/photo-1762597042527-902c087551f3?auto=format&fit=crop&w=2000&q=80" alt="" fetchpriority="high" onerror="this.style.display='none'">
+    <img src="https://images.unsplash.com/photo-1763219805214-91fa634e6006?auto=format&fit=crop&w=2000&q=80" alt="" fetchpriority="high" onerror="this.style.display='none'">
   </div>
   <canvas id="steam" aria-hidden="true"></canvas>
   <div class="top-grad" aria-hidden="true"></div>
@@ -525,7 +526,7 @@ footer{background:var(--griddle);color:var(--cream);padding:72px 0 34px;overflow
       <figure class="board-photo">
         <img class="show" src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?auto=format&fit=crop&w=1100&q=80" alt="Double cheeseburger with pickles on a dark surface" loading="lazy">
         <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=1100&q=80" alt="Double patty cheeseburger with melted cheese" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1761983843812-edb1165492e2?auto=format&fit=crop&w=1100&q=80" alt="Cook seasoning food on a flat top grill at night" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1749265167444-a991256ac503?auto=format&fit=crop&w=1100&q=80" alt="Cook in black gloves smashing burger patties on a flat top grill" loading="lazy">
         <img src="https://images.unsplash.com/photo-1747694934209-da49a5935899?auto=format&fit=crop&w=1100&q=80" alt="Fried cheese curds served with a dipping sauce" loading="lazy">
         <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1100&q=80" alt="Basket of golden french fries on a wooden table" loading="lazy">
         <figcaption id="boardCap">Stand in photo: double cheeseburger</figcaption>
@@ -659,8 +660,7 @@ footer{background:var(--griddle);color:var(--cream);padding:72px 0 34px;overflow
     </div>
 
     <div class="cater-photos">
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1760135436902-8ac40139832e?auto=format&fit=crop&w=1300&q=80" alt="People gathered outdoors under string lights at night" loading="lazy"><figcaption>Stand in photo: evening party</figcaption></figure>
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1790448991176-e0f052285f16?auto=format&fit=crop&w=1000&q=80" alt="Group of people sitting at a wooden picnic table in a park" loading="lazy"><figcaption>Stand in photo: picnic tables</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1795607852054-936976c4d162?auto=format&fit=crop&w=1600&q=80" alt="Guests eating at wooden picnic tables under string lights in the evening" loading="lazy"><figcaption>Stand in photo: evening party</figcaption></figure>
     </div>
 
     <div class="packs">
@@ -716,8 +716,8 @@ footer{background:var(--griddle);color:var(--cream);padding:72px 0 34px;overflow
       <p class="note">Stand in photos until the truck's own photos are added.</p>
     </div>
     <div class="gal">
-      <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1760411070365-714fa3a186db?auto=format&fit=crop&w=1200&q=80" alt="People ordering food at a dark food truck window at night" loading="lazy"><figcaption>Ordering at the window</figcaption></figure>
-      <figure class="g2 rv"><img src="https://images.unsplash.com/photo-1692018078783-d081885d71a6?auto=format&fit=crop&w=900&q=80" alt="Hand grabbing french fries from a tray" loading="lazy"><figcaption>Fries to share</figcaption></figure>
+      <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Double smash burger with cheese, pickles, onion, lettuce and sauce on a sesame bun" loading="lazy"><figcaption>The double, dressed</figcaption></figure>
+      <figure class="g2 rv"><img src="https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=900&q=80" alt="French fries on brown paper with a cup of ketchup" loading="lazy"><figcaption>Fries to share</figcaption></figure>
       <figure class="g3 rv"><img src="https://images.unsplash.com/photo-1639020715088-e7afebe6cb25?auto=format&fit=crop&w=900&q=80" alt="Cheeseburger topped with onions on a wooden table" loading="lazy"><figcaption>Cheese and onions</figcaption></figure>
       <figure class="g4 rv"><img src="https://images.unsplash.com/photo-1678110707289-ab14382a1625?auto=format&fit=crop&w=700&q=80" alt="Cheeseburger on a black plate set on a grill" loading="lazy"><figcaption>Off the grill</figcaption></figure>
       <figure class="g5 rv"><img src="https://images.unsplash.com/photo-1564362411991-472954b39f56?auto=format&fit=crop&w=700&q=80" alt="Hamburger with melted cheese close up" loading="lazy"><figcaption>Melty cheese</figcaption></figure>
@@ -938,6 +938,7 @@ if (ring && pill && matchMedia('(hover:hover) and (pointer:fine)').matches) {
     if (!overBtn) target = 1;
   });
   document.addEventListener('mouseleave', () => { target = 0; });
+  addEventListener('scroll', () => { target = 0; }, { passive: true });
   document.addEventListener('mouseenter', () => { if (!overBtn) target = 1; });
   $$('a, button, input, select, textarea, summary, iframe').forEach((el) => {
     el.addEventListener('mouseenter', () => { overBtn = true; target = 0.0001; ring.classList.add('big'); });
@@ -1005,7 +1006,7 @@ if (cv && !reduce) {
 }
 
 /* menu tabs swap panel and board photo */
-const caps = ['Stand in photo: double cheeseburger', 'Stand in photo: double patty stack', 'Stand in photo: cooking on a flat top', 'Stand in photo: fried cheese curds', 'Stand in photo: basket of fries'];
+const caps = ['Stand in photo: double cheeseburger', 'Stand in photo: double patty stack', 'Stand in photo: smashing patties', 'Stand in photo: fried cheese curds', 'Stand in photo: basket of fries'];
 const imgs = $$('.board-photo img');
 const tabs = $$('.tab');
 const select = (tab) => {
