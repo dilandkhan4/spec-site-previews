@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ally's German Bakery &amp; Bistro | German Bakery and Lunch Bistro in Lawton, OK</title>
+<meta name="description" content="Ally's German Bakery &amp; Bistro in Lawton, OK: soft pretzels, rye and crusty breads, apple strudel, Black Forest cake and German lunch plates from a certified German pastry chef. 4.8 from 90 Google reviews. 1108 SW Park Ave. Call (580) 699-2065.">
+<meta name="theme-color" content="#f7f0e3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<style>
+:root{
+  --cream:#f7f0e3;--cream2:#efe3cc;--wheat:#e4cfa6;--paper:#fffaf1;
+  --brown:#8b4a1f;--brown-d:#5a2f14;--crust:#b86f34;
+  --ink:#2b1c12;--ink2:#5b4636;--ink3:#86705d;
+  --forest:#1f3a2a;--forest2:#2d5139;--forest-d:#152a1e;--sage:#cfdcc8;
+  --red:#a5443a;--red-d:#7f3029;
+  --line:rgba(43,28,18,.16);
+  --f-display:"Fraunces",Georgia,serif;--f-sans:"Instrument Sans",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;overflow-x:clip}
+html{scroll-padding-top:84px}
+body{font-family:var(--f-sans);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;margin:0;letter-spacing:-.015em;overflow-wrap:break-word}
+p{margin:0}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:rgba(139,74,31,.25);border-radius:99px}
+.mono{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.lbl{font-family:var(--f-mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:10px}
+.lbl::before{content:"";width:22px;height:1.5px;background:currentColor;opacity:.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .3s var(--ease),background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-brown{background:var(--brown);color:var(--paper)}
+.btn-brown:hover{background:var(--brown-d)}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn-cream{background:var(--cream);color:var(--forest-d)}
+.btn-ghost{border:1.5px solid rgba(255,250,241,.6);color:var(--paper)}
+.btn-ghost:hover{background:var(--paper);color:var(--ink)}
+.arr{display:inline-block;transition:transform .3s var(--ease)}
+.btn:hover .arr{transform:translateX(3px)}
+
+/* background gradient + canvas */
+#bg{position:fixed;inset:0;z-index:-10;transition:background 1.2s cubic-bezier(.65,0,.35,1);background:radial-gradient(circle at 50% 45%,#fffaf1 0%,#f7efe0 40%,#ead9b9 100%)}
+#bg[data-stage="1"]{background:radial-gradient(circle at 50% 45%,#fffaf1 0%,#f6e9cf 40%,#e7c996 100%)}
+#bg[data-stage="2"]{background:radial-gradient(circle at 50% 45%,#fbfbf3 0%,#eef1e2 40%,#c9d8c0 100%)}
+#stage{position:fixed;inset:0;z-index:0;pointer-events:none;transition:opacity .5s}
+#stage.off{opacity:0}
+#gl{width:100%;height:100%;display:block}
+#fallback{display:none}
+
+/* loader */
+#loader{position:fixed;inset:0;z-index:100;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .5s,visibility .5s}
+#loader.leaving{opacity:0}
+#loader.gone{visibility:hidden;opacity:0;pointer-events:none}
+.ld-word{font-family:var(--f-display);font-style:italic;font-size:clamp(44px,8vw,84px);color:var(--brown);line-height:1.05;padding-bottom:.08em}
+.ld-track{width:min(260px,70vw);height:2px;background:rgba(139,74,31,.18);border-radius:2px;overflow:hidden}
+.ld-fill{height:100%;width:0;background:var(--brown)}
+.ld-row{display:flex;gap:18px;color:var(--ink3)}
+
+/* header */
+#hdr{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:20px;opacity:0;transform:translateY(-16px);transition:opacity .8s var(--ease),transform .8s var(--ease),background .3s,box-shadow .3s}
+.ready #hdr{opacity:1;transform:none}
+#hdr.solid{background:#f7f0e3;box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand b{font-family:var(--f-display);font-weight:600;font-size:26px;letter-spacing:-.01em;color:var(--brown-d)}
+.brand b i{font-weight:400;color:var(--forest)}
+.brand small{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);margin-top:5px}
+.nav{display:flex;gap:32px}
+.nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--ink2);transition:color .2s}
+.nav a:hover{color:var(--red)}
+.hdr-cta{display:flex;align-items:center;gap:10px}
+.hdr-call{font-family:var(--f-mono);font-size:13px;text-decoration:none;color:var(--ink2);padding:10px 8px}
+.hdr-call .short{display:none}
+.hdr-order{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;background:var(--forest);color:var(--paper);font-weight:600;font-size:14px;text-decoration:none}
+.menu-btn{display:none;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);font-weight:600;font-size:14px}
+#mnav{position:fixed;top:76px;left:0;right:0;z-index:29;background:#f7f0e3;border-bottom:1px solid var(--line);padding:8px var(--pad) 22px;display:none;flex-direction:column}
+#mnav.open{display:flex}
+#mnav a{padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--f-display);font-size:21px}
+#mnav .mrow{display:flex;gap:10px;margin-top:16px}
+#mnav .mrow a{border:0;font-family:var(--f-sans);font-size:15px;padding:0 20px;flex:1}
+
+/* story sections */
+main{position:relative;z-index:10}
+.ss{position:relative;min-height:100svh;padding:0 var(--pad);display:flex}
+.hin{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.ready .hin{opacity:1;transform:none}
+.ready .d1{transition-delay:.12s}.ready .d2{transition-delay:.24s}.ready .d3{transition-delay:.36s}.ready .d4{transition-delay:.48s}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.no-js .rv,.no-js .hin{opacity:1;transform:none}
+
+#hero{align-items:center;justify-content:flex-end;padding-top:96px;padding-bottom:56px}
+.hero-txt{width:min(560px,48%);display:flex;flex-direction:column;gap:22px}
+.hero-txt h1{font-size:clamp(44px,5.6vw,84px);line-height:1.02;padding-bottom:.06em}
+.hero-txt h1 em{font-style:italic;color:var(--brown)}
+.hero-txt .lead{font-size:clamp(16px,1.25vw,18.5px);color:var(--ink2);max-width:470px;line-height:1.55}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--ink2);border-top:1px solid var(--line);padding-top:16px}
+.hero-meta b{font-family:var(--f-display);font-size:22px;font-weight:600;color:var(--ink);margin-right:6px}
+.hero-meta span{display:inline-flex;align-items:baseline}
+.hero-photo{display:none}
+.no-gl .hero-photo{display:block;position:absolute;left:var(--pad);top:110px;bottom:56px;width:calc(48% - var(--pad) - 24px);border-radius:28px;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(43,28,18,.78);color:var(--paper);font-size:11px;padding:5px 10px;border-radius:99px;font-family:var(--f-mono);letter-spacing:.08em}
+
+#proof{align-items:flex-start;padding-top:clamp(110px,14vh,150px);padding-bottom:40vh}
+.proof-grid{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:start}
+.stats{display:flex;flex-direction:column;gap:12px}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:baseline;padding:18px 22px;border-radius:18px;background:#fffaf1;border:1px solid var(--line);box-shadow:0 18px 40px -26px rgba(90,47,20,.45)}
+.stat b{font-family:var(--f-display);font-size:clamp(34px,3.4vw,46px);font-weight:600;line-height:1;color:var(--brown-d);grid-row:span 2}
+.stat strong{font-size:15.5px;font-weight:600}
+.stat span{font-size:13.5px;color:var(--ink3)}
+.copy h2{font-size:clamp(38px,4.8vw,72px);line-height:1.02;margin-top:18px;padding-bottom:.06em}
+.copy h2 em{font-style:italic;color:var(--brown)}
+.copy p{margin-top:22px;font-size:clamp(16px,1.2vw,18px);color:var(--ink2);max-width:520px}
+
+#basket{flex-direction:column;justify-content:center;padding-top:110px;padding-bottom:90px}
+#basket .copy{max-width:min(520px,46%)}
+.basket-list{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:520px}
+.basket-list div{border-top:2px solid var(--forest);padding-top:10px;font-size:14px;color:var(--ink2)}
+.basket-list b{display:block;font-family:var(--f-display);font-size:19px;font-weight:600;color:var(--ink)}
+.gl-only{display:inline}
+.no-gl .gl-only{display:none}
+
+#release{align-items:center;justify-content:center;text-align:center;padding-top:100px;padding-bottom:100px}
+#release .copy{max-width:760px;display:flex;flex-direction:column;align-items:center}
+#release .copy p{margin-left:auto;margin-right:auto}
+#release .lbl::after{content:"";width:22px;height:1.5px;background:currentColor;opacity:.7}
+#release .btn{margin-top:30px}
+
+/* blocks */
+.blk{position:relative;z-index:10;padding:clamp(72px,9vw,120px) var(--pad)}
+.blk-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,52px)}
+.blk-head h2{font-size:clamp(36px,4.4vw,64px);line-height:1.04;margin-top:14px;padding-bottom:.06em}
+.blk-head h2 em{font-style:italic}
+.note{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+
+#menu{background:var(--forest);color:var(--cream)}
+#menu .lbl{color:#e9b9a6}
+#menu h2 em{color:#e7c48f}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2vw,30px)}
+.col{min-width:0;display:flex;flex-direction:column}
+.col figure{margin:0 0 20px;aspect-ratio:4/5;border-radius:180px 180px 18px 18px;overflow:hidden;background:var(--forest2)}
+.col figure img{width:100%;height:100%;object-fit:cover}
+.col h3{font-size:27px;font-style:italic;font-weight:500;padding-bottom:10px;border-bottom:1px solid rgba(247,240,227,.25)}
+.items{list-style:none;margin:6px 0 0;padding:0}
+.items li{display:flex;align-items:baseline;gap:8px;padding:11px 0;font-size:15px;border-bottom:1px dashed rgba(247,240,227,.16)}
+.items li span{min-width:0}
+.items li small{display:block;font-size:12.5px;color:rgba(247,240,227,.6)}
+.items li i{flex:1;border-bottom:1px dotted rgba(247,240,227,.35);transform:translateY(-4px);min-width:12px}
+.items li b{font-family:var(--f-mono);font-weight:500;font-size:13.5px;color:#e7c48f;white-space:nowrap}
+
+#lunch{background:var(--cream)}
+.lunch-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.lunch-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:5/4}
+.lunch-photo img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:16px;top:16px;background:var(--red);color:var(--paper);font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+.lunch-side{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;margin-top:18px;align-items:center}
+.lunch-side img{width:150px;height:110px;object-fit:cover;border-radius:16px}
+.lunch-side p{font-size:14.5px;color:var(--ink2)}
+.plates{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.plates li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.plates h3{font-size:clamp(21px,1.8vw,26px);font-weight:500}
+.plates p{grid-column:1;font-size:14.5px;color:var(--ink2)}
+.plates b{grid-row:1;grid-column:2;font-family:var(--f-mono);font-weight:500;font-size:15px;color:var(--brown)}
+.plates li.special{background:var(--cream2);border-radius:16px;padding:20px 18px;border-bottom:0;margin-top:12px}
+
+#orders{background:var(--red);color:var(--paper)}
+#orders .lbl{color:#f6d8c8}
+.orders-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center}
+.orders-grid h2{font-size:clamp(36px,4.4vw,64px);line-height:1.04;margin-top:14px;padding-bottom:.06em}
+.orders-grid h2 em{font-style:italic;color:#f8dcb8}
+.orders-grid>div>p{margin-top:18px;font-size:17px;color:#f8e8dd;max-width:520px}
+.olist{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.olist li{padding:14px 0;border-top:1px solid rgba(255,250,241,.3);min-width:0}
+.olist b{display:block;font-family:var(--f-display);font-size:20px;font-weight:500}
+.olist span{font-size:14px;color:#f3d9cc}
+.steps{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.steps div{display:flex;gap:10px;align-items:baseline;font-size:15px}
+.steps b{font-family:var(--f-display);font-style:italic;font-size:30px;color:#f8dcb8;line-height:1}
+.orders-photo{border-radius:26px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.orders-photo img{width:100%;height:100%;object-fit:cover}
+#orders .btn-cream{color:var(--red-d)}
+
+#gallery{background:var(--paper)}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(150px,15vw,230px);gap:14px}
+.gal figure{margin:0;position:relative;border-radius:20px;overflow:hidden;min-width:0}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:12.5px;color:var(--paper);background:rgba(43,28,18,.72);padding:6px 11px;border-radius:12px;width:fit-content;max-width:calc(100% - 24px)}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 2}.g4{grid-column:span 1}.g5{grid-column:span 6}
+.g5{grid-row:span 1}
+
+#reviews{background:var(--cream2)}
+.rev-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);align-items:start}
+.score b{display:block;font-family:var(--f-display);font-size:clamp(96px,11vw,160px);line-height:.95;font-weight:500;color:var(--brown-d)}
+.score p{font-size:17px;color:var(--ink2);margin-top:12px}
+.score a{display:inline-block;margin-top:20px;font-weight:600;color:var(--forest);text-underline-offset:4px}
+.quotes{display:flex;flex-direction:column;gap:18px}
+blockquote{margin:0;background:var(--paper);border-radius:22px;padding:26px 28px;border:1px solid var(--line)}
+blockquote p{font-family:var(--f-display);font-size:clamp(18px,1.5vw,21px);line-height:1.45}
+blockquote footer{margin-top:14px;font-size:13.5px;color:var(--ink3)}
+blockquote footer b{color:var(--ink);font-weight:600}
+blockquote:nth-child(2){margin-left:clamp(0px,5vw,70px)}
+
+#visit{background:var(--cream)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:stretch}
+.vrow{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px}
+.vrow:first-child{border-top:2px solid var(--ink)}
+.vrow .mono{color:var(--ink3);padding-top:4px;font-size:10.5px}
+.vrow p,.vrow a{font-size:16px}
+.vrow a{font-weight:600;text-underline-offset:4px}
+.moved{margin-top:22px;background:var(--forest);color:var(--cream);border-radius:18px;padding:18px 22px;font-size:15px}
+.moved b{font-family:var(--f-display);font-size:20px;font-weight:500;display:block}
+.map{border-radius:26px;overflow:hidden;min-height:440px;border:1px solid var(--line);background:var(--cream2)}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
+
+#faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-family:var(--f-display);font-size:clamp(19px,1.6vw,23px);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--f-sans);font-size:26px;color:var(--brown);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--ink2);max-width:640px}
+
+#order{background:var(--brown-d);color:var(--cream)}
+#order .lbl{color:#f2c9a4}
+.order-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:start}
+.order-grid h2{font-size:clamp(36px,4.4vw,64px);line-height:1.04;margin-top:14px;padding-bottom:.06em}
+.order-grid h2 em{font-style:italic;color:#f2c9a4}
+.order-grid>div>p{margin-top:18px;color:#ecdcc9;font-size:16.5px;max-width:460px}
+.order-grid .callrow{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+form{background:var(--paper);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600;color:var(--ink2);min-width:0}
+form .full{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;font-size:15.5px;font-weight:400;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--forest);outline-offset:1px;border-color:transparent}
+form .btn{justify-self:start;border:0}
+form small{grid-column:1/-1;color:var(--ink3);font-size:12.5px}
+
+footer.site{position:relative;z-index:10;background:var(--forest-d);color:var(--cream);border-radius:40px 40px 0 0;overflow:hidden;margin-top:-30px}
+.marquee{border-bottom:1px solid rgba(247,240,227,.12);padding:22px 0;overflow:hidden}
+.track{display:inline-flex;white-space:nowrap;animation:mq 30s linear infinite;font-family:var(--f-display);font-style:italic;font-size:clamp(28px,5vw,58px)}
+.track span{display:inline-flex;align-items:center;padding:0 30px;gap:60px}
+.track span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.fbody{padding:clamp(48px,6vw,80px) var(--pad) 28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
+.fbody h2{font-size:clamp(32px,3.6vw,52px);line-height:1.04;padding-bottom:.06em}
+.mail{display:inline-flex;align-items:center;gap:14px;margin-top:26px;padding:8px 8px 8px 22px;border-radius:999px;border:1px solid rgba(247,240,227,.2);text-decoration:none;font-size:15px;max-width:100%;overflow-wrap:anywhere}
+.mail i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-style:normal}
+.fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.fcols h4{margin:0 0 14px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,240,227,.5);font-weight:500}
+.fcols a,.fcols p{display:block;font-size:15px;color:rgba(247,240,227,.8);text-decoration:none;padding:4px 0}
+.fcols a:hover{color:#fff}
+.fbar{padding:22px var(--pad) 30px;border-top:1px solid rgba(247,240,227,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12.5px;color:rgba(247,240,227,.6)}
+.fbar b{font-family:var(--f-display);font-size:18px;color:var(--cream);font-weight:600;margin-right:10px}
+
+#pill{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:8px;max-width:min(330px,calc(100vw - 24px));padding:6px 7px 6px 12px;border-radius:999px;background:#211611;color:#f7f0e3;font-size:11px;line-height:1.3;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);transition:opacity .6s,transform .6s var(--ease)}
+#pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+#pill button{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:1;display:grid;place-items:center}
+
+@media (max-width:1100px){
+  .nav{display:none}
+  .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .col figure{aspect-ratio:16/11;border-radius:120px 120px 16px 16px}
+}
+@media (max-width:860px){
+  #hdr{height:64px}
+  #mnav{top:64px}
+  html{scroll-padding-top:70px}
+  .brand b{font-size:22px}
+  .brand small{display:none}
+  .hdr-order{display:none}
+  .menu-btn{display:inline-flex;align-items:center}
+  .hdr-call{min-height:42px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;background:var(--forest);color:var(--paper);font-family:var(--f-sans);font-weight:600;font-size:14px}
+  .hdr-call .long{display:none}.hdr-call .short{display:inline}
+  #hero{align-items:flex-end;justify-content:flex-start;padding-top:46svh;padding-bottom:40px}
+  .hero-txt{width:100%}
+  .no-gl #hero{padding-top:88px;flex-direction:column;justify-content:flex-start}
+  .no-gl .hero-photo{position:relative;left:auto;top:auto;bottom:auto;width:100%;height:240px;margin-bottom:26px}
+  #proof{padding-bottom:30vh}
+  .proof-grid,.lunch-grid,.orders-grid,.rev-grid,.visit-grid,.faq-grid,.order-grid,.fbody{grid-template-columns:minmax(0,1fr)}
+  #basket{justify-content:flex-start;padding-top:96px;padding-bottom:48vh}
+  .no-gl #basket{padding-bottom:80px}
+  #basket .copy{max-width:100%}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2,.g5{grid-column:span 2}.g3,.g4{grid-column:span 1}
+  blockquote:nth-child(2){margin-left:0}
+  .map,.map iframe{min-height:320px}
+  .orders-photo{aspect-ratio:4/3}
+}
+@media (max-width:560px){
+  .board{grid-template-columns:minmax(0,1fr)}
+  .olist{grid-template-columns:minmax(0,1fr)}
+  form{grid-template-columns:minmax(0,1fr)}
+  .basket-list{grid-template-columns:minmax(0,1fr)}
+  .lunch-side{grid-template-columns:minmax(0,1fr)}
+  .lunch-side img{width:100%;height:160px}
+  .vrow{grid-template-columns:minmax(0,1fr);gap:4px}
+  .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-btns .btn{flex:1 1 140px}
+  .stat{padding:16px 18px}
+}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.rv,.hin{transition:none;opacity:1;transform:none}}
+</style>
+<noscript><style>#loader{display:none!important}.hin,#hdr,.rv{opacity:1!important;transform:none!important}#hdr{background:#f7f0e3}#stage{display:none}.hero-photo{display:block!important;position:absolute;left:5vw;top:110px;bottom:56px;width:42%;border-radius:28px;overflow:hidden}</style></noscript>
+<script>setTimeout(function(){var d=document.documentElement,l=document.getElementById('loader');if(!d.classList.contains('ready')){d.classList.add('ready');if(l){l.style.display='none';}}},7500);</script>
+</head>
+<body>
+<div id="bg" data-stage="0" aria-hidden="true"></div>
+<div id="stage" aria-hidden="true"><canvas id="gl"></canvas></div>
+
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-word">Ally's</div>
+  <div class="ld-track"><div class="ld-fill" id="ldFill"></div></div>
+  <div class="ld-row mono"><span id="ldStatus">Warming the oven</span><span id="ldCount">000%</span></div>
+</div>
+
+<header id="hdr">
+  <a class="brand" href="#hero" aria-label="Ally's German Bakery and Bistro, back to top"><b>Ally's <i>Bakery</i></b><small>German bakery and bistro, Lawton</small></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#menu">Bakery menu</a>
+    <a href="#lunch">Lunch</a>
+    <a href="#orders">Special orders</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hdr-cta">
+    <a class="hdr-call" href="tel:+15806992065"><span class="long">(580) 699-2065</span><span class="short">Call</span></a>
+    <a class="hdr-order" href="#order">Order request</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+  </div>
+</header>
+<nav id="mnav" aria-label="Mobile">
+  <a href="#menu">Bakery menu</a>
+  <a href="#lunch">Bistro lunch</a>
+  <a href="#orders">Holiday and special orders</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#visit">Visit and hours</a>
+  <a href="#faq">FAQ</a>
+  <div class="mrow"><a class="btn btn-brown" href="#order">Order request</a><a class="btn btn-line" href="tel:+15806992065">Call</a></div>
+</nav>
+
+<main>
+<!-- 01 hero: the bakes float -->
+<section class="ss" id="hero">
+  <figure class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1781359334562-d26f5a82d559?auto=format&fit=crop&w=1200&q=80" alt="Freshly baked soft pretzels lined up on bakery trays" width="1200" height="1400">
+    <figcaption>Stock photo stand in</figcaption>
+  </figure>
+  <div class="hero-txt">
+    <span class="lbl hin d1">German bakery and bistro in Lawton, OK</span>
+    <h1 class="hin d2">Baked the <em>German way,</em> right here in Lawton.</h1>
+    <p class="lead hin d3">Traditional German cuisine and authentic German cakes, pastries, cookies and bread from a certified German pastry chef, all under one roof.</p>
+    <div class="hero-btns hin d3">
+      <a class="btn btn-brown" href="#menu">See the menu <span class="arr">&rarr;</span></a>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/Ally%27s+German+Bakery+Lawton+OK" target="_blank" rel="noopener">Directions</a>
+    </div>
+    <div class="hero-meta hin d4">
+      <span><b>4.8</b> from 90 Google reviews</span>
+      <span>Veteran owned and women owned</span>
+      <span>1108 SW Park Ave</span>
+    </div>
+  </div>
+</section>
+
+<!-- 02 drop: everything tumbles out of the oven -->
+<section class="ss" id="proof" aria-label="Google rating and what we bake">
+  <div class="proof-grid">
+    <div class="copy">
+      <span class="lbl rv">Fresh every morning</span>
+      <h2 class="rv">Out of the oven, <em>into your hands.</em></h2>
+      <p class="rv">Trays come out, the case fills up and the good stuff goes fast. Soft pretzels, crusty rolls and sugar dusted pastries every day, plus a hot German lunch at the bistro tables.</p>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><b>4.8</b><strong>Google rating</strong><span>Out of 5, from 90 reviews</span></div>
+      <div class="stat"><b>81</b><strong>Five star reviews</strong><span>Of the 90 reviews on our Google profile</span></div>
+      <div class="stat"><b>3</b><strong>Ways to get it</strong><span>Dine in, takeout or in store pickup</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 shape: the bakes settle into the basket -->
+<section class="ss" id="basket">
+  <div class="copy">
+    <span class="lbl rv">The morning basket</span>
+    <h2 class="rv">Every roll <em>in its place.</em></h2>
+    <p class="rv">Soft pretzels, kaiser rolls and powdered sugar pastries tumble in and settle into the basket, the way the bakery case fills up before the doors open.<span class="gl-only"> Move your cursor through it and watch the basket shuffle and settle again.</span></p>
+    <div class="basket-list rv">
+      <div><b>Pretzels</b>Soft, salted and glossy</div>
+      <div><b>Kaiser rolls</b>Crisp crust, soft inside</div>
+      <div><b>Sugar dusted</b>Berliners and pastries</div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 release: the basket lifts away, lunch opens -->
+<section class="ss" id="release">
+  <div class="copy">
+    <span class="lbl rv">The bistro</span>
+    <h2 class="rv">And then, <em>lunch.</em></h2>
+    <p class="rv">The basket lifts away and the bistro opens: German sausage platters, fried potatoes, soup with fresh brötchen and a special of the day.</p>
+    <a class="btn btn-brown rv" href="#lunch">See the lunch menu <span class="arr">&rarr;</span></a>
+  </div>
+</section>
+</main>
+
+<section class="blk" id="menu">
+  <div class="blk-head">
+    <div><span class="lbl">From the bakery case</span><h2>The bakery <em>menu</em></h2></div>
+    <p class="note">Sample prices for this preview</p>
+  </div>
+  <div class="board">
+    <div class="col rv">
+      <figure><img src="https://images.unsplash.com/photo-1767065887286-278a8e8a187e?auto=format&fit=crop&w=700&q=80" alt="A dark seeded loaf of rye style bread" loading="lazy" width="700" height="875"></figure>
+      <h3>Breads</h3>
+      <ul class="items">
+        <li><span>Farmhouse rye loaf</span><i></i><b>$8.50</b></li>
+        <li><span>Crusty country loaf</span><i></i><b>$7.50</b></li>
+        <li><span>Seeded multigrain loaf</span><i></i><b>$8.00</b></li>
+        <li><span>Brötchen<small>Six crusty rolls</small></span><i></i><b>$6.00</b></li>
+        <li><span>Kaiser rolls<small>Pack of four</small></span><i></i><b>$5.00</b></li>
+      </ul>
+    </div>
+    <div class="col rv">
+      <figure><img src="https://images.unsplash.com/photo-1783196736266-251e7b807844?auto=format&fit=crop&w=700&q=80" alt="Coarse salt falling onto two soft pretzels on a dark background" loading="lazy" width="700" height="875"></figure>
+      <h3>Pretzels</h3>
+      <ul class="items">
+        <li><span>Soft salted pretzel</span><i></i><b>$3.50</b></li>
+        <li><span>Butter pretzel<small>Split and buttered</small></span><i></i><b>$4.25</b></li>
+        <li><span>Pretzel rolls<small>Pack of four</small></span><i></i><b>$6.50</b></li>
+        <li><span>Pretzel with cheese dip</span><i></i><b>$6.95</b></li>
+        <li><span>Cinnamon sugar pretzel</span><i></i><b>$3.95</b></li>
+      </ul>
+    </div>
+    <div class="col rv">
+      <figure><img src="https://images.unsplash.com/photo-1776940486660-075c0d30f036?auto=format&fit=crop&w=700&q=80" alt="A slice of apple strudel on a plate" loading="lazy" width="700" height="875"></figure>
+      <h3>Strudel and pastries</h3>
+      <ul class="items">
+        <li><span>Apple strudel slice</span><i></i><b>$5.50</b></li>
+        <li><span>Vanilla sauce for strudel</span><i></i><b>+$1.50</b></li>
+        <li><span>Sugar dusted Berliner</span><i></i><b>$3.25</b></li>
+        <li><span>Almond horn</span><i></i><b>$4.25</b></li>
+        <li><span>German cookies<small>Half dozen, assorted</small></span><i></i><b>$7.00</b></li>
+      </ul>
+    </div>
+    <div class="col rv">
+      <figure><img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=80" alt="A layered chocolate cake with cream and dark cherries" loading="lazy" width="700" height="875"></figure>
+      <h3>Cakes</h3>
+      <ul class="items">
+        <li><span>Black Forest cake<small>Slice</small></span><i></i><b>$6.50</b></li>
+        <li><span>Black Forest cake<small>Whole, 9 inch</small></span><i></i><b>$48</b></li>
+        <li><span>Russian cheesecake<small>Slice</small></span><i></i><b>$6.00</b></li>
+        <li><span>German butter cake<small>Slice</small></span><i></i><b>$4.75</b></li>
+        <li><span>Bee sting cake<small>Slice</small></span><i></i><b>$5.50</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="lunch">
+  <div class="blk-head">
+    <div><span class="lbl">Bistro lunch</span><h2>German plates, <em>served daily</em></h2></div>
+    <p class="note">Sample lunch prices</p>
+  </div>
+  <div class="lunch-grid">
+    <div class="rv">
+      <div class="lunch-photo">
+        <img src="https://images.unsplash.com/photo-1788172400221-6d7d417ee75f?auto=format&fit=crop&w=1100&q=80" alt="A breaded schnitzel topped with herb butter and lemon zest" loading="lazy" width="1100" height="880">
+        <span class="tag">Special of the day</span>
+      </div>
+      <div class="lunch-side">
+        <p>Ask at the counter for today's special. Plates are big enough that plenty of guests take some home for dinner, and a slice of strudel for later.</p>
+        <img src="https://images.unsplash.com/photo-1552913903-2cffa1962dc7?auto=format&fit=crop&w=400&q=80" alt="Two grilled sausages on a plate with mustard on the side" loading="lazy" width="400" height="290">
+      </div>
+    </div>
+    <ul class="plates rv">
+      <li><h3>Bratwurst platter</h3><b>$13.95</b><p>Two grilled sausages, German fried potatoes, sauerkraut and mustard.</p></li>
+      <li><h3>Sausage sampler</h3><b>$15.50</b><p>Three German sausages with fried potatoes and a fresh brötchen.</p></li>
+      <li><h3>Soup and brötchen</h3><b>$7.50</b><p>A bowl of the soup of the day with a crusty roll and butter.</p></li>
+      <li><h3>German fried potatoes</h3><b>$4.50</b><p>Pan fried with onion. Add a side to any plate.</p></li>
+      <li class="special"><h3>Special of the day</h3><b>$14.95</b><p>Changes daily, for example a pork schnitzel plate with potatoes. Call to hear today's plate.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="blk" id="orders">
+  <div class="orders-grid">
+    <div class="rv">
+      <span class="lbl">Holiday and special orders</span>
+      <h2>Cakes and trays for <em>your table.</em></h2>
+      <p>Birthdays, office parties, Christmas and every holiday in between. Send a request with the date and what you need, and we will call or text to confirm.</p>
+      <ul class="olist">
+        <li><b>Celebration cakes</b><span>Black Forest, cheesecake and German cakes</span></li>
+        <li><b>Holiday cookie trays</b><span>Assorted German cookies by the dozen</span></li>
+        <li><b>Whole strudels</b><span>Apple strudel for family gatherings</span></li>
+        <li><b>Pretzel and roll trays</b><span>For parties, offices and game days</span></li>
+      </ul>
+      <div class="steps">
+        <div><b>1</b>Pick your bakes</div>
+        <div><b>2</b>Send a request</div>
+        <div><b>3</b>Pick up in store</div>
+      </div>
+      <div class="hero-btns" style="margin-top:30px">
+        <a class="btn btn-cream" href="#order">Start an order request <span class="arr">&rarr;</span></a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/allysgermanbakery/" target="_blank" rel="noopener">Holiday hours on Facebook</a>
+      </div>
+    </div>
+    <figure class="orders-photo rv">
+      <img src="https://images.unsplash.com/photo-1779282312464-d556d852daa4?auto=format&fit=crop&w=900&q=80" alt="A Black Forest cake topped with cherries on red satin" loading="lazy" width="900" height="1125">
+    </figure>
+  </div>
+</section>
+
+<section class="blk" id="gallery">
+  <div class="blk-head">
+    <div><span class="lbl">Inside the bakery</span><h2>A look at <em>the case</em></h2></div>
+    <p class="note">Stock photos as stand ins</p>
+  </div>
+  <div class="gal">
+    <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1787870246452-b1f4e42b97e8?auto=format&fit=crop&w=1100&q=80" alt="Assorted pastries and strudels in a warm bakery display case" loading="lazy"><figcaption>The bakery counter</figcaption></figure>
+    <figure class="g2 rv"><img src="https://images.unsplash.com/photo-1771677751270-2e7ce50c8716?auto=format&fit=crop&w=1000&q=80" alt="Twisted pretzels dusted with cinnamon and sugar" loading="lazy"><figcaption>Sugar dusted pretzels</figcaption></figure>
+    <figure class="g3 rv"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=700&q=80" alt="Slices of crusty bread on a board" loading="lazy"><figcaption>Crusty bread</figcaption></figure>
+    <figure class="g4 rv"><img src="https://images.unsplash.com/photo-1647797658735-a33e305946ec?auto=format&fit=crop&w=500&q=80" alt="A pastry and a cup of coffee on a table" loading="lazy"><figcaption>Coffee break</figcaption></figure>
+    <figure class="g5 rv"><img src="https://images.unsplash.com/photo-1620490448382-d2f51a08596f?auto=format&fit=crop&w=1600&q=80" alt="A chocolate cake topped with cream and a cherry" loading="lazy"><figcaption>Chocolate cherry cake</figcaption></figure>
+  </div>
+</section>
+
+<section class="blk" id="reviews">
+  <div class="rev-grid">
+    <div class="score rv">
+      <span class="lbl">Google reviews</span>
+      <b>4.8</b>
+      <p>Out of 5 from 90 reviews on Google, 81 of them five stars.</p>
+      <a href="https://www.google.com/maps/search/Ally%27s+German+Bakery+Lawton+OK" target="_blank" rel="noopener">Read every review on Google &rarr;</a>
+    </div>
+    <div class="quotes">
+      <blockquote class="rv"><p>&ldquo;I visited Ally’s German Bakery &amp; Bistro, and I honestly wish I had discovered this place sooner! She has an incredible selection of German desserts and baked goods, several of which brought back such fond memories of my time living in and revisiting Germany.&rdquo;</p><footer><b>Maze</b>, Google review, 5 stars</footer></blockquote>
+      <blockquote class="rv"><p>&ldquo;The only problem was staring at all the amazing desserts, which of course we took some home. I highly recommend Ally's and their apple strudel!!&rdquo;</p><footer><b>Lisa Morgan</b>, Google review, 5 stars</footer></blockquote>
+      <blockquote class="rv"><p>&ldquo;Ally herself is incredibly sweet, welcoming, and friendly, which made the experience even better. Whether you're visiting Lawton or live here, you absolutely HAVE to give this bakery a visit. This is officially my new favorite bakery in town.&rdquo;</p><footer><b>Maze</b>, Google review, 5 stars</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="visit">
+  <div class="blk-head">
+    <div><span class="lbl">Visit</span><h2>Find us on <em>SW Park Ave</em></h2></div>
+  </div>
+  <div class="visit-grid">
+    <div class="rv">
+      <div class="vrow"><span class="mono">Address</span><p>1108 SW Park Ave<br>Lawton, OK 73501<br><a href="https://www.google.com/maps/search/Ally%27s+German+Bakery+Lawton+OK" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+      <div class="vrow"><span class="mono">Phone</span><p><a href="tel:+15806992065">(580) 699-2065</a></p></div>
+      <div class="vrow"><span class="mono">Hours</span><p>Thursday: opens at 10 AM.<br>Call for full hours. Holiday hours are posted on our <a href="https://www.facebook.com/allysgermanbakery/" target="_blank" rel="noopener">Facebook page</a>.</p></div>
+      <div class="vrow"><span class="mono">Service</span><p>Dine in, takeout and in store pickup. Wheelchair accessible entrance.</p></div>
+      <div class="vrow"><span class="mono">About us</span><p>Veteran owned and women owned, with cakes, pastries, cookies and bread from a certified German pastry chef.</p></div>
+      <div class="moved"><b>We moved!</b>Our new home is 1108 SW Park Ave. Some map apps still show the old W Gore Blvd address, so use this one.</div>
+    </div>
+    <div class="map rv">
+      <iframe title="Map to Ally's German Bakery and Bistro, 1108 SW Park Ave, Lawton, OK" src="https://maps.google.com/maps?q=1108%20SW%20Park%20Ave%2C%20Lawton%2C%20OK%2073501&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="faq">
+  <div class="faq-grid">
+    <div class="rv"><span class="lbl">FAQ</span><div class="blk-head" style="margin-bottom:0"><h2>Good to <em>know</em></h2></div></div>
+    <div class="rv">
+      <details open><summary>Can I order a whole cake?</summary><p>Yes. Send an order request with the cake, the size and your pickup date, or call the bakery. Black Forest cake and cheesecake are popular choices for birthdays and holidays.</p></details>
+      <details><summary>Do you serve lunch?</summary><p>Yes. The bistro serves German lunch plates such as sausage platters, fried potatoes, soup with brötchen and a special of the day. Dine in or take it to go.</p></details>
+      <details><summary>Did you move?</summary><p>We did. Find us at 1108 SW Park Ave in Lawton. Some map apps still list the old W Gore Blvd address.</p></details>
+      <details><summary>What are your hours?</summary><p>On Thursday we open at 10 AM. Call (580) 699-2065 for the full week, and check our Facebook page for holiday hours.</p></details>
+      <details><summary>Who does the baking?</summary><p>Cakes, pastries, cookies and bread come from a certified German pastry chef, made in house.</p></details>
+      <details><summary>Is the bakery wheelchair accessible?</summary><p>Yes, the entrance is wheelchair accessible.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="order">
+  <div class="order-grid">
+    <div class="rv">
+      <span class="lbl">Order request</span>
+      <h2>Tell us what <em>you need.</em></h2>
+      <p>Fill this in and your phone opens a text to the bakery with your request. Nothing is charged here. We reply to confirm the order and the pickup time.</p>
+      <div class="callrow">
+        <a class="btn btn-cream" href="tel:+15806992065">Call (580) 699-2065</a>
+      </div>
+    </div>
+    <form id="oform" class="rv" novalidate>
+      <label>Your name<input name="name" autocomplete="name" placeholder="First and last name"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(580) 555 0123"></label>
+      <label>What would you like?
+        <select name="kind">
+          <option>Whole cake</option>
+          <option>Holiday order</option>
+          <option>Strudel</option>
+          <option>Pretzel or roll tray</option>
+          <option>Cookie tray</option>
+          <option>Lunch for a group</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Pickup date<input name="date" type="date"></label>
+      <label class="full">Details<input name="details" placeholder="For example: one 9 inch Black Forest cake, Happy Birthday Sam"></label>
+      <label class="full">Anything else?<textarea name="notes" placeholder="Servings, allergies, pickup time"></textarea></label>
+      <button class="btn btn-brown" type="submit">Text my request <span class="arr">&rarr;</span></button>
+      <small>Opens your messages app with the details filled in, addressed to (580) 699-2065.</small>
+    </form>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Soft pretzels</span><span>Rye and crusty breads</span><span>Apple strudel</span><span>Black Forest cake</span><span>German lunch plates</span>
+      <span>Soft pretzels</span><span>Rye and crusty breads</span><span>Apple strudel</span><span>Black Forest cake</span><span>German lunch plates</span>
+    </div>
+  </div>
+  <div class="fbody">
+    <div>
+      <span class="lbl" style="color:#e9b9a6">Planning a party?</span>
+      <h2 style="margin-top:14px">A German cake for <em>your next table.</em></h2>
+      <a class="mail" href="mailto:allysgermanbakery@yahoo.com">allysgermanbakery@yahoo.com <i aria-hidden="true">&rarr;</i></a>
+    </div>
+    <div class="fcols">
+      <div><h4>Visit</h4><p>1108 SW Park Ave</p><p>Lawton, OK 73501</p><a href="tel:+15806992065">(580) 699-2065</a></div>
+      <div><h4>Menu</h4><a href="#menu">Bakery</a><a href="#lunch">Lunch</a><a href="#orders">Special orders</a><a href="#order">Order request</a></div>
+      <div><h4>Connect</h4><a href="https://www.facebook.com/allysgermanbakery/" target="_blank" rel="noopener">Facebook</a><a href="https://www.google.com/maps/search/Ally%27s+German+Bakery+Lawton+OK" target="_blank" rel="noopener">Google Maps</a><a href="#reviews">Reviews</a></div>
+    </div>
+  </div>
+  <div class="fbar">
+    <span><b>Ally's</b>&copy; 2026 Ally's German Bakery &amp; Bistro, Lawton, OK</span>
+    <span>Preview built by Diland for Ally's German Bakery &amp; Bistro. Some details are sample content.</span>
+  </div>
+</footer>
+
+<div id="pill" role="note"><span>Preview built by Diland for Ally's German Bakery &amp; Bistro. Some details are sample content.</span><button type="button" aria-label="Close preview note">&times;</button></div>
+
+<script type="module">
+const root = document.documentElement;
+root.classList.add('js');
+const isMobile = window.innerWidth < 768;
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- preview pill ---------- */
+const pill = document.getElementById('pill');
+pill.querySelector('button').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6000);
+
+/* ---------- header + mobile menu ---------- */
+const hdr = document.getElementById('hdr');
+const menuBtn = document.getElementById('menuBtn');
+const mnav = document.getElementById('mnav');
+menuBtn.addEventListener('click', () => {
+  const open = !mnav.classList.contains('open');
+  mnav.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.textContent = open ? 'Close' : 'Menu';
+  if (open) hdr.classList.add('solid');
+});
+mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mnav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = 'Menu';
+}));
+
+/* ---------- order form to SMS ---------- */
+const form = document.getElementById('oform');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const d = new FormData(form);
+  const v = (k) => (d.get(k) || '').toString().trim();
+  const lines = [
+    "Hi Ally's German Bakery, I would like to place an order request.",
+    v('name') && ('Name: ' + v('name')),
+    v('phone') && ('Phone: ' + v('phone')),
+    'Order: ' + v('kind'),
+    v('date') && ('Pickup date: ' + v('date')),
+    v('details') && ('Details: ' + v('details')),
+    v('notes') && ('Notes: ' + v('notes')),
+  ].filter(Boolean);
+  window.location.href = 'sms:+15806992065?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* ---------- reveal ---------- */
+const rvEls = [...document.querySelectorAll('.rv')];
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  rvEls.forEach(el => io.observe(el));
+} else {
+  rvEls.forEach(el => el.classList.add('in'));
+}
+
+/* ---------- smooth scroll (lerp 0.09) ---------- */
+const smooth = { target: window.scrollY, current: window.scrollY, active: false };
+const maxScroll = () => document.documentElement.scrollHeight - window.innerHeight;
+const fine = window.matchMedia('(pointer: fine)').matches;
+if (fine && !reduceMotion) {
+  window.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || mnav.classList.contains('open')) return;
+    if (e.target.closest && e.target.closest('iframe, textarea, select')) return;
+    e.preventDefault();
+    if (!smooth.active) { smooth.current = window.scrollY; smooth.target = window.scrollY; }
+    const dy = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY;
+    smooth.target = Math.max(0, Math.min(maxScroll(), smooth.target + dy));
+    if (!smooth.active) { smooth.active = true; requestAnimationFrame(smoothStep); }
+  }, { passive: false });
+}
+function smoothStep() {
+  smooth.current += (smooth.target - smooth.current) * 0.09;
+  if (Math.abs(smooth.target - smooth.current) < 0.5) { smooth.current = smooth.target; smooth.active = false; }
+  window.scrollTo(0, smooth.current);
+  if (smooth.active) requestAnimationFrame(smoothStep);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    const el = id.length > 1 ? document.querySelector(id) : null;
+    if (!el) return;
+    e.preventDefault();
+    const top = id === '#hero' ? 0 : el.getBoundingClientRect().top + window.scrollY - (hdr.offsetHeight - 1);
+    smooth.active = false;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion ? 'auto' : 'smooth' });
+    history.replaceState(null, '', id);
+  });
+});
+
+/* ---------- scroll progress (drives the scene) ---------- */
+const control = { progress: 0, started: false };
+const mousePos = { x: 99, y: 99, isDown: false };
+const bg = document.getElementById('bg');
+const story = ['hero', 'proof', 'basket', 'release'].map(id => document.getElementById(id));
+let ticking = false;
+const computeProgress = () => {
+  const y = window.scrollY;
+  let p = 0;
+  for (let i = 0; i < story.length; i++) {
+    const top = story[i].offsetTop;
+    const next = i < story.length - 1 ? story[i + 1].offsetTop : top + story[i].offsetHeight;
+    if (y < next || i === story.length - 1) { p = i + (y - top) / Math.max(1, next - top); break; }
+  }
+  control.progress = Math.max(0, p);
+  const stage = control.progress > 1.55 ? 2 : control.progress > 0.7 ? 1 : 0;
+  if (bg.dataset.stage !== String(stage)) bg.dataset.stage = String(stage);
+  hdr.classList.toggle('solid', y > 10 || mnav.classList.contains('open'));
+  ticking = false;
+};
+window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(computeProgress); } }, { passive: true });
+window.addEventListener('resize', () => { if (!ticking) { ticking = true; requestAnimationFrame(computeProgress); } });
+computeProgress();
+
+window.addEventListener('pointermove', (e) => {
+  mousePos.x = (e.clientX / window.innerWidth) * 2 - 1;
+  mousePos.y = -(e.clientY / window.innerHeight) * 2 + 1;
+});
+window.addEventListener('mousedown', () => { mousePos.isDown = true; });
+window.addEventListener('mouseup', () => { mousePos.isDown = false; });
+document.addEventListener('mouseleave', () => { mousePos.x = 99; mousePos.y = 99; });
+
+/* ---------- loader ---------- */
+const loader = document.getElementById('loader');
+const ldFill = document.getElementById('ldFill');
+const ldCount = document.getElementById('ldCount');
+const ldStatus = document.getElementById('ldStatus');
+let sceneReady = false;
+let loaderValue = 0;
+let loaderDone = false;
+let lastT = performance.now();
+const finishLoader = () => {
+  if (loaderDone) return;
+  loaderDone = true;
+  ldFill.style.width = '100%';
+  ldCount.textContent = '100%';
+  ldStatus.textContent = 'Fresh out of the oven';
+  setTimeout(() => {
+    loader.classList.add('leaving');
+    setTimeout(() => {
+      loader.classList.add('gone');
+      root.classList.add('ready');
+      control.started = true;
+    }, 480);
+  }, 140);
+};
+const loaderTick = (now) => {
+  if (loaderDone) return;
+  const dt = Math.min(0.05, (now - lastT) / 1000);
+  lastT = now;
+  if (!sceneReady) loaderValue += (92 - loaderValue) * 1.7 * dt;
+  else { loaderValue += (100 - loaderValue) * 6 * dt; if (loaderValue >= 99.4) loaderValue = 100; }
+  ldFill.style.width = loaderValue.toFixed(2) + '%';
+  ldCount.textContent = String(Math.floor(loaderValue)).padStart(3, '0') + '%';
+  if (loaderValue >= 99.9 && sceneReady) { finishLoader(); return; }
+  requestAnimationFrame(loaderTick);
+};
+requestAnimationFrame(loaderTick);
+setTimeout(() => { sceneReady = true; }, 4000);
+setTimeout(finishLoader, 6000); // hard stop: the page always shows
+
+const noGL = () => {
+  root.classList.add('no-gl');
+  root.classList.remove('gl-on');
+  document.getElementById('stage').style.display = 'none';
+  sceneReady = true;
+};
+
+function hasWebGL() {
+  try {
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch (e) { return false; }
+}
+
+/* ---------- WebGL scene: pretzels, kaiser rolls and sugar dusted pastries ---------- */
+async function initScene() {
+  const THREE = await import('three');
+  const container = document.getElementById('stage');
+  const canvas = document.getElementById('gl');
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
+  camera.position.set(0, 0, 11);
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2));
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const hemiLight = new THREE.HemisphereLight(0xfff4e2, new THREE.Color('#b86f34'), 1.5);
+  scene.add(hemiLight);
+  const keyLight = new THREE.DirectionalLight(0xfff1dc, 1.5);
+  keyLight.position.set(-6, 10, 8);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = isMobile ? 1024 : 2048;
+  keyLight.shadow.mapSize.height = isMobile ? 1024 : 2048;
+  keyLight.shadow.camera.near = 0.5;
+  keyLight.shadow.camera.far = 30;
+  keyLight.shadow.camera.left = -8;
+  keyLight.shadow.camera.right = 8;
+  keyLight.shadow.camera.top = 8;
+  keyLight.shadow.camera.bottom = -8;
+  keyLight.shadow.bias = -0.0003;
+  keyLight.shadow.radius = 12.0;
+  scene.add(keyLight);
+  const rimLight = new THREE.DirectionalLight(0xffffff, 1.25);
+  rimLight.position.set(8, 7, -8);
+  scene.add(rimLight);
+  const frontLight = new THREE.DirectionalLight(0xffffff, 0.45);
+  frontLight.position.set(0, 0, 11);
+  scene.add(frontLight);
+  const sideBounceLight = new THREE.DirectionalLight(0xffffff, 0.3);
+  sideBounceLight.position.set(-9, -2, 4);
+  scene.add(sideBounceLight);
+
+  let viewportWidth = 10;
+  let viewportHeight = 6;
+  const updateFrustumBounds = () => {
+    const fovRad = THREE.MathUtils.degToRad(camera.fov);
+    viewportHeight = 2 * Math.tan(fovRad / 2) * camera.position.z;
+    viewportWidth = viewportHeight * (container.clientWidth / container.clientHeight);
+  };
+  updateFrustumBounds();
+
+  /* ---- procedural textures, no image files ---- */
+  const mkCanvas = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+  const toTex = (c, rep) => {
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep[0], rep[1]); }
+    t.anisotropy = 4;
+    return t;
+  };
+  // pretzel crust: deep lye brown with mottling and coarse salt
+  const [pc, px] = mkCanvas(256, 256);
+  px.fillStyle = '#7a3a14'; px.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 900; i++) {
+    px.fillStyle = `rgba(${40 + Math.random() * 60},${16 + Math.random() * 20},6,${0.12 + Math.random() * 0.25})`;
+    px.beginPath(); px.arc(Math.random() * 256, Math.random() * 256, 2 + Math.random() * 9, 0, 6.283); px.fill();
+  }
+  for (let i = 0; i < 260; i++) {
+    px.fillStyle = `rgba(255,250,240,${0.7 + Math.random() * 0.3})`;
+    const s = 1.5 + Math.random() * 3.5;
+    px.save(); px.translate(Math.random() * 256, Math.random() * 256); px.rotate(Math.random() * 3);
+    px.fillRect(-s / 2, -s / 2, s, s * (0.7 + Math.random() * 0.6)); px.restore();
+  }
+  const pretzelTex = toTex(pc, [2, 1]);
+
+  // kaiser roll: golden top with five curved flour scored lines (equirect, top pole at canvas top)
+  const [kc, kx] = mkCanvas(512, 256);
+  let g = kx.createLinearGradient(0, 0, 0, 256);
+  g.addColorStop(0, '#b8732f'); g.addColorStop(0.35, '#cf8f45'); g.addColorStop(0.55, '#e3b773'); g.addColorStop(1, '#eed7a8');
+  kx.fillStyle = g; kx.fillRect(0, 0, 512, 256);
+  for (let i = 0; i < 500; i++) {
+    kx.fillStyle = `rgba(120,64,20,${Math.random() * 0.12})`;
+    kx.beginPath(); kx.arc(Math.random() * 512, Math.random() * 140, 2 + Math.random() * 7, 0, 6.283); kx.fill();
+  }
+  for (let k = 0; k < 5; k++) {
+    for (const off of [0, 512]) {
+      const u0 = (k * 512) / 5 - off;
+      kx.lineCap = 'round';
+      kx.strokeStyle = 'rgba(110,58,18,.55)'; kx.lineWidth = 16;
+      kx.beginPath(); kx.moveTo(u0, 2); kx.quadraticCurveTo(u0 + 40, 60, u0 + 95, 104); kx.stroke();
+      kx.strokeStyle = '#f2dfb8'; kx.lineWidth = 9;
+      kx.beginPath(); kx.moveTo(u0, 2); kx.quadraticCurveTo(u0 + 40, 60, u0 + 95, 104); kx.stroke();
+    }
+  }
+  const rollTex = toTex(kc);
+
+  // powdered sugar pastry: golden fried dough under a snowy dusting on top
+  const [sc, sx] = mkCanvas(512, 256);
+  g = sx.createLinearGradient(0, 0, 0, 256);
+  g.addColorStop(0, '#a9672d'); g.addColorStop(0.5, '#c68443'); g.addColorStop(0.62, '#e8c58a'); g.addColorStop(0.7, '#c68443'); g.addColorStop(1, '#b77436');
+  sx.fillStyle = g; sx.fillRect(0, 0, 512, 256);
+  g = sx.createLinearGradient(0, 0, 0, 120);
+  g.addColorStop(0, 'rgba(255,255,255,.96)'); g.addColorStop(0.55, 'rgba(255,253,248,.7)'); g.addColorStop(1, 'rgba(255,253,248,0)');
+  sx.fillStyle = g; sx.fillRect(0, 0, 512, 120);
+  for (let i = 0; i < 5000; i++) {
+    const y = Math.pow(Math.random(), 1.6) * 150;
+    sx.fillStyle = `rgba(255,255,255,${0.5 + Math.random() * 0.5})`;
+    const s = 0.8 + Math.random() * 2.2;
+    sx.fillRect(Math.random() * 512, y, s, s);
+  }
+  const sugarTex = toTex(sc);
+
+  // woven basket
+  const [wc, wx] = mkCanvas(256, 128);
+  wx.fillStyle = '#4e2c12'; wx.fillRect(0, 0, 256, 128);
+  for (let r = 0; r < 4; r++) {
+    for (let c = 0; c < 8; c++) {
+      const x = c * 32, y = r * 32, alt = (r + c) % 2;
+      const gg = alt ? wx.createLinearGradient(x, 0, x + 32, 0) : wx.createLinearGradient(0, y, 0, y + 32);
+      gg.addColorStop(0, '#9a6332'); gg.addColorStop(0.5, '#d29d5e'); gg.addColorStop(1, '#8f5a2c');
+      wx.fillStyle = gg;
+      wx.beginPath();
+      if (wx.roundRect) wx.roundRect(x + 2, y + 2, 28, 28, 9); else wx.rect(x + 2, y + 2, 28, 28);
+      wx.fill();
+    }
+  }
+  const weaveTex = toTex(wc, [10, 2]);
+
+  /* ---- geometries (each item about 0.5 units in radius at scale 1) ---- */
+  const pts = [
+    [-0.28, -0.5, 0.07], [-0.13, -0.24, 0.09], [0, -0.02, 0.1], [0.18, 0.2, 0.06], [0.38, 0.42, 0], [0.62, 0.36, -0.01],
+    [0.74, 0.05, -0.02], [0.62, -0.3, -0.02], [0.35, -0.5, -0.03], [0, -0.56, -0.04], [-0.35, -0.5, -0.03], [-0.62, -0.3, -0.02],
+    [-0.74, 0.05, -0.02], [-0.62, 0.36, -0.01], [-0.38, 0.42, 0], [-0.18, 0.2, -0.06], [0, -0.02, -0.1], [0.13, -0.24, 0.09], [0.28, -0.5, 0.07],
+  ].map(([x, y, z]) => new THREE.Vector3(x, y + 0.05, z * 1.4));
+  const pretzelCurve = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+  const pretzelGeo = new THREE.TubeGeometry(pretzelCurve, 160, 0.12, 18, false);
+  pretzelGeo.scale(0.68, 0.68, 0.68);
+  const capGeo = new THREE.SphereGeometry(0.12 * 0.68, 14, 10);
+  const rollGeo = new THREE.SphereGeometry(0.5, 48, 32); rollGeo.scale(1, 0.62, 1);
+  const sugarGeo = new THREE.SphereGeometry(0.44, 48, 32); sugarGeo.scale(1, 0.72, 1);
+
+  const counts = isMobile ? { pretzel: 9, roll: 8, sugar: 8 } : { pretzel: 15, roll: 13, sugar: 13 };
+  const objs = [];
+  let id = 0;
+  const addObj = (o) => {
+    o.id = id++;
+    if (isMobile) o.size *= 0.82;
+    o.position = new THREE.Vector3();
+    o.velocity = new THREE.Vector3();
+    o.shapeTarget = new THREE.Vector3();
+    o.targetQuat = new THREE.Quaternion();
+    o.vis = o.size;
+    o.cr = 0.47;
+    o.mass = Math.pow(o.size * 0.5, 3);
+    o.group.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+    o.group.scale.setScalar(o.size);
+    o.group.rotation.set(Math.random() * 6.28, Math.random() * 6.28, Math.random() * 6.28);
+    scene.add(o.group);
+    objs.push(o);
+  };
+  const pretzelMat = new THREE.MeshPhysicalMaterial({ map: pretzelTex, roughness: 0.42, metalness: 0, clearcoat: 0.55, clearcoatRoughness: 0.3, sheen: 0.3, sheenColor: new THREE.Color('#c97a3c'), transparent: true });
+  for (let i = 0; i < counts.pretzel; i++) {
+    const g2 = new THREE.Group();
+    const m = pretzelMat.clone();
+    const body = new THREE.Mesh(pretzelGeo, m);
+    const c1 = new THREE.Mesh(capGeo, m); c1.position.copy(pts[0]).multiplyScalar(0.68);
+    const c2 = new THREE.Mesh(capGeo, m); c2.position.copy(pts[pts.length - 1]).multiplyScalar(0.68);
+    g2.add(body, c1, c2);
+    addObj({ kind: 'pretzel', group: g2, size: 0.95 + Math.random() * 0.3, mats: [m] });
+  }
+  for (let i = 0; i < counts.roll; i++) {
+    const m = new THREE.MeshPhysicalMaterial({ map: rollTex, bumpMap: rollTex, bumpScale: 0.6, roughness: 0.62, metalness: 0, clearcoat: 0.15, clearcoatRoughness: 0.5, transparent: true });
+    const g2 = new THREE.Group(); g2.add(new THREE.Mesh(rollGeo, m));
+    addObj({ kind: 'roll', group: g2, size: 0.9 + Math.random() * 0.25, mats: [m] });
+  }
+  for (let i = 0; i < counts.sugar; i++) {
+    const m = new THREE.MeshPhysicalMaterial({ map: sugarTex, bumpMap: sugarTex, bumpScale: 0.9, roughness: 0.8, metalness: 0, sheen: 0.6, sheenColor: new THREE.Color('#ffffff'), transparent: true });
+    const g2 = new THREE.Group(); g2.add(new THREE.Mesh(sugarGeo, m));
+    addObj({ kind: 'sugar', group: g2, size: 0.85 + Math.random() * 0.25, mats: [m] });
+  }
+
+  /* ---- the bakery basket (appears for the shape stage) ---- */
+  const prof = [[0, 0], [0.95, 0], [1.12, 0.07], [1.3, 0.55], [1.42, 0.78], [1.46, 0.84], [1.39, 0.86], [1.3, 0.74], [1.13, 0.2], [0.95, 0.1], [0, 0.1]]
+    .map(([x, y]) => new THREE.Vector2(x, y));
+  const basketMat = new THREE.MeshStandardMaterial({ map: weaveTex, bumpMap: weaveTex, bumpScale: 1.4, roughness: 0.86, metalness: 0, side: THREE.DoubleSide, transparent: true, opacity: 0 });
+  const rimMat = new THREE.MeshStandardMaterial({ map: weaveTex, roughness: 0.8, transparent: true, opacity: 0 });
+  const basket = new THREE.Group();
+  const bMesh = new THREE.Mesh(new THREE.LatheGeometry(prof, 64), basketMat);
+  bMesh.receiveShadow = true; bMesh.castShadow = true;
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(1.44, 0.075, 12, 96), rimMat);
+  rim.rotation.x = Math.PI / 2; rim.position.y = 0.85;
+  const cloth = new THREE.Mesh(new THREE.CircleGeometry(1.0, 48), new THREE.MeshStandardMaterial({ color: '#f1e6cf', roughness: 0.95, transparent: true, opacity: 0 }));
+  cloth.rotation.x = -Math.PI / 2; cloth.position.y = 0.11;
+  basket.add(bMesh, rim, cloth);
+  basket.rotation.x = 0.32;
+  basket.visible = false;
+  scene.add(basket);
+  const basketMats = [basketMat, rimMat, cloth.material];
+
+  let itemK = 0.6;
+  let basketK = 1;
+  const assignBasketTargets = () => {
+    const desk = viewportWidth > viewportHeight * 1.05;
+    basketK = desk ? Math.min(viewportWidth * 0.16 / 1.46, viewportHeight * 0.2 / 1.46) : Math.min(viewportWidth * 0.36 / 1.46, viewportHeight * 0.13 / 1.0);
+    const k = basketK;
+    const cx = desk ? viewportWidth * 0.22 : 0;
+    const baseY = desk ? -viewportHeight * 0.5 + viewportHeight * 0.13 : -viewportHeight * 0.5 + viewportHeight * 0.1;
+    basket.position.set(cx, baseY, -0.3);
+    basket.scale.setScalar(k);
+    itemK = k * (isMobile ? 0.66 : 0.6);
+    const n = objs.length;
+    const order = objs.map((o, i) => i).sort((a, b) => ((a * 0.6180339887) % 1) - ((b * 0.6180339887) % 1));
+    order.forEach((idx, j) => {
+      const o = objs[idx];
+      const f = (j + 0.5) / n;
+      const h = Math.pow(f, 0.85);                     // fill from the bottom up
+      const y = baseY + (0.32 + h * 1.25) * k;
+      const above = Math.max(0, h - 0.55) / 0.45;      // mound tapers above the rim
+      const rmax = k * (0.9 + 0.42 * Math.min(1, h * 1.6)) * (1 - 0.75 * above * above);
+      const rr = rmax * Math.sqrt(((j * 0.754877666) % 1) * 0.85 + 0.1);
+      const a = j * 2.399963;
+      o.shapeTarget.set(cx + Math.cos(a) * rr, y, -0.3 + Math.sin(a) * rr * 0.55 + 0.25);
+      const e = o.kind === 'pretzel'
+        ? new THREE.Euler(-0.8 + (Math.random() - 0.5) * 0.3, (Math.random() - 0.5) * 0.4, (Math.random() - 0.5) * 0.9)
+        : new THREE.Euler(0.55 + (Math.random() - 0.5) * 0.25, Math.random() * 6.28, (Math.random() - 0.5) * 0.3);
+      o.targetQuat.setFromEuler(e);
+    });
+  };
+  assignBasketTargets();
+
+  const scatterFar = (withInwardVelocity) => {
+    const R = Math.max(viewportWidth, viewportHeight) * 1.5;
+    for (const b of objs) {
+      const a = Math.random() * Math.PI * 2;
+      const pxx = Math.cos(a) * R * 1.25;
+      const pyy = Math.sin(a) * R * 0.85;
+      const pz = (Math.random() - 0.5) * 4;
+      b.position.set(pxx, pyy, pz);
+      b.group.position.copy(b.position);
+      if (withInwardVelocity) b.velocity.set(-pxx, -pyy, -pz).normalize().multiplyScalar(0.08 + Math.random() * 0.05);
+      else b.velocity.set(0, 0, 0);
+    }
+  };
+  scatterFar(false);
+
+  const params = { rebound: -0.3, mouseRepelForce: 0.05, mouseRepelRadius: 4.4, damping: 0.91, centerAttractForce: 0.0035, bounciness: 0.02 };
+  const mouseProjVec = new THREE.Vector3();
+  const mouseWorld3D = new THREE.Vector3();
+  const updateMouse3D = () => {
+    mouseProjVec.set(mousePos.x, mousePos.y, 0.5);
+    mouseProjVec.unproject(camera);
+    const dir = mouseProjVec.sub(camera.position).normalize();
+    const distance = -camera.position.z / dir.z;
+    mouseWorld3D.copy(camera.position).add(dir.multiplyScalar(distance));
+  };
+
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+  const smoothstep = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+  const clock = new THREE.Clock();
+  let localStarted = false;
+  let entranceStart = 0;
+  let reportedReady = false;
+  let parked = false;
+  const diffVec = new THREE.Vector3();
+  const collideDiff = new THREE.Vector3();
+  const relVel = new THREE.Vector3();
+  const deltaPos = new THREE.Vector3();
+  const rotAxis = new THREE.Vector3();
+  const prevMouseWorld = new THREE.Vector3();
+  let mouseSpeed = 0;
+  let basketVis = 0;
+
+  const simulateAndRender = () => {
+    requestAnimationFrame(simulateAndRender);
+    const time = clock.getElapsedTime();
+    updateMouse3D();
+
+    if (control.started && !localStarted) { localStarted = true; entranceStart = time; scatterFar(true); }
+    if (!localStarted) {
+      renderer.render(scene, camera);
+      if (!reportedReady) { reportedReady = true; sceneReady = true; }
+      return;
+    }
+
+    const progress = control.progress;
+    if (progress > 3.75 && time - entranceStart > 3) {
+      if (!parked) { parked = true; container.classList.add('off'); }
+      return;
+    }
+    if (parked) { parked = false; container.classList.remove('off'); }
+
+    const heroF = 1 - smoothstep(0.30, 0.80, progress);
+    const dropRaw = smoothstep(0.40, 0.95, progress);
+    const flyF = smoothstep(2.7, 3.45, progress);
+    const shapeF = smoothstep(1.40, 2.05, progress) * (1 - smoothstep(2.55, 3.0, progress));
+    const dropF = dropRaw * (1 - smoothstep(1.25, 1.75, progress));
+
+    /* basket fades in as the bakes gather, lifts off with them */
+    const basketF = smoothstep(1.25, 1.75, progress) * (1 - smoothstep(2.6, 3.05, progress));
+    basketVis += (basketF - basketVis) * 0.12;
+    basket.visible = basketVis > 0.01;
+    for (const m of basketMats) m.opacity = basketVis;
+    hemiLight.groundColor.setRGB(0.72, 0.44 + 0.1 * basketF, 0.2 + 0.1 * basketF);
+
+    const entranceT = easeOutCubic(clamp01((time - entranceStart) / 2.2));
+    const attractionBoost = lerp(7.5, 1, entranceT);
+    const isMouseInteracting = Math.abs(mousePos.x) < 0.99 && Math.abs(mousePos.y) < 0.99;
+    mouseSpeed = isMouseInteracting ? mouseWorld3D.distanceTo(prevMouseWorld) : 0;
+    if (mouseSpeed > 3) mouseSpeed = 3;
+    prevMouseWorld.copy(mouseWorld3D);
+
+    let damping = 0.91;
+    damping = lerp(damping, 0.992, dropF);
+    damping = lerp(damping, 0.90, shapeF);
+    damping = lerp(damping, 0.985, flyF);
+
+    const camZ = camera.position.z;
+    const clusterActive = Math.max(heroF, entranceT < 1 ? 1 : 0);
+    const desk = viewportWidth > viewportHeight * 1.05;
+    const clusterX = desk ? -viewportWidth * 0.24 : 0;
+    const clusterY = desk ? 0.05 : viewportHeight * 0.24;
+
+    for (let i = 0; i < objs.length; i++) {
+      const b = objs[i];
+      if (heroF > 0.01) {
+        b.velocity.x += Math.sin(time * 0.4 + b.id * 1.5) * 0.0004 * b.size * heroF;
+        b.velocity.y += Math.cos(time * 0.5 + b.id * 1.2) * 0.0004 * b.size * heroF;
+        b.velocity.z += Math.sin(time * 0.35 + b.id) * 0.0001 * heroF;
+      }
+      const clusterStrength = params.centerAttractForce * attractionBoost * clusterActive;
+      if (clusterStrength > 0.00001) {
+        b.velocity.x += (clusterX - b.position.x) * clusterStrength * (desk ? 0.9 : 0.6);
+        b.velocity.y += (clusterY - b.position.y) * clusterStrength * 1.85;
+        b.velocity.z += (0 - b.position.z) * clusterStrength * 1.8;
+      }
+      if (dropF > 0.001) b.velocity.y -= 0.011 * dropF;
+      if (shapeF > 0.001) {
+        const k = 0.06 * shapeF;
+        b.velocity.x += (b.shapeTarget.x - b.position.x) * k;
+        b.velocity.y += (b.shapeTarget.y - b.position.y) * k;
+        b.velocity.z += (b.shapeTarget.z - b.position.z) * k;
+      }
+      if (flyF > 0.001) {
+        const stagger = (b.id * 0.6180339887) % 1;
+        const local = smoothstep(stagger * 0.55, stagger * 0.55 + 0.45, flyF);
+        b.velocity.z += 0.05 * local;
+        b.velocity.x += b.position.x * 0.006 * local;
+        b.velocity.y += (b.position.y + 0.6) * 0.006 * local;
+      }
+      if (isMouseInteracting) {
+        diffVec.subVectors(b.position, mouseWorld3D);
+        const rawDist = diffVec.length();
+        const down = mousePos.isDown;
+        const R = down ? params.mouseRepelRadius * 1.4 : params.mouseRepelRadius;
+        const F = down ? params.mouseRepelForce * 1.7 : params.mouseRepelForce;
+        if (rawDist < R && rawDist > 0.0001) {
+          const ratio = rawDist / R;
+          const smoothFactor = 1.0 - (ratio * ratio * (3.0 - 2.0 * ratio));
+          const push = smoothFactor * F * (1 + mouseSpeed * 3.2);
+          diffVec.normalize(); diffVec.z *= 0.12; diffVec.normalize();
+          b.velocity.addScaledVector(diffVec, push);
+        }
+      }
+      b.velocity.multiplyScalar(damping);
+      b.position.addScaledVector(b.velocity, 1);
+
+      const op = flyF > 0.001 ? 1 - smoothstep(camZ - 2.6, camZ - 0.3, b.position.z) : 1;
+      for (const mat of b.mats) mat.opacity = op;
+      const targetVis = lerp(b.size, b.size * itemK, shapeF);
+      b.vis += (targetVis - b.vis) * 0.12;
+      b.group.scale.setScalar(Math.max(0.0001, b.vis));
+      b.group.visible = b.vis > 0.002 && op > 0.01;
+    }
+
+    const collideScale = 0.28 * (1 - 0.9 * shapeF) * (1 - flyF);
+    if (collideScale > 0.002) {
+      for (let step = 0; step < 4; step++) {
+        for (let i = 0; i < objs.length; i++) {
+          for (let j = i + 1; j < objs.length; j++) {
+            const b1 = objs[i], b2 = objs[j];
+            collideDiff.subVectors(b2.position, b1.position);
+            const dist = collideDiff.length();
+            const minDist = b1.vis * b1.cr + b2.vis * b2.cr;
+            if (dist < minDist && dist > 0.001) {
+              const overlap = minDist - dist;
+              collideDiff.multiplyScalar(1 / dist);
+              const total = b1.mass + b2.mass;
+              b1.position.addScaledVector(collideDiff, -overlap * (b2.mass / total) * collideScale);
+              b2.position.addScaledVector(collideDiff, overlap * (b1.mass / total) * collideScale);
+              relVel.subVectors(b2.velocity, b1.velocity);
+              const van = relVel.dot(collideDiff);
+              if (van < -0.0001) {
+                const impulse = -(1 + params.bounciness) * van / (1 / b1.mass + 1 / b2.mass);
+                b1.velocity.addScaledVector(collideDiff, -impulse / b1.mass);
+                b2.velocity.addScaledVector(collideDiff, impulse / b2.mass);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    const xBound = viewportWidth / 2 - 0.2;
+    const topY = viewportHeight / 2 - 0.05;
+    const floorY = -viewportHeight / 2 + 0.05;
+    const zBound = 2.0;
+    const restitution = 0.30 + 0.35 * dropF;
+    const contain = flyF < 0.5;
+    const zContain = flyF < 0.02;
+    const settle = 0.12 * shapeF;
+
+    for (let i = 0; i < objs.length; i++) {
+      const b = objs[i];
+      const r = b.vis * b.cr;
+      if (contain) {
+        if (b.position.x < -xBound - r) { b.position.x = -xBound - r; b.velocity.x *= params.rebound; }
+        else if (b.position.x > xBound + r) { b.position.x = xBound + r; b.velocity.x *= params.rebound; }
+        if (b.position.y - r * 0.7 < floorY) {
+          b.position.y = floorY + r * 0.7;
+          if (b.velocity.y < 0) b.velocity.y = -b.velocity.y * restitution;
+          if (dropF > 0.3) { b.velocity.x *= 0.86; b.velocity.z *= 0.86; }
+        }
+        if (b.position.y + r > topY) { b.position.y = topY - r; if (b.velocity.y > 0) b.velocity.y *= params.rebound; }
+      }
+      if (zContain) {
+        if (b.position.z < -zBound) { b.position.z = -zBound; b.velocity.z *= params.rebound; }
+        else if (b.position.z > zBound) { b.position.z = zBound; b.velocity.z *= params.rebound; }
+      }
+      deltaPos.copy(b.position).sub(b.group.position);
+      if (deltaPos.lengthSq() > 0.000001 && shapeF < 0.98) {
+        rotAxis.set(deltaPos.y, -deltaPos.x, 0).normalize();
+        const rotAngle = (deltaPos.length() / Math.max(0.2, b.vis * b.cr)) * 0.95 * (1 - shapeF);
+        b.group.rotateOnWorldAxis(rotAxis, rotAngle);
+      }
+      if (settle > 0.001) b.group.quaternion.slerp(b.targetQuat, settle);
+      b.group.position.copy(b.position);
+    }
+
+    basket.position.z = -0.3 + flyF * 3;
+    renderer.render(scene, camera);
+    if (!reportedReady) { reportedReady = true; sceneReady = true; }
+  };
+  simulateAndRender();
+
+  const handleResize = () => {
+    const width = container.clientWidth, height = container.clientHeight;
+    if (!width || !height) return;
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width, height);
+    updateFrustumBounds();
+    assignBasketTargets();
+  };
+  new ResizeObserver(handleResize).observe(container);
+  root.classList.add('gl-on');
+}
+
+if (!hasWebGL()) noGL();
+else initScene().catch((err) => { console.warn('3D scene unavailable, showing photo fallback.', err); noGL(); });
+</script>
+</body>
+</html>

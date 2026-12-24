@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Main Street Coffee | Coffee and Gifts in Downtown Ardmore, OK</title>
+<meta name="description" content="Main Street Coffee, 108 W Main St, Ardmore, OK. Specialty coffee hot, over ice or frozen, muffins, and a gift and home decor shop. Rated 4.7 from 309 Google reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+(function(){var h=document.documentElement;h.classList.add('js');
+setTimeout(function(){if(h.classList.contains('ready'))return;h.classList.add('ready');var l=document.getElementById('preloader');if(l){l.classList.add('gone');}},6000);})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+img,video,iframe{display:block;max-width:100%}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0;appearance:none;-webkit-appearance:none}
+button{cursor:pointer}
+:root{
+  --background:#132a1f; --foreground:#f2e8d5; --surface:#1a3528; --surface-2:#21402f;
+  --muted:#b5ad98; --line:rgba(242,232,213,.12); --line-strong:rgba(242,232,213,.26);
+  --accent:#b4432f; --accent-2:#cf5a3f; --brass:#c19a52; --brass-2:#d8b673;
+  --cream:#efe4cf; --cream-2:#e6d7bb; --ink:#1d2a22; --ink-muted:#5d5a4c;
+  --font-display:"Alfa Slab One", Georgia, serif;
+  --font-serif:"Fraunces", Georgia, serif;
+  --font-sans:"Libre Franklin", system-ui, sans-serif;
+  --gutter:2.5rem; --section:7.5rem;
+  --ease-expo:cubic-bezier(.16,1,.3,1);
+}
+html{font-size:16px;background:var(--background);scroll-padding-top:5rem}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}:root{--gutter:16px;--section:4.5rem}}
+html,body{overflow-x:clip}
+body{background:var(--background);color:var(--foreground);font-family:var(--font-sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--brass);color:var(--background)}
+main{position:relative;width:100%;overflow-x:clip}
+.eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;line-height:1.2;font-weight:600;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:9999px;background:var(--brass);flex:none}
+.h-sec{margin-top:1.5rem;font-family:var(--font-display);font-weight:400;font-size:clamp(2.1rem,5.2vw,4.25rem);line-height:1.02;letter-spacing:-.005em;overflow-wrap:break-word}
+.h-sec em{font-family:var(--font-serif);font-style:italic;font-weight:600;color:var(--brass-2);letter-spacing:0}
+.lead{font-size:1.25rem;line-height:1.5;color:var(--muted)}
+.note{font-size:.8125rem;letter-spacing:.06em;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;letter-spacing:.02em;transition:background .3s,color .3s,transform .3s var(--ease-expo),border-color .3s;white-space:nowrap}
+.btn-red{background:var(--accent);color:#fff8ec}
+.btn-red:hover{background:var(--accent-2);transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--line-strong);color:var(--foreground)}
+.btn-line:hover{border-color:var(--brass);color:var(--brass-2)}
+.btn .arr{color:var(--brass-2)}
+/* reveals */
+.js [data-rv]{opacity:0;transform:translateY(24px);transition:opacity .55s var(--ease-expo),transform .6s var(--ease-expo)}
+.js [data-rv].in,.ready [data-rv]{opacity:1;transform:none}
+.split .ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.split .ln>span{display:inline-block}
+.js .split .ln>span{transform:translateY(110%);opacity:0;transition:transform .7s var(--ease-expo),opacity .5s var(--ease-expo)}
+.js .split.in .ln>span,.ready .split .ln>span{transform:none;opacity:1}
+
+/* preloader */
+#preloader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem;padding:var(--gutter);background:var(--background);transition:transform .65s cubic-bezier(.22,1,.36,1);animation:plKill 0s linear 6.5s forwards}
+#preloader .pl-brand{font-family:var(--font-display);font-size:1.6rem;line-height:1;color:var(--foreground);transition:opacity .3s}
+#preloader .pl-brand small{display:block;margin-top:.6rem;font-family:var(--font-sans);font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+#preloader .pl-count{font-family:var(--font-display);font-size:clamp(4rem,9vw,7.5rem);line-height:1;font-variant-numeric:tabular-nums;transition:opacity .3s}
+#preloader .pl-count span{color:var(--brass)}
+#preloader.fade .pl-brand,#preloader.fade .pl-count{opacity:0}
+#preloader.gone{transform:translateY(-100%);pointer-events:none}
+@keyframes plKill{to{visibility:hidden;pointer-events:none}}
+html:not(.js) #preloader{display:none}
+
+/* header */
+.site-h{position:fixed;inset-inline:0;top:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.site-h.solid{background:#132a1f;border-bottom-color:var(--line)}
+.site-h nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem var(--gutter);width:100%}
+.logo{display:flex;align-items:center;gap:.75rem;min-width:0}
+.logo .mono{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:999px;border:1.5px solid var(--brass);font-family:var(--font-display);font-size:.9rem;color:var(--brass-2);flex:none}
+.logo .nm{font-family:var(--font-display);font-size:1.05rem;letter-spacing:.01em;white-space:nowrap}
+.logo .nm-s{display:none}
+.nav-links{display:flex;align-items:center;gap:2.2rem}
+.nav-links a.l{position:relative;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.nav-links a.l::after{content:"";position:absolute;left:0;bottom:-.3rem;height:1px;width:0;background:var(--brass);transition:width .35s var(--ease-expo)}
+.nav-links a.l:hover{color:var(--foreground)}
+.nav-links a.l:hover::after{width:100%}
+.nav-links .btn{min-height:2.6rem;padding:.6rem 1.2rem}
+.m-only{display:none}
+.burger{width:2.75rem;height:2.75rem;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.375rem}
+.burger i{display:block;height:2px;width:1.5rem;background:var(--foreground);transition:transform .35s,opacity .25s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(.5rem) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-.5rem) rotate(-45deg)}
+.m-menu{position:fixed;inset:0;z-index:49;background:var(--background);display:flex;flex-direction:column;justify-content:center;padding:5rem var(--gutter) 2rem;opacity:0;visibility:hidden;transition:opacity .45s ease-out,visibility 0s .45s}
+.m-menu.open{opacity:1;visibility:visible;transition:opacity .45s ease-out}
+.m-menu a{display:block;font-family:var(--font-display);font-size:2.2rem;line-height:1.15;padding:.35rem 0;transform:translateY(40px);opacity:0;transition:transform .42s ease-out,opacity .42s ease-out}
+.m-menu.open a{transform:none;opacity:1}
+.m-menu .m-call{margin-top:1.5rem;font-family:var(--font-sans);font-size:1rem;font-weight:600;color:var(--brass-2)}
+
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;overflow:hidden;
+  background:
+   radial-gradient(90% 70% at 50% 100%,rgba(180,67,47,.18),transparent 70%),
+   linear-gradient(180deg,#10231a 0%,#132a1f 60%,#132a1f 100%)}
+.brick{position:absolute;inset:0;z-index:0;opacity:.11;pointer-events:none;
+  background-image:
+   linear-gradient(0deg,rgba(242,232,213,.5) 2px,transparent 2px),
+   linear-gradient(90deg,rgba(242,232,213,.5) 2px,transparent 2px),
+   linear-gradient(90deg,rgba(242,232,213,.5) 2px,transparent 2px);
+  background-size:100% 2.6rem,5.4rem 5.2rem,5.4rem 5.2rem;
+  background-position:0 0,0 0,2.7rem 2.6rem;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 35%,#000 75%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 35%,#000 75%,transparent 100%)}
+.hero-top{position:relative;z-index:30;display:flex;flex-direction:row;align-items:flex-start;justify-content:space-between;gap:2rem;padding:7.5rem var(--gutter) 0}
+.roles{font-family:var(--font-display);font-weight:400;font-size:3rem;line-height:1.06;color:var(--foreground)}
+.roles .ln:last-child>span{color:var(--brass-2)}
+.hero-side{max-width:27rem;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:1.25rem}
+.hero-side p{color:var(--muted)}
+.hero-side p q{font-family:var(--font-serif);font-style:italic;color:var(--foreground);quotes:"\201C" "\201D"}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:flex-end}
+.proof-chip{display:inline-flex;align-items:center;gap:.7rem;padding:.55rem 1rem;border-radius:999px;background:rgba(19,42,31,.85);border:1px solid var(--line-strong);font-size:.9rem}
+.proof-chip b{font-family:var(--font-display);font-weight:400;font-size:1.15rem;color:var(--brass-2)}
+.arch{position:absolute;z-index:20;bottom:0;left:50%;transform:translateX(-50%);height:68vh;width:30vw;max-width:34rem;pointer-events:none}
+.arch figure{position:absolute;inset:0;overflow:hidden;border-radius:999px 999px 0 0;border:1px solid rgba(193,154,82,.55);border-bottom:0;pointer-events:auto;background:var(--surface)}
+.arch figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(19,42,31,.55));pointer-events:none}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.arch .tag{position:absolute;z-index:2;left:50%;bottom:1.25rem;transform:translateX(-50%);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream);white-space:nowrap;opacity:.8}
+.hero-fade{position:absolute;inset-inline:0;bottom:0;z-index:21;height:16vh;background:linear-gradient(to bottom,transparent,#132a1f);pointer-events:none}
+.hero-name{position:absolute;inset-inline:0;bottom:0;z-index:10;transform:translateY(7%);display:flex;flex-direction:column;align-items:center;font-family:var(--font-display);font-weight:400;font-size:clamp(4.2rem,16.5vw,20rem);line-height:.84;letter-spacing:-.01em;color:var(--accent);text-transform:uppercase;text-shadow:0 .02em 0 rgba(0,0,0,.25)}
+.hero-name .row{display:block;white-space:nowrap;overflow:hidden;padding-bottom:.04em}
+.hero-name .ch{display:inline-block}
+.js .hero-name .ch{transform:translateY(100%);opacity:0;transition:transform .9s var(--ease-expo),opacity .6s var(--ease-expo)}
+.hero-name.in .ch,.ready .hero-name .ch{transform:none;opacity:1}
+.cue{position:absolute;z-index:30;bottom:2rem;left:var(--gutter);display:flex;align-items:center;gap:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.cue::before{content:"";width:2.5rem;height:1px;background:var(--brass)}
+
+/* marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.6rem 0;background:var(--accent)}
+.track{display:flex;width:max-content;flex-wrap:nowrap;animation:mq 26s linear infinite}
+.track span{display:flex;align-items:center;font-family:var(--font-display);font-size:2.1rem;line-height:1.1;color:#fff4e2;white-space:nowrap}
+.track span::after{content:"";margin-inline:2rem;width:.6rem;height:.6rem;border-radius:999px;background:var(--brass-2)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* story */
+.sec{padding:var(--section) var(--gutter)}
+.story{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter)}
+.story>*{min-width:0}
+.story-l{grid-column:span 6}
+.story-r{grid-column:span 6;padding-top:.5rem}
+.story-l .lead{margin-top:2rem;max-width:44ch}
+.own-words{margin-top:2rem;padding:1.5rem 1.75rem;border-left:3px solid var(--brass);background:var(--surface);font-family:var(--font-serif);font-style:italic;font-size:1.35rem;line-height:1.4}
+.own-words small{display:block;margin-top:.75rem;font-family:var(--font-sans);font-style:normal;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.story-photo{margin-top:2.25rem;aspect-ratio:16/10;border-radius:.25rem;overflow:hidden;position:relative}
+.story-photo img{width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:.75rem;bottom:.75rem;padding:.3rem .6rem;border-radius:.25rem;background:rgba(19,42,31,.88);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cream)}
+.princ li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0}
+.princ li:last-child{border-bottom:1px solid var(--line)}
+.princ .n{font-family:var(--font-display);font-size:1.6rem;line-height:1.15;color:var(--accent-2)}
+.princ h3{font-size:1.6rem;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+.princ p{margin-top:.75rem;max-width:44ch;color:var(--muted)}
+
+/* menu (cream board) */
+.menu{background:var(--cream);color:var(--ink)}
+.menu .eyebrow{color:var(--ink-muted)}
+.menu .eyebrow::before{background:var(--accent)}
+.menu .h-sec em{color:var(--accent)}
+.menu-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.menu-head .lead{max-width:34ch;color:var(--ink-muted)}
+.board{margin-top:3.5rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.board>div{min-width:0;padding:2rem 1.75rem 2rem 0}
+.board>div+div{border-left:1px solid rgba(29,42,34,.18);padding-left:1.75rem}
+.board h3{font-family:var(--font-display);font-weight:400;font-size:1.45rem;line-height:1.15;color:var(--accent)}
+.board h3 small{display:block;margin-top:.35rem;font-family:var(--font-sans);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-muted)}
+.board ul{margin-top:1.25rem}
+.board li{display:flex;align-items:baseline;gap:.5rem;padding:.55rem 0;border-bottom:1px dashed rgba(29,42,34,.2);font-weight:500}
+.board li .dots{flex:1}
+.board li b{font-family:var(--font-display);font-weight:400;font-size:1rem;color:var(--ink)}
+.board li i{display:block;font-style:normal;font-size:.8rem;font-weight:400;color:var(--ink-muted)}
+.menu-photos{margin-top:3rem;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:1.25rem}
+.menu-photos figure{position:relative;min-width:0;aspect-ratio:4/3;overflow:hidden;border-radius:.25rem}
+.menu-photos figure:first-child{aspect-ratio:auto}
+.menu-photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.menu-foot{margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.menu-foot .note{color:var(--ink-muted)}
+.menu .btn-line{border-color:rgba(29,42,34,.35);color:var(--ink)}
+.menu .btn-line:hover{border-color:var(--accent);color:var(--accent)}
+
+/* gifts (ventures) */
+.g-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.g-head .lbl,.lbl{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.gifts{margin-top:3.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gutter);row-gap:3.5rem}
+.gifts>li{min-width:0}
+.gifts>li:nth-child(even){margin-top:5rem}
+.liq{position:relative;overflow:hidden;aspect-ratio:16/11;border-radius:.25rem;background:radial-gradient(130% 130% at 30% 15%,var(--surface-2),var(--background))}
+.liq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.liq .veil{position:absolute;inset:0;background:#3a2a17;mix-blend-mode:color;opacity:.45;transition:opacity .38s ease-out;pointer-events:none}
+.liq .glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(193,154,82,.3) 50%,transparent 70%);opacity:0;transition:opacity .4s ease-out;pointer-events:none}
+.liq .vig{position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 120%,rgba(10,20,15,.6),transparent 60%);pointer-events:none}
+.gift:hover .veil{opacity:0}
+.gift:hover .glow{opacity:1}
+.cert{display:flex;flex-direction:column;justify-content:space-between;padding:2.25rem;background:var(--accent);color:#fff4e2;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px)}
+.cert .big{font-family:var(--font-display);font-size:clamp(2.4rem,5vw,4.5rem);line-height:.95}
+.cert .big em{display:block;font-family:var(--font-serif);font-weight:600;font-size:.45em;color:var(--brass-2);margin-top:.6rem}
+.cert p{max-width:30ch;opacity:.92}
+.g-row{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.g-row h3{font-size:1.6rem;font-weight:600;line-height:1.2;letter-spacing:-.01em;transition:color .34s ease-out}
+.gift:hover .g-row h3{color:var(--brass-2)}
+.g-row p{margin-top:.5rem;max-width:42ch;color:var(--muted)}
+.g-row .side{flex:none;text-align:right;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.g-row .side b{display:block;margin-top:.5rem;font-weight:600;color:var(--brass-2)}
+.gifts-note{margin-top:2.5rem}
+
+/* proof */
+.proof{background:var(--surface)}
+.stats{margin-top:3.5rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.stats>div{min-width:0;display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:2.75rem 0}
+.stats>div+div{border-left:1px solid var(--line);padding-left:2rem}
+.stats dd{font-family:var(--font-display);font-size:clamp(3rem,6vw,6rem);line-height:1;color:var(--foreground);transition:color .34s ease-out}
+.stats>div:hover dd{color:var(--accent-2)}
+.stats dt{max-width:20ch;font-size:.95rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+
+/* gallery */
+.gal{margin-top:3.5rem;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.25rem}
+.gal figure{position:relative;min-width:0;overflow:hidden;border-radius:.25rem;aspect-ratio:4/3}
+.gal figure:nth-child(1){grid-column:span 7;aspect-ratio:16/10}
+.gal figure:nth-child(2){grid-column:span 5;aspect-ratio:auto}
+.gal figure:nth-child(3){grid-column:span 5;aspect-ratio:auto}
+.gal figure:nth-child(4){grid-column:span 7;aspect-ratio:16/10}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-expo)}
+.gal figure:hover img{transform:scale(1.04)}
+
+/* voices */
+.voices{background:var(--cream);color:var(--ink)}
+.voices .eyebrow{color:var(--ink-muted)}
+.voices .eyebrow::before{background:var(--accent)}
+.v-grid{margin-top:3.5rem;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter)}
+.v-grid>*{min-width:0}
+.v-list{grid-column:span 5}
+.v-feat{grid-column:span 7;display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:2.5rem;align-items:start}
+.v-btn{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid rgba(29,42,34,.18);padding:1.6rem 0;text-align:left}
+.v-list li:last-child .v-btn{border-bottom:1px solid rgba(29,42,34,.18)}
+.v-btn .i{font-size:.8125rem;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--ink-muted)}
+.v-btn .who{flex:1;min-width:0}
+.v-btn .who b{display:block;font-size:1.5rem;font-weight:600;line-height:1.2;color:var(--ink-muted);transition:color .3s}
+.v-btn .who small{display:block;margin-top:.25rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-muted)}
+.v-btn .rule{height:1px;width:0;background:var(--accent);transition:width .35s var(--ease-expo);align-self:center}
+.v-btn[aria-selected="true"] .i{color:var(--accent)}
+.v-btn[aria-selected="true"] .who b{color:var(--ink)}
+.v-btn[aria-selected="true"] .rule{width:2.5rem}
+.stars{color:var(--accent);letter-spacing:.2em;font-size:1rem}
+.v-quote p{margin-top:1rem;font-family:var(--font-serif);font-style:italic;font-size:1.85rem;line-height:1.3;color:var(--ink)}
+.v-quote p .w{display:inline-block;transition:transform .52s cubic-bezier(.165,.84,.44,1),opacity .52s cubic-bezier(.165,.84,.44,1)}
+.v-quote p.reset .w{transform:translateY(18px);opacity:0;transition:none}
+.v-quote footer{margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-muted)}
+.v-photo{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:.25rem}
+.v-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* visit */
+.visit-grid{margin-top:3.5rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gutter)}
+.visit-grid>*{min-width:0}
+.facts{border-top:1px solid var(--line)}
+.facts>div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);padding-top:.2rem}
+.facts dd{font-size:1.05rem;overflow-wrap:anywhere}
+.facts dd a{border-bottom:1px solid var(--line-strong)}
+.facts dd a:hover{color:var(--brass-2);border-color:var(--brass)}
+.visit-cta{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.map{position:relative;min-height:26rem;border-radius:.25rem;overflow:hidden;border:1px solid var(--line-strong)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.25) saturate(.9)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gutter)}
+.faq-grid>*{min-width:0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0;font-size:1.25rem;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--font-display);font-size:1.5rem;color:var(--brass-2);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 1.5rem;max-width:60ch;color:var(--muted)}
+
+/* order form */
+.order{background:var(--surface)}
+.order-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gutter);align-items:start}
+.order-grid>*{min-width:0}
+.order-grid .lead{margin-top:1.5rem;max-width:40ch}
+.order-list{margin-top:2rem;display:grid;gap:.6rem;color:var(--muted)}
+.order-list li{display:flex;gap:.75rem}
+.order-list li::before{content:"";flex:none;margin-top:.65rem;width:.4rem;height:.4rem;border-radius:999px;background:var(--brass)}
+form.req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.25rem;padding:2rem;background:var(--background);border:1px solid var(--line-strong);border-radius:.35rem}
+form.req>*{min-width:0}
+form.req .full{grid-column:1/-1}
+form.req label{display:block;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin-bottom:.45rem}
+form.req input,form.req select,form.req textarea{width:100%;min-height:3rem;padding:.75rem .9rem;border:1px solid var(--line-strong);border-radius:.3rem;background:var(--surface);color:var(--foreground);font-size:1rem}
+form.req select{background-image:linear-gradient(45deg,transparent 50%,var(--brass) 50%),linear-gradient(135deg,var(--brass) 50%,transparent 50%);background-position:calc(100% - 1.1rem) 50%,calc(100% - .75rem) 50%;background-size:.35rem .35rem;background-repeat:no-repeat}
+form.req textarea{min-height:7rem;resize:vertical}
+form.req input:focus,form.req select:focus,form.req textarea:focus{outline:2px solid var(--brass);outline-offset:1px}
+.checks{display:flex;flex-wrap:wrap;gap:.6rem}
+.checks label{display:inline-flex;align-items:center;gap:.5rem;margin:0;padding:.6rem .95rem;border:1px solid var(--line-strong);border-radius:999px;font-size:.85rem;letter-spacing:.04em;text-transform:none;color:var(--foreground);cursor:pointer}
+.checks input{width:1.05rem;height:1.05rem;min-height:0;padding:0;border-radius:.2rem;border:1.5px solid var(--brass);background:transparent;flex:none}
+.checks input:checked{background:var(--brass);box-shadow:inset 0 0 0 2px var(--background)}
+form.req .btn{width:100%}
+form.req .fine{font-size:.8rem;color:var(--muted)}
+
+/* footer */
+.foot{padding:var(--section) var(--gutter) 0}
+.foot h2{max-width:18ch}
+.foot .lead{margin-top:1.75rem;max-width:44ch}
+.foot .phone-big{margin-top:2.5rem;display:inline-flex;align-items:baseline;gap:1rem;font-family:var(--font-display);font-size:clamp(2rem,5vw,4.5rem);line-height:1.05;transition:transform .34s ease-out,color .34s ease-out;overflow-wrap:anywhere}
+.foot .phone-big:hover{transform:translateX(14px);color:var(--brass-2)}
+.foot .phone-big span{color:var(--accent-2)}
+.f-bar{margin-top:var(--section);border-top:1px solid var(--line);padding:3rem 0 4.5rem;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2.5rem}
+.f-bar>*{min-width:0}
+.f-sig{grid-column:span 6}
+.f-sig p:first-child{font-family:var(--font-display);font-size:2.2rem;line-height:1}
+.f-sig p+p{margin-top:1rem;font-size:.8125rem;letter-spacing:.06em;color:var(--muted)}
+.f-links{grid-column:span 3;display:grid;gap:.6rem;align-content:start}
+.f-links a{position:relative;color:var(--muted);transition:color .3s,padding .35s var(--ease-expo);overflow-wrap:anywhere}
+.f-links a:hover{color:var(--foreground);padding-left:1.25rem}
+.f-links a::before{content:"";position:absolute;left:0;top:50%;height:1px;width:0;background:var(--brass);transition:width .35s var(--ease-expo)}
+.f-links a:hover::before{width:.9rem}
+.f-copy{grid-column:span 3;text-align:right;font-size:.8125rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+
+/* preview pill */
+.pill{position:fixed;left:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:.5rem;max-width:min(22rem,calc(100vw - 24px));padding:.4rem .45rem .4rem .8rem;border-radius:999px;background:#0b1510;color:#efe4cf;font-size:11px;line-height:1.3;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:opacity .6s,transform .6s}
+.pill.hide{opacity:0;transform:translateY(10px);pointer-events:none}
+.pill button{flex:none;width:22px;height:22px;border-radius:999px;background:rgba(239,228,207,.14);color:#efe4cf;font-size:13px;line-height:1}
+
+/* responsive */
+@media (max-width:1024px){
+  .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .board>div:nth-child(3){border-left:0;padding-left:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats>div:nth-child(3){border-left:0;padding-left:0}
+  .v-feat{grid-template-columns:minmax(0,1fr) 12rem}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .burger,.m-only{display:flex}
+  .hdr-r{display:flex;align-items:center;gap:.5rem}
+  .story,.v-grid,.visit-grid,.faq-grid,.order-grid{grid-template-columns:minmax(0,1fr)}
+  .story-l,.story-r,.v-list,.v-feat{grid-column:auto}
+  .gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .gal figure:nth-child(n){grid-column:auto;aspect-ratio:4/3}
+}
+@media (min-width:861px){.hdr-r .m-only{display:none}}
+@media (max-width:640px){
+  .logo .nm{display:none}.logo .nm-s{display:inline;font-family:var(--font-display);font-size:1rem;white-space:nowrap}
+  .logo .mono{width:2.3rem;height:2.3rem;font-size:.8rem}
+  .site-h nav{padding:.75rem var(--gutter)}
+  .m-only.btn{min-height:2.6rem;padding:.55rem 1rem;font-size:.85rem}
+  .hero-top{flex-direction:column;gap:1.1rem;padding-top:5.25rem}
+  .roles{font-size:1.65rem}
+  .hero-side{text-align:left;align-items:flex-start;max-width:none;gap:.9rem}
+  .hero-side p{font-size:.95rem}
+  .hero-cta{justify-content:flex-start}
+  .hero-cta .btn{padding:.75rem 1.1rem;font-size:.9rem}
+  .arch{height:31svh;width:56vw}
+  .hero-name{font-size:17.5vw}
+  .cue{display:none}
+  .track span{font-size:1.5rem}
+  .track span::after{margin-inline:1.25rem}
+  .princ li{grid-template-columns:2.4rem minmax(0,1fr);column-gap:1rem;padding:1.5rem 0}
+  .princ h3,.g-row h3{font-size:1.3rem}
+  .board{grid-template-columns:minmax(0,1fr)}
+  .board>div,.board>div+div{border-left:0;padding:1.5rem 0}
+  .board>div+div{border-top:1px solid rgba(29,42,34,.18)}
+  .menu-photos{grid-template-columns:minmax(0,1fr)}
+  .menu-photos figure:first-child{aspect-ratio:4/3}
+  .gifts{grid-template-columns:minmax(0,1fr);row-gap:2.75rem}
+  .gifts>li:nth-child(even){margin-top:0}
+  .g-row{flex-direction:column;gap:.75rem}.g-row .side{text-align:left}
+  .cert{aspect-ratio:auto;min-height:15rem;padding:1.5rem}
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .stats>div+div{border-left:0;padding-left:0}
+  .stats>div{padding:1.75rem 0}
+  .gal{grid-template-columns:minmax(0,1fr)}
+  .v-feat{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  .v-photo{order:-1;aspect-ratio:16/10}
+  .v-quote p{font-size:1.4rem}
+  .v-btn .who b{font-size:1.2rem}
+  .facts>div{grid-template-columns:minmax(0,1fr);gap:.3rem}
+  .map{min-height:18rem}
+  form.req{grid-template-columns:minmax(0,1fr);padding:1.25rem}
+  .f-bar{grid-template-columns:minmax(0,1fr);padding-bottom:5rem}
+  .f-sig,.f-links,.f-copy{grid-column:auto;text-align:left}
+  .faq summary{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  #preloader{display:none}
+  .track{animation:none}
+  .js [data-rv],.js .split .ln>span,.js .hero-name .ch{opacity:1!important;transform:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div id="preloader" aria-hidden="true">
+  <div class="pl-brand">Main Street Coffee<small>108 W Main St, Ardmore</small></div>
+  <div class="pl-count"><b id="plNum">0</b><span>%</span></div>
+</div>
+
+<header class="site-h" id="hdr">
+  <nav aria-label="Main">
+    <a href="#top" class="logo" aria-label="Main Street Coffee, back to top"><span class="mono">MS</span><span class="nm">Main Street Coffee</span><span class="nm-s">Main St. Coffee</span></a>
+    <div class="hdr-r">
+      <ul class="nav-links">
+        <li><a class="l" href="#menu">Menu</a></li>
+        <li><a class="l" href="#gifts">Gifts</a></li>
+        <li><a class="l" href="#reviews">Reviews</a></li>
+        <li><a class="l" href="#visit">Visit</a></li>
+        <li><a class="l" href="#order">Large orders</a></li>
+        <li><a class="btn btn-red" href="tel:+15802268222">Call (580) 226-8222</a></li>
+      </ul>
+      <a class="btn btn-red m-only" href="tel:+15802268222">Call</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mMenu"><i></i><i></i><i></i></button>
+    </div>
+  </nav>
+</header>
+<div class="m-menu" id="mMenu" aria-hidden="true">
+  <a href="#menu">Menu</a><a href="#gifts">Gifts</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a href="#order">Large orders</a>
+  <a class="m-call" href="tel:+15802268222">Call (580) 226-8222</a>
+</div>
+
+<main>
+<section class="hero" id="top">
+  <div class="brick" aria-hidden="true"></div>
+  <div class="hero-top">
+    <h2 class="roles split" id="roles" aria-label="Hot, over ice, frozen, downtown.">
+      <span class="ln"><span>Hot.</span></span>
+      <span class="ln"><span>Over ice.</span></span>
+      <span class="ln"><span>Frozen.</span></span>
+      <span class="ln"><span>Downtown.</span></span>
+    </h2>
+    <div class="hero-side" data-rv id="heroSide">
+      <p>Specialty coffee, fresh muffins and a little gift shop under one roof on historic Main Street in Ardmore. <q>It's worth the trip downtown!</q></p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#menu">See the menu <span class="arr">&#8595;</span></a>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=108+W+Main+St+Ardmore+OK+73401" target="_blank" rel="noopener">Directions <span class="arr">&#8599;</span></a>
+      </div>
+      <span class="proof-chip"><b>4.7</b> from 309 Google reviews</span>
+    </div>
+  </div>
+  <div class="arch" aria-hidden="false">
+    <figure class="liq-bare" data-liquid="30">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lq-hero"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter></svg>
+      <img src="https://images.unsplash.com/photo-1531441059801-fa3f5859e128?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Barista pouring steamed milk into a cup to make latte art" style="filter:url(#lq-hero)" fetchpriority="high">
+      <span class="tag">Stock photo, stand in</span>
+    </figure>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <h1 class="hero-name" id="heroName" aria-label="Main Street Coffee">
+    <span class="row" data-word="Main">Main</span>
+    <span class="row" data-word="Street">Street</span>
+  </h1>
+  <div class="cue" id="cue">Scroll for the menu</div>
+</section>
+
+<section class="marquee" aria-label="What we pour">
+  <div class="track">
+    <span>Lattes your way</span><span>Mainstreet Extreme</span><span>Pumpkin hot chocolate</span><span>Lemon poppyseed muffins</span><span>Gifts and home decor</span><span>Gift certificates</span>
+    <span aria-hidden="true">Lattes your way</span><span aria-hidden="true">Mainstreet Extreme</span><span aria-hidden="true">Pumpkin hot chocolate</span><span aria-hidden="true">Lemon poppyseed muffins</span><span aria-hidden="true">Gifts and home decor</span><span aria-hidden="true">Gift certificates</span>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="story">
+    <div class="story-l">
+      <p class="eyebrow">On Main Street</p>
+      <h2 class="h-sec split"><span class="ln"><span>Your drink,</span></span><span class="ln"><span><em>exactly</em> your way.</span></span></h2>
+      <p class="lead" data-rv>A warm stop in the brick heart of downtown Ardmore. Regulars come in before work, travelers pull off to stretch their legs, and everyone gets a drink built the way they like it.</p>
+      <blockquote class="own-words" data-rv>Get your specialty coffee drink exactly the way you want it, hot, over ice, or frozen. It's worth the trip downtown!<small>From the shop's Facebook page</small></blockquote>
+      <figure class="story-photo" data-rv>
+        <img src="https://images.unsplash.com/photo-1762943483387-e9fb0ada8d53?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Coffee shop counter with an espresso machine in front of an exposed brick wall" loading="lazy">
+        <figcaption class="cap">Stock photo, stand in</figcaption>
+      </figure>
+    </div>
+    <ul class="story-r princ">
+      <li data-rv><span class="n">01</span><div><h3>Made to order, every time</h3><p>Pick hot, iced or frozen, then make it yours with your milk, sweetness and flavor. Just tell the counter how you like it.</p></div></li>
+      <li data-rv><span class="n">02</span><div><h3>Something to go with it</h3><p>Muffins on the counter every morning, with lemon poppyseed a favorite in the reviews.</p></div></li>
+      <li data-rv><span class="n">03</span><div><h3>A gift shop inside</h3><p>Browse home decor, seasonal pieces and small gifts while your drink is made. Gift certificates are always in stock.</p></div></li>
+      <li data-rv><span class="n">04</span><div><h3>Sofas worth sinking into</h3><p>Homey sofas, friendly faces and a relaxed room make it easy to stay for a second cup.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec menu" id="menu">
+  <div class="menu-head">
+    <div>
+      <p class="eyebrow">The menu</p>
+      <h2 class="h-sec split"><span class="ln"><span>Something for every</span></span><span class="ln"><span><em>kind</em> of morning.</span></span></h2>
+    </div>
+    <p class="lead" data-rv>Espresso classics, cold and frozen drinks, hot chocolate and baked goods. Ask about the seasonal specials on the board.</p>
+  </div>
+  <div class="board" data-rv>
+    <div><h3>Espresso bar<small>Hot</small></h3><ul>
+      <li>Drip coffee<span class="dots"></span><b>$2.50</b></li>
+      <li>Americano<span class="dots"></span><b>$3.25</b></li>
+      <li>Cappuccino<span class="dots"></span><b>$4.50</b></li>
+      <li>Latte<span class="dots"></span><b>$4.75</b></li>
+      <li>Espresso, double<span class="dots"></span><b>$2.75</b></li>
+    </ul></div>
+    <div><h3>Cold and frozen<small>Over ice or blended</small></h3><ul>
+      <li>Iced latte<span class="dots"></span><b>$5.00</b></li>
+      <li><span>Mainstreet Extreme<i>frozen house favorite</i></span><span class="dots"></span><b>$5.75</b></li>
+      <li>Frozen mocha<span class="dots"></span><b>$5.50</b></li>
+      <li>Iced chai<span class="dots"></span><b>$4.75</b></li>
+    </ul></div>
+    <div><h3>Cocoa and more<small>Cozy cups</small></h3><ul>
+      <li>Hot chocolate<span class="dots"></span><b>$3.75</b></li>
+      <li><span>Pumpkin hot chocolate<i>seasonal</i></span><span class="dots"></span><b>$4.25</b></li>
+      <li>Chai latte<span class="dots"></span><b>$4.50</b></li>
+      <li>Kids steamer<span class="dots"></span><b>$2.75</b></li>
+    </ul></div>
+    <div><h3>From the case<small>Baked goods</small></h3><ul>
+      <li>Lemon poppyseed muffin<span class="dots"></span><b>$3.25</b></li>
+      <li>Blueberry muffin<span class="dots"></span><b>$3.25</b></li>
+      <li>Chocolate chip muffin<span class="dots"></span><b>$3.25</b></li>
+      <li>Add a flavor shot<span class="dots"></span><b>+$0.75</b></li>
+    </ul></div>
+  </div>
+  <div class="menu-photos">
+    <figure data-rv><img src="https://images.unsplash.com/photo-1787501883022-2d3ad1c8c6a3?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Latte with leaf latte art on a saucer" loading="lazy"><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+    <figure data-rv><img src="https://images.unsplash.com/photo-1637572815755-c4b80092dce1?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Cup of hot chocolate topped with marshmallows on a saucer" loading="lazy"><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+    <figure data-rv><img src="https://images.unsplash.com/photo-1686221817801-27b85431430d?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Fresh baked muffins in a muffin pan" loading="lazy"><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+  </div>
+  <div class="menu-foot">
+    <p class="note">Sample menu and prices for this preview. The real board lives at the counter.</p>
+    <a class="btn btn-line" href="tel:+15802268222">Call ahead (580) 226-8222</a>
+  </div>
+</section>
+
+<section class="sec" id="gifts">
+  <div class="g-head">
+    <div>
+      <p class="eyebrow">Gifts and local goods</p>
+      <h2 class="h-sec split"><span class="ln"><span>Leave with more</span></span><span class="ln"><span>than <em>a coffee.</em></span></span></h2>
+    </div>
+    <p class="lbl">04 / Shelves to browse</p>
+  </div>
+  <ul class="gifts">
+    <li data-rv><article class="gift">
+      <figure class="liq" data-liquid="28"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lq-g1"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter></svg>
+        <img src="https://images.unsplash.com/photo-1783260821886-5950e10f88f2?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Cozy shop interior with handmade goods and framed artwork" loading="lazy" style="filter:url(#lq-g1)"><span class="veil"></span><span class="glow"></span><span class="vig"></span><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+      <div class="g-row"><div><h3>Home decor</h3><p>Pieces for the mantel, the porch and the kitchen counter, picked to feel like home.</p></div><div class="side">Sample category<b>Changes often</b></div></div>
+    </article></li>
+    <li data-rv><article class="gift">
+      <figure class="liq" data-liquid="28"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lq-g2"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter></svg>
+        <img src="https://images.unsplash.com/photo-1774252410100-6831a3573f70?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Shop filled with hanging ornaments and small trinkets" loading="lazy" style="filter:url(#lq-g2)"><span class="veil"></span><span class="glow"></span><span class="vig"></span><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+      <div class="g-row"><div><h3>Seasonal and holiday</h3><p>Ornaments, wreaths and festive touches when the holidays roll around, plus fresh looks each season.</p></div><div class="side">Sample category<b>By the season</b></div></div>
+    </article></li>
+    <li data-rv><article class="gift">
+      <figure class="liq" data-liquid="28"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lq-g3"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1"/></filter></svg>
+        <img src="https://images.unsplash.com/photo-1765009436349-f6a9283d0d74?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Display rack filled with assorted greeting cards" loading="lazy" style="filter:url(#lq-g3)"><span class="veil"></span><span class="glow"></span><span class="vig"></span><figcaption class="cap">Stock photo, stand in</figcaption></figure>
+      <div class="g-row"><div><h3>Cards and little gifts</h3><p>Grab a card, a candle or a small something on the way to a birthday or a visit.</p></div><div class="side">Sample category<b>Grab and go</b></div></div>
+    </article></li>
+    <li data-rv><article class="gift">
+      <div class="liq cert"><p class="big">Gift<br>certificates<em>for the coffee lover on your list</em></p><p>Any amount, ready at the counter. An easy stocking stuffer or thank you.</p></div>
+      <div class="g-row"><div><h3>Give a coffee date</h3><p>Ask at the counter or call ahead and have one waiting when you arrive.</p></div><div class="side">Available now<b>Any amount</b></div></div>
+    </article></li>
+  </ul>
+  <p class="note gifts-note">Gift categories shown are sample. Shelves change with the seasons, so stop in to see what is new.</p>
+</section>
+
+<section class="sec proof" id="proof">
+  <p class="eyebrow">By the numbers</p>
+  <h2 class="h-sec split"><span class="ln"><span>Loved on Main Street</span></span><span class="ln"><span>and <em>beyond it.</em></span></span></h2>
+  <dl class="stats">
+    <div data-rv><dd>4.7</dd><dt>Google rating</dt></div>
+    <div data-rv><dd>309</dd><dt>Google reviews</dt></div>
+    <div data-rv><dd>100%</dd><dt>Recommend on Facebook, 301 reviews</dt></div>
+    <div data-rv><dd>4.3K</dd><dt>Facebook followers</dt></div>
+  </dl>
+</section>
+
+<section class="sec" id="gallery">
+  <p class="eyebrow">Gallery</p>
+  <h2 class="h-sec split"><span class="ln"><span>A look around</span></span><span class="ln"><span><em>downtown.</em></span></span></h2>
+  <div class="gal">
+    <figure data-rv><img src="https://images.unsplash.com/photo-1761850648640-2ee5870ee883?auto=format&amp;fit=crop&amp;w=1300&amp;q=80" alt="Historic brick storefronts along a small town main street" loading="lazy"><figcaption class="cap">Stock stand in: historic main street</figcaption></figure>
+    <figure data-rv><img src="https://images.unsplash.com/photo-1564849744694-348ecd00c279?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Empty chairs beside a sunny cafe window" loading="lazy"><figcaption class="cap">Stock stand in: window seats</figcaption></figure>
+    <figure data-rv><img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Barista pouring milk into a cup of coffee" loading="lazy"><figcaption class="cap">Stock stand in: the bar</figcaption></figure>
+    <figure data-rv><img src="https://images.unsplash.com/photo-1778510134837-12fe94a828f1?auto=format&amp;fit=crop&amp;w=1300&amp;q=80" alt="Cozy bakery counter with pastries and sweets" loading="lazy"><figcaption class="cap">Stock stand in: the pastry case</figcaption></figure>
+  </div>
+  <p class="note" style="margin-top:1.5rem">Stock photos stand in for real shop photos, which would replace them at launch.</p>
+</section>
+
+<section class="sec voices" id="reviews">
+  <p class="eyebrow">Reviews</p>
+  <h2 class="h-sec split"><span class="ln"><span>What guests <em>say.</em></span></span></h2>
+  <div class="v-grid">
+    <ul class="v-list" role="tablist" aria-label="Google reviews">
+      <li><button class="v-btn" role="tab" aria-selected="true" data-v="0"><span class="i">01</span><span class="who"><b>Allyssa Rea</b><small>Google review, 5 stars</small></span><span class="rule"></span></button></li>
+      <li><button class="v-btn" role="tab" aria-selected="false" data-v="1"><span class="i">02</span><span class="who"><b>Kimber</b><small>Google review, 5 stars</small></span><span class="rule"></span></button></li>
+      <li><button class="v-btn" role="tab" aria-selected="false" data-v="2"><span class="i">03</span><span class="who"><b>Kimber, same review</b><small>On the shop itself</small></span><span class="rule"></span></button></li>
+    </ul>
+    <div class="v-feat">
+      <blockquote class="v-quote" aria-live="polite">
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p id="vText">&#8220;The sweetest lady owns the place, the coffee was delicious and she customized mine for me, and it was decorated SO CUTE for Christmas!&#8221;</p>
+        <footer id="vWho">Allyssa Rea, Google review</footer>
+      </blockquote>
+      <figure class="v-photo" data-rv><img src="https://images.unsplash.com/photo-1760163178873-7644a924519e?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Cup of coffee with latte art on a saucer" loading="lazy"><figcaption class="cap">Stock photo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <p class="eyebrow">Visit</p>
+  <h2 class="h-sec split"><span class="ln"><span>Find us on</span></span><span class="ln"><span><em>West Main.</em></span></span></h2>
+  <div class="visit-grid">
+    <div data-rv>
+      <dl class="facts">
+        <div><dt>Address</dt><dd><a href="https://www.google.com/maps/search/Main+Street+Coffee+Ardmore+OK" target="_blank" rel="noopener">108 W Main St, Ardmore, OK 73401</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+15802268222">(580) 226-8222</a></dd></div>
+        <div><dt>Hours</dt><dd>Opens at 6 AM on Thursday, as listed on Google. Call for full hours.</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:mainstreetcoffee04@gmail.com">mainstreetcoffee04@gmail.com</a></dd></div>
+        <div><dt>Access</dt><dd>Wheelchair accessible entrance. In store pickup available.</dd></div>
+      </dl>
+      <div class="visit-cta">
+        <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=108+W+Main+St+Ardmore+OK+73401" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/Main+Street+Coffee+Ardmore+OK" target="_blank" rel="noopener">Google Maps listing</a>
+      </div>
+    </div>
+    <div class="map" data-rv>
+      <iframe title="Map of Main Street Coffee, 108 W Main St, Ardmore, OK" src="https://maps.google.com/maps?q=108%20W%20Main%20St%2C%20Ardmore%2C%20OK%2073401&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="faq-grid">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h-sec split"><span class="ln"><span>Good to</span></span><span class="ln"><span><em>know.</em></span></span></h2>
+    </div>
+    <div class="faq" data-rv>
+      <details open><summary>Can you make my drink a special way?</summary><p>Yes. Tell the counter how you want it, hot, over ice or frozen, with your milk, flavor and sweetness, and it gets made to match.</p></details>
+      <details><summary>Can I order ahead?</summary><p>The Google listing has an order button for pickup, or you can call (580) 226-8222 and have it ready when you walk in.</p></details>
+      <details><summary>Do you sell gift certificates?</summary><p>Yes, in any amount. They make an easy stocking stuffer, teacher gift or thank you.</p></details>
+      <details><summary>Is there a place to sit and stay?</summary><p>Yes. The shop has comfy sofas and a relaxed room, so bring a friend or a book.</p></details>
+      <details><summary>Is the shop wheelchair accessible?</summary><p>The entrance is listed as wheelchair accessible. Call ahead if you have any other access needs.</p></details>
+      <details><summary>Can you handle coffee for a group?</summary><p>Yes. Use the large order request below with your headcount and pickup time and the shop will text you to confirm.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec order" id="order">
+  <div class="order-grid">
+    <div>
+      <p class="eyebrow">Large orders</p>
+      <h2 class="h-sec split"><span class="ln"><span>Coffee for</span></span><span class="ln"><span><em>the whole crew.</em></span></span></h2>
+      <p class="lead" data-rv>Office mornings, church groups, team meetings and family gatherings. Send the details and the shop will text back to confirm.</p>
+      <ul class="order-list" data-rv>
+        <li>Mixed drink orders, hot, iced or frozen</li>
+        <li>Muffin trays to go with them</li>
+        <li>Gift certificates in bulk for staff or clients</li>
+      </ul>
+    </div>
+    <form class="req" id="orderForm" data-rv novalidate>
+      <div><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required></div>
+      <div><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div><label for="fDate">Pickup date</label><input id="fDate" name="date" type="date"></div>
+      <div><label for="fTime">Pickup time</label><input id="fTime" name="time" type="time"></div>
+      <div><label for="fCount">How many drinks</label><select id="fCount" name="count"><option>5 to 10</option><option>11 to 20</option><option>21 to 40</option><option>More than 40</option></select></div>
+      <div><label for="fKind">Order type</label><select id="fKind" name="kind"><option>Office or meeting</option><option>Church or school</option><option>Party or family</option><option>Other</option></select></div>
+      <div class="full"><label>Add ons</label><div class="checks">
+        <label><input type="checkbox" name="extra" value="Muffin tray"> Muffin tray</label>
+        <label><input type="checkbox" name="extra" value="Gift certificates"> Gift certificates</label>
+        <label><input type="checkbox" name="extra" value="Hot chocolate for kids"> Hot chocolate for kids</label>
+      </div></div>
+      <div class="full"><label for="fNotes">Drinks and notes</label><textarea id="fNotes" name="notes" placeholder="Example: 6 lattes (2 oat milk), 4 iced coffees, 2 Mainstreet Extremes"></textarea></div>
+      <div class="full"><button class="btn btn-red" type="submit">Text this request to the shop</button></div>
+      <p class="full fine">Opens a text message to (580) 226-8222 with your details filled in. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot" id="contact">
+  <p class="eyebrow">Come on in</p>
+  <h2 class="h-sec split"><span class="ln"><span>Your next cup is on</span></span><span class="ln"><span><em>Main Street.</em></span></span></h2>
+  <p class="lead" data-rv>Stop by 108 W Main St in downtown Ardmore, or call ahead and your drink will be waiting.</p>
+  <a class="phone-big" href="tel:+15802268222">(580) 226-8222 <span>&#8599;</span></a>
+  <div class="f-bar">
+    <div class="f-sig"><p>Main Street Coffee</p><p>108 W Main St, Ardmore, OK 73401.<br>Preview built by Diland for Main Street Coffee. Some details are sample content.</p></div>
+    <nav class="f-links" aria-label="Contact links">
+      <a href="mailto:mainstreetcoffee04@gmail.com">mainstreetcoffee04@gmail.com</a>
+      <a href="https://www.facebook.com/p/main-street-coffee-Ardmore-OK-100046407105195/" target="_blank" rel="noreferrer noopener">Facebook</a>
+      <a href="https://www.google.com/maps/search/Main+Street+Coffee+Ardmore+OK" target="_blank" rel="noreferrer noopener">Google Maps</a>
+    </nav>
+    <p class="f-copy">&copy; 2026 Main Street Coffee</p>
+  </div>
+</footer>
+</main>
+
+<div class="pill" id="pill" role="note"><span>Preview built by Diland for Main Street Coffee. Some details are sample content.</span><button type="button" aria-label="Close preview note" id="pillX">&times;</button></div>
+
+<script type="module">
+const html = document.documentElement;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch = matchMedia('(hover: none), (max-width: 768px)').matches;
+
+function applyAdaptiveGrid(){
+  const FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+  const red = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+  const size = FONT_BASE - (FONT_BASE * red) / 100;
+  if (size > FONT_BASE) html.style.fontSize = size + 'px'; else html.style.removeProperty('font-size');
+}
+applyAdaptiveGrid(); addEventListener('resize', applyAdaptiveGrid);
+
+/* split hero name into letters */
+const heroName = document.getElementById('heroName');
+heroName.querySelectorAll('.row').forEach((row, r) => {
+  const w = row.dataset.word; row.textContent = '';
+  [...w].forEach((c, i) => {
+    const s = document.createElement('span'); s.className = 'ch'; s.textContent = c;
+    s.style.transitionDelay = (r * 240 + i * 52) + 'ms'; s.setAttribute('aria-hidden', 'true'); row.appendChild(s);
+  });
+});
+document.querySelectorAll('.split').forEach(el => el.querySelectorAll('.ln>span').forEach((s, i) => { s.style.transitionDelay = (i * 90) + 'ms'; }));
+
+/* lenis (optional) */
+let lenis = null;
+if (!reduce) {
+  import('https://cdn.jsdelivr.net/npm/lenis@1.3.19/dist/lenis.mjs').then(m => {
+    lenis = new m.default({ smoothWheel: true });
+    if (!html.classList.contains('ready') && !preDone) lenis.stop();
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }).catch(() => { lenis = null; });
+}
+function goTo(el){ if (lenis) lenis.scrollTo(el, { offset: -70 }); else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
+
+/* hero entrance */
+function heroIn(){
+  heroName.classList.add('in');
+  setTimeout(() => document.getElementById('roles').classList.add('in'), 150);
+  setTimeout(() => document.getElementById('heroSide').classList.add('in'), 350);
+}
+
+/* preloader */
+let preDone = false;
+const pre = document.getElementById('preloader');
+const num = document.getElementById('plNum');
+function finishPre(){
+  if (preDone) return; preDone = true;
+  html.classList.add('ready-pre');
+  pre.classList.add('fade');
+  setTimeout(() => { pre.classList.add('gone'); pre.setAttribute('aria-hidden', 'true'); lenis && lenis.start(); heroIn(); }, 320);
+}
+if (reduce) { pre.classList.add('gone'); preDone = true; heroIn(); }
+else {
+  scrollTo(0, 0);
+  const t0 = performance.now(), D = 1300;
+  const tick = now => {
+    const p = Math.min(1, (now - t0) / D);
+    num.textContent = Math.round(p * 100);
+    if (p < 1 && !preDone) requestAnimationFrame(tick); else finishPre();
+  };
+  requestAnimationFrame(tick);
+  setTimeout(finishPre, 3000);
+}
+
+/* in view reveals */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in'); io.unobserve(e.target);
+}), { threshold: 0, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-rv], .split').forEach(el => {
+  if (el.id === 'roles' || el.id === 'heroSide') return;
+  const sib = el.parentElement ? [...el.parentElement.children].filter(c => c.hasAttribute('data-rv')) : [];
+  const i = sib.indexOf(el); if (i > 0 && el.hasAttribute('data-rv')) el.style.transitionDelay = Math.min(i * 90, 360) + 'ms';
+  io.observe(el);
+});
+
+/* header */
+const hdr = document.getElementById('hdr');
+const onScroll = () => hdr.classList.toggle('solid', scrollY > 10);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* mobile menu */
+const burger = document.getElementById('burger'), mMenu = document.getElementById('mMenu');
+function setMenu(open){
+  burger.setAttribute('aria-expanded', open); mMenu.classList.toggle('open', open); mMenu.setAttribute('aria-hidden', !open);
+  hdr.classList.toggle('solid', open || scrollY > 10);
+  mMenu.querySelectorAll('a').forEach((a, i) => { a.style.transitionDelay = open ? (120 + i * 60) + 'ms' : '0ms'; });
+  if (lenis) open ? lenis.stop() : lenis.start();
+}
+burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
+
+/* anchor links */
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href'); const el = id.length > 1 && document.querySelector(id);
+  if (!el) return; e.preventDefault(); if (mMenu.classList.contains('open')) setMenu(false); goTo(el);
+}));
+
+/* liquid hover (desktop only) */
+if (!touch && !reduce) {
+  document.querySelectorAll('[data-liquid]').forEach(fig => {
+    const turb = fig.querySelector('feTurbulence'), disp = fig.querySelector('feDisplacementMap');
+    if (!turb || !disp) return;
+    const max = +fig.dataset.liquid; let v = 0, vel = 0, target = 0, raf = 0;
+    const host = fig.closest('.gift') || fig;
+    const step = () => {
+      const k = 140, c = 13, dt = 1 / 60;
+      const a = -k * (v - target) - c * vel; vel += a * dt; v += vel * dt;
+      disp.setAttribute('scale', (1 + v * (max - 1)).toFixed(2));
+      turb.setAttribute('baseFrequency', (0.009 + v * 0.013).toFixed(4));
+      if (Math.abs(v - target) > 0.001 || Math.abs(vel) > 0.001) raf = requestAnimationFrame(step); else raf = 0;
+    };
+    const go = t => { target = t; if (!raf) raf = requestAnimationFrame(step); };
+    host.addEventListener('mouseenter', () => go(1));
+    host.addEventListener('mouseleave', () => go(0));
+  });
+}
+
+/* reviews */
+const VOICES = [
+  { q: 'The sweetest lady owns the place, the coffee was delicious and she customized mine for me, and it was decorated SO CUTE for Christmas!', w: 'Allyssa Rea, Google review' },
+  { q: 'Main Street Coffee in Ardmore is one of our favorite places to stop whenever we\u2019re traveling through town or visiting the area.', w: 'Kimber, Google review' },
+  { q: 'The entire shop is beautiful, welcoming, and incredibly clean, even the bathrooms. You can tell they care about creating a comfortable space for their customers.', w: 'Kimber, Google review' }
+];
+const vText = document.getElementById('vText'), vWho = document.getElementById('vWho');
+const btns = [...document.querySelectorAll('.v-btn')];
+function showVoice(i){
+  btns.forEach((b, j) => b.setAttribute('aria-selected', j === i ? 'true' : 'false'));
+  const words = ('\u201C' + VOICES[i].q + '\u201D').split(' ');
+  vText.classList.add('reset');
+  vText.innerHTML = '';
+  words.forEach((w, k) => { const s = document.createElement('span'); s.className = 'w'; s.textContent = w; s.style.transitionDelay = (k * 22) + 'ms'; vText.appendChild(s); vText.appendChild(document.createTextNode(' ')); });
+  vWho.textContent = VOICES[i].w;
+  void vText.offsetWidth; requestAnimationFrame(() => vText.classList.remove('reset'));
+}
+btns.forEach((b, i) => { b.addEventListener('click', () => showVoice(i)); if (!touch) b.addEventListener('mouseenter', () => showVoice(i)); });
+
+/* order form to sms */
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, val = n => (f.elements[n] && f.elements[n].value || '').trim();
+  const extras = [...f.querySelectorAll('input[name="extra"]:checked')].map(x => x.value).join(', ');
+  const lines = [
+    'Large order request for Main Street Coffee',
+    'Name: ' + (val('name') || 'not given'),
+    'Phone: ' + (val('phone') || 'not given'),
+    'Pickup: ' + ([val('date'), val('time')].filter(Boolean).join(' at ') || 'to be set'),
+    'Drinks: ' + val('count') + ' (' + val('kind') + ')',
+    extras ? 'Add ons: ' + extras : '',
+    val('notes') ? 'Notes: ' + val('notes') : ''
+  ].filter(Boolean);
+  location.href = 'sms:+15802268222?&body=' + encodeURIComponent(lines.join('\n'));
+});
+
+/* preview pill */
+const pill = document.getElementById('pill');
+document.getElementById('pillX').addEventListener('click', () => pill.classList.add('hide'));
+setTimeout(() => pill.classList.add('hide'), 6500);
+</script>
+</body>
+</html>
